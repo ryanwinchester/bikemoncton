@@ -7,7 +7,7 @@ const canvas = document.getElementById('view');
 const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, powerPreference: 'high-performance', preserveDrawingBuffer: shot });
 renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFShadowMap; renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = .62;
 const scene = new THREE.Scene(), camera = new THREE.PerspectiveCamera(62, 1, .15, 9000);
-const ctx = { THREE, scene, camera, renderer, quality: q.get('q') || 'high', time: { value: 0 }, player: { pos: new THREE.Vector3(num('x', 0), 0, num('z', 0)), heading: 0, speed: 0 }, shot };
+const ctx = { THREE, scene, camera, renderer, quality: q.get('q') || (matchMedia('(pointer:coarse)').matches ? 'low' : 'high'), time: { value: 0 }, player: { pos: new THREE.Vector3(num('x', 0), 0, num('z', 0)), heading: 0, speed: 0 }, shot };
 window.__ctx = ctx; ctx.errors = [];
 let sharp = 1; // render resolution, lowered automatically when frames run long
 function size() { const w = innerWidth, h = innerHeight; renderer.setPixelRatio(shot ? 1 : Math.min(devicePixelRatio, ctx.quality === 'low' ? 1 : 1.5) * sharp); renderer.setSize(w, h, false); camera.aspect = w / h; camera.updateProjectionMatrix(); }

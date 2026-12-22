@@ -16,6 +16,9 @@ OpenStreetMap and public elevation data.
 | M | city map: click a street to ride from there |
 | B, N, R, H, F | bell, sound, back to the road, hide display, frame rate |
 
+Phones and tablets get thumb controls: steer on the left; sprint, pedal and brake on the right; pinch to zoom the map.
+They also start in low quality (`?q=high` overrides).
+
 Resolution drops by itself when frames run long. On a slow computer also add `?q=low` to the address.
 
 ## Layout

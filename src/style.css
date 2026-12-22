@@ -20,3 +20,21 @@ h1{margin:0;font:700 60px/.92 var(--sign);letter-spacing:-.005em}#load{margin:14
 #map{position:fixed;inset:0;background:#e1e4d4}#map canvas{width:100%;height:100%;display:block;cursor:crosshair;touch-action:none}#map p{position:absolute;left:50%;bottom:20px;transform:translateX(-50%);margin:0;padding:9px 16px;border-radius:6px;background:var(--green);font-size:14px;white-space:nowrap}
 @media(max-height:820px){h1{font-size:44px}.sign{padding:20px 24px}#places button{padding:6px 10px}#keys{grid-template-columns:auto 1fr auto 1fr}}
 #fps{position:fixed;right:16px;top:14px;padding:5px 10px;border-radius:5px;background:#1f2a26d9;font-size:13px;font-variant-numeric:tabular-nums;pointer-events:none}
+/* thumb controls */
+body{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;overscroll-behavior:none}
+#touch,#thumbs,.touch #keys,.touch .mouse{display:none}.touch #touch{display:block}.touch #thumbs{display:block;max-width:450px;margin:0 8px;font-size:15px;text-shadow:0 1px 3px #000}
+#steer,#legs,#touch nav{position:absolute;pointer-events:auto;touch-action:none}
+#steer{left:calc(18px + env(safe-area-inset-left));bottom:calc(26px + env(safe-area-inset-bottom));width:188px;height:92px;border-radius:46px;background:#1f2a2666;box-shadow:inset 0 0 0 2px #fbf8ec80}
+#steer::before,#steer::after{content:"";position:absolute;top:37px;border:9px solid transparent}#steer::before{left:6px;border-right-color:var(--cream)}#steer::after{right:6px;border-left-color:var(--cream)}
+#steer i{position:absolute;left:62px;top:14px;width:64px;height:64px;border-radius:50%;background:var(--cream);box-shadow:0 2px 8px #0006}
+#legs{right:calc(18px + env(safe-area-inset-right));bottom:calc(26px + env(safe-area-inset-bottom));width:104px;display:grid;gap:7px}
+#legs b{display:grid;place-items:center;height:52px;border-radius:14px;background:#1f2a2680;box-shadow:inset 0 0 0 2px #fbf8ec80;font:600 19px var(--sign);pointer-events:none}#legs b:nth-child(2){height:88px;background:#0f5a41cc}#legs b.on{background:var(--cream);color:var(--green)}
+#touch nav{right:calc(12px + env(safe-area-inset-right));top:calc(12px + env(safe-area-inset-top));display:flex;gap:6px}
+#touch nav button,#map button{min-width:52px;height:44px;padding:0 10px;border:0;border-radius:8px;background:#1f2a26b3;color:var(--cream);font:600 16px var(--sign)}
+#map button{position:absolute;right:calc(14px + env(safe-area-inset-right));top:calc(14px + env(safe-area-inset-top));background:var(--green);font-size:18px;padding:0 18px;cursor:pointer}
+.touch #mini{left:calc(12px + env(safe-area-inset-left));top:calc(12px + env(safe-area-inset-top));bottom:auto;width:112px;height:112px}
+.touch #speed{right:auto;left:50%;bottom:calc(20px + env(safe-area-inset-bottom));transform:translateX(-50%);white-space:nowrap}.touch #speed b{font-size:46px}
+.touch #blade{top:calc(12px + env(safe-area-inset-top))}.touch #blade b{font-size:18px;padding:7px 14px 8px}.touch #hint{bottom:calc(84px + env(safe-area-inset-bottom));text-align:center}.touch #fps{top:auto;bottom:4px}
+.touch #start{padding-left:max(4vw,env(safe-area-inset-left));padding-top:max(3vh,env(safe-area-inset-top));padding-bottom:max(3vh,env(safe-area-inset-bottom))}.touch #places button{min-height:44px;align-items:center}
+@media(orientation:portrait){.touch #blade{top:calc(66px + env(safe-area-inset-top));left:calc(134px + env(safe-area-inset-left));right:12px;transform:none}.touch #blade b{display:inline-block;max-width:100%;overflow:hidden;text-overflow:ellipsis}.touch #speed{bottom:auto;top:calc(134px + env(safe-area-inset-top));left:calc(18px + env(safe-area-inset-left));transform:none}.touch #hint{bottom:calc(240px + env(safe-area-inset-bottom));width:80%}#map p{white-space:normal;width:86%;text-align:center}}
+@media(max-height:480px){.touch #legs b{height:42px}.touch #legs b:nth-child(2){height:70px}.touch #start{flex-direction:row;align-items:safe center;justify-content:flex-start;flex-wrap:wrap}.touch .sign{width:500px;padding:18px 24px}.touch #places{display:grid;grid-template-columns:auto auto;column-gap:12px}.touch #places span,.touch h1 br{display:none}.touch h1{font-size:32px}.touch #places button{min-height:42px}.touch #thumbs{width:230px}.touch #credit{width:100%}}

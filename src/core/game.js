@@ -2,6 +2,7 @@ import * as THREE from 'three';
 import { createBike } from './bike.js';
 import { createSound } from './sound.js';
 import { createMap } from './map.js';
+import { createTouch } from './touch.js';
 // Riding, cameras and interface.
 const G = 9.81, MASS = 86, clamp = (v, a, b) => v < a ? a : v > b ? b : v, wrap = a => Math.atan2(Math.sin(a), Math.cos(a)), damp = (k, dt) => 1 - Math.exp(-k * dt);
 const ROUGH = { road: 0, sidewalk: .12, path: .1, gravel: .6, grass: .8, dirt: .7, sand: 1, mud: 1.2, water: 1.5 }, ROLL = { road: .006, sidewalk: .007, path: .008, gravel: .016, grass: .032, dirt: .024, sand: .07, mud: .11, water: .3 };
@@ -16,9 +17,9 @@ export function createGame(ctx, q) {
   let playing = false, mapOpen = false, map, miniT = 0, nameT = 0, odo = 0, orbit = 0, demo = q.has('demo');
 
   ui.innerHTML = `<div id="hud" hidden><div id="blade"><b></b><span></span></div><div id="speed"><b>0</b><span>km/h</span></div><canvas id="mini" width="380" height="380"></canvas><div id="hint"></div></div>
-  <div id="start"><div class="sign"><h1>Moncton<br>by bike</h1><p id="load">Unfolding the map</p><div id="bar"><i></i></div><div id="places" hidden></div></div>
-  <dl id="keys"><dt>W A S D or arrows</dt><dd>pedal, brake, steer</dd><dt>Shift</dt><dd>sprint</dd><dt>Space</dt><dd>hard brake</dd><dt>C</dt><dd>rider's eye or chase view</dd><dt>M</dt><dd>city map</dd><dt>B</dt><dd>bell</dd><dt>R</dt><dd>back to the road</dd></dl><small id="credit"></small></div>
-  <div id="map" hidden><canvas></canvas><p>Click a street to ride from there. Drag to move, scroll to zoom, M or Esc to close.</p></div>`;
+  <div id="start"><div class="sign"><h1>Moncton <br>by bike</h1><p id="load">Unfolding the map</p><div id="bar"><i></i></div><div id="places" hidden></div></div>
+  <dl id="keys"><dt>W A S D or arrows</dt><dd>pedal, brake, steer</dd><dt>Shift</dt><dd>sprint</dd><dt>Space</dt><dd>hard brake</dd><dt>C</dt><dd>rider's eye or chase view</dd><dt>M</dt><dd>city map</dd><dt>B</dt><dd>bell</dd><dt>R</dt><dd>back to the road</dd></dl><p id="thumbs">Left thumb steers. Right thumb pedals: slide up to sprint, down to brake. Drag the view to look around.</p><small id="credit"></small></div>
+  <div id="map" hidden><canvas></canvas><p>Pick a street to ride from there. <span class="mouse">Drag to move, scroll to zoom, M or Esc to close.</span></p><button>Close</button></div>`;
   const $ = s => ui.querySelector(s), hud = $('#hud'), start = $('#start'), blade = $('#blade'), mapEl = $('#map'), mapCv = $('#map canvas'), hint = $('#hint'); let hintT = 0;
   const say = (t, d = 3) => { hint.textContent = t; hint.classList.add('on'); hintT = d; };
   if (shot && !q.has('ui')) ui.style.display = 'none';
@@ -32,6 +33,7 @@ export function createGame(ctx, q) {
   const pad = () => { for (const p of navigator.getGamepads?.() || []) if (p) return p; return null; };
   const axes = { x: 0, go: 0, brake: 0, hard: 0, sprint: 0 };
   function input() { const p = pad(); axes.x = (key.KeyD || key.ArrowRight ? 1 : 0) - (key.KeyA || key.ArrowLeft ? 1 : 0); axes.go = key.KeyW || key.ArrowUp ? 1 : 0; axes.brake = key.KeyS || key.ArrowDown ? 1 : 0; axes.hard = key.Space ? 1 : 0; axes.sprint = key.ShiftLeft || key.ShiftRight ? 1 : 0;
+    if (touch.x) axes.x = touch.x; axes.go = Math.max(axes.go, touch.go); axes.brake = Math.max(axes.brake, touch.brake); axes.sprint = Math.max(axes.sprint, touch.sprint);
     if (p) { if (Math.abs(p.axes[0]) > .12) axes.x = p.axes[0]; axes.go = Math.max(axes.go, p.buttons[7]?.value || 0); axes.brake = Math.max(axes.brake, p.buttons[6]?.value || 0); if (p.buttons[0]?.pressed) axes.sprint = 1; if (p.buttons[1]?.pressed) axes.hard = 1; } if (demo) { axes.go = 1; axes.x = 0; } }
   const wheelY = (x, z, y) => { const g = ctx.terrain.groundAt(x, z, y); S.g = g; return g.y - S.y > .62 ? S.y : g.y; };
   function ride(dt) {
@@ -79,7 +81,7 @@ export function createGame(ctx, q) {
       const dx = -Math.sin(a) * Math.cos(up), dz = Math.cos(a) * Math.cos(up), dy = Math.sin(up); for (let k = 1.2; k <= D; k += .35) if (ctx.buildings.collide(tx + dx * k, tz + dz * k, .25, ty + dy * k)) { d = Math.max(1.1, k - .4); break; } cam.d = cam.init ? cam.d + (d - cam.d) * damp(d < cam.d ? 14 : 3, dt) : d;
       v1.set(tx + dx * cam.d, ty + dy * cam.d, tz + dz * cam.d); const g = ctx.terrain.groundAt(v1.x, v1.z, S.y + .3).y + .35; if (v1.y < g) v1.y = g; cam.sy = cam.init ? cam.sy + (v1.y - cam.sy) * damp(14, dt) : v1.y; camera.position.set(v1.x, cam.sy, v1.z); v2.set(tx + Math.sin(a) * 2.2, S.y + 1.22, tz - Math.cos(a) * 2.2); camera.up.set(0, 1, 0); camera.lookAt(v2); camera.rotateZ(-S.lean * .12); cam.init = true;
     }
-    const f = (cam.mode ? 74 : 60) + fast * 9; if (Math.abs(camera.fov - f) > .05) { camera.fov += (f - camera.fov) * damp(3, dt); camera.updateProjectionMatrix(); } camera.updateMatrixWorld();
+    const f = (cam.mode ? 74 : 60) + fast * 9 + clamp(1 - camera.aspect, 0, .5) * 26; if (Math.abs(camera.fov - f) > .05) { camera.fov += (f - camera.fov) * damp(3, dt); camera.updateProjectionMatrix(); } camera.updateMatrixWorld();
   }
   function hudUpdate(dt) {
     if ((nameT -= dt) < 0) { nameT = .25; const P = player.pos, n = ctx.data.nearestRoad(P.x, P.z, 40, r => r.name), c = ctx.data.nearestRoad(P.x, P.z, 60, r => r.name && r.car && r.name !== n?.road.name); blade.classList.toggle('on', !!n); if (n) { blade.firstChild.textContent = n.road.name; blade.lastChild.textContent = c ? 'near ' + c.road.name : ''; } $('#speed b').textContent = Math.round(Math.abs(S.v) * 3.6); }
@@ -88,16 +90,23 @@ export function createGame(ctx, q) {
 
   // ---------- city map ----------
   const mv = { x: 0, z: 0, s: .5 }; function mapDraw() { const r = Math.min(devicePixelRatio, 2), w = innerWidth, h = innerHeight; mapCv.width = w * r; mapCv.height = h * r; const g = mapCv.getContext('2d'); const o = map.draw(g, mv.x, mv.z, mv.s * r, w * r, h * r, true), P = player.pos; g.save(); g.translate(o.X(P.x), o.Z(P.z)); g.rotate(S.yaw); g.scale(r, r); g.beginPath(); g.moveTo(0, -14); g.lineTo(9, 10); g.lineTo(0, 5); g.lineTo(-9, 10); g.closePath(); g.lineWidth = 4; g.strokeStyle = '#fff'; g.stroke(); g.fillStyle = '#b8402c'; g.fill(); g.restore(); }
-  function openMap(o) { mapOpen = o; mapEl.hidden = !o; if (o) { document.exitPointerLock?.(); mv.x = player.pos.x; mv.z = player.pos.z; mapDraw(); } }
-  let drag = null; mapCv.addEventListener('pointerdown', e => { drag = { x: e.clientX, y: e.clientY, m: 0 }; mapCv.setPointerCapture(e.pointerId); }); mapCv.addEventListener('pointermove', e => { if (!drag) return; const dx = e.clientX - drag.x, dy = e.clientY - drag.y; drag.m += Math.abs(dx) + Math.abs(dy); if (drag.m < 5) return; drag.x = e.clientX; drag.y = e.clientY; mv.x -= dx / mv.s; mv.z -= dy / mv.s; requestAnimationFrame(mapDraw); });
-  mapCv.addEventListener('pointerup', e => { if (drag && drag.m < 5) { const x = mv.x + (e.clientX - innerWidth / 2) / mv.s, z = mv.z + (e.clientY - innerHeight / 2) / mv.s; if (ctx.data.nearestRoad(x, z, 120)) { openMap(false); go(x, z, 0); } } drag = null; });
-  mapCv.addEventListener('wheel', e => { e.preventDefault(); const k = Math.exp(-e.deltaY * .0015), dx = (e.clientX - innerWidth / 2) / mv.s, dz = (e.clientY - innerHeight / 2) / mv.s, s = clamp(mv.s * k, .06, 3); mv.x += dx - dx * mv.s / s; mv.z += dz - dz * mv.s / s; mv.s = s; requestAnimationFrame(mapDraw); }, { passive: false });
+  function openMap(o) { mapOpen = o; mapEl.hidden = !o; if (o) { touch.release(); fingers.clear(); document.exitPointerLock?.(); mv.x = player.pos.x; mv.z = player.pos.z; mapDraw(); } }
+  const zoomAt = (px, py, k) => { const dx = (px - innerWidth / 2) / mv.s, dz = (py - innerHeight / 2) / mv.s, s = clamp(mv.s * k, .06, 3); mv.x += dx - dx * mv.s / s; mv.z += dz - dz * mv.s / s; mv.s = s; redraw(); };
+  let queued = false; const redraw = () => { if (!queued) { queued = true; requestAnimationFrame(() => { queued = false; if (mapOpen) mapDraw(); }); } };
+  const fingers = new Map(); let moved = 0; // one finger or the mouse drags, two pinch, a tap picks a street
+  mapCv.addEventListener('pointerdown', e => { if (!fingers.size) moved = 0; fingers.set(e.pointerId, [e.clientX, e.clientY]); if (fingers.size > 1) moved = 99; mapCv.setPointerCapture(e.pointerId); });
+  mapCv.addEventListener('pointermove', e => { const p = fingers.get(e.pointerId); if (!p) return; const dx = e.clientX - p[0], dy = e.clientY - p[1], n = fingers.size; moved += Math.abs(dx) + Math.abs(dy); if (moved < 9) { p[0] = e.clientX; p[1] = e.clientY; return; }
+    const o = n === 2 && [...fingers].find(f => f[0] !== e.pointerId)[1], d0 = o && Math.hypot(p[0] - o[0], p[1] - o[1]); p[0] = e.clientX; p[1] = e.clientY; if (n < 3) { mv.x -= dx / n / mv.s; mv.z -= dy / n / mv.s; } if (o && d0 > 10) zoomAt((p[0] + o[0]) / 2, (p[1] + o[1]) / 2, Math.hypot(p[0] - o[0], p[1] - o[1]) / d0); redraw(); });
+  mapCv.addEventListener('pointercancel', e => { fingers.delete(e.pointerId); moved = 99; });
+  mapCv.addEventListener('pointerup', e => { const had = fingers.delete(e.pointerId); if (!had || fingers.size || moved >= 9) return; const x = mv.x + (e.clientX - innerWidth / 2) / mv.s, z = mv.z + (e.clientY - innerHeight / 2) / mv.s; if (ctx.data.nearestRoad(x, z, 120)) { openMap(false); go(x, z, 0); } });
+  mapCv.addEventListener('wheel', e => { e.preventDefault(); zoomAt(e.clientX, e.clientY, Math.exp(-e.deltaY * .0015)); }, { passive: false });
   let settleAll = async () => {}; async function go(x, z, deg, street) { placeAt(x, z, deg, street); start.hidden = false; start.classList.add('busy'); $('#load').textContent = 'Riding over'; await new Promise(r => setTimeout(r, 40)); await settleAll(); start.hidden = true; start.classList.remove('busy'); hud.hidden = false; playing = true; miniT = nameT = 0; }
 
-  addEventListener('keydown', e => { if (e.metaKey || e.ctrlKey) return; if (['ArrowUp', 'ArrowDown', 'ArrowLeft', 'ArrowRight', 'Space'].includes(e.code) && playing) e.preventDefault(); if (e.repeat) return; key[e.code] = true; if (!playing) return;
-    if (e.code === 'KeyM') openMap(!mapOpen); else if (e.code === 'Escape' && mapOpen) openMap(false); else if (e.code === 'KeyC') { cam.mode ^= 1; cam.init = false; cam.yaw = cam.pitch = 0; } else if (e.code === 'KeyB') sound.bell(); else if (e.code === 'KeyR') placeAt(player.pos.x, player.pos.z, S.yaw * 180 / Math.PI); else if (e.code === 'KeyH') hud.classList.toggle('off'); else if (e.code === 'KeyN') say(sound.toggle() ? 'Sound on' : 'Sound off', 1.5); });
+  const press = c => { if (!playing) return; if (c === 'KeyM') openMap(!mapOpen); else if (c === 'Escape' && mapOpen) openMap(false); else if (c === 'KeyC') { cam.mode ^= 1; cam.init = false; cam.yaw = cam.pitch = 0; } else if (c === 'KeyB') sound.bell(); else if (c === 'KeyR') placeAt(player.pos.x, player.pos.z, S.yaw * 180 / Math.PI); else if (c === 'KeyH') hud.classList.toggle('off'); else if (c === 'KeyN') say(sound.toggle() ? 'Sound on' : 'Sound off', 1.5); };
+  const touch = createTouch(ui, press); $('#map button').addEventListener('click', () => openMap(false));
+  addEventListener('keydown', e => { if (e.metaKey || e.ctrlKey) return; if (['ArrowUp', 'ArrowDown', 'ArrowLeft', 'ArrowRight', 'Space'].includes(e.code) && playing) e.preventDefault(); if (e.repeat) return; key[e.code] = true; press(e.code); });
   addEventListener('keyup', e => { key[e.code] = false; }); addEventListener('blur', () => { for (const k in key) key[k] = false; });
-  const cv = document.getElementById('view'); let look = null; cv.addEventListener('pointerdown', e => { if (playing) { look = [e.clientX, e.clientY]; cv.setPointerCapture(e.pointerId); } }); cv.addEventListener('pointerup', () => { look = null; }); cv.addEventListener('pointermove', e => { if (!look) return; const s = cam.mode ? .0032 : .005; cam.yaw = wrap(cam.yaw - (e.clientX - look[0]) * s); cam.pitch = clamp(cam.pitch - (e.clientY - look[1]) * s * .7, -.95, .7); look = [e.clientX, e.clientY]; cam.idle = 0; }); cv.addEventListener('wheel', e => { cam.dist = clamp(cam.dist * Math.exp(e.deltaY * .001), 2.2, 9); }, { passive: true });
+  const cv = document.getElementById('view'); let look = null; cv.addEventListener('pointerdown', e => { if (playing && !look) { look = [e.clientX, e.clientY, e.pointerId]; cv.setPointerCapture(e.pointerId); } }); for (const n of ['pointerup', 'pointercancel']) cv.addEventListener(n, e => { if (look?.[2] === e.pointerId) look = null; }); cv.addEventListener('pointermove', e => { if (look?.[2] !== e.pointerId) return; const s = cam.mode ? .0032 : .005; cam.yaw = wrap(cam.yaw - (e.clientX - look[0]) * s); cam.pitch = clamp(cam.pitch - (e.clientY - look[1]) * s * .7, -.95, .7); look = [e.clientX, e.clientY, look[2]]; cam.idle = 0; }); cv.addEventListener('wheel', e => { cam.dist = clamp(cam.dist * Math.exp(e.deltaY * .001), 2.2, 9); }, { passive: true });
 
   return {
     progress(p, t) { $('#load').textContent = t; $('#bar i').style.transform = `scaleX(${p})`; }, fail(e) { $('#load').textContent = 'Could not load: ' + e.message; },
