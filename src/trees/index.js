@@ -8,25 +8,26 @@ import { SPECIES } from './species.js';
 import { createGeo } from './geo.js';
 import { createFurniture } from './furniture.js';
 import { createGrass } from './grass.js';
+import { surface } from './forest.js';
 import { createPlacement, CHUNK, Items } from './placement.js';
 
 export async function create(ctx) {
   const T = [performance.now()], lap = () => T.push(performance.now()), low = ctx.quality === 'low';
-  U.uTex.value = buildTextures(ctx.quality); lap(); if (low) { U.uD.value.set(22, 4, 100, 12); U.uRange.value.set(420, 600, .3, 1.5); }
+  U.uTex.value = buildTextures(ctx.quality); lap(); if (low) { U.uD.value.set(22, 4, 100, 12); U.uRange.value.set(420, 600, .3, 1.5); U.uStand.value.set(16, 25, 70, 84); U.uSink.value.set(34, 52); U.uInner.value.set(22, 27); U.uRoof.value.set(180, 260); }
   const flora = createFlora(ctx); lap(); const geo = createGeo(ctx.data); lap(); const place = createPlacement(ctx, geo); lap(); const furn = createFurniture(ctx, geo, place), grass = createGrass(ctx, geo, place); lap();
   const root = new THREE.Group(); root.name = 'trees'; root.matrixAutoUpdate = false; ctx.scene.add(root); const state = { dirty: true, ex: 1e9, ez: 1e9 }, lists = [];
-  const freeMesh = o => { if (o.mesh) { o.mesh.removeFromParent(); o.mesh.geometry.dispose(); } state.dirty = true; };
-  const woods = new ChunkStream({ size: CHUNK, radius: low ? 560 : 760, *build(a, b) { const o = yield* place.chunk(a, b); o.mesh = flora.impostors(o.items, o.n); if (o.mesh) root.add(o.mesh); o.x = (a + .5) * CHUNK; o.z = (b + .5) * CHUNK; o.traverse = () => {}; state.dirty = true; return o; }, dispose: freeMesh });
-  const brush = new ChunkStream({ size: place.LOW, radius: low ? 70 : 110, *build(a, b) { const o = yield* place.lowChunk(a, b); o.x = (a + .5) * place.LOW; o.z = (b + .5) * place.LOW; state.dirty = true; return o; }, dispose: () => { state.dirty = true; } });
-  const far = new ChunkStream({ size: place.FAR, radius: low ? 2600 : 4200, *build(a, b) { const it = yield* place.farChunk(a, b), mesh = it.length ? flora.impostors(it, it.length / STRIDE, true) : null; if (mesh) root.add(mesh); return { mesh, x: (a + .5) * place.FAR, z: (b + .5) * place.FAR }; }, dispose: freeMesh });
+  const freeMesh = o => { for (const m of [o.mesh, o.roof]) if (m) { m.removeFromParent(); m.geometry.dispose(); } state.dirty = true; };
+  const woods = new ChunkStream({ size: CHUNK, radius: low ? 560 : 760, *build(a, b) { const o = yield* place.chunk(a, b); o.mesh = yield* flora.impostors(o.bill, o.n + o.inner); o.bill = null; yield; o.roof = o.canopy && surface(o.canopy); o.canopy = null; for (const m of [o.mesh, o.roof]) if (m) root.add(m); o.x = (a + .5) * CHUNK; o.z = (b + .5) * CHUNK; o.traverse = () => {}; state.dirty = true; return o; }, dispose: freeMesh });
+  const brush = new ChunkStream({ size: place.LOW, radius: low ? 70 : 110, *build(a, b) { const o = yield* place.lowChunk(a, b); let ls = 0; for (let i = 9; i < o.items.length; i += STRIDE) ls = Math.max(ls, o.items[i]); o.reach = ls * (U.uD.value.z + U.uD.value.w) + 4; o.x = (a + .5) * place.LOW; o.z = (b + .5) * place.LOW; state.dirty = true; return o; }, dispose: () => { state.dirty = true; } });
+  const far = new ChunkStream({ size: place.FAR, radius: low ? 2600 : 4200, *build(a, b) { const { items: it, canopy } = yield* place.farChunk(a, b), mesh = it.length ? yield* flora.impostors(it, it.length / STRIDE, true) : null, roof = surface(canopy); if (mesh) root.add(mesh); if (roof) root.add(roof); return { mesh, roof, x: (a + .5) * place.FAR, z: (b + .5) * place.FAR }; }, dispose: freeMesh });
   const streams = [grass.streams[0], brush, woods, furn.stream, grass.streams[1], grass.streams[2], far]; let extra = null;
 
   function refresh(force) {
     const e = ctx.camera.position; U.uEye.value.copy(e); U.uTime.value = ctx.time.value; const R = U.uRange.value;
-    for (const c of woods.live.values()) { const o = c.o, d = Math.max(0, Math.hypot(Math.max(0, Math.abs(o.x - e.x) - CHUNK / 2), Math.max(0, Math.abs(o.z - e.z) - CHUNK / 2))); if (!o.mesh) continue; const t = Math.min(1, Math.max(0, (d - 130) / 390)), den = 1 - (1 - R.z) * t * t * (3 - 2 * t) + .07; o.mesh.geometry.instanceCount = Math.min(o.mesh.userData.n, o.fixed + Math.ceil((o.n - o.fixed) * den)); o.mesh.visible = d < R.y; }
-    for (const c of far.live.values()) { const o = c.o; if (o.mesh) { const d = Math.hypot(Math.abs(o.x - e.x) + place.FAR / 2, Math.abs(o.z - e.z) + place.FAR / 2); o.mesh.visible = d > R.x; } }
-    if (!force && !state.dirty && Math.hypot(e.x - state.ex, e.z - state.ez) < 2.5) return; state.dirty = false; state.ex = e.x; state.ez = e.z; lists.length = 0; const reach = U.uD.value.z * 1.2 + 20;
-    for (const c of woods.live.values()) if (Math.abs(c.o.x - e.x) < CHUNK / 2 + reach && Math.abs(c.o.z - e.z) < CHUNK / 2 + reach) lists.push(c.o.items); for (const c of brush.live.values()) lists.push(c.o.items); if (extra) lists.push(extra); flora.refill(lists, e.x, e.z);
+    for (const c of woods.live.values()) { const o = c.o, d = Math.max(0, Math.hypot(Math.max(0, Math.abs(o.x - e.x) - CHUNK / 2), Math.max(0, Math.abs(o.z - e.z) - CHUNK / 2))); if (o.roof) o.roof.visible = d < U.uRoof.value.y; if (!o.mesh) continue; const t = Math.min(1, Math.max(0, (d - 130) / 390)), den = 1 - (1 - R.z) * t * t * (3 - 2 * t) + .07; o.mesh.geometry.instanceCount = d < U.uStand.value.w ? o.mesh.userData.n : Math.min(o.mesh.userData.n, o.fixed + Math.ceil((o.n - o.fixed) * den)); o.mesh.visible = d < R.y; }
+    for (const c of far.live.values()) { const o = c.o; const d = Math.hypot(Math.abs(o.x - e.x) + place.FAR / 2, Math.abs(o.z - e.z) + place.FAR / 2); if (o.mesh) o.mesh.visible = d > R.x; if (o.roof) o.roof.visible = d > U.uRoof.value.x; }
+    if (!force && !state.dirty && Math.hypot(e.x - state.ex, e.z - state.ez) < 2.5) return; state.dirty = false; state.ex = e.x; state.ez = e.z; lists.length = 0; const reach = U.uD.value.z * 1.2 + 20, inn = U.uInner.value.y + 4, gap = (o, s) => Math.hypot(Math.max(0, Math.abs(o.x - e.x) - s / 2), Math.max(0, Math.abs(o.z - e.z) - s / 2));
+    for (const c of woods.live.values()) if (Math.abs(c.o.x - e.x) < CHUNK / 2 + reach && Math.abs(c.o.z - e.z) < CHUNK / 2 + reach) lists.push(gap(c.o, CHUNK) < inn ? c.o.items : c.o.outer); for (const c of brush.live.values()) if (gap(c.o, place.LOW) < c.o.reach) lists.push(c.o.items); if (extra) lists.push(extra); flora.refill(lists, e.x, e.z);
   }
   // trunks and hedges stop the rider. Cells are indexed the first time someone comes near.
   const hit = { nx: 0, nz: 0, depth: 0 }, G = 4;

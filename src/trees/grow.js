@@ -108,7 +108,7 @@ export function growConifer(S, seed) {
         if (lod) f(ln * 1.02, a, yy, 0, (roll - .5) * 1.1, ln * .98 + .1, 1);
         else {
           f(ln, a, yy, 0, .42 + roll * .3, ln * .74, 2); f(ln, a, yy, 0, -.42 - roll * .3, ln * .74, 2);
-          if (ln > 1.25) for (const s of [-1, 1]) f(ln * .62, a + s * .24, yy + Math.sin(e) * ln * .3 - S.droop * ln * .1, ln * .42, s * .5, ln * .55, 1);
+          if (ln > 1.25 && !S.plain) for (const s of [-1, 1]) f(ln * .62, a + s * .24, yy + Math.sin(e) * ln * .3 - S.droop * ln * .1, ln * .42, s * .5, ln * .55, 1);
         }
       }
       y += S.gap * (1 - .35 * t) * (.85 + r() * .3); w++;
@@ -148,4 +148,14 @@ export function growHedge(S, seed) {
     meshes.push(M.geometry());
   }
   return meshes;
+}
+// ---------------------------------------------------------------- shaded-out dead stems with stubs of twigs, and fallen trunks under moss
+export function growPole(S, seed) {
+  return [0, 1].map(lod => { const r = rng(seed), M = new Mesher(lod), R = S.dbh / 2, lx = (r() - .5) * .5, lz = (r() - .5) * .5, H = S.h; M.tube([[0, -.15, 0, R * 1.25], [lx * .4, H * .45, lz * .4, R], [lx, H, lz, R * .35]], lod ? 3 : 5, L.barkConifer, { us: 1, vs: .5, ao: () => .55 });
+    for (let k = 0; k < (lod ? 4 : 12); k++) { const y = 1 + k / (lod ? 4 : 12) * (H - 1.4), a = k * 2.4 + r(), l = .35 + r() * .55, x = lx * y / H, z = lz * y / H; M.tube([[x, y, z, .009], [x + Math.cos(a) * l, y + .02 - r() * .2, z + Math.sin(a) * l, .003]], 3, L.barkConifer, { ao: () => .5 }); } return M.geometry(); });
+}
+export function growLog(S, seed) {
+  return [0, 1].map(lod => { const r = rng(seed), M = new Mesher(lod), R = .13 + r() * .05, Y = R * .75; M.tube([[-S.R, Y, 0, R * 1.1], [0, Y + .03, .06, R], [S.R, Y - .02, -.05, R * .75]], lod ? 4 : 8, L.barkConifer, { us: 2, vs: .5, ao: () => .75, cap: true });
+    for (let k = 0; k < (lod ? 4 : 13); k++) { const x = (r() - .5) * 1.9 * S.R; card(M, x, Y + R * .9, (r() - .5) * R, [0, 1, 0], (lod ? .8 : .42) * (.7 + r() * .6), L.cedar, r, () => [[0, 1, 0], .8], 9, 0); }
+    if (!lod) for (let k = 0; k < 5; k++) { const x = -S.R * .3 + r() * S.R * 1.2, a = r() * 3.14; M.tube([[x, Y, 0, .025], [x + .3, Y + Math.sin(a) * .7, Math.cos(a) * .7, .008]], 3, L.barkConifer, { ao: () => .6 }); } return M.geometry(); });
 }

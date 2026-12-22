@@ -43,7 +43,8 @@ const game = ctx.game = createGame(ctx, q);
   const meter = document.createElement('div'); meter.id = 'fps'; meter.hidden = true; document.body.append(meter); addEventListener('keydown', e => { if (e.code === 'KeyF' && !e.metaKey && !e.ctrlKey) meter.hidden = !meter.hidden; });
   let last = performance.now(), n = 0, sum = 0, good = 0;
   renderer.setAnimationLoop(now => {
-    const raw = now - last; last = now; const dt = Math.max(.001, Math.min(.05, raw / 1000)); step(dt); renderer.render(scene, camera);
+    const raw = now - last; last = now; game.menu.poll(); if (game.menu.paused) { if (game.menu.redraw()) renderer.render(scene, camera); return; } // paused: the last picture stays up, and these frames don't count below
+    const dt = Math.max(.001, Math.min(.05, raw / 1000)); step(dt); renderer.render(scene, camera);
     if (raw > 0 && raw < 250) { n++; sum += raw; }
     if (sum > 1500) { const ms = sum / n; n = sum = 0; good = ms < 17.5 ? good + 1 : 0; const was = sharp; if (ms > 21 && sharp > .55) sharp = Math.max(.55, sharp - .12); else if (good > 6 && sharp < 1) { sharp = Math.min(1, sharp + .08); good = 0; } if (sharp !== was) size();
       meter.textContent = `${Math.round(1000 / ms)} fps, ${Math.round(renderer.getPixelRatio() * 100)}% resolution, ${renderer.info.render.calls} draws, ${(renderer.info.render.triangles / 1e6).toFixed(1)}M triangles`; }

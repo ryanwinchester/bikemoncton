@@ -1,5 +1,5 @@
 // What grows in Moncton. Sizes in metres at scale 1; tint multiplies the leaf texture.
-import { growBroadleaf, growConifer, growHedge, growShrub } from './grow.js';
+import { growBroadleaf, growConifer, growHedge, growShrub, growPole, growLog } from './grow.js';
 const P = Math.PI, round = t => Math.pow(Math.max(0, Math.sin(P * Math.pow(t, .8) * .93 + .12)), .62), oval = t => Math.pow(Math.max(0, Math.sin(P * Math.pow(t, .72) * .95 + .1)), .75), cone = t => Math.pow(1 - t, .62) * (t < .12 ? .7 + t * 2.5 : 1);
 const vase = t => (t < .82 ? .3 + .7 * Math.pow(t / .82, 1.1) : Math.sqrt(Math.max(0, 1 - ((t - .82) / .2) ** 2)));
 const spire = (a, b) => t => Math.pow(Math.max(0, 1 - t), a) * (t < b ? .72 + .28 * t / b : 1);
@@ -32,5 +32,10 @@ export const SPECIES = {
   yew: { grow: growShrub, n: 1, h: .95, R: .7, blobs: 5, cards: 130, card: .42, leaf: 'cedar', tint: [.72, .85, .8], low: 1 },
   fern: { grow: growShrub, n: 1, h: .55, R: .7, blobs: 2, cards: 26, card: .85, leaf: 'fern', tint: [.62, .62, .55], low: 1 },
   hedge: { grow: growHedge, n: 2, w: 1.3, d: .95, h: 1.75, cards: 210, card: .5, leaf: 'cedar', tint: [.95, 1, .9], low: 1 },
+  // forest understory
+  firling: C({ n: 2, h: 2.6, R: .95, base: .12, env: spire(.8, .06), leaf: 'spruce', gap: .3, per: 6, droop: .12, dbh: .05, tint: [.85, 1.02, .88], low: 1, under: 1, plain: 1 }),
+  sapling: { grow: growShrub, n: 2, h: 2.7, R: 1.05, blobs: 7, cards: 105, card: .62, leaf: 'redmaple', tint: [.8, .88, .8], low: 1, under: 1 },
+  pole: { grow: growPole, n: 2, h: 7.5, R: .3, dbh: .09, tint: [1, 1, 1], low: 1, under: 1 },
+  log: { grow: growLog, n: 2, h: .3, R: 2.6, tint: [.8, .95, .6], low: 1, under: 1 },
 };
 let id = 0; for (const [k, s] of Object.entries(SPECIES)) { s.name = k; s.id = id++; }

@@ -12,11 +12,13 @@ OpenStreetMap and public elevation data.
 |---|---|
 | W A S D / arrows | pedal, brake, steer (gamepads work too) |
 | Shift / Space | sprint / hard brake |
+| E | boost: three seconds of extra speed; three charges, each takes about 8 s to refill (gamepad: X) |
 | C, mouse drag, wheel | rider's eye or chase view, look around, zoom |
+| Esc, or click the minimap | pause and menu: keep riding, other places, city map, sound (gamepad: Start) |
 | M | city map: click a street to ride from there |
 | B, N, R, H, F | bell, sound, back to the road, hide display, frame rate |
 
-Phones and tablets get thumb controls: steer on the left; sprint, pedal and brake on the right; pinch to zoom the map.
+Phones and tablets get thumb controls: steer on the left; sprint, pedal and brake on the right, with boost beside them; pinch to zoom the map; tap the minimap for the menu.
 They also start in low quality (`?q=high` overrides).
 
 Resolution drops by itself when frames run long. On a slow computer also add `?q=low` to the address.

@@ -3,6 +3,7 @@ import { rng } from '../core/data.js';
 import { SPECIES } from './species.js';
 import { VARIANTS, CLUMP, STRIDE } from './flora.js';
 import { T, fbm, noise, hash2, strHash, inPoly } from './geo.js';
+import { createDepth, canopyCells, STAND, HEM } from './forest.js';
 
 export const CHUNK = 256;
 const clamp = (x, a, b) => x < a ? a : x > b ? b : x, lerp = (a, b, t) => a + (b - a) * t;
@@ -23,6 +24,7 @@ export function createPlacement(ctx, geo) {
   const conif = (x, z) => clamp((fbm(x / 420 + 40, z / 420 - 12) - .28) * 2.1, .06, .94);
   const OLD = [['elm', 'norway', 'silver'], ['norway', 'linden', 'sugar'], ['silver', 'norway', 'elm'], ['linden', 'elm', 'redmaple'], ['sugar', 'elm', 'norway']], MID = [['norway', 'linden', 'redmaple'], ['linden', 'ash', 'norway'], ['redmaple', 'norway', 'birch'], ['ash', 'redmaple', 'silver']], NEW = [['young', 'young', 'redmaple'], ['young', 'linden', 'crab'], ['young', 'redmaple', 'birch']];
 
+  const depthOf = createDepth(data), groundY = terr.groundFast || data.demAt, mixOf = c => c > .66 ? 'conifer' : c > .33 ? 'mixed' : 'leafy';
   // ground test shared by all planted trees. Returns false or fills `spot` with the space available.
   const spot = { b: 0, road: 0, foot: 0, owner: -1, near: null, second: 0, y: 0 };
   const BAD = { road: 1, sidewalk: 1, path: 1, gravel: 1, water: 1, mud: 1, sand: 0 };
@@ -84,19 +86,30 @@ export function createPlacement(ctx, geo) {
       }
       const S = SPECIES[n === 'crimson' ? 'norway' : n]; s = Math.min(s, Math.min(b + 1, S.conifer ? Math.min(spot.road, spot.foot) + .5 : 99) / S.R); if (s < .25 || !clear(x, z, S.R * s * 1.05)) continue; plant(x, z, n, s, ls);
     }
-    // 5. woods
-    const W = 3.45, nw = Math.round(CHUNK / W); let any = false; for (let j = 16; j < CHUNK && !any; j += 24) for (let i = 16; i < CHUNK && !any; i += 24) any = lcAt(x0 + i, z0 + j) === LC.wood; const woods = [];
-    if (any) for (let j = 0; j < nw; j++) for (let i = 0; i < nw; i++) {
-      const x = x0 + (i + .12 + r() * .76) * CHUNK / nw, z = z0 + (j + .12 + r() * .76) * CHUNK / nw, k = r(); if (lcAt(x, z) !== LC.wood) continue; if (++ops % 60 === 0) yield;
-      const e = Math.min(lcAt(x + 7, z) === 4, lcAt(x - 7, z) === 4, lcAt(x, z + 7) === 4, lcAt(x, z - 7) === 4) ? 0 : 1; const q = geo.roads(x, z); if (q.road < 2.6 || q.foot < 1.25) continue; if (geo.building(x, z, 5).d < 3.5) continue; if (geo.near(x, z, 5, T.rail).d < 5 || geo.near(x, z, 1.3, T.stream).d < 1.3) continue; if (k > (e ? .9 : .8)) continue;
-      const cf = conif(x, z), wet = noise(x / 170 + 5, z / 170) > .72; let n = r() < cf ? pick(r, ['redspruce', 3.4, 'fir', 3.4, 'whitespruce', e ? 3 : 1, 'pine', .9, 'tamarack', wet ? 3 : .2]) : pick(r, ['wmaple', 3.2, 'aspen', 2.4, 'wbirch', 2.2, 'redmaple', e ? 2 : .4, 'sugar', .25]);
-      let s = .62 + r() * .48; if (r() < .17) { n = r() < .6 ? 'fir' : n; s *= .42; } if (e) s *= .82; const S = SPECIES[n]; if (!S.conifer || n === 'pine') s = Math.min(s, 1.05);
-      woods.push([x, z, n, s, r(), e]);
+    // 5. woods. Outer rows (and one inner tree in ten, whose top breaks the canopy) stay single trees at any distance; the rest is drawn only near the rider, see forest.js
+    const W = 3.3, nw = Math.round(CHUNK / W), depth = depthOf(x0, z0, CHUNK), woods = [], stands = []; let canopy = null; const card = (l, x, y, z, s, slot, kind, sh, a, b, c) => l.push(x, y, z, s, hash2(x * 9, z * 9) * 6.28, slot, a, b, c, kind, 0, sh); yield;
+    const room = (x, z) => { let d = depth(x, z); for (const [a, b] of [[0, 0], [6, 6], [-6, 6], [6, -6], [-6, -6]]) { const q = geo.roads(x + a, z + b); d = Math.min(d, Math.min(q.road, q.foot) + (a ? 6 : 0)); } return d; };
+    if (depth) {
+      for (let j = 0; j < nw; j++) for (let i = 0; i < nw; i++) {
+        const x = x0 + (i + .12 + r() * .76) * CHUNK / nw, z = z0 + (j + .12 + r() * .76) * CHUNK / nw, k = r(); if (lcAt(x, z) !== LC.wood) continue; if (++ops % 60 === 0) yield;
+        const q = geo.roads(x, z); if (q.road < 2.6 || q.foot < 1.35) continue; const dp = Math.min(depth(x, z), q.road, q.foot), e = dp < 6.5 ? 1 : 0; if (geo.building(x, z, 5).d < 3.5) continue; if (geo.near(x, z, 5, T.rail).d < 5 || geo.near(x, z, 1.3, T.stream).d < 1.3) continue; if (k > (e ? .92 : .84)) continue;
+        const cf = conif(x, z), wet = noise(x / 170 + 5, z / 170) > .72; let n = r() < cf ? pick(r, ['redspruce', 3.4, 'fir', 3.4, 'whitespruce', e ? 3 : 1, 'pine', .9, 'tamarack', wet ? 3 : .2]) : pick(r, ['wmaple', 3.2, 'aspen', 2.4, 'wbirch', 2.2, 'redmaple', e ? 2.6 : .4, 'sugar', .25]);
+        let s = .62 + r() * .48; if (r() < .17) { n = r() < .6 ? 'fir' : n; s *= .42; } if (e) s *= .84; const S = SPECIES[n]; if (!S.conifer || n === 'pine') s = Math.min(s, 1.05); if (S.conifer) s = Math.min(s, (Math.min(q.road, q.foot) + .9) / S.R); if (s < .16) continue;
+        const rk = r(), out = dp < 9, top = !out && rk < .1 && s > .7; woods.push([x, z, n, s, out ? .004 + rk * .996 : top ? .004 + rk * 6 : 2, e]);
+      }
+      woods.sort((a, b) => a[4] - b[4]); let wn = 0; for (const [x, z, n, s, rank, e] of woods) { if (++wn % 80 === 0) yield; const g = ground(x, z); if (g.type === 'water' || g.type === 'path' || g.type === 'road' || g.type === 'gravel') continue; plant(x, z, n, s, (e ? .46 : .36) + (rank > 1 ? 4 : 0), rank, e ? .8 : .3, g.y); }
+      // billboards of whole stands, and of brush along the edge
+      const low5 = (x, z, d) => Math.min(groundY(x, z), groundY(x + d, z), groundY(x - d, z), groundY(x, z + d), groundY(x, z - d)), A = CHUNK / 20, H = CHUNK / 43, inner = [];
+      for (let j = 0; j < 20; j++) for (let i = 0; i < 20; i++) { const x = x0 + (i + .2 + r() * .6) * A, z = z0 + (j + .2 + r() * .6) * A, k = r(), k2 = r(), b = .84 + r() * .26; if (++ops % 12 === 0) yield; if (depth(x, z) < 6.5) continue; const d = room(x, z); if (d < 6.5 || geo.building(x, z, 9).d < 8) continue; card(d < 19 ? stands : inner, x, low5(x, z, 6) - .25, z, .84 + k * .22, STAND[mixOf(conif(x, z) + (k2 - .5) * .3)][k2 * 2 | 0], d < 19 ? -2 : -3, .42, b * (1.06 - k * .1), b, b * .97); }
+      for (let j = 0; j < 43; j++) for (let i = 0; i < 43; i++) { const x = x0 + (i + r()) * H, z = z0 + (j + r()) * H, k = r(), k2 = r(), b = .8 + r() * .3, d0 = depth(x, z); if (d0 < 1.6 || d0 > 8) continue; if (++ops % 12 === 0) yield; const d = room(x, z), s = Math.min(.62 + k * .5, (d + 1.1) / 4.4); if (s < .42 || geo.building(x, z, 5).d < 4.5 || geo.near(x, z, 5, T.rail).d < 5) continue; card(stands, x, low5(x, z, 2) - .2, z, s, HEM[conif(x, z) + (k2 - .5) * .5 > .5 ? 'conifer' : 'leafy'][k * 2 | 0], -4, .7, b * 1.05, b, b * .95); }
+      stands.inner = inner; yield;
+      canopy = yield* canopyCells(x0, z0, CHUNK, 8, (x, z) => depth(x, z) > 8.5, groundY, conif, false);
     }
-    woods.sort((a, b) => a[4] - b[4]); let wn = 0; for (const [x, z, n, s, rank, e] of woods) { if (++wn % 80 === 0) yield; const g = ground(x, z); if (g.type === 'water' || g.type === 'path' || g.type === 'road' || g.type === 'gravel') continue; plant(x, z, n, s, .38 + (e ? .17 : 0), .004 + rank * .996, e ? .8 : .3, g.y); }
     // planted trees never thin out, so they come first
-    const it = out.done(), nI = it.length / STRIDE, ord = []; for (let i = 0; i < nI; i++) ord.push(i); ord.sort((a, b) => it[a * STRIDE + 10] - it[b * STRIDE + 10]); const s2 = new Float32Array(it.length); ord.forEach((o, i) => s2.set(it.subarray(o * STRIDE, o * STRIDE + STRIDE), i * STRIDE)); let fixed = 0; while (fixed < nI && s2[fixed * STRIDE + 10] === 0) fixed++;
-    return { items: s2, n: nI, fixed, trunks: new Float32Array(trunks), cell: null };
+    const it = out.done(), nI = it.length / STRIDE, ord = []; for (let i = 0; i < nI; i++) ord.push(i); ord.sort((a, b) => it[a * STRIDE + 10] - it[b * STRIDE + 10]); const s2 = new Float32Array(it.length); ord.forEach((o, i) => s2.set(it.subarray(o * STRIDE, o * STRIDE + STRIDE), i * STRIDE)); let fixed = 0, single = 0; while (fixed < nI && s2[fixed * STRIDE + 10] === 0) fixed++; while (single < nI && s2[single * STRIDE + 10] <= 1) single++;
+    // what the chunk's billboards show, in this order: planted trees, stands of the outer wood, single trees by rank, inner stands
+    const F = fixed * STRIDE, S = single * STRIDE, inner = stands.inner || [], bill = new Float32Array(S + stands.length + inner.length); bill.set(s2.subarray(0, F)); bill.set(stands, F); bill.set(s2.subarray(F, S), F + stands.length); bill.set(inner, S + stands.length);
+    return { items: s2, outer: s2.subarray(0, S), bill, n: single + stands.length / STRIDE, fixed: fixed + stands.length / STRIDE, inner: inner.length / STRIDE, canopy, trunks: new Float32Array(trunks), cell: null };
   }
 
   // low growth near the rider: foundation plantings, hedges, wood-edge shrubs, ferns. 64 m chunks.
@@ -104,7 +117,7 @@ export function createPlacement(ctx, geo) {
   const hedges = new Map(); for (const l of data.lines) if (l.t.barrier === 'hedge') for (let i = 0; i < l.p.length - 2; i += 2) { const ax = l.p[i], az = l.p[i + 1], dx = l.p[i + 2] - ax, dz = l.p[i + 3] - az, L = Math.hypot(dx, dz); for (let t = .6; t < L; t += 1.2) { const x = ax + dx * t / L, z = az + dz * t / L, k = Math.floor(x / LOW) + ',' + Math.floor(z / LOW); let q = hedges.get(k); if (!q) hedges.set(k, q = []); q.push([x, z, Math.atan2(-dz, dx)]); } }
   function* lowChunk(cx, cz) {
     const x0 = cx * LOW, z0 = cz * LOW, r = rng(cx * 83492791 ^ cz * 2971215073), out = new Items(), solid = []; let ops = 0;
-    const put = (x, z, n, s, yaw = r() * 6.283, sol = 0) => { const S = SPECIES[n]; out.push(x, ground(x, z).y - .03, z, s, yaw, variant(r, S), tint(r, S, n), n === 'hedge' ? .8 : n === 'fern' ? .32 : .55); if (sol) solid.push(x, z, sol, 0); };
+    const put = (x, z, n, s, yaw = r() * 6.283, sol = 0) => { const S = SPECIES[n]; out.push(x, ground(x, z).y - .03, z, s, yaw, variant(r, S), tint(r, S, n), n === 'hedge' ? .8 : n === 'log' ? .3 : n === 'pole' ? .33 : n === 'firling' || n === 'sapling' ? .4 : .55); if (sol) solid.push(x, z, sol, 0); };
     const hedge = (x, z, yaw, s) => put(x, z, 'hedge', s, yaw, .5 * s);
     for (const [x, z, yaw] of hedges.get(cx + ',' + cz) || []) hedge(x, z, yaw, .8);
     for (const bi of bIdx.get(cx + ',' + cz) || []) {
@@ -115,20 +128,31 @@ export function createPlacement(ctx, geo) {
       if (rb() < .11 + .1 * a) { // cedar hedge on a side lot line, running back from the street
         const cxb = p[0], czb = p[1], q = data.nearestRoad(cxb, czb, 34, R => R.car && R.c !== 'service'); if (q) { const s = q.seg * 2, R = q.road.p, tx = R[s + 2] - R[s], tz = R[s + 3] - R[s + 1], tl = Math.hypot(tx, tz) || 1, ux = tx / tl, uz = tz / tl, vx = (cxb - q.px) / (q.d || 1), vz = (czb - q.pz) / (q.d || 1), side = rb() < .5 ? 1 : -1; let far = 0; for (let i = 0; i < n; i += 2) far = Math.max(far, ((p[i] - q.px) * ux + (p[i + 1] - q.pz) * uz) * side); far += 2.4; const w0 = q.road.w / 2 + 4.2, len = 9 + rb() * 14, hs = .75 + rb() * .5; for (let t = 0; t < len; t += 1.18 * hs) { const x = q.px + ux * side * far + vx * (w0 + t), z = q.pz + uz * side * far + vz * (w0 + t); if (!free(x, z, { road: 2.2, wall: .9 })) break; hedge(x, z, Math.atan2(-vz, vx), hs); } } }
     }
-    for (let j = 0; j < 26; j++) for (let i = 0; i < 26; i++) { const x = x0 + (i + r()) * LOW / 26, z = z0 + (j + r()) * LOW / 26, k = r(), c = lcAt(x, z); if (c !== LC.wood && c !== LC.scrub) continue; if (++ops % 40 === 0) yield; const e = lcAt(x + 5, z) !== 4 || lcAt(x - 5, z) !== 4 || lcAt(x, z + 5) !== 4 || lcAt(x, z - 5) !== 4; if (k > (e ? .42 : .26)) continue; const q = geo.roads(x, z); if (q.road < 1.2 || q.foot < .5) continue; if (geo.building(x, z, 2).d < 1) continue; const n = e ? pick(r, ['shrub', 5, 'fern', 2, 'bloom', .5]) : pick(r, ['fern', 5, 'shrub', 1]); if (BAD[ground(x, z).type]) continue; put(x, z, n, n === 'fern' ? .7 + r() * .6 : .6 + r() * .9); }
+    // woods: young fir and maple, thick along the edges and in patches inside, dead stems, fallen trunks
+    const depth = depthOf(x0, z0, LOW), M = 26; for (let j = 0; j < M; j++) for (let i = 0; i < M; i++) {
+      const x = x0 + (i + r()) * LOW / M, z = z0 + (j + r()) * LOW / M, k = r(), k2 = r(), c = lcAt(x, z); if (c !== LC.wood && c !== LC.scrub) continue; if (++ops % 40 === 0) yield; const q = geo.roads(x, z), clr = Math.min(q.road, q.foot), d = c === LC.wood && depth ? Math.min(depth(x, z), clr) : 0, e = d < 7; if (q.road < 1.3 || q.foot < .75) continue;
+      const patch = noise(x / 11 + 3, z / 11), cf = conif(x, z); let n = null, s = 0;
+      if (c === LC.scrub) { if (k < .26) { n = 'shrub'; s = .6 + k2 * .9; } }
+      else if (k < (e ? .62 : .16 + .5 * (patch > .5))) { n = pick(r, ['firling', 1.2 + cf * 2.6, 'sapling', 3.2 - cf * 1.8, 'shrub', e ? 1 : .1]); s = n === 'shrub' ? .55 + k2 * .5 : n === 'firling' ? .3 + k2 * k2 * 1.25 : .45 + k2 * .75; if (e) s *= .8 + .25 * k2; }
+      else if (!e && k > .87) { n = 'pole'; s = .7 + k2 * .5; } else if (!e && k > .845 && clr > 3.4) n = 'log';
+      if (!n) continue; if (n !== 'pole' && n !== 'log') s = Math.min(s, (clr + .35) / SPECIES[n].R); if (n !== 'log' && s < .22 || geo.building(x, z, 2).d < 1.2) continue; if (BAD[ground(x, z).type]) continue;
+      if (n === 'log') { const a = r() * 6.283, L = SPECIES.log.R * (s = .8 + k2 * .45), ca = Math.cos(a), sa = -Math.sin(a), h0 = ground(x + ca * L, z + sa * L), h1 = ground(x - ca * L, z - sa * L); if (Math.abs(h0.y - h1.y) > .5 || BAD[h0.type] || BAD[h1.type]) continue; put(x, z, n, s, a); for (let t = -L; t <= L; t += .4) solid.push(x + ca * t, z + sa * t, .16, 0); }
+      else put(x, z, n, s, undefined, n === 'pole' ? .06 : 0);
+    }
     return { items: out.done(), solid: new Float32Array(solid) };
   }
 
-  // the far view: tree clumps over the woods and single crowns over the neighbourhoods, from the raster alone. 1000 m chunks.
-  const FAR = 1000;
+  // the far view: tree clumps over the woods and single crowns over the neighbourhoods, from the raster alone. 2 km chunks.
+  const FAR = 2000;
   function* farChunk(cx, cz) {
-    const x0 = cx * FAR, z0 = cz * FAR, r = rng(cx * 6151 ^ cz * 49157), out = new Items(), S = 27, n = Math.floor(FAR / S); let ops = 0; const slot = s => VARIANTS[variant(r, SPECIES[s])].slot, lcs = n => tint(r, SPECIES[n], n);
+    const x0 = cx * FAR, z0 = cz * FAR, r = rng(cx * 6151 ^ cz * 49157), out = new Items(), S = 27, n = Math.floor(FAR / S); let ops = 0; const depth = (x, z, d) => lcAt(x + d, z) === 4 && lcAt(x - d, z) === 4 && lcAt(x, z + d) === 4 && lcAt(x, z - d) === 4; const slot = s => VARIANTS[variant(r, SPECIES[s])].slot, lcs = n => tint(r, SPECIES[n], n);
     for (let j = 0; j < n; j++) for (let i = 0; i < n; i++) {
-      const x = x0 + (i + r()) * FAR / n, z = z0 + (j + r()) * FAR / n, k = r(), c = lcAt(x, z); if (++ops % 60 === 0) yield; if (c === LC.wood) { const cf = conif(x, z), t = CLUMP[cf > .66 ? 'conifer' : cf > .33 ? 'mixed' : 'leafy'], b = .82 + r() * .3; out.push(x, data.demAt(x, z) - .8, z, .72 + r() * .28, r() * 6.283, t[(r() * 2) | 0], [b, b, b * .95], 1, 1, .45); continue; }
+      const x = x0 + (i + r()) * FAR / n, z = z0 + (j + r()) * FAR / n, k = r(), c = lcAt(x, z); if (++ops % 60 === 0) yield; if (c === LC.wood) { if (k > .3 && depth(x, z, 14)) continue; const cf = conif(x, z), t = CLUMP[cf > .66 ? 'conifer' : cf > .33 ? 'mixed' : 'leafy'], b = .82 + r() * .3; out.push(x, data.demAt(x, z) - .8, z, .72 + r() * .28, r() * 6.283, t[(r() * 2) | 0], [b, b, b * .95], 1, 1, .45); continue; }
       let town = c === LC.residential || c === LC.building; if (c === LC.open) town = lcAt(x + 10, z) === 2 || lcAt(x - 10, z) === 2 || lcAt(x, z + 10) === 2 || lcAt(x, z - 10) === 2; const f = c === LC.open && !town ? fbm(x / 95 + 9, z / 95 + 4) : 0, low = data.demAt(x, z) < 9.5;
       if (town ? k < lerp(.4, .95, age(x, z, null)) : f > .56 && !low || c === LC.park && k < .35 && !geo.airport(x, z)) { const m = pick(r, town ? ['norway', 3, 'silver', 1.5, 'elm', 1, 'redmaple', 2, 'whitespruce', 1, 'linden', 1] : ['aspen', 2, 'redmaple', 2, 'whitespruce', 2, 'fir', 1]); out.push(x, data.demAt(x, z) - .3, z, .7 + r() * .4, r() * 6.283, slot(m), lcs(m), 1, 1, .8); }
     }
-    return out.done();
+    const canopy = yield* canopyCells(x0, z0, FAR, ctx.quality === 'low' ? 40 : FAR / 64, (x, z) => lcAt(x, z) === 4 && depth(x, z, 12), data.demAt, conif, true);
+    return { items: out.done(), canopy };
   }
   return { chunk, lowChunk, farChunk, LOW, FAR, free, spot, age, BAD, variant, tint, pick };
 }

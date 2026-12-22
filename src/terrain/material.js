@@ -31,7 +31,8 @@ void surface(){ int m=int(vM.x+.5); gCol=vec3(0); gR=0.; gN=vec2(0); vec2 p=vWP.
     float dry=smoothstep(.55,1.,big*.65+mid*.45)*.75, lush=vn(p*.045+31.);
     lay(lawn,2.,2.2,mix(vec3(.034,.058,.014),vec3(.056,.066,.020),dry),mix(vec3(.120,.178,.045),vec3(.185,.185,.066),dry)*(.85+.3*lush),.55,.95,k);
     lay(w.x,3.,3.1,mix(vec3(.032,.046,.012),vec3(.062,.060,.022),dry),mix(vec3(.118,.140,.042),vec3(.215,.180,.078),dry),.75,.96,k);
-    lay(w.y,4.,3.,vec3(.018,.015,.009),mix(vec3(.105,.074,.040),vec3(.075,.082,.034),lush),.7,.97,k);
+    if(w.y>.004){ float ms=smoothstep(.50,.66,vn(p*.42+5.)*.6+vn(p*1.7+2.)*.4), lf=smoothstep(.62,.80,vn(p*7.3)*.55+vn(p*17.+4.)*.45)*(1.-smoothstep(.04,.16,lod)); // leaf litter and needles, moss cushions, single pale leaves
+      lay(w.y,4.,2.1,mix(vec3(.014,.010,.006),vec3(.012,.018,.005),ms),mix(mix(vec3(.098,.062,.034),vec3(.070,.046,.028),lush),vec3(.052,.080,.018),ms),1.,.97,k); gCol+=w.y*lf*(1.-ms*.7)*vec3(.075,.050,.024); gCol*=1.-w.y*(.12+.24*vn(p*.31+17.)); }
     lay(w.z,5.,3.3,vec3(.085,.062,.042),vec3(.235,.180,.125),.5,.97,k);
     if(w.w>.004){ vec3 t=mixd(5.,4.1,k); float wet=smoothstep(.35,.95,w.w); gCol+=w.w*mix(vec3(.170,.108,.068),vec3(.112,.066,.040),wet)*(.72+.56*t.b); gN+=w.w*(t.rg*2.-1.)*mix(.5,.16,wet); gR+=w.w*mix(.92,.58,wet*(.6+.4*mid)); }
     float bare=lawn*smoothstep(.80,.95,vn(p*.33+3.)*.7+mid*.4); gCol=mix(gCol,vec3(.15,.115,.075)*(.6+.8*tx(5.,2.).b),bare*.55); gCol*=.88+.24*vn(p*.008+2.);
