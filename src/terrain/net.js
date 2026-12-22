@@ -1,0 +1,50 @@
+// Road and rail network prepared for fast ground queries: 10 m pieces with solved heights, rounded corners, driveways, paths.
+const base = import.meta.env.BASE_URL + 'terrain/';
+export async function binz(n) { const r = await fetch(base + n + '.binz'); if (!r.ok) throw Error(n + ' ' + r.status); return new Response(r.body.pipeThrough(new DecompressionStream('deflate'))).arrayBuffer(); }
+export const getJSON = n => fetch(base + n + '.json').then(r => r.json());
+export const smooth = (a, b, x) => { x = (x - a) / (b - a); x = x < 0 ? 0 : x > 1 ? 1 : x; return x * x * (3 - 2 * x); };
+
+// ids filed under every cell their box touches
+export class Hash {
+  constructor(cell) { this.c = cell; this.m = new Map(); this.stamp = new Map(); this.n = 0; }
+  add(x0, z0, x1, z1, pad, id) { const c = this.c, a1 = Math.floor((Math.max(x0, x1) + pad) / c), b0 = Math.floor((Math.min(z0, z1) - pad) / c), b1 = Math.floor((Math.max(z0, z1) + pad) / c);
+    for (let a = Math.floor((Math.min(x0, x1) - pad) / c); a <= a1; a++) for (let b = b0; b <= b1; b++) { const k = a * 65536 + b; let v = this.m.get(k); if (!v) this.m.set(k, v = []); v.push(id); } }
+  at(x, z) { return this.m.get(Math.floor(x / this.c) * 65536 + Math.floor(z / this.c)) || NONE; }
+  box(x0, z0, x1, z1) { const c = this.c, s = new Set(); for (let a = Math.floor(x0 / c); a <= Math.floor(x1 / c); a++) for (let b = Math.floor(z0 / c); b <= Math.floor(z1 / c); b++) { const v = this.m.get(a * 65536 + b); if (v) for (const i of v) s.add(i); } return s; }
+}
+const NONE = [];
+export const STREET = 0, SERVICE = 1, RAIL = 2;
+const MAJOR = { motorway: 6, trunk: 5, primary: 4, secondary: 3, tertiary: 2, motorway_link: 4, trunk_link: 4, primary_link: 3, secondary_link: 2, tertiary_link: 2 };
+export const rank = r => MAJOR[r.c] ?? (r.c === 'service' ? 0 : 1);
+export const PAVED = new Set(['asphalt', 'paved', 'concrete', 'concrete:plates', 'paving_stones']);
+
+export function buildNet(data, buf) {
+  const nS = buf.byteLength / 5, dh = new Int32Array(buf, 0, nS), fl = new Uint8Array(buf, nS * 4), segs = [], roads = [], hash = new Hash(32), nodes = new Map(); let k = 0;
+  // seg: ax,az,dx,dz,l,ha,hb,wa,wb,kind,r,s0,fa,fb,br(bridge)
+  const cars = [...data.roads.map((r, i) => ({ r, i, p: r.p, n: r.n, w: r.w, br: !!r.bridge, tun: !!r.tunnel, on: r.car, kind: r.c === 'service' ? SERVICE : STREET })), ...data.rails.map((r, i) => ({ r, i, p: r.p, n: null, w: 3.4, br: !!r.t.bridge, tun: !!r.t.tunnel, on: r.t.railway === 'rail' || r.t.railway === 'disused', kind: RAIL }))];
+  for (const c of cars) { if (!c.on) continue; const p = c.p, X = [p[0]], Z = [p[1]], S = [0]; c.v = [0];
+    for (let i = 0; i < p.length - 2; i += 2) { const dx = p[i + 2] - p[i], dz = p[i + 3] - p[i + 1], l = Math.hypot(dx, dz), n = Math.max(1, Math.ceil(l / 10 - 1e-9)); for (let j = 1; j <= n; j++) { X.push(p[i] + dx * j / n); Z.push(p[i + 1] + dz * j / n); S.push(S[S.length - 1] + l / n); } c.v.push(X.length - 1); }
+    const h = new Float64Array(X.length), f = new Uint8Array(X.length); let a = 0; for (let i = 0; i < X.length; i++, k++) { a += dh[k]; h[i] = a / 200; f[i] = fl[k]; }
+    c.X = X; c.Z = Z; c.S = S; c.h = h; c.f = f; c.len = S[S.length - 1]; roads.push(c); c.k = roads.length - 1; c.skip = c.tun || (c.kind === SERVICE && c.r.layer < 0);
+    if (c.n) for (let i = 0; i < c.n.length; i++) { let a = nodes.get(c.n[i]); if (!a) nodes.set(c.n[i], a = []); a.push({ c, i, v: c.v[i] }); } }
+  if (k !== nS) throw Error('terrain/net.binz does not match the road data: run tools/terrain-build.py (' + k + ' vs ' + nS + ')');
+  // width tapers where a street simply continues at another width
+  const half = c => c.w / 2; for (const c of roads) c.e = [half(c), half(c)];
+  for (const a of nodes.values()) if (a.length === 2 && a[0].c.kind === STREET && a[1].c.kind === STREET && a[0].c !== a[1].c) { const [p, q] = a, w = Math.min(half(p.c), half(q.c)); for (const t of a) if (t.i === 0) t.c.e[0] = w; else if (t.i === t.c.n.length - 1) t.c.e[1] = w; }
+  const hw = (c, s) => { const h = half(c), a = c.e[0] + (h - c.e[0]) * smooth(0, 22, s), b = c.e[1] + (h - c.e[1]) * smooth(0, 22, c.len - s); return Math.min(a, b); };
+  for (const c of roads) { if (c.skip) continue; c.ab = [0, 0]; if (c.br) for (const e of [0, 1]) { const A = c.n && nodes.get(c.n[e ? c.n.length - 1 : 0]); c.ab[e] = c.n ? +A.some(q => !q.c.br && !q.c.skip) : 1; }
+    for (let i = 0; i < c.X.length - 1; i++) { const ax = c.X[i], az = c.Z[i], dx = c.X[i + 1] - ax, dz = c.Z[i + 1] - az, l = Math.hypot(dx, dz); if (l < 1e-3) continue; hash.add(ax, az, ax + dx, az + dz, 0, segs.length); segs.push({ ax, az, dx, dz, l, ha: c.h[i], hb: c.h[i + 1], wa: hw(c, c.S[i]), wb: hw(c, c.S[i + 1]), kind: c.kind, c, s0: c.S[i], fa: c.f[i], fb: c.f[i + 1], br: c.br }); } }
+  // bridge ends: the ground drops away under the deck
+  const ends = []; for (const c of roads) if (c.br && !c.skip) for (const e of [0, 1]) if (c.ab[e]) { const m = c.X.length - 1, i = e ? m : 0, j = e ? m - 1 : 1, l = Math.hypot(c.X[j] - c.X[i], c.Z[j] - c.Z[i]); ends.push({ x: c.X[i], z: c.Z[i], dx: (c.X[j] - c.X[i]) / l, dz: (c.Z[j] - c.Z[i]) / l, w: half(c) + (c.kind === RAIL ? .6 : 0), len: c.len }); }
+  // rounded kerb corners
+  const fil = [], fh = new Hash(16), junc = new Map();
+  for (const [id, a] of nodes) { const arms = []; let st = 0; for (const { c, i, v } of a) { if (c.skip || c.br) continue; for (const d of [-1, 1]) { let j = v + d; if (j < 0 || j >= c.X.length) continue; while (Math.hypot(c.X[j] - c.X[v], c.Z[j] - c.Z[v]) < 5 && j + d >= 0 && j + d < c.X.length) j += d; const x = c.X[j] - c.X[v], z = c.Z[j] - c.Z[v], l = Math.hypot(x, z); if (l < .5) continue; arms.push({ c, x: x / l, z: z / l, w: hw(c, c.S[v]), a: Math.atan2(z, x), v, d, i }); if (c.kind === STREET) st++; } }
+    const rk = arms.reduce((m, q) => Math.max(m, rank(q.c.r)), 0); if (st >= 3) junc.set(id, { x: a[0].c.X[a[0].v], z: a[0].c.Z[a[0].v], arms, rk });
+    if (arms.length < 3) { if (arms.length < 2 || arms[0].c === arms[1].c) continue; } arms.sort((p, q) => p.a - q.a);
+    for (let m = 0; m < arms.length; m++) { const A = arms[m], B = arms[(m + 1) % arms.length]; let g = B.a - A.a; if (g <= 0) g += 2 * Math.PI; if (g < .42 || g > 2.75 || (arms.length === 2 && g > Math.PI)) continue;
+      const street = A.c.kind === STREET && B.c.kind === STREET, big = Math.max(rank(A.c.r), rank(B.c.r)); let R = street ? (big >= 3 ? 8 : big === 2 ? 7 : 5.5) : A.c.r.service === 'driveway' || B.c.r.service === 'driveway' ? 1.8 : 3.2; const tan = Math.tan(g / 2); if (R / tan > 14) R = 14 * tan;
+      const px = -A.z, pz = A.x, qx = B.z, qz = -B.x, det = A.x * -B.z + B.x * A.z; if (Math.abs(det) < .05) continue; // edge normals facing each other
+      const solve = (h, k) => { const ex = qx * k - px * h, ez = qz * k - pz * h, t = (ex * -B.z + B.x * ez) / det; return [t * A.x + px * h, t * A.z + pz * h]; }, C = solve(A.w + R, B.w + R), K = solve(A.w, B.w), x0 = a[0].c.X[a[0].v], z0 = a[0].c.Z[a[0].v], dd = px * qz - pz * qx; if (Math.abs(dd) < 1e-3) continue;
+      const f = { x: x0 + C[0], z: z0 + C[1], R, px: -px, pz: -pz, qx: -qx, qz: -qz, dd, m: Math.hypot(C[0] - K[0], C[1] - K[1]), kind: street ? STREET : SERVICE }; fh.add(f.x, f.z, f.x, f.z, f.m, fil.length); fil.push(f); } }
+  return { roads, segs, hash, nodes, junc, fil, fh, ends, hw, PAVED };
+}

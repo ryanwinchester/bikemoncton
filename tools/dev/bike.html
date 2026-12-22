@@ -1,0 +1,7 @@
+<body style="margin:0"><canvas id="view"></canvas><script type="module">
+import * as THREE from 'three'; import { createBike } from '/src/core/bike.js'; import { createSky } from '/src/core/sky.js';
+const r=new THREE.WebGLRenderer({canvas:document.getElementById('view'),antialias:true,preserveDrawingBuffer:true});r.setSize(1400,1000);r.shadowMap.enabled=true;r.toneMapping=THREE.ACESFilmicToneMapping;r.toneMappingExposure=.62;
+const ctx={scene:new THREE.Scene(),camera:new THREE.PerspectiveCamera(32,1.4,.05,9000),renderer:r,player:{pos:new THREE.Vector3()}};const sky=createSky(ctx);const g=new THREE.Mesh(new THREE.CircleGeometry(40,40).rotateX(-1.5708),new THREE.MeshStandardMaterial({color:0x5b5c5e,roughness:.95}));g.receiveShadow=true;ctx.scene.add(g);
+const b=createBike();ctx.scene.add(b.root);r.setScissorTest(true);
+[[3.6,1.3,.2,{crank:.6}],[1.5,1.9,3.6,{crank:2.4,lean:.15,steer:-.1}],[-2.4,1.5,-3,{crank:3.9}],[0,2.1,3.6,{crank:0,foot:1,effort:0}]].forEach(([x,y,z,s],i)=>{b.pose({crank:0,wheel:0,steer:0,lean:0,effort:.5,stand:0,look:0,foot:0,...s});ctx.camera.position.set(x,y,z);ctx.camera.lookAt(0,.85,-.05);ctx.camera.updateMatrixWorld();sky.update();const X=i%2*700,Y=i<2?500:0;r.setViewport(X,Y,700,500);r.setScissor(X,Y,700,500);r.render(ctx.scene,ctx.camera)});window.__ready=1;
+</script>

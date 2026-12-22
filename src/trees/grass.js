@@ -1,0 +1,29 @@
+// Grass around the rider: short lawn blades close by, tall rough grass and wildflowers on unmown ground, cordgrass along the Petitcodiac.
+import * as THREE from 'three';
+import { ChunkStream } from '../core/chunks.js';
+import { rng } from '../core/data.js';
+import { Mesher } from './grow.js';
+import { grassTuft } from './furniture.js';
+import { L } from './textures.js';
+import { U, plantMaterial } from './materials.js';
+import { fbm, noise, T } from './geo.js';
+
+const S = 9; // floats per tuft: x y z height, r g b range, width
+export function createGrass(ctx, geo, place) {
+  const { data } = ctx, LC = data.LC, lc = data.landcoverAt, low = ctx.quality === 'low', mat = plantMaterial(true), kinds = {};
+  const mk = (name, layer, max, n, lean) => { const M = new Mesher(2); grassTuft(M, 0, 0, 0, 1, layer, lean, n); const g = new THREE.InstancedBufferGeometry(), src = M.geometry(); g.index = src.index; for (const k in src.attributes) g.setAttribute(k, src.attributes[k]); const at = {}; for (const [a, k] of [['iA', 4], ['iTint', 4], ['iW', 1]]) { const b = new THREE.InstancedBufferAttribute(new Float32Array(max * k), k); b.setUsage(THREE.DynamicDrawUsage); g.setAttribute(a, b); at[a] = b; } g.instanceCount = 0; const m = new THREE.Mesh(g, mat); m.frustumCulled = false; m.receiveShadow = true; m.name = 'grass-' + name; ctx.scene.add(m); kinds[name] = { m, g, at, max, n: 0 }; };
+  mk('lawn', L.lawn, low ? 6000 : 20000, 2, .25); mk('rough', L.grass, low ? 6000 : 17000, 3, .12); mk('marsh', L.marsh, low ? 5000 : 15000, 3, .1); mk('wild', L.wild, 4000, 3, .1);
+  const urban = (x, z, c) => c === LC.residential || c === LC.park || c === LC.industrial || c === LC.cemetery || c === LC.pitch || c === LC.paved || c === LC.building || c === LC.road || c === LC.path;
+  // 1 mown, 2 rough, 3 salt marsh, 0 none
+  function kind(x, z) { const c = lc(x, z); if (c === LC.water || c === LC.sand || c === LC.rail || c === LC.pitch) return 0; if (c === LC.wetland) return data.demAt(x, z) < 12 ? 3 : 2; if (c === LC.scrub || c === LC.farmland) return 2; if (c === LC.wood) return lc(x + 6, z) !== 4 || lc(x - 6, z) !== 4 || lc(x, z + 6) !== 4 || lc(x, z - 6) !== 4 ? 2 : 0; if (c === LC.park && geo.airport(x, z)) return 2; if (urban(x, z, c)) return 1; const b = geo.near(x, z, 34, T.building).d; if (b < 34 || place.age(x, z, null) > .55 && data.demAt(x, z) > 9) return 1; if (data.demAt(x, z) < 8.6 && geo.near(x, z, 60, T.water).d < 60) return 3; return geo.roads(x, z).road < 2.4 ? 1 : 2; }
+  const ok = (x, z) => { const g = ctx.terrain.groundAt(x, z), t = g.type; return t === 'grass' || t === 'dirt' && (hashy(x, z) < .35) ? g.y : NaN; }, hashy = (x, z) => Math.abs(Math.sin(x * 127.1 + z * 311.7) * 43758.5453) % 1;
+  const stream = (size, radius, build) => new ChunkStream({ size, radius, build: (a, b) => { const o = build(a, b); if (o) { o.traverse = null; dirty = true; } return o; }, dispose: () => { dirty = true; } }); let dirty = true;
+  const lawn = stream(3, low ? 6 : 10, (a, b) => { const x0 = a * 3, z0 = b * 3; if (kind(x0 + 1.5, z0 + 1.5) !== 1) return null; const r = rng(a * 92821 ^ b * 68917), o = []; for (let i = 0; i < 400; i++) { const x = x0 + r() * 3, z = z0 + r() * 3, k = r(), y = ok(x, z); if (y !== y || geo.near(x, z, .3, T.building).d < .3) continue; const v = .85 + r() * .3; o.push(x, y - .012, z, .035 + k * .04, .56 * v, .55 * v, .5 * v, (.035 + .05 * r()) * (low ? .7 : 1), .09 + r() * .08); } return { lawn: o }; });
+  const field = stream(8, low ? 30 : 48, (a, b) => { const x0 = a * 8, z0 = b * 8, k0 = kind(x0 + 4, z0 + 4); if (k0 !== 2) return null; const r = rng(a * 52711 ^ b * 31337), o = [], w = [], shade = lc(x0 + 4, z0 + 4) === LC.wood; for (let i = 0; i < (shade ? 50 : 150); i++) { const x = x0 + r() * 8, z = z0 + r() * 8, q = r(), e = r(); { const q = geo.roads(x, z); if (q.road < .7 || q.foot < .3) continue; } const y = ok(x, z); if (y !== y) continue; const p = noise(x / 5, z / 5), dry = fbm(x / 40, z / 40), h = (.28 + p * .42) * (.7 + q * .6), v = .85 + e * .35; (e < .1 * (p > .55) + .02 ? w : o).push(x, y - .03, z, h, v * (.64 + dry * .36), v * .74, v * .62, .13 + .28 * r(), .55 + r() * .5); } return { rough: o, wild: w }; });
+  const marsh = stream(12, low ? 45 : 84, (a, b) => { const x0 = a * 12, z0 = b * 12, k0 = kind(x0 + 6, z0 + 6); if (k0 !== 3) return null; const r = rng(a * 11939 ^ b * 77801), o = []; for (let i = 0; i < 210; i++) { const x = x0 + r() * 12, z = z0 + r() * 12, q = r(), e = r(), y = ok(x, z); if (y !== y || geo.roads(x, z).road < 1 || geo.roads(x, z).foot < .4) continue; const h = (.75 + noise(x / 9, z / 9) * .6) * (.75 + q * .5), v = .9 + e * .35; o.push(x, y - .06, z, h, v * (.76 + .24 * noise(x / 22, z / 22)), v * .82, v * .64, .25 + .45 * r(), .8 + r() * .6); } return { marsh: o }; });
+  const streams = [lawn, field, marsh]; let ex = 1e9, ez = 1e9;
+  function refresh(force) { const e = ctx.camera.position; if (!force && !dirty && Math.hypot(e.x - ex, e.z - ez) < 2) return; dirty = false; ex = e.x; ez = e.z; for (const k in kinds) kinds[k].n = 0;
+    for (const s of streams) for (const c of s.live.values()) { const o = c.o; if (!o) continue; for (const name in o) { const K = kinds[name]; if (!K) continue; const a = o[name], A = K.at.iA.array, B = K.at.iTint.array, W = K.at.iW.array; for (let i = 0; i < a.length && K.n < K.max; i += S) { const R = a[i + 7] * 132 + 2, dx = a[i] - ex, dz = a[i + 2] - ez; if (dx * dx + dz * dz > R * R) continue; const n = K.n++; for (let q = 0; q < 4; q++) { A[n * 4 + q] = a[i + q]; B[n * 4 + q] = a[i + 4 + q]; } W[n] = a[i + 8]; } } }
+    for (const k in kinds) { const K = kinds[k]; K.g.instanceCount = K.n; K.m.visible = K.n > 0; for (const a in K.at) { K.at[a].clearUpdateRanges(); K.at[a].addUpdateRange(0, K.n * K.at[a].itemSize); K.at[a].needsUpdate = true; } } }
+  return { streams, refresh, kinds };
+}

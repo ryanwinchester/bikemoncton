@@ -1,0 +1,52 @@
+import * as THREE from 'three';
+import { loadData } from './core/data.js';
+import { createSky } from './core/sky.js';
+import { createGame } from './core/game.js';
+const q = new URLSearchParams(location.search), shot = q.has('shot'), num = (k, d) => q.has(k) ? +q.get(k) : d;
+const canvas = document.getElementById('view');
+const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, powerPreference: 'high-performance', preserveDrawingBuffer: shot });
+renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFShadowMap; renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = .62;
+const scene = new THREE.Scene(), camera = new THREE.PerspectiveCamera(62, 1, .15, 9000);
+const ctx = { THREE, scene, camera, renderer, quality: q.get('q') || 'high', time: { value: 0 }, player: { pos: new THREE.Vector3(num('x', 0), 0, num('z', 0)), heading: 0, speed: 0 }, shot };
+window.__ctx = ctx; ctx.errors = [];
+let sharp = 1; // render resolution, lowered automatically when frames run long
+function size() { const w = innerWidth, h = innerHeight; renderer.setPixelRatio(shot ? 1 : Math.min(devicePixelRatio, ctx.quality === 'low' ? 1 : 1.5) * sharp); renderer.setSize(w, h, false); camera.aspect = w / h; camera.updateProjectionMatrix(); }
+addEventListener('resize', size); size();
+
+const mods = ['terrain', 'buildings', 'trees', 'cars'], want = q.has('mods') ? q.get('mods').split(',') : mods;
+const loaders = { terrain: () => import('./terrain/index.js'), buildings: () => import('./buildings/index.js'), trees: () => import('./trees/index.js'), cars: () => import('./cars/index.js') };
+const none = { collide: () => null, update() {}, settle() {} };
+const game = ctx.game = createGame(ctx, q);
+(async () => {
+  ctx.data = await loadData(p => game.progress(p * .5, 'Unfolding the map'));
+  ctx.sky = createSky(ctx);
+  const label = { terrain: 'Laying the streets', buildings: 'Raising the buildings', trees: 'Planting the trees', cars: 'Starting the traffic' };
+  for (const [i, m] of mods.entries()) {
+    game.progress(.5 + i * .1, label[m]); await new Promise(r => setTimeout(r, 10));
+    if (m !== 'terrain' && !want.includes(m)) { ctx[m] = none; continue; }
+    try { const t = performance.now(); ctx[m] = await (await loaders[m]()).create(ctx); console.log(`[${m}] ready in ${(performance.now() - t) | 0} ms`); }
+    catch (e) { console.error(`[${m}]`, e); ctx.errors.push(m + ': ' + e.message); ctx[m] = none; }
+  }
+  const step = dt => { ctx.time.value += dt; game.update(dt); for (const m of mods) ctx[m].update(dt); ctx.sky.update(); };
+  const settle = async () => { for (const m of mods) await ctx[m].settle?.(); };
+  await game.start(settle);
+  if (shot) {
+    // window.__shot({x,z,h,yaw,pitch,fov,t}) : free camera, yaw degrees clockwise from north, h metres above ground
+    window.__shot = async o => {
+      const c = { x: 0, z: 0, h: 1.7, yaw: 0, pitch: 0, fov: 62, t: 0, ...o }, p = ctx.player.pos; p.set(c.x, 0, c.z); p.y = ctx.terrain.groundAt(c.x, c.z).y; ctx.player.heading = c.yaw * Math.PI / 180;
+      game.freeCam(c); await settle(); step(1 / 60); await settle(); for (let i = 0; i < c.t * 30; i++) step(1 / 30);
+      if(!c.ride)game.freeCam(c); ctx.sky.update(); renderer.render(scene, camera); const t = performance.now(); renderer.render(scene, camera); renderer.getContext().finish();
+      return { ms: (performance.now() - t) | 0, calls: renderer.info.render.calls, tris: renderer.info.render.triangles, geoms: renderer.info.memory.geometries, tex: renderer.info.memory.textures, errors: ctx.errors };
+    };
+    window.__step = step; window.__settle = settle; window.__ready = true; return;
+  }
+  const meter = document.createElement('div'); meter.id = 'fps'; meter.hidden = true; document.body.append(meter); addEventListener('keydown', e => { if (e.code === 'KeyF' && !e.metaKey && !e.ctrlKey) meter.hidden = !meter.hidden; });
+  let last = performance.now(), n = 0, sum = 0, good = 0;
+  renderer.setAnimationLoop(now => {
+    const raw = now - last; last = now; const dt = Math.max(.001, Math.min(.05, raw / 1000)); step(dt); renderer.render(scene, camera);
+    if (raw > 0 && raw < 250) { n++; sum += raw; }
+    if (sum > 1500) { const ms = sum / n; n = sum = 0; good = ms < 17.5 ? good + 1 : 0; const was = sharp; if (ms > 21 && sharp > .55) sharp = Math.max(.55, sharp - .12); else if (good > 6 && sharp < 1) { sharp = Math.min(1, sharp + .08); good = 0; } if (sharp !== was) size();
+      meter.textContent = `${Math.round(1000 / ms)} fps, ${Math.round(renderer.getPixelRatio() * 100)}% resolution, ${renderer.info.render.calls} draws, ${(renderer.info.render.triangles / 1e6).toFixed(1)}M triangles`; }
+  });
+  window.__ready = true;
+})().catch(e => { console.error(e); game.fail(e); });

@@ -1,0 +1,45 @@
+// Every building in greater Moncton: ~40,000 footprints streamed in three rings (skyline, solid buildings, close-up detail) plus hand-made landmarks.
+import * as THREE from 'three';
+import { ChunkStream } from '../core/chunks.js';
+import { Buf, edges, inside } from './geom.js';
+import { wallTextures } from './textures.js';
+import { makeMaterial, Signs } from './material.js';
+import { City, LAND } from './plan.js';
+import { shell, detail } from './emit.js';
+import { LANDMARKS } from './landmarks.js';
+
+export async function create(ctx) {
+  const { data, scene, renderer } = ctx, low = ctx.quality === 'low', group = new THREE.Group(); scene.add(group); group.name = 'buildings';
+  const tex = await wallTextures(Math.min(low ? 4 : 8, renderer.capabilities.getMaxAnisotropy())), mat = makeMaterial(tex, ctx.sunDir), signs = new Signs();
+  for (const m of LANDMARKS) for (const id of m.ids) LAND.add(id);
+  const city = new City(data), n = data.buildings.length, hAt = (x, z) => ctx.terrain.heightAt(x, z);
+  const cell = (size) => { const m = new Map(); for (let i = 0; i < n; i++) { const k = Math.floor(city.cx[i] / size) + ',' + Math.floor(city.cz[i] / size); let c = m.get(k); if (!c) m.set(k, c = []); c.push(i); } return m; }, big = cell(500), small = cell(125);
+  const plan = i => { const p = city.plan(i); if (!p.done) { p.done = 1; const h = data.buildings[i].h; if (h && p.E) { p.raw = h; p.holes = h.map(q => edges(q, true)); } } return p; };
+  const bufF = new Buf(32768), bufM = new Buf(90000), bufN = new Buf(32768), tmp = new Buf(4096); // reused, so streaming never reallocates
+  const far = new ChunkStream({ size: 500, radius: low ? 2600 : 3900, parent: group, *build(a, b) { const L = big.get(a + ',' + b); if (!L) return null; const B = bufF.reset(); for (let k = 0; k < L.length; k++) { shell(B, plan(L[k]), hAt, true); if (k % 3 === 2) yield; } const m = B.build(mat); if (m) { m.castShadow = false; m.userData.key = a + ',' + b; if (mid.live.get(m.userData.key)?.o?.userData.shown) m.visible = false; } return m; } });
+  // solid buildings: each 500 m block arrives as a few meshes, shown one per frame so a block never uploads in one go; then its skyline version is hidden
+  const show = [], reveal = all => { while (show.length) { const o = show[0], c = o.children.find(m => !m.visible); if (c) { c.visible = true; if (!all) return; } else { show.shift(); const f = far.live.get(o.userData.key); if (f?.o) f.o.visible = false; o.userData.shown = true; } } };
+  const mid = new ChunkStream({ size: 500, radius: low ? 420 : 620, parent: group, dispose(o) { const k = show.indexOf(o); if (k >= 0) show.splice(k, 1); for (const m of o.children) m.geometry.dispose(); const f = far.live.get(o.userData.key); if (f?.o) f.o.visible = true; }, *build(a, b) { const L = big.get(a + ',' + b); if (!L) return null; const g = new THREE.Group(); const B = bufM.reset(); const flush = () => { const m = B.build(mat); if (m) { m.visible = false; g.add(m); } B.reset(); }; L.sort((p, q) => (city.cx[p] - city.cx[q]) + (city.cz[p] > (b + .5) * 500 ? 1e4 : 0) - (city.cz[q] > (b + .5) * 500 ? 1e4 : 0)); for (let k = 0; k < L.length; k++) { shell(B, plan(L[k]), hAt, false); if (B.nv > 60000) flush(); if (k % 2) yield; } flush(); g.userData.key = a + ',' + b; show.push(g); return g; } });
+  const near = new ChunkStream({ size: 125, radius: low ? 130 : 250, parent: group, dispose(o) { o.traverse(c => { if (c.geometry) c.geometry.dispose(); if (c.userData.slots) for (const s of c.userData.slots) signs.release(s); }); }, *build(a, b) { const L = small.get(a + ',' + b); if (!L) return null; const B = bufN.reset(), S = [], g = new THREE.Group();
+    for (let k = 0; k < L.length; k++) { const p = plan(L[k]); if (p.kind === 'house' && p.doorU === undefined) { tmp.reset(); shell(tmp, p, hAt, false); } if (p.kind === 'big' && !p.ent) { tmp.reset(); shell(tmp, p, hAt, false); } detail(B, p, hAt, S); yield; }
+    const Q = []; for (const s of S) { s.slot = signs.slot(s.text); if (s.slot >= 0) Q.push(s); yield; } const m = B.build(mat); if (m) g.add(m); const q = signs.mesh(Q); if (q) g.add(q); return g; } });
+  // landmarks: built once, nearest first, always visible
+  const lm = LANDMARKS.map(m => ({ m, d: 0, o: null })), parts = new Map(data.parts.map(p => [p.id, p])); let lj = null;
+  function* landmark(l) { const B = new Buf(16384), S = [], g = new THREE.Group(), T = { B, S, hAt, city, data, get: id => { const p = parts.get(id) || data.buildings[city.byId.get(id)]; const E = edges(p.p); E.raw = p; return E; } }; const r = l.m.build(T); if (r && r.next) while (!r.next().done) yield; const m = B.build(mat); if (m) g.add(m); yield; const Q = []; for (const s of S) { s.slot = signs.slot(s.text); if (s.slot >= 0) Q.push(s); } const q = signs.mesh(Q); if (q) g.add(q); group.add(g); l.o = g; }
+  function landmarks(budget) { const t0 = performance.now(); for (;;) { if (!lj) { let best = null, bd = 1e12; for (const l of lm) if (!l.o && !l.bad) { const d = (l.m.x - ctx.player.pos.x) ** 2 + (l.m.z - ctx.player.pos.z) ** 2; if (d < bd) { bd = d; best = l; } } if (!best) return true; lj = { l: best, g: landmark(best) }; } try { if (lj.g.next().done) lj = null; } catch (e) { console.error('[buildings] landmark', lj.l.m.name, e); lj.l.bad = 1; lj = null; } if (performance.now() - t0 > budget) return false; } }
+  signs.ready = true;
+  const hit = { nx: 0, nz: 0, depth: 0 };
+  function collide(x, z, r, y) { // push a circle out of walls
+    let found = null, bd = 0; const G = city.grid; for (let a = Math.floor((x - r) / 40); a <= Math.floor((x + r) / 40); a++) for (let b = Math.floor((z - r) / 40); b <= Math.floor((z + r) / 40); b++) { const g = G.get(a * 100003 + b); if (g) for (let q = 0; q < g.length; q++) {
+      const i = g[q], k = i * 4, X = city.box; if (x < X[k] - r || z < X[k + 1] - r || x > X[k + 2] + r || z > X[k + 3] + r) continue; const bl = data.buildings[i], t = bl.t; if (t.building === 'roof' || +t.layer < 0) continue; const pl = city.info[i]; if (pl && (pl.kind === 'canopy' || pl.kind === 'none')) continue; if (y !== undefined && pl && pl.fy !== undefined && y > pl.fy + (pl.H || 6)) continue;
+      const p = bl.p, m = p.length; let d2 = 1e9, qx = 0, qz = 0; for (let v = 0; v < m; v += 2) { const w = (v + 2) % m, dx = p[w] - p[v], dz = p[w + 1] - p[v + 1]; let s = ((x - p[v]) * dx + (z - p[v + 1]) * dz) / (dx * dx + dz * dz || 1); s = s < 0 ? 0 : s > 1 ? 1 : s; const ex = p[v] + dx * s, ez = p[v + 1] + dz * s, e = (ex - x) ** 2 + (ez - z) ** 2; if (e < d2) { d2 = e; qx = ex; qz = ez; } }
+      const ins = inside(p, x, z), d = Math.sqrt(d2) || 1e-4; if (!ins && d >= r) continue; const dep = ins ? d + r : r - d; if (dep > bd) { bd = dep; const s = ins ? 1 : -1; hit.nx = s * (qx - x) / d; hit.nz = s * (qz - z) / d; hit.depth = dep; found = hit; } } }
+    return found;
+  }
+  const P = ctx.player.pos;
+  return {
+    collide, city, group,
+    update() { let b = 2.6; const t = performance.now(), left = () => Math.max(0, b - (performance.now() - t)); reveal(false); if (!mid.update(P.x, P.z, left())) return; if (!near.update(P.x, P.z, left())) return; if (!landmarks(left())) return; far.update(P.x, P.z, left()); },
+    settle() { mid.settle(P.x, P.z); reveal(true); near.settle(P.x, P.z); landmarks(1e9); far.settle(P.x, P.z); reveal(true); },
+  };
+}

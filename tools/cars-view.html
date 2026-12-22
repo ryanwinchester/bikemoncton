@@ -1,0 +1,12 @@
+<!doctype html><body style="margin:0;background:#888"><canvas id="v"></canvas><script type="module">
+import * as THREE from 'three'; import { createSky } from '/src/core/sky.js'; import { buildFleet, PAINTS } from '/src/cars/models.js'; import { FleetRenderer } from '/src/cars/render.js';
+const renderer = new THREE.WebGLRenderer({ canvas: document.getElementById('v'), antialias: true, preserveDrawingBuffer: true }); renderer.setSize(innerWidth, innerHeight); renderer.shadowMap.enabled = true; renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = .62;
+const scene = new THREE.Scene(), camera = new THREE.PerspectiveCamera(32, innerWidth / innerHeight, .15, 9000), ctx = { scene, camera, renderer, quality: 'high', time: { value: 0 }, player: { pos: new THREE.Vector3(), heading: 0, speed: 0 }, terrain: { heightAt: () => 0, groundAt: () => ({ y: 0 }) }, data: {} };
+try { ctx.sky = await createSky(ctx); } catch (e) { console.error(e); }
+const t0 = performance.now(), fleet = [...buildFleet('high')]; console.log('[fleet]', performance.now() - t0 | 0, 'ms', fleet.map(f => f.name + ':' + f.lod.map(g => g.index.count / 3).join('/')).join(' '));
+const ground = new THREE.Mesh(new THREE.PlaneGeometry(400, 400).rotateX(-Math.PI / 2), new THREE.MeshStandardMaterial({ color: 0x5a5b5d, roughness: .95 })); ground.receiveShadow = true; scene.add(ground);
+const R = new FleetRenderer(ctx, fleet); scene.add(R.group);
+window.__draw = o => { const r = o.r || 6.5; const L = o.cars.map((c, i) => { const f = fleet.find(q => q.name === c.n), a = c.a || 0, m = new THREE.Matrix4().makeRotationY(-a * Math.PI / 180).setPosition(c.x || 0, 0, c.z || 0); const p = PAINTS[c.c ?? 0]; return { f, m: m.elements, col: p.slice(0, 4), sig: c.sig || [0, 0, 0, 1], plate: i * 7, roll: .4, steer: c.st || 0, wk: c.w || 0 }; });
+  camera.fov = o.fov || 32; camera.updateProjectionMatrix(); camera.position.set(...o.cam); camera.lookAt(...(o.at || [0, .7, 0])); ctx.player.pos.set(0, 0, 0); R.R = o.lod || [30, 95, 520]; R.max = [99, 99]; ctx.sky?.update(1 / 60); R.begin(); L.forEach(e => R.add(e)); R.end(); renderer.render(scene, camera); };
+window.__atlas = n => fleet.find(q => q.name === n).map.image.toDataURL('image/png'); window.__ready = true;
+</script>

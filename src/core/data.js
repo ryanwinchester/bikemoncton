@@ -1,0 +1,62 @@
+// Loads public/data and offers fast lookups shared by every module.
+const base = import.meta.env.BASE_URL + 'data/';
+const json = n => fetch(base + n + '.json').then(r => { if (!r.ok) throw Error(n + ' ' + r.status); return r.json(); });
+async function binz(n) {
+  const r = await fetch(base + n + '.binz'); if (!r.ok) throw Error(n + ' ' + r.status);
+  return new Response(r.body.pipeThrough(new DecompressionStream('deflate'))).arrayBuffer();
+}
+
+export async function loadData(onProgress = () => {}) {
+  const names = ['meta', 'roads', 'rails', 'lines', 'points', 'areas', 'buildings', 'parts'];
+  let done = 0; const tick = p => p.then(v => (onProgress(++done / 10), v));
+  const [js, h, lc] = await Promise.all([Promise.all(names.map(n => tick(json(n)))), tick(binz('height')), tick(binz('landcover'))]);
+  const d = Object.fromEntries(names.map((n, i) => [n, js[i]]));
+  const m = d.meta, H = new Int16Array(h), { nx, nz, step } = m.height;
+  d.heightGrid = H;
+  // raw DEM height, bilinear, metres. Terrain may refine it: gameplay code uses ctx.terrain.heightAt.
+  d.demAt = (x, z) => {
+    let fx = (x - m.x0) / step, fz = (z - m.z0) / step;
+    fx = fx < 0 ? 0 : fx > nx - 1.001 ? nx - 1.001 : fx; fz = fz < 0 ? 0 : fz > nz - 1.001 ? nz - 1.001 : fz;
+    const i = fx | 0, j = fz | 0, u = fx - i, v = fz - j, k = j * nx + i;
+    return ((H[k] * (1 - u) + H[k + 1] * u) * (1 - v) + (H[k + nx] * (1 - u) + H[k + nx + 1] * u) * v) * .01;
+  };
+  const L = new Uint8Array(lc), lm = m.landcover;
+  d.landcoverGrid = L; d.LC = lm.classes;
+  d.landcoverAt = (x, z) => {
+    const i = ((x - m.x0) / lm.step) | 0, j = ((z - m.z0) / lm.step) | 0;
+    return i < 0 || j < 0 || i >= lm.nx || j >= lm.nz ? 0 : L[j * lm.nx + i];
+  };
+  // spatial hash of road segments: roadsNear(x,z) -> [{r: roadIndex, i: segment index}]
+  const CELL = 50, hash = new Map(), key = (a, b) => a * 100003 + b;
+  d.roads.forEach((r, ri) => {
+    for (let i = 0; i < r.p.length - 2; i += 2) {
+      const ax = r.p[i], az = r.p[i + 1], bx = r.p[i + 2], bz = r.p[i + 3], pad = r.w / 2 + 6;
+      for (let a = Math.floor((Math.min(ax, bx) - pad) / CELL); a <= Math.floor((Math.max(ax, bx) + pad) / CELL); a++)
+        for (let b = Math.floor((Math.min(az, bz) - pad) / CELL); b <= Math.floor((Math.max(az, bz) + pad) / CELL); b++) {
+          const k = key(a, b); let c = hash.get(k); if (!c) hash.set(k, c = []); c.push({ r: ri, i: i / 2 });
+        }
+    }
+  });
+  const none = [];
+  d.roadsNear = (x, z) => hash.get(key(Math.floor(x / CELL), Math.floor(z / CELL))) || none;
+  // nearest road centreline within ~max metres: {road, seg, t, d, px, pz} or null
+  d.nearestRoad = (x, z, max = 30, filter = null) => {
+    let best = null, bd = max * max; const ci = Math.floor(x / CELL), cj = Math.floor(z / CELL), R0 = Math.ceil(max / CELL);
+    for (let ring = 0; ring <= R0; ring++) { // nearest cells first; stop once nothing farther can win
+      if (best && Math.sqrt(bd) < (ring - 1) * CELL + 6) break;
+      for (let a = -ring; a <= ring; a++) for (let b = -ring; b <= ring; b++) if (Math.max(Math.abs(a), Math.abs(b)) === ring) for (const { r, i } of hash.get(key(ci + a, cj + b)) || none) {
+      const R = d.roads[r]; if (filter && !filter(R)) continue;
+      const ax = R.p[i * 2], az = R.p[i * 2 + 1], dx = R.p[i * 2 + 2] - ax, dz = R.p[i * 2 + 3] - az;
+      let t = ((x - ax) * dx + (z - az) * dz) / (dx * dx + dz * dz || 1); t = t < 0 ? 0 : t > 1 ? 1 : t;
+      const px = ax + dx * t, pz = az + dz * t, q = (px - x) ** 2 + (pz - z) ** 2;
+      if (q < bd) { bd = q; best = { road: R, index: r, seg: i, t, d: 0, px, pz }; }
+      }
+    }
+    if (best) best.d = Math.sqrt(bd);
+    return best;
+  };
+  return d;
+}
+
+// Deterministic random numbers: same place always looks the same.
+export function rng(seed) { let a = (seed ^ 0x9e3779b9) >>> 0; return () => { a = (a + 0x6d2b79f5) | 0; let t = Math.imul(a ^ (a >>> 15), 1 | a); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }; }
