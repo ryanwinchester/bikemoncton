@@ -43,12 +43,12 @@ void surface(){ int m=int(vM.x+.5); gCol=vec3(0); gR=0.; gN=vec2(0); vec2 p=vWP.
       float tr2=exp(-pow((abs(f-.5)-.25)*lw/.34,2.)), oil=exp(-pow((f-.5)*lw/.38,2.)); if(L>1.5||one>.5){ gCol*=1.+ok*(.11*tr2-.15*oil*(.6+.8*mid)); gN*=1.-.35*tr2; }
       float seam=smoothstep(.035,.012,abs((f<.5?f:1.-f)*lw+.05*(vn(p*1.3)-.5)))*step(.35,vn(p*.12)); gCol*=1.-.32*ok*seam*step(1.5,L)*smoothstep(.8,1.3,d);
       float gut=smoothstep(.55,.0,fs); gCol=mix(gCol,vec3(.17,.145,.11)*(.55+.9*tx(5.,1.7).b),gut*.42*vn(p*.8+4.)); gCol*=1.-.2*smoothstep(.16,.02,fs); }
-    else { gCol=mix(gCol,gCol*vec3(1.08,1.05,1.),.5);  } }
+    else { gCol=mix(gCol,gCol*vec3(1.08,1.05,1.),.5); if(p.x<-8590.&&p.y<-5330.&&p.x>-8900.){ vec2 h=p-vec2(-8612.,-5350.), hd=vec2(-248.,-381.); float hq=length(h-hd*clamp(dot(h,hd)/dot(hd,hd),0.,1.)); gCol*=mix(vec3(1.),vec3(1.62,1.42,1.32)*(1.-.22*exp(-pow((abs(hq)-.9)/.5,2.))),step(hq,6.)); } } }
   else if(m==3||m==4||m==15){ vec3 t=mixd(1.,2.4,.3); float a=vn(p*.5+3.), b=vn(p*.05); vec3 c=mix(vec3(.30,.29,.268),vec3(.42,.405,.37),.35*a+.65*b); gCol=c*(.6+.8*t.b); gN=(t.rg*2.-1.)*.6; gR=.92;
     if(m==4){ gCol*=.93; float ok=1.-step(32.,vM.w); gCol*=mix(1.,(1.-.72*joint(vQ.x,1.5,.016))*(1.-.6*joint(vQ.y-.02,1.5,.012))*(.90+.2*hash2(vec2(floor(vQ.x/1.5),vM.z)).x),ok); }
     if(m==3){ gCol*=1.-.5*joint(vQ.x,3.,.012); }
     vec3 w=tx(8.,9.1); gCol*=1.-.5*w.r*step(.5,b)-.16*w.b; }
-  else if(m==5||m==16){ vec3 t=tx(7.,1.6); float a=vn(p*.4), ho=tx(1.,.9).b; vec3 br=m==5?mix(vec3(.225,.095,.066),vec3(.165,.078,.060),a):mix(vec3(.27,.225,.19),vec3(.22,.20,.185),a); gCol=br*(.42+1.16*t.b)*(.9+.2*ho); gN=(t.rg*2.-1.)*.8; gR=.9; }
+  else if(m==5||m==16){ vec3 t=tx(7.,1.6); float a=vn(p*.4), ho=tx(1.,.9).b; vec3 br=m==5?mix(vec3(.250,.108,.080),vec3(.170,.084,.065),a):mix(vec3(.27,.225,.19),vec3(.22,.20,.185),a); if(m==5){ vec2 bc=floor(p*vec2(5.,10.)); float dk=step(.955,hash2(bc).x)*(1.-smoothstep(.02,.12,lod)); br=mix(br*(.86+.28*hash2(bc+3.).x),vec3(.055,.052,.055),dk); } gCol=br*(.42+1.16*t.b)*(.9+.2*ho); gN=(t.rg*2.-1.)*.8; gR=.9; }
   else if(m==6||m==7||m==19){ float s=m==7?3.4:m==6?1.6:1.1; vec3 t=mixd(6.,s,.4); vec3 c=m==7?vec3(.215,.195,.180):m==6?vec3(.265,.232,.188):vec3(.20,.125,.07); gCol=c*(.28+1.44*t.b)*(.88+.24*mid); gN=(t.rg*2.-1.)*(m==7?1.1:.8); gR=.95; if(m==7) gCol=mix(gCol,gCol*vec3(.78,.66,.56),vn(p*.4)*.6); }
   else if(m==8){ asphalt(vec3(.098,.097,.095),.5,3.); gCol=mix(gCol,vec3(.20,.17,.125),.18*vn(p*1.3)); }
   else if(m==9){ lay(1.,2.,2.,vec3(.030,.058,.012),vec3(.085,.150,.030),.5,.95,.3+.3*mid); gCol*=.9+.2*big; }

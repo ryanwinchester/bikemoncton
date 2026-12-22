@@ -4,6 +4,7 @@ import { SPECIES } from './species.js';
 import { VARIANTS, CLUMP, STRIDE } from './flora.js';
 import { T, fbm, noise, hash2, strHash, inPoly } from './geo.js';
 import { createDepth, canopyCells, STAND, HEM } from './forest.js';
+import { PARK, HILL, CEMETERY, hillRoad, ROWS } from './survey.js';
 
 export const CHUNK = 256;
 const clamp = (x, a, b) => x < a ? a : x > b ? b : x, lerp = (a, b, t) => a + (b - a) * t;
@@ -21,7 +22,7 @@ export function createPlacement(ctx, geo) {
   const key = (x, z) => Math.floor(x / CHUNK) + ',' + Math.floor(z / CHUNK), mapped = new Map(), addM = o => { const k = key(o.x, o.z); let l = mapped.get(k); if (!l) mapped.set(k, l = []); l.push(o); };
   for (const p of data.points) if (p.t.natural === 'tree') addM({ x: p.x, z: p.z, t: p.t, id: p.id });
   for (const l of data.lines) if (l.t.natural === 'tree_row') { let left = 3; for (let i = 0; i < l.p.length - 2; i += 2) { const ax = l.p[i], az = l.p[i + 1], L = Math.hypot(l.p[i + 2] - ax, l.p[i + 3] - az); while (left < L) { addM({ x: ax + (l.p[i + 2] - ax) * left / L, z: az + (l.p[i + 3] - az) * left / L, t: l.t, id: l.id + (left | 0) }); left += 7; } left -= L; } }
-  const conif = (x, z) => clamp((fbm(x / 420 + 40, z / 420 - 12) - .28) * 2.1, .06, .94);
+  const conif = (x, z) => HILL(x, z) && hillRoad(x, z) < 45 ? .02 : clamp((fbm(x / 420 + 40, z / 420 - 12) - .28) * 2.1, .06, .94);
   const OLD = [['elm', 'norway', 'silver'], ['norway', 'linden', 'sugar'], ['silver', 'norway', 'elm'], ['linden', 'elm', 'redmaple'], ['sugar', 'elm', 'norway']], MID = [['norway', 'linden', 'redmaple'], ['linden', 'ash', 'norway'], ['redmaple', 'norway', 'birch'], ['ash', 'redmaple', 'silver']], NEW = [['young', 'young', 'redmaple'], ['young', 'linden', 'crab'], ['young', 'redmaple', 'birch']];
 
   const depthOf = createDepth(data), groundY = terr.groundFast || data.demAt, mixOf = c => c > .66 ? 'conifer' : c > .33 ? 'mixed' : 'leafy';
@@ -41,7 +42,7 @@ export function createPlacement(ctx, geo) {
     const x0 = cx * CHUNK, z0 = cz * CHUNK, r = rng(cx * 73856093 ^ cz * 19349663), out = new Items(), trunks = [], G = 8, gn = CHUNK / G, grid = new Map(); let ops = 0;
     const inside = (x, z) => x >= x0 && z >= z0 && x < x0 + CHUNK && z < z0 + CHUNK;
     const clear = (x, z, d) => { const i0 = Math.floor((x - x0 - d) / G), i1 = Math.floor((x - x0 + d) / G), j0 = Math.floor((z - z0 - d) / G), j1 = Math.floor((z - z0 + d) / G); for (let j = j0; j <= j1; j++) for (let i = i0; i <= i1; i++) { const l = grid.get(j * gn + i); if (l) for (const t of l) if (Math.hypot(t[0] - x, t[1] - z) < d * .5 + t[2]) return false; } return true; };
-    const plant = (x, z, name, s, ls = 1, rank = 0, shade = 1, y = ground(x, z).y) => { const crim = name === 'crimson', S = SPECIES[crim ? 'norway' : name], v = variant(r, S); out.push(x, y - .06, z, s, r() * 6.283, v, tint(r, S, name), ls * (S.low ? .55 : 1), rank, shade); const tr = Math.max(.12, S.dbh * .55 * s), R = S.R * s; trunks.push(x, z, tr, y); const k = Math.floor((z - z0) / G) * gn + Math.floor((x - x0) / G); let l = grid.get(k); if (!l) grid.set(k, l = []); l.push([x, z, R * .5]); };
+    const plant = (x, z, name, s, ls = 1, rank = 0, shade = 1, y = ground(x, z).y) => { const lx = x + 8499, lz = z + 5311; if (lx * lx + lz * lz < 260 && lz - lx > -3) return; /* nothing grows in front of the Magnetic Hill letters */ const crim = name === 'crimson', S = SPECIES[crim ? 'norway' : name], v = variant(r, S); out.push(x, y - .06, z, s, r() * 6.283, v, tint(r, S, name), ls * (S.low ? .55 : 1), rank, shade); const tr = Math.max(.12, S.dbh * .55 * s), R = S.R * s; trunks.push(x, z, tr, y); const k = Math.floor((z - z0) / G) * gn + Math.floor((x - x0) / G); let l = grid.get(k); if (!l) grid.set(k, l = []); l.push([x, z, R * .5]); };
     // 1. mapped trees and rows
     for (let o of mapped.get(cx + ',' + cz) || []) {
       if (BAD[ground(o.x, o.z).type]) for (let k = 0; k < 24; k++) { const a = k * .7854, d = .9 * (1 + (k >> 3)), X = o.x + Math.cos(a) * d, Z = o.z + Math.sin(a) * d; if (!BAD[ground(X, Z).type] && geo.building(X, Z, 1).d > .5) { o = { ...o, x: X, z: Z }; break; } }
@@ -49,6 +50,7 @@ export function createPlacement(ctx, geo) {
       let n = lt === 'needleleaved' ? pick(r, ['bluespruce', 3, 'whitespruce', 4, 'pine', 2, 'cedar', 1]) : c === LC.wood ? pick(r, ['wmaple', 2, 'redmaple', 2, 'wbirch', 1]) : plaza ? pick(r, ['linden', 4, 'redmaple', 3, 'norway', 2, 'crab', 1, 'ash', 1]) : pick(r, ['norway', 3, 'redmaple', 3, 'linden', 2, 'birch', 2, 'sugar', 1, 'oak', 1, lt ? 'crab' : 'whitespruce', 1]);
       let s = plaza ? .55 + r() * .25 : .72 + r() * .35; const S = SPECIES[n]; s = clamp(s, .25, Math.max(.3, (h.d + 1.2) / S.R)); plant(o.x, o.z, n, s); if (++ops % 20 === 0) yield;
     }
+    for (const [ax, az, bx, bz, st, n, sc] of ROWS) { const l = Math.hypot(bx - ax, bz - az); for (let t = 0; t <= l; t += st) { const x = ax + (bx - ax) * t / l, z = az + (bz - az) * t / l; if (inside(x, z) && geo.roads(x, z).road > 1.2 && geo.building(x, z, 3).d > 1.5) plant(x, z, n === 'poplar' && !SPECIES.poplar ? 'wbirch' : n, sc * (.9 + r() * .2)); } }
     // 2. Victoria Park and its like: big old trees in loose lines
     for (const p of parks) { let hit = 0; for (let i = 0; i < p.length; i += 2) if (inside(p[i], p[i + 1])) hit = 1; if (!hit && !inPoly(p, x0 + 128, z0 + 128)) continue; for (let i = 0; i < 26; i++) for (let j = 0; j < 26; j++) { const x = x0 + (i + .2 + r() * .6) * 9.85, z = z0 + (j + .2 + r() * .6) * 9.85; if (!inPoly(p, x, z) || r() < .22) continue; if (!free(x, z, { road: 1.5, foot: 1.3 }) || !clear(x, z, 6.5)) continue; const n = pick(r, ['elm', 5, 'norway', 4, 'linden', 3, 'sugar', 3, 'silver', 1, 'oak', 2, 'whitespruce', .8, 'crimson', .6, 'birch', .6]); plant(x, z, n, .92 + r() * .28, 1.15); } yield; }
     // 3. street trees, a consistent mix per street
@@ -60,9 +62,9 @@ export function createPlacement(ctx, geo) {
         const ax = q.p[i], az = q.p[i + 1], dx = q.p[i + 2] - ax, dz = q.p[i + 3] - az, L = Math.hypot(dx, dz); if (L < .5) continue;
         for (; run < L; run += 10.5 + rr() * 5.5) for (const sd of [-1, 1]) {
           const k = rr(), k2 = rr(), k3 = rr(), off = sd * (q.w / 2 + 3.55 + k * k * 3.2), t = run + (k2 - .5) * 4, x = ax + dx * t / L - dz / L * off, z = az + dz * t / L + dx / L * off; if (!inside(x, z)) continue; if (++ops % 12 === 0) yield;
-          const a = age(x, z, q); if (k3 > lerp(.2, .74, a) * (big ? .5 : 1)) continue; if (!free(x, z, { road: 1.9, wall: 2.6 }) || spot.second < 6.5 || !soft(x, z, .45)) continue;
+          const a = age(x, z, q); if (k3 > lerp(.2, .74, a) * (big ? .5 : 1) * (PARK(x, z) ? .55 : 1)) continue; if (!free(x, z, { road: 1.9, wall: 2.6 }) || spot.second < 6.5 || !soft(x, z, .45)) continue;
           if (spot.owner >= 0 && geo.area[spot.owner] > 480 && spot.b < 11 && r() < .8) continue; // keep storefronts open
-          const set = a > .62 ? OLD[hs % 5] : a > .3 ? MID[hs % 4] : NEW[hs % 3]; let n = set[k2 < .62 ? 0 : k2 < .85 ? 1 : 2]; if (r() < .05) n = 'crimson'; const S = SPECIES[n === 'crimson' ? 'norway' : n], room = Math.min((spot.b + 1.3) / S.R, 1.25); let s = n === 'young' ? .75 + r() * .4 : lerp(.55, .95, a) * (.8 + r() * .38); if (room < .5) { n = pick(r, ['redmaple', 1, 'crab', 1, 'birch', 1, 'young', 1]); s = clamp((spot.b + 1) / SPECIES[n].R, .4, .8); } else s = Math.min(s, room);
+          const set = a > .62 ? OLD[hs % 5] : a > .3 ? MID[hs % 4] : NEW[hs % 3]; let n = set[k2 < .62 ? 0 : k2 < .85 ? 1 : 2]; if (r() < (HILL(x, z) ? .5 : .05)) n = 'crimson'; if (PARK(x, z)) n = 'young'; const S = SPECIES[n === 'crimson' ? 'norway' : n], room = Math.min((spot.b + 1.3) / S.R, 1.25); let s = n === 'young' ? .75 + r() * .4 : lerp(.55, .95, a) * (.8 + r() * .38); if (room < .5) { n = pick(r, ['redmaple', 1, 'crab', 1, 'birch', 1, 'young', 1]); s = clamp((spot.b + 1) / SPECIES[n].R, .4, .8); } else s = Math.min(s, room);
           if (!clear(x, z, S.R * s * .95)) continue; plant(x, z, n, s, a > .6 ? 1.1 : 1);
         }
         run -= L;
@@ -125,7 +127,7 @@ export function createPlacement(ctx, geo) {
       const pl = ctx.buildings.city?.plan(bi), e = pl && pl.kind === 'house' ? pl.front : null;
       if (sty < .8 && e && pl.doorU != null) { const full = pl.porch === 'full', g = pl.garU, out1 = full ? 2.75 : .85 + rb() * .2; // clear of the porch, the steps and the garage door
         for (let u = .6; u < e.l - .4; u += .95 + rb() * .75) { if (Math.abs(u - pl.doorU) < (full ? 1.3 : 2.1) || g && u > g[0] - .6 && u < g[1] + .6) continue; const x = e.ax + e.dx * u + e.nx * out1, z = e.az + e.dz * u + e.nz * out1; if (rb() < .15 || BAD[ground(x, z).type] || geo.building(x, z, 2).d < .5 || geo.roads(x, z).road < 1) continue; const nn = rb() < .7 ? n1 : n2; put(x, z, nn, nn === 'cedar' ? .2 + rb() * .1 : .5 + rb() * .38); } }
-      if (rb() < .11 + .1 * a) { // cedar hedge on a side lot line, running back from the street
+      if (rb() < .11 + .1 * a && !CEMETERY(p[0], p[1]) && !PARK(p[0], p[1])) { // cedar hedge on a side lot line, running back from the street
         const cxb = p[0], czb = p[1], q = data.nearestRoad(cxb, czb, 34, R => R.car && R.c !== 'service'); if (q) { const s = q.seg * 2, R = q.road.p, tx = R[s + 2] - R[s], tz = R[s + 3] - R[s + 1], tl = Math.hypot(tx, tz) || 1, ux = tx / tl, uz = tz / tl, vx = (cxb - q.px) / (q.d || 1), vz = (czb - q.pz) / (q.d || 1), side = rb() < .5 ? 1 : -1; let far = 0; for (let i = 0; i < n; i += 2) far = Math.max(far, ((p[i] - q.px) * ux + (p[i + 1] - q.pz) * uz) * side); far += 2.4; const w0 = q.road.w / 2 + 4.2, len = 9 + rb() * 14, hs = .75 + rb() * .5; for (let t = 0; t < len; t += 1.18 * hs) { const x = q.px + ux * side * far + vx * (w0 + t), z = q.pz + uz * side * far + vz * (w0 + t); if (!free(x, z, { road: 2.2, wall: .9 })) break; hedge(x, z, Math.atan2(-vz, vx), hs); } } }
     }
     // woods: young fir and maple, thick along the edges and in patches inside, dead stems, fallen trunks

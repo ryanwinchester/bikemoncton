@@ -6,6 +6,7 @@
 # Sources
 #   OpenStreetMap (ODbL)            streets, buildings, water, parks, trees, signals
 #   Terrain Tiles on AWS (various)  ground elevation, "terrarium" PNG encoding
+#   ESA WorldCover 2021 (CC BY 4.0) 10 m satellite land cover: where trees really are
 set -u
 cd "$(dirname "$0")/.." || exit 1
 RAW=data/raw
@@ -45,6 +46,15 @@ for ((x=X0; x<=X1; x++)); do for ((y=Y0; y<=Y1; y++)); do
 done; done
 echo "  $got of $total tiles"
 [ "$got" -eq "$total" ] || fail=1
+
+echo "Satellite land cover (about 100 MB)"
+LC="$RAW/worldcover.tif"
+if [ -s "$LC" ]; then echo "  have it"; else
+  if curl -fL --progress-bar --retry 5 --retry-delay 5 -C - -A "$UA" -o "$LC.part" \
+       https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N45W066_Map.tif \
+     && case "$(head -c 2 "$LC.part")" in II|MM) true;; *) false;; esac; then mv -f "$LC.part" "$LC"
+  else echo "  FAILED: land cover"; fail=1; fi
+fi
 
 echo "{\"south\":$S,\"west\":$W,\"north\":$N,\"east\":$E,\"zoom\":$Z,\"x0\":$X0,\"x1\":$X1,\"y0\":$Y0,\"y1\":$Y1}" > "$RAW/bounds.json"
 echo; du -sh "$RAW"

@@ -38,7 +38,7 @@ export function createMesher(F, roadInfo) {
     if (mn < 0) { split(p, VS, 0, q, r); emit(o, q, R.mat, 0, fl); face(o, r, q); p = r; }
     if (mn < 5.2) { const kerbed = A[a + VK] + A[b + VK] + A[c + VK] > 0; let i = 3; // bands parallel to the street
       const band = (t, mat, on) => { const l = pool[i++], h = pool[i++]; split(p, VS, t, l, h); p = h; if (l.n < 3) return; if (on == null) emit(o, l, mat, 1, fl); else { const no = pool[i++], ys = pool[i++]; split(l, on, 0, no, ys); emit(o, ys, mat, 1, fl); if (no.n >= 3) rest(o, no, 24); } };
-      if (kerbed) { if (mn < KERB) band(KERB, M.kerb); if (mn < 5.2 && (A[a + VU] > 0 || A[b + VU] > 0 || A[c + VU] > 0)) { if (mn < 1.25) band(1.25, M.paver, VU); band(5.2, M.walk, VU); } else if (mn < SW1 && (A[a + VP] > 0 || A[b + VP] > 0 || A[c + VP] > 0)) { if (mn < SW0) { const l = pool[i++], h = pool[i++]; split(p, VS, SW0, l, h); p = h; rest(o, l, 24); } band(SW1, M.walk, VP); } }
+      if (kerbed) { if (mn < KERB) band(KERB, M.kerb); if (mn < 5.2 && (A[a + VU] > 0 || A[b + VU] > 0 || A[c + VU] > 0)) { if (mn < 1.25) band(1.25, M.paver, VU); band(5.2, R.brick ? M.paver : M.walk, VU); } else if (mn < SW1 && (A[a + VP] > 0 || A[b + VP] > 0 || A[c + VP] > 0)) { if (mn < SW0 && R.brick) band(SW0, M.paver, VP); else if (mn < SW0) { const l = pool[i++], h = pool[i++]; split(p, VS, SW0, l, h); p = h; rest(o, l, 24); } band(SW1, R.brick ? M.paver : M.walk, VP); } }
       else if (mn < 1.1 && R.shoulder) band(1.1, M.gravel); }
     rest(o, p, 30);
   }

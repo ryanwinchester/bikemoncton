@@ -24,7 +24,7 @@ const VMAIN = `
 #ifdef TINTED
   inst = iTint; { float yw = fract(iA.x * 7.31 + iA.z * 3.77) * 6.2832, c = cos(yw), s = sin(yw); W = mat4(vec4(c * iW, 0., -s * iW, 0.), vec4(0., iA.w, 0., 0.), vec4(s * iW, 0., c * iW, 0.), vec4(iA.xyz, 1.)); }
 #endif
-  vL = vec3(uv, floor(lay)); vAo = aux.w; vec3 org = W[3].xyz; bool inner = inst.a > 3.; if (inner) inst.a -= 4.; float dist = distance(uEye.xz, org.xz) / inst.a; // +4 marks a tree of the inner wood: stands replace it early vFd = 1.;
+  vL = vec3(uv, floor(lay)); vAo = aux.w; vec3 org = W[3].xyz; bool inner = inst.a > 3.; if (inner) inst.a -= 4.; if (inst.a < 0.) inst.a = -inst.a; /* furniture: a plain range, however long */ float dist = distance(uEye.xz, org.xz) / inst.a; // +4 marks a tree of the inner wood: stands replace it early vFd = 1.;
   float o0 = smoothstep(uD.x - uD.y, uD.x + uD.y, dist), o1 = inner ? smoothstep(0., 1.8, dist * inst.a - mix(uInner.x, uInner.y - 1.8, fract(org.x * 3.7 + org.z * 5.3))) : smoothstep(uD.z - uD.w, uD.z + uD.w, dist);
   if (lodn < .5) vFd = 1. - o0; else if (lodn < 1.5) vFd = o0 < .999 ? -o0 : 1. - o1; else vFd = 1. - o1;
   vTint = lay < 18.5 ? inst.rgb : vec3(1.); float bend = lay < 23.5 ? aux.y : 0.;

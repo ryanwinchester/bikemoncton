@@ -1,0 +1,447 @@
+{
+ "area": "downtown-side",
+ "coverage": {
+  "seen": 14,
+  "total": "not counted; only the frames listed were viewed",
+  "years": "2017-04 (Lutz, Highfield), 2018-09 (Assumption Blvd), 2019-06 (St George)",
+  "gaps": [
+   "St George Street: only x -215..-150 viewed; Mapillary has the rest",
+   "Botsford, Church, Westmorland: no imagery found on KartaView (checked at one point each); on the Mapillary map only a short piece of Church Street and Queen Street is covered, not viewed"
+  ],
+  "colour_note": "colours and heights estimated by eye"
+ },
+ "buildings": [
+  {
+   "osm": 71495376,
+   "x": -282,
+   "z": -333,
+   "name": "Notre-Dame De L'Assomption Cathedral",
+   "storeys": 0,
+   "type": "cathedral",
+   "facades_seen": [
+    "N",
+    "E"
+   ],
+   "cladding": {
+    "stone": {
+     "mat": "rock-faced sandstone",
+     "col": "#5e5145"
+    },
+    "tower louvres": {
+     "mat": "wood/metal",
+     "col": "#6f7468"
+    }
+   },
+   "roof": {
+    "form": "steep eight-sided spire",
+    "col": "#4a4540"
+   },
+   "note": "Form in game is good, but the real stone is MUCH DARKER (brown-black, weathered) and the spire is dark, not pale green. Tower face: five tall narrow louvred slots with a cross in relief above. On the Lutz side: long dark side wall with small square paired windows, raised basement, stair and white handrails at the corner.",
+   "source": "KartaView 121829/332,336; Mapillary St George St (2019-06)",
+   "imagery_date": "2017-04, 2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 360439407,
+   "x": -337,
+   "z": -341,
+   "name": "Commerce House",
+   "storeys": 5,
+   "type": "office (Commerce House)",
+   "facades_seen": [
+    "N",
+    "E"
+   ],
+   "height_m": 19,
+   "cladding": {
+    "main": {
+     "mat": "precast",
+     "col": "#8f8b80"
+    },
+    "top edge": {
+     "mat": "metal",
+     "col": "#5f9c7c"
+    }
+   },
+   "windows": "continuous ribbon windows",
+   "roof": {
+    "form": "flat with green metal edge"
+   },
+   "source": "Mapillary St George St",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 560099315,
+   "x": -234,
+   "z": -312,
+   "storeys": 2.5,
+   "type": "house",
+   "facades_seen": [
+    "W",
+    "N"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#b9bbb8"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "windows": "two-storey square bay on the street front",
+   "roof": {
+    "form": "front gable with decorated peak",
+    "col": "#3f4144"
+   },
+   "features": [
+    "small gabled hood and steps at the door"
+   ],
+   "source": "KartaView 121829/336",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 560099319,
+   "x": -231,
+   "z": -286,
+   "storeys": 2,
+   "type": "house",
+   "facades_seen": [
+    "W",
+    "N"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#e3e0cf"
+    }
+   },
+   "roof": {
+    "form": "hip",
+    "col": "#4b4643"
+   },
+   "features": [
+    "brick chimney"
+   ],
+   "source": "KartaView 121829/336",
+   "imagery_date": "2017-04",
+   "confidence": "medium"
+  },
+  {
+   "osm": 560099294,
+   "x": -253,
+   "z": -385,
+   "storeys": 2,
+   "type": "restaurant/bar in a flat-roofed house",
+   "facades_seen": [
+    "W",
+    "N"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "vinyl/stucco",
+     "col": "#d9dcde"
+    }
+   },
+   "roof": {
+    "form": "flat"
+   },
+   "features": [
+    "patio with black iron railing on the corner"
+   ],
+   "source": "KartaView 121829/332",
+   "imagery_date": "2017-04",
+   "confidence": "medium"
+  },
+  {
+   "osm": 560099299,
+   "x": -239,
+   "z": -387,
+   "storeys": 1.5,
+   "type": "house",
+   "facades_seen": [
+    "N",
+    "E"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#e6e5df"
+    },
+    "base": {
+     "mat": "painted",
+     "col": "#2f63b5"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#3c3d40"
+   },
+   "source": "Mapillary St George St",
+   "imagery_date": "2019-06",
+   "confidence": "low"
+  },
+  {
+   "osm": 360438755,
+   "x": -248,
+   "z": -173,
+   "name": "Queen Court Condominiums",
+   "storeys": 3,
+   "type": "apartments (condominiums)",
+   "facades_seen": [
+    "E",
+    "N"
+   ],
+   "height_m": 11,
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#7d4a3c"
+    },
+    "balconies": {
+     "mat": "metal",
+     "col": "#355a4c"
+    }
+   },
+   "windows": "small pairs",
+   "roof": {
+    "form": "gable/hip with grey gabled balcony towers",
+    "col": "#5a5c5e"
+   },
+   "features": [
+    "dark-green solid balconies"
+   ],
+   "source": "KartaView 121829/341",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 559772678,
+   "x": -475,
+   "z": -95,
+   "storeys": 2,
+   "type": "offices",
+   "facades_seen": [
+    "W",
+    "S"
+   ],
+   "height_m": 7,
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#6f4335"
+    },
+    "roof edge": {
+     "mat": "precast",
+     "col": "#e2ded0"
+    }
+   },
+   "windows": "tall narrow full-height slots between brick piers",
+   "roof": {
+    "form": "WAVE ROOF: row of ~8 thin white barrel vaults overhanging the street side",
+    "col": "#e2ded0"
+   },
+   "source": "KartaView 121829/641",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 559772677,
+   "x": -539,
+   "z": -63,
+   "storeys": 2,
+   "type": "offices",
+   "facades_seen": [
+    "E",
+    "S"
+   ],
+   "height_m": 8,
+   "cladding": {
+    "upper": {
+     "mat": "metal panel",
+     "col": "#4c5356"
+    },
+    "end": {
+     "mat": "brick",
+     "col": "#6b3a30"
+    }
+   },
+   "windows": "horizontal strips",
+   "roof": {
+    "form": "flat"
+   },
+   "source": "KartaView 121829/641",
+   "imagery_date": "2017-04",
+   "confidence": "medium"
+  },
+  {
+   "osm": 321476799,
+   "x": 159,
+   "z": 131,
+   "name": "Moncton Courthouse",
+   "storeys": 5,
+   "type": "law courts",
+   "facades_seen": [
+    "S",
+    "E"
+   ],
+   "height_m": 21,
+   "massing": "two blocks joined by a taller dark glass core; long lower dark wedge leaning along the south side",
+   "cladding": {
+    "main": {
+     "mat": "stone panel",
+     "col": "#c4bca4"
+    },
+    "wedge and core": {
+     "mat": "metal/stone",
+     "col": "#55575a"
+    },
+    "corner glass": "#4f6f86"
+   },
+   "windows": "main blocks: top row of small square windows in pairs, wide strips below; east corner fully glazed",
+   "roof": {
+    "form": "flat"
+   },
+   "note": "game model alternates greenish and cream walls; should be pale stone with charcoal parts",
+   "source": "KartaView 1293153/2549,2560",
+   "imagery_date": "2018-09",
+   "confidence": "high"
+  },
+  {
+   "osm": 321476903,
+   "x": 278,
+   "z": 120,
+   "storeys": 1,
+   "type": "bike co-op (garage)",
+   "facades_seen": [
+    "W",
+    "S"
+   ],
+   "height_m": 5,
+   "cladding": {
+    "main": {
+     "mat": "block",
+     "col": "#a99a72"
+    },
+    "mural": {
+     "mat": "paint",
+     "col": "#2fa3cf"
+    }
+   },
+   "windows": "row of red overhead doors on the west side",
+   "features": [
+    "south side entirely covered by a bright turquoise mural with large colourful shapes; draw something original"
+   ],
+   "roof": {
+    "form": "flat"
+   },
+   "source": "KartaView 1293153/2582,2560",
+   "imagery_date": "2018-09",
+   "confidence": "high"
+  },
+  {
+   "osm": 321476684,
+   "x": 398,
+   "z": 5,
+   "name": "Rogers",
+   "storeys": 5,
+   "type": "office (Rogers)",
+   "facades_seen": [
+    "W",
+    "N"
+   ],
+   "height_m": 19,
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#b0603a"
+    },
+    "glass": "#3f78a8"
+   },
+   "windows": "square blue windows; full-height bright-blue glazed stair bay",
+   "roof": {
+    "form": "flat"
+   },
+   "source": "KartaView 1293153/2600",
+   "imagery_date": "2018-09",
+   "confidence": "medium"
+  },
+  {
+   "osm": 321476686,
+   "x": 458,
+   "z": -50,
+   "name": "Premiere Suites",
+   "storeys": 5,
+   "type": "apartments",
+   "facades_seen": [
+    "W",
+    "N"
+   ],
+   "height_m": 17,
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#a85a40"
+    },
+    "bands": {
+     "mat": "stucco",
+     "col": "#d2c4a8"
+    },
+    "glass": "#2f7fb5"
+   },
+   "windows": "pairs of white sliders, bright-blue glazed vertical bays",
+   "roof": {
+    "form": "flat"
+   },
+   "features": [
+    "white-railed balconies on every floor"
+   ],
+   "source": "KartaView 1293153/2607,2600",
+   "imagery_date": "2018-09",
+   "confidence": "high"
+  },
+  {
+   "osm": 321476683,
+   "x": 480,
+   "z": -90,
+   "storeys": 4,
+   "type": "apartments",
+   "facades_seen": [
+    "S",
+    "W"
+   ],
+   "height_m": 14,
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#a85a40"
+    },
+    "end bays": {
+     "mat": "stucco",
+     "col": "#cfc3ab"
+    },
+    "glass": "#2f7fb5"
+   },
+   "windows": "central bright-blue glazed bay full height",
+   "roof": {
+    "form": "flat"
+   },
+   "features": [
+    "white-railed corner balconies"
+   ],
+   "source": "KartaView 1293153/2607,2600",
+   "imagery_date": "2018-09",
+   "confidence": "high"
+  }
+ ],
+ "street": {
+  "Lutz Street": "Two lanes, single yellow line, concrete sidewalks (brick only south of z -80), wooden poles and wires on the WEST side with grey cobra lamps, small poles on the east. East side z -400..-200: tight row of 2-2.5-storey gabled wooden houses in white, grey and cream, 3-5 m from the pavement. A hanging red/amber beacon at Queen Street. RAILWAY LEVEL CROSSING at a shallow angle at about (-190,-100): single track, no gates seen, gravel verge.",
+  "Highfield Street (z 80..0)": "three wide lanes, sparse trees; a red-brick Victorian house with dark mansard roof and round turret stood on the east side near (-455,-20) in 2017 (its state now is unknown: OSM shows construction next to it).",
+  "Assumption Boulevard": "Curving dual carriageway, 2 lanes each way, new dark asphalt, white dashes, L-shaped parking bays on the south side. RAISED MEDIANS with red-brick paving, or mown grass with young trees. Grey square-headed double lamp posts. Large FLOWER BEDS (orange, white, purple) at the corners by the law courts (150,205) and at (330,40). Wide concrete/brick path on the river side with dark round bollards. Tall marsh grass south of it from x -350 to 0. Tall silver transmission poles on the north side.",
+  "St George Street": "about 12 m wide, single yellow line, concrete kerbs, poles with crossarms, transformers and many wires on the NORTH side, small maples in pairs, blue banners on poles; 2-storey shops and houses in white, grey and red right on the pavement; cathedral tower ends the view.",
+  "skyline": "Assumption tower from the south: pale beige grid with dark cap and a blue-white triangle sign on top."
+ }
+}

@@ -3,7 +3,7 @@ import * as THREE from 'three';
 
 export const L = { SMOOTH: 0, BRICK: 1, VINYL: 2, CEDAR: 3, SHINGLE: 4, STONE: 5, METAL: 6, PRECAST: 7, BLOCK: 8, SEAM: 9, FLAT: 10, BOARD: 11 };
 // window types understood by the shader
-export const WIN = { PLAIN: -1, NONE: 0, HUNG: 1, SLIDER: 2, PICTURE: 3, GRID: 4, PUNCH: 5, RIBBON: 6, CURTAIN: 7, GOTHIC: 8, ARCH: 9, OVERHEAD: 10, LOUVRE: 12, HOTEL: 13 };
+export const WIN = { PLAIN: -1, NONE: 0, HUNG: 1, SLIDER: 2, PICTURE: 3, GRID: 4, PUNCH: 5, RIBBON: 6, CURTAIN: 7, GOTHIC: 8, ARCH: 9, OVERHEAD: 10, LOUVRE: 12, HOTEL: 13, FINS: 14, SEG: 15 };
 const cols = new Map();
 export function hex(h) { let c = cols.get(h); if (!c) cols.set(h, c = [(h >> 16) & 255, (h >> 8) & 255, h & 255]); return c; }
 
@@ -19,7 +19,7 @@ export class Buf {
   mat(layer, col, ca = 0) { this.layer = layer; this.win = -1; this.mask = 0; const h = hex(col); this.c[0] = h[0]; this.c[1] = h[1]; this.c[2] = h[2]; this.c[3] = ca; return this; }
   // facade: o = {layer,win,col,trim,glass(0..255 coating),bay,fh,ww,wh,sill,gh,gs,seed}
   facade(o) {
-    this.layer = o.layer; this.win = o.win; this.seed = o.seed || 0; let h = hex(o.col); const c = this.c, t = this.t, d = this.d, e = this.e; c[0] = h[0]; c[1] = h[1]; c[2] = h[2]; c[3] = o.flags || 0;
+    this.layer = o.layer; this.win = o.win; this.seed = o.seed || 0; let h = hex(o.col); const c = this.c, t = this.t, d = this.d, e = this.e; c[0] = h[0]; c[1] = h[1]; c[2] = h[2]; c[3] = o.k > 1 ? o.k * 40 + Math.min(39, Math.round((o.gap ?? .16) / .02)) : 0; /* windows per bay and the gap between them */
     h = hex(o.trim ?? 0xe8e8e4); t[0] = h[0]; t[1] = h[1]; t[2] = h[2]; t[3] = o.glass || 0;
     d[0] = Math.min(255, (o.bay || 3) * 20 + .5); d[1] = Math.min(255, (o.fh || 3) * 20 + .5); d[2] = Math.min(255, (o.ww || 1) * 20 + .5); d[3] = Math.min(255, (o.wh || 1.4) * 20 + .5);
     e[0] = (o.sill ?? .9) * 20 + .5; e[1] = (o.gh || 0) * 20 + .5; e[2] = o.gs || 0; e[3] = 255; this.mask = o.mask ?? -1; return this;
@@ -89,6 +89,8 @@ export class Buf {
 }
 function drop() { this.array = null; }
 
+// footprint moved inwards by d (outwards when negative), mitred
+export function inset(E, d) { const n = E.length, o = []; for (let i = 0; i < n; i++) { const a = E[(i + n - 1) % n], b = E[i], c = Math.max(.35, 1 + a.nx * b.nx + a.nz * b.nz); o.push(b.ax - (a.nx + b.nx) / c * d, b.az - (a.nz + b.nz) / c * d); } return o; }
 export function area(p) { let a = 0; const n = p.length; for (let i = 0; i < n; i += 2) { const j = (i + 2) % n; a += p[i] * p[j + 1] - p[j] * p[i + 1]; } return a / 2; }
 export function inside(p, x, z) { let r = false; const n = p.length; for (let i = 0, j = n - 2; i < n; j = i, i += 2) if ((p[i + 1] > z) !== (p[j + 1] > z) && x < (p[j] - p[i]) * (z - p[i + 1]) / (p[j + 1] - p[i + 1]) + p[i]) r = !r; return r; }
 export function centroid(p) { let a = 0, x = 0, z = 0; const n = p.length, ox = p[0], oz = p[1]; for (let i = 0; i < n; i += 2) { const j = (i + 2) % n, ax = p[i] - ox, az = p[i + 1] - oz, bx = p[j] - ox, bz = p[j + 1] - oz, c = ax * bz - bx * az; a += c; x += (ax + bx) * c; z += (az + bz) * c; } return Math.abs(a) < 1e-6 ? [ox, oz] : [ox + x / (3 * a), oz + z / (3 * a)]; }

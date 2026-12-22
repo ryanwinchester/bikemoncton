@@ -1,0 +1,2293 @@
+{
+ "area": "main",
+ "coverage": {
+  "seen": 78,
+  "total": 112,
+  "years": "2017 (Apr, Jun), 2018 (Sep)",
+  "sources": "KartaView public sequences 121588, 122613, 123831, 467340, 1293153, 1293147 (CC BY-SA); historicplaces.ca register",
+  "gaps": [
+   "Mapillary has no imagery on downtown Main Street",
+   "Nothing newer than 2017 for x -700..380, so tenants and post-2017 buildings (Hyatt, finished Avenir Centre, 97337612 neighbours, Tannery Place, 1417645601) are not described",
+   "most small houses at x -1440..-1000 not individually separable",
+   "side streets are in downtown-side.json (partial)"
+  ],
+  "colour_note": "colours and heights are estimated by eye from photos in mixed light, not measured"
+ },
+ "buildings": [
+  {
+   "osm": 559772781,
+   "x": -864,
+   "z": 280,
+   "storeys": 3,
+   "type": "office",
+   "facades_seen": [
+    "S",
+    "W"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#b0683f"
+    },
+    "alt": {
+     "mat": "panel",
+     "col": "#d8d2c0"
+    },
+    "glass": "#4d7f9b"
+   },
+   "windows": "wide blue-glass bays between orange-brick piers, 3 floors",
+   "roof": {
+    "form": "flat",
+    "parapet": "thin cream"
+   },
+   "massing": "faceted/curved corner to the junction",
+   "source": "KartaView 122613/806",
+   "imagery_date": "2017-04",
+   "confidence": "medium"
+  },
+  {
+   "osm": 97908259,
+   "x": -754,
+   "z": 243,
+   "storeys": 1,
+   "type": "credit union",
+   "facades_seen": [
+    "S",
+    "E"
+   ],
+   "height_m": 5,
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#5e332b"
+    }
+   },
+   "roof": {
+    "form": "flat"
+   },
+   "features": [
+    "tall flat drive-through canopy at the east end: thin slab with orange-brown edge on slim square posts, higher than the building",
+    "low dark box behind it"
+   ],
+   "source": "KartaView 123831/1700, 122613/812",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 97908260,
+   "x": -708,
+   "z": 216,
+   "storeys": 1,
+   "type": "commercial",
+   "facades_seen": [
+    "S",
+    "W"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#5e332b"
+    }
+   },
+   "ground_floor": {
+    "fascia": "small white sign panels"
+   },
+   "roof": {
+    "form": "flat"
+   },
+   "source": "KartaView 122613/812",
+   "imagery_date": "2017-04",
+   "confidence": "medium"
+  },
+  {
+   "osm": 97908255,
+   "x": -666,
+   "z": 204,
+   "storeys": 2,
+   "type": "commercial",
+   "facades_seen": [
+    "S",
+    "E"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#4f3a34"
+    }
+   },
+   "windows": "large blank side wall, few openings",
+   "roof": {
+    "form": "flat"
+   },
+   "source": "KartaView 123831/1696",
+   "imagery_date": "2017-04",
+   "confidence": "medium"
+  },
+  {
+   "osm": 97908254,
+   "x": -584,
+   "z": 160,
+   "storeys": 4,
+   "type": "office",
+   "facades_seen": [
+    "S",
+    "W"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "precast",
+     "col": "#e4e3dd"
+    }
+   },
+   "windows": "regular grid of small dark square windows, about 12 bays x 3 upper floors",
+   "roof": {
+    "form": "flat",
+    "extra": "white plant box"
+   },
+   "source": "KartaView 121588/606, 123831/1693",
+   "imagery_date": "2017-04",
+   "confidence": "medium"
+  },
+  {
+   "osm": 97908258,
+   "x": -532,
+   "z": 107,
+   "name": "Dominion Public Building",
+   "storeys": 5,
+   "type": "government offices",
+   "facades_seen": [
+    "S",
+    "W"
+   ],
+   "massing": "WEST wing is a separate dark RED BRICK 5-storey block with limestone surround panels round the entrance; centre is the classical limestone front",
+   "cladding": {
+    "west wing": {
+     "mat": "brick",
+     "col": "#7d3f31"
+    },
+    "centre": {
+     "mat": "stone",
+     "col": "#c7bda5"
+    }
+   },
+   "windows": "centre: rusticated base with round-arched windows, tall 2-storey windows between engaged pilasters above, entablature with dentils and attic; west wing: small square windows in pairs",
+   "features": [
+    "wide stone cornice",
+    "maple-leaf flag on the roof"
+   ],
+   "source": "KartaView 121588/606,610; 123831/1689",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 97909056,
+   "x": -435,
+   "z": 89,
+   "name": "Crowne Plaza",
+   "storeys": 10,
+   "type": "hotel",
+   "facades_seen": [
+    "S",
+    "E"
+   ],
+   "massing": "long 2-storey podium on the street, 10-storey slab set back above it",
+   "cladding": {
+    "podium": {
+     "mat": "stucco",
+     "col": "#cfc4a8"
+    },
+    "podium band": {
+     "mat": "metal",
+     "col": "#7c2430"
+    },
+    "tower": {
+     "mat": "precast",
+     "col": "#dcd5c3"
+    },
+    "tower top": {
+     "mat": "metal",
+     "col": "#6d2430"
+    }
+   },
+   "windows": "tower: broad face has ribbon windows with dark spandrels, end wall nearly blank",
+   "ground_floor": "continuous shop glazing under the overhanging upper floor; 2nd floor ribbon windows at the east half, plain stucco at the west half",
+   "source": "KartaView 121588/610,614; 123831/1684,1687",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 97337626,
+   "x": -297,
+   "z": 2,
+   "name": "Times and Transcript",
+   "storeys": 3,
+   "type": "newspaper office",
+   "facades_seen": [
+    "S"
+   ],
+   "height_m": 12,
+   "cladding": {
+    "main": {
+     "mat": "precast",
+     "col": "#dfddd4"
+    }
+   },
+   "windows": "deep-set square windows in a strong white concrete grid, about 8 bays x 3",
+   "features": [
+    "tall blue-glass curtain-wall entrance section on the west half",
+    "triangular green-tinted glass canopy over the door",
+    "raised on a low retaining wall because Main Street dips to the subway"
+   ],
+   "roof": {
+    "form": "flat"
+   },
+   "source": "KartaView 123831/1681, 121588/616",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 758462314,
+   "x": -221,
+   "z": 0,
+   "name": "Flatiron Building",
+   "storeys": 2,
+   "type": "shop",
+   "facades_seen": [
+    "S"
+   ],
+   "massing": "wedge pointing west at the underpass",
+   "cladding": {
+    "upper": {
+     "mat": "brick",
+     "col": "#7f3c2e"
+    },
+    "ground": {
+     "mat": "board",
+     "col": "#33463f"
+    }
+   },
+   "windows": "tall sashes with three-light flat transoms",
+   "roof": {
+    "form": "flat",
+    "cornice": "toothed corbelled brick cornice, coffered brick panels below"
+   },
+   "ground_floor": "timber shopfront with herringbone slats, small pediment on the narrow west point",
+   "source": "KartaView 123831/1678; historicplaces.ca id 2970; a 2022 CTV headline says the building got a new lease on life (article not read)",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 758462313,
+   "x": -210,
+   "z": -16,
+   "name": "Subway Block",
+   "storeys": 3,
+   "type": "shops + flats",
+   "facades_seen": [
+    "S",
+    "E"
+   ],
+   "height_m": 12.5,
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#6b352a"
+    },
+    "trim": {
+     "mat": "stone",
+     "col": "#a48b74"
+    }
+   },
+   "windows": "wide, almost square paired windows between plain brick piers, 6 bays; upper two floors",
+   "roof": {
+    "form": "flat",
+    "cornice": "corbelled brick"
+   },
+   "ground_floor": "several small shopfronts, brick and timber pilasters, small awnings",
+   "features": [
+    "faded painted mural high on the blank east side wall"
+   ],
+   "note": "tagged disused in OSM; current state not seen",
+   "source": "KartaView 121588/626, 123831/1676; historicplaces.ca id 3000",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 758462312,
+   "x": -196,
+   "z": -25,
+   "storeys": 2,
+   "type": "restaurant",
+   "facades_seen": [
+    "S"
+   ],
+   "cladding": {
+    "upper": {
+     "mat": "metal",
+     "col": "#6e7274"
+    }
+   },
+   "windows": "one large multi-pane window plus small ones",
+   "roof": {
+    "form": "flat"
+   },
+   "ground_floor": "dark, blue sign band",
+   "source": "KartaView 123831/1676, 121588/626",
+   "imagery_date": "2017-04",
+   "confidence": "medium"
+  },
+  {
+   "osm": 1579117593,
+   "x": -189,
+   "z": -31,
+   "storeys": 2,
+   "type": "shop",
+   "facades_seen": [
+    "S"
+   ],
+   "cladding": {
+    "upper": {
+     "mat": "metal (horizontal ribbed)",
+     "col": "#7f8486"
+    }
+   },
+   "roof": {
+    "form": "flat"
+   },
+   "ground_floor": "bright blue fascia",
+   "source": "KartaView 123831/1676",
+   "imagery_date": "2017-04",
+   "confidence": "medium"
+  },
+  {
+   "osm": 1579117594,
+   "x": -175,
+   "z": -25,
+   "storeys": 2,
+   "type": "restaurant (2017), law office now in OSM",
+   "facades_seen": [
+    "S",
+    "E"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#a5673a"
+    }
+   },
+   "roof": {
+    "form": "flat"
+   },
+   "source": "KartaView 123831/1674",
+   "imagery_date": "2017-04",
+   "confidence": "medium"
+  },
+  {
+   "osm": 97909055,
+   "x": -146,
+   "z": -48,
+   "storeys": 2,
+   "type": "shops",
+   "facades_seen": [
+    "S",
+    "W"
+   ],
+   "height_m": 8.5,
+   "massing": "one long block, two treatments; no variation in height",
+   "cladding": {
+    "west 40% upper": {
+     "mat": "metal panel",
+     "col": "#dfe2e1"
+    },
+    "west ground": {
+     "mat": "brick",
+     "col": "#5e332b"
+    },
+    "east 60%": {
+     "mat": "brick",
+     "col": "#552c25"
+    }
+   },
+   "windows": "west: continuous band of square windows in white panels; east: tall narrow windows in groups of 2-3",
+   "roof": {
+    "form": "flat, no cornice"
+   },
+   "ground_floor": "recessed dark entries, few shop signs",
+   "source": "KartaView 121588/628,630; 123831/1674",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 758462002,
+   "x": -95,
+   "z": -61,
+   "storeys": 2,
+   "type": "shops",
+   "name": "Victoria Block",
+   "facades_seen": [
+    "S",
+    "W"
+   ],
+   "height_m": 9.5,
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#8c4635"
+    },
+    "trim": {
+     "mat": "stone",
+     "col": "#b39a80"
+    }
+   },
+   "windows": "1-over-1 sashes; group of three under each gabled parapet; arched pair near the corner",
+   "roof": {
+    "form": "flat",
+    "parapet": "TWO small triangular gabled parapets with corbelled brick, moulded cornice between"
+   },
+   "ground_floor": "timber shopfronts, corner door at Robinson Court",
+   "source": "KartaView 121588/632, 123831/1672; historicplaces.ca id 3132",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 758461999,
+   "x": -75,
+   "z": -76,
+   "name": "Capitol Theatre",
+   "storeys": 2,
+   "type": "theatre",
+   "facades_seen": [
+    "S"
+   ],
+   "note": "game model matches well; keep: yellow-tan brick, green vertical sign, deep green marquee",
+   "source": "KartaView 121588/634",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 758461998,
+   "x": -62,
+   "z": -73,
+   "storeys": 3,
+   "type": "shops + offices",
+   "name": "Empire Block",
+   "facades_seen": [
+    "S",
+    "E"
+   ],
+   "height_m": 12.5,
+   "cladding": {
+    "front": {
+     "mat": "stone (rough pink sandstone) and brick",
+     "col": "#80483a"
+    },
+    "side": {
+     "mat": "brick",
+     "col": "#7d3f31"
+    }
+   },
+   "windows": "tall single windows with transoms, about 6 bays, 2 upper floors",
+   "roof": {
+    "form": "flat",
+    "cornice": "heavy dark moulded cornice with modillions, raised capped parapet in the centre"
+   },
+   "ground_floor": "dark timber shopfront with red sign band",
+   "source": "KartaView 121588/634, 123831/1668; historicplaces.ca id 3059",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 97909053,
+   "x": -37,
+   "z": -92,
+   "storeys": 3,
+   "type": "shops",
+   "facades_seen": [
+    "S",
+    "E",
+    "W"
+   ],
+   "height_m": 11,
+   "cladding": {
+    "main": {
+     "mat": "metal panel",
+     "col": "#c6cac9"
+    },
+    "east part": {
+     "mat": "metal ribbed horizontal",
+     "col": "#aeb3b3"
+    }
+   },
+   "windows": "narrow vertical slot windows, singles and pairs, dark",
+   "roof": {
+    "form": "flat",
+    "parapet": "curved mission-style hump at the west end of the front"
+   },
+   "ground_floor": "dark shopfronts, red sign over the police office",
+   "source": "KartaView 121588/636, 123831/1666",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 247737037,
+   "x": -6,
+   "z": -87,
+   "storeys": 9,
+   "type": "office",
+   "facades_seen": [
+    "S",
+    "E",
+    "W"
+   ],
+   "height_m": 35,
+   "cladding": {
+    "west wall": {
+     "mat": "brick",
+     "col": "#b37d50"
+    },
+    "glass": "#33444f"
+   },
+   "windows": "S and E: flush DARK BLUE-GREY reflective curtain wall, vertical mullions every ~1.5 m, near-black spandrel bands; west wall completely blank tan-orange brick",
+   "ground_floor": "recessed behind square columns",
+   "source": "KartaView 121588/632-638, 123831/1662",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 758461993,
+   "x": 29,
+   "z": -94,
+   "storeys": 1,
+   "type": "cafe",
+   "facades_seen": [
+    "S",
+    "W"
+   ],
+   "height_m": 6.5,
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#6a4536"
+    }
+   },
+   "windows": "very tall shopfront glazing with a wide glass gable-shaped bay on the west side",
+   "roof": {
+    "form": "flat, slight step"
+   },
+   "ground_floor": "white channel letters, coffee shop in 2017",
+   "source": "KartaView 121588/640, 123831/1662",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 758461995,
+   "x": 66,
+   "z": -101,
+   "storeys": 4,
+   "type": "bank + offices",
+   "facades_seen": [
+    "S",
+    "E"
+   ],
+   "height_m": 16,
+   "massing": "two halves: west half flat-topped red brick 4 storeys; east half red brick 3 storeys with a dark MANSARD 4th storey",
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#8a4433"
+    },
+    "mansard": {
+     "mat": "shingle",
+     "col": "#3b3c3e"
+    },
+    "trim": {
+     "mat": "stone",
+     "col": "#b7a58d"
+    }
+   },
+   "windows": "square blue-tinted windows in pairs with dark-green heads; arched dormers in the mansard",
+   "features": [
+    "white rooftop bank sign, free-standing letters",
+    "round-headed corner bay"
+   ],
+   "ground_floor": "recessed arcade with square brick columns",
+   "source": "KartaView 121588/640,642; 123831/1656,1659",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 97912544,
+   "x": 111,
+   "z": -120,
+   "storeys": 3,
+   "type": "offices/cafe",
+   "name": "Royal Bank Building (1898)",
+   "facades_seen": [
+    "S",
+    "E",
+    "W"
+   ],
+   "height_m": 14.5,
+   "massing": "ROUNDED south-east corner",
+   "cladding": {
+    "main": {
+     "mat": "rock-faced sandstone",
+     "col": "#8a5f4e"
+    },
+    "roof edge": {
+     "mat": "copper",
+     "col": "#5f9c86"
+    }
+   },
+   "windows": "1F: very wide round stone arches; 2F: paired segmental-arched; 3F: triplets with round-arched transoms and pale blinds",
+   "roof": {
+    "form": "flat with a green copper sloped edge and cornice"
+   },
+   "ground_floor": "corner entrance between red-granite columns",
+   "source": "KartaView 121588/644,646, 123831/1656; historicplaces.ca id 2943",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 97912545,
+   "x": 152,
+   "z": -138,
+   "storeys": 3,
+   "type": "shops + offices",
+   "name": "Higgins Block",
+   "facades_seen": [
+    "S",
+    "E",
+    "W"
+   ],
+   "height_m": 12.5,
+   "cladding": {
+    "front": {
+     "mat": "stone (pink sandstone)",
+     "col": "#7c4a3d"
+    },
+    "sides": {
+     "mat": "brick",
+     "col": "#a3694e"
+    }
+   },
+   "windows": "tall 1-over-1 sashes, round-arched transoms on the 3rd floor, about 9 bays; west side wall has rows of blanked-out white windows",
+   "roof": {
+    "form": "flat",
+    "cornice": "bracketed, dark"
+   },
+   "ground_floor": "row of dark shopfronts with small black awnings; WHITE painted timber corner shopfront at Botsford with small green signs",
+   "source": "KartaView 121588/646,648; 123831/1650; historicplaces.ca id 4245; a huddle.today headline mentions a facelift (article not read)",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 97337901,
+   "x": 265,
+   "z": -190,
+   "storeys": 6,
+   "type": "office",
+   "facades_seen": [
+    "S",
+    "E",
+    "W"
+   ],
+   "height_m": 25,
+   "cladding": {
+    "glass": "#3f7f86"
+   },
+   "windows": "square-grid teal mirror curtain wall; notch 2 storeys high cut into the south face near the top",
+   "features": [
+    "white skywalk lands on 2nd floor",
+    "blue bank sign at ground level and top corner"
+   ],
+   "source": "KartaView 121588/650,653; 122613/866",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 332928228,
+   "x": 288,
+   "z": -193,
+   "storeys": 2,
+   "type": "restaurant",
+   "facades_seen": [
+    "S",
+    "W"
+   ],
+   "height_m": 9,
+   "cladding": {
+    "main": {
+     "mat": "stucco/brick",
+     "col": "#a8864a"
+    }
+   },
+   "windows": "sashes with white frames",
+   "ground_floor": "large dark-red awnings",
+   "roof": {
+    "form": "flat, brick corbel"
+   },
+   "source": "KartaView 123831/1641",
+   "imagery_date": "2017-04",
+   "confidence": "medium"
+  },
+  {
+   "osm": 97337902,
+   "x": 297,
+   "z": -241,
+   "storeys": 3,
+   "type": "shops + brewpub",
+   "facades_seen": [
+    "S"
+   ],
+   "massing": "row of 3 fronts: (w) 2-storey brown brick with shaped/stepped parapet; (mid) same with red sign panels; (e) 3-storey red-brown brick with shallow projecting oriel bays",
+   "cladding": {
+    "w": {
+     "mat": "brick",
+     "col": "#5d342b"
+    },
+    "e": {
+     "mat": "brick",
+     "col": "#6d4136"
+    }
+   },
+   "windows": "w: bands of tall narrow windows; e: tripartite oriels with white frames",
+   "roof": {
+    "form": "flat",
+    "parapet": "curved centre hump"
+   },
+   "ground_floor": "red fascias and awnings, white cafe sign",
+   "note": "any parking structure is behind; nothing of it shows from Main Street here",
+   "source": "KartaView 122613/869, 123831/1638",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 97912547,
+   "x": 345,
+   "z": -236,
+   "storeys": 3,
+   "type": "shops + flats",
+   "facades_seen": [
+    "S",
+    "E"
+   ],
+   "height_m": 12,
+   "cladding": {
+    "main": {
+     "mat": "brick/stone",
+     "col": "#4d3a35"
+    }
+   },
+   "windows": "tall sashes with WHITE frames, 7-8 bays, keystone heads",
+   "roof": {
+    "form": "flat",
+    "cornice": "plain projecting"
+   },
+   "ground_floor": "pink-red painted arcade shopfront, green awning",
+   "features": [
+    "mural of birch trunks at pavement level on the east wall",
+    "billboard on the east wall"
+   ],
+   "source": "KartaView 123831/1635,1638",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 97912540,
+   "x": 513,
+   "z": -332,
+   "storeys": 1,
+   "type": "shops",
+   "facades_seen": [
+    "S",
+    "W"
+   ],
+   "height_m": 6,
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#8a4f35"
+    },
+    "east part": {
+     "mat": "panel",
+     "col": "#a98b6c"
+    }
+   },
+   "ground_floor": "white fascia with blue letters (record shop), shop glazing",
+   "roof": {
+    "form": "flat"
+   },
+   "features": [
+    "parking lot in front and to the west"
+   ],
+   "source": "KartaView 1293153/2638",
+   "imagery_date": "2018-09",
+   "confidence": "high"
+  },
+  {
+   "osm": 97912537,
+   "x": 593,
+   "z": -347,
+   "storeys": 3,
+   "type": "commercial",
+   "facades_seen": [
+    "S",
+    "W",
+    "E"
+   ],
+   "height_m": 11,
+   "massing": "plain cube",
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#83432f"
+    }
+   },
+   "windows": "few small square windows; big mural/banner panel on the west wall",
+   "roof": {
+    "form": "flat, thin dark coping"
+   },
+   "source": "KartaView 1293153/2638, 122613/882, 123831/1622",
+   "imagery_date": "2018-09",
+   "confidence": "high"
+  },
+  {
+   "osm": 97337250,
+   "x": -749,
+   "z": 380,
+   "storeys": 1,
+   "type": "plaza (supermarket, liquor, dollar store)",
+   "facades_seen": [
+    "N"
+   ],
+   "height_m": 7.5,
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#8e4a37"
+    },
+    "pediments": {
+     "mat": "stucco",
+     "col": "#ddd3bd"
+    }
+   },
+   "roof": {
+    "form": "flat",
+    "parapet": "repeated low gabled brick pediments with thick cream mouldings"
+   },
+   "ground_floor": "wide shopfronts with sloping dark-brown awnings and large graphics",
+   "features": [
+    "parking lot to the west",
+    "planted median with brick paving on Main"
+   ],
+   "source": "KartaView 123831/1700, 122613/812",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 97337611,
+   "x": -644,
+   "z": 261,
+   "storeys": 7,
+   "type": "office",
+   "facades_seen": [
+    "N",
+    "W",
+    "E"
+   ],
+   "height_m": 27,
+   "massing": "plain 1960s slab on a recessed glazed ground floor",
+   "cladding": {
+    "fins": {
+     "mat": "precast",
+     "col": "#dfe0dc"
+    },
+    "spandrel": {
+     "mat": "panel",
+     "col": "#2c2f33"
+    },
+    "glass": "#46525c"
+   },
+   "windows": "full-height WHITE VERTICAL FINS every ~1.6 m, dark spandrel band every floor",
+   "ground_floor": "4 m high black-framed glass",
+   "roof": {
+    "form": "flat",
+    "extra": "dark plant box"
+   },
+   "features": [
+    "lawn and young maples in front"
+   ],
+   "source": "KartaView 121588/606, 123831/1693,1696, 122613/812",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 97337612,
+   "x": -666,
+   "z": 307,
+   "name": "Tangerine",
+   "storeys": 7,
+   "type": "office",
+   "facades_seen": [
+    "N",
+    "W"
+   ],
+   "cladding": {
+    "glass": "#3e5f7a",
+    "frame": {
+     "mat": "metal",
+     "col": "#a9b1b5"
+    }
+   },
+   "windows": "blue ribbon glazing with pale metal bands",
+   "features": [
+    "orange lettering at the top west corner",
+    "stepped dark plant level"
+   ],
+   "source": "KartaView 122613/806,812",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 97337644,
+   "x": -188,
+   "z": 82,
+   "name": "Atlantic Lottery Corporation",
+   "storeys": 2,
+   "type": "office",
+   "facades_seen": [
+    "N",
+    "E",
+    "W"
+   ],
+   "height_m": 9.5,
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#a5644c"
+    }
+   },
+   "windows": "pairs of dark square windows, widely spaced; large glazed panels at ground level on the west side",
+   "features": [
+    "tall vertical red banner on the north-east corner",
+    "thin steel sign brackets",
+    "round logo sign on the NE wall"
+   ],
+   "roof": {
+    "form": "flat, plain thin coping"
+   },
+   "source": "KartaView 121588/623,626; 123831/1676",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 560099475,
+   "x": -143,
+   "z": 10,
+   "storeys": 2,
+   "type": "law office",
+   "facades_seen": [
+    "N",
+    "W"
+   ],
+   "height_m": 8,
+   "cladding": {
+    "main": {
+     "mat": "painted stucco/brick",
+     "col": "#73777a"
+    },
+    "west attic": {
+     "mat": "metal ribbed",
+     "col": "#41464a"
+    }
+   },
+   "windows": "small black-framed rectangles in pairs, red panels at ground level",
+   "roof": {
+    "form": "flat"
+   },
+   "ground_floor": "white script lettering on the grey wall",
+   "source": "KartaView 121588/628",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 560099476,
+   "x": -133,
+   "z": 2,
+   "storeys": 3,
+   "type": "clinic",
+   "facades_seen": [
+    "N",
+    "W",
+    "E"
+   ],
+   "height_m": 12,
+   "cladding": {
+    "frame": {
+     "mat": "metal panel",
+     "col": "#e6e8e8"
+    },
+    "glass": "#2e3d4c"
+   },
+   "windows": "3-storey tilted dark-blue curtain wall inside a WHITE sharp-edged frame that leans forward and rises to a point on the west side",
+   "ground_floor": "white letters LASIK MD over glazed entrance",
+   "source": "KartaView 121588/628,630; 123831/1672",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 560099477,
+   "x": -128,
+   "z": -7,
+   "storeys": 3,
+   "type": "shop",
+   "facades_seen": [
+    "N"
+   ],
+   "massing": "narrow steep-gabled house form, gable to the street",
+   "cladding": {
+    "main": {
+     "mat": "cedar shingle",
+     "col": "#8f836f"
+    }
+   },
+   "windows": "pairs of small white-framed sashes",
+   "roof": {
+    "form": "steep gable",
+    "col": "#3a3a3a"
+   },
+   "ground_floor": "small shopfront",
+   "source": "KartaView 121588/630, 123831/1672",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 560099480,
+   "x": -118,
+   "z": -3,
+   "storeys": 2,
+   "type": "shop",
+   "facades_seen": [
+    "N"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#87503d"
+    }
+   },
+   "roof": {
+    "form": "flat",
+    "parapet": "shaped, with corner blocks"
+   },
+   "windows": "two or three large sashes",
+   "ground_floor": "dark-red awning",
+   "source": "KartaView 121588/630, 123831/1672",
+   "imagery_date": "2017-04",
+   "confidence": "medium"
+  },
+  {
+   "osm": 560099481,
+   "x": -111,
+   "z": -1,
+   "storeys": 3,
+   "type": "restaurant",
+   "facades_seen": [
+    "N"
+   ],
+   "height_m": 11,
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#74392e"
+    }
+   },
+   "windows": "large square blue-tinted windows, 3 bays; shallow projecting bay on the east side",
+   "ground_floor": "bright YELLOW backlit fascia with red letters, food photos in the windows",
+   "roof": {
+    "form": "flat, no cornice"
+   },
+   "source": "KartaView 121588/630,632",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 97912542,
+   "x": -69,
+   "z": -17,
+   "name": "TD",
+   "storeys": 8,
+   "type": "bank + offices",
+   "facades_seen": [
+    "N",
+    "E",
+    "W"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "precast",
+     "col": "#cfc9ba"
+    }
+   },
+   "windows": "wide, short windows in a flat pale grid; east wall blank concrete with a small green sign at the top corner",
+   "ground_floor": "dark-green bank fascia, dark glazing",
+   "note": "game model is right in form but reads too white; warm it slightly",
+   "source": "KartaView 121588/630,632; 123831/1666,1668",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 560099272,
+   "x": -57,
+   "z": -25,
+   "storeys": 3,
+   "type": "shops + flats",
+   "name": "Albion Block (1891)",
+   "facades_seen": [
+    "N"
+   ],
+   "height_m": 13,
+   "cladding": {
+    "front": {
+     "mat": "stone",
+     "col": "#c9bfa6"
+    },
+    "sides": {
+     "mat": "brick",
+     "col": "#7d3f31"
+    }
+   },
+   "windows": "segmental arches with keystones and hood mouldings, about 6 bays",
+   "roof": {
+    "form": "flat",
+    "cornice": "corbelled with brackets, decorated raised parapet"
+   },
+   "note": "under scaffolding in the photos, so ground floor not seen",
+   "source": "KartaView 121588/636, 123831/1668 (scaffolded); historicplaces.ca id 4066",
+   "imagery_date": "2017-04",
+   "confidence": "medium"
+  },
+  {
+   "osm": 560099271,
+   "x": -32,
+   "z": -31,
+   "storeys": 2,
+   "type": "offices",
+   "facades_seen": [
+    "N",
+    "E"
+   ],
+   "height_m": 10,
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#7f4030"
+    }
+   },
+   "windows": "large round-arched windows on the upper floor",
+   "features": [
+    "square corner TOWER on the Main Street side rising ~5 m above the roof with an octagonal GREEN COPPER DOME and finial"
+   ],
+   "roof": {
+    "form": "flat"
+   },
+   "source": "KartaView 121588/636, 123831/1664,1666; historicplaces.ca id 4907 (828 Main)",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 758459948,
+   "x": -4,
+   "z": -39,
+   "name": "Deloitte",
+   "storeys": 3,
+   "type": "office",
+   "facades_seen": [
+    "N",
+    "W",
+    "E"
+   ],
+   "height_m": 13,
+   "massing": "upper floors cantilever over the pavement, chamfered west corner with a deep notch",
+   "cladding": {
+    "main": {
+     "mat": "metal panel",
+     "col": "#3f4d5b"
+    },
+    "east/top panels": {
+     "mat": "metal panel",
+     "col": "#cfd3d3"
+    },
+    "base": {
+     "mat": "brick",
+     "col": "#a4704c"
+    }
+   },
+   "windows": "continuous ribbon windows on 2F and 3F, dark glass",
+   "ground_floor": "white continuous sign band with dark-blue lettering, black-framed glass below",
+   "roof": {
+    "form": "flat"
+   },
+   "source": "KartaView 121588/638, 123831/1664",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 758459947,
+   "x": 8,
+   "z": -46,
+   "name": "Mama's",
+   "storeys": 2,
+   "type": "restaurant",
+   "facades_seen": [
+    "N"
+   ],
+   "height_m": 10,
+   "cladding": {
+    "main": {
+     "mat": "stone/brick",
+     "col": "#7d6146"
+    }
+   },
+   "windows": "two groups of narrow round-arched windows on the upper floor, date panel above",
+   "roof": {
+    "form": "flat",
+    "cornice": "bracketed, stone coloured"
+   },
+   "ground_floor": "red-framed windows beside a rough stone pier",
+   "source": "KartaView 121588/638, 123831/1664",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 758459946,
+   "x": 22,
+   "z": -39,
+   "name": "Happy Craft Brewery",
+   "storeys": 1,
+   "type": "brewpub (Happy Craft now; sports bar in 2017)",
+   "facades_seen": [
+    "N"
+   ],
+   "height_m": 6,
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#8b4a38"
+    },
+    "pier": {
+     "mat": "rubble stone",
+     "col": "#6f6054"
+    }
+   },
+   "windows": "red-framed glazed roll-up garage doors west; tall dark slots in blank brick east",
+   "ground_floor": "full-width sign panel above the openings",
+   "roof": {
+    "form": "flat"
+   },
+   "source": "KartaView 121588/640, 123831/1662,1664",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 97912541,
+   "x": 165,
+   "z": -81,
+   "storeys": 3,
+   "type": "restaurant",
+   "facades_seen": [
+    "N",
+    "W"
+   ],
+   "height_m": 11,
+   "cladding": {
+    "upper": {
+     "mat": "glazed/painted brick",
+     "col": "#a9a6a3"
+    },
+    "ground": {
+     "mat": "dark glass",
+     "col": "#2b2d2e"
+    }
+   },
+   "windows": "NO upper windows: one huge blank pale-grey brick wall with faint sweeping red lines",
+   "ground_floor": "continuous dark glazing, green and yellow fascia, yellow canopy at the east end",
+   "roof": {
+    "form": "flat"
+   },
+   "source": "KartaView 121588/648, 123831/1653",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 97912543,
+   "x": 198,
+   "z": -93,
+   "storeys": 3,
+   "type": "theatre/pub/cafe",
+   "name": "McSweeney Building (w) + Provincial Bank (e)",
+   "facades_seen": [
+    "N",
+    "E",
+    "W"
+   ],
+   "height_m": 15,
+   "massing": "two attached 3-storey fronts of equal height",
+   "cladding": {
+    "west front": {
+     "mat": "stone and brick",
+     "col": "#8d7a63"
+    },
+    "east front": {
+     "mat": "roman brick and freestone",
+     "col": "#7b6552"
+    },
+    "east side": {
+     "mat": "brick",
+     "col": "#7d3f31"
+    }
+   },
+   "windows": "west: wide 3-part windows between stone pilasters; east: three tall 2-STOREY ARCHES with decorated spandrels",
+   "roof": {
+    "form": "flat",
+    "cornice": "deep moulded cornice; west has a dated broken-pediment parapet centre"
+   },
+   "ground_floor": "black timber shopfronts with iron railings, round hanging signs",
+   "source": "KartaView 121588/648,650; 123831/1647,1650; historicplaces.ca ids 2784, 3892",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 97337787,
+   "x": 286,
+   "z": -91,
+   "storeys": 3,
+   "type": "office + library",
+   "facades_seen": [
+    "N",
+    "W"
+   ],
+   "note": "game model good. Missing: the SKYWALK from its 2nd floor (see street.distinctive), green lattice at the corner and provincial flags",
+   "source": "KartaView 121588/650,653; 123831/1641",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 97912546,
+   "x": 346,
+   "z": -151,
+   "storeys": 6,
+   "type": "hotel + restaurant",
+   "facades_seen": [
+    "N",
+    "W",
+    "E"
+   ],
+   "height_m": 22,
+   "massing": "five projecting full-height bays separated by narrow recesses; recesses finish one storey lower",
+   "cladding": {
+    "main 2F-5F": {
+     "mat": "brick",
+     "col": "#8b4a3a"
+    },
+    "top floor of bays": {
+     "mat": "stucco",
+     "col": "#8f8a80"
+    },
+    "ground arcade": {
+     "mat": "precast",
+     "col": "#c4b299"
+    },
+    "piers": {
+     "mat": "brick",
+     "col": "#80402f"
+    }
+   },
+   "windows": "large cream-framed sliders in pairs, one pair per bay per floor",
+   "ground_floor": "double-height beige precast band with wide SEGMENTAL ARCHES filled with dark-green glazing, round wall lamps on the piers",
+   "roof": {
+    "form": "flat with stepped tan cornices; blue hipped roof on the taller west block carrying the hotel name"
+   },
+   "source": "KartaView 122613/869,872; 123831/1635,1638",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 97337903,
+   "x": 462,
+   "z": -207,
+   "name": "GRC régionale Codiac",
+   "storeys": 3,
+   "type": "police station",
+   "facades_seen": [
+    "N",
+    "W"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#6f3f33"
+    }
+   },
+   "windows": "mostly blank brick towards Main",
+   "features": [
+    "set back ~20 m behind a raised lawn with dense pines, hedges and a low wall",
+    "stone steps"
+   ],
+   "source": "KartaView 122613/875,878",
+   "imagery_date": "2017-04",
+   "confidence": "medium"
+  },
+  {
+   "osm": 97912549,
+   "x": 602,
+   "z": -288,
+   "name": "Rodd",
+   "storeys": 3,
+   "type": "hotel (Rodd Moncton)",
+   "facades_seen": [
+    "N",
+    "E"
+   ],
+   "height_m": 12,
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#ab7c66"
+    },
+    "mansard (2017)": {
+     "mat": "shingle/metal",
+     "col": "#4f7a69"
+    },
+    "2018 trim": {
+     "mat": "metal",
+     "col": "#2f3438"
+    }
+   },
+   "windows": "pairs of white sashes, about 14 bays, stone lintels",
+   "roof": {
+    "form": "flat-topped mansard top floor with dormers; was green in 2017, dark grey/black by Sept 2018"
+   },
+   "features": [
+    "black barrel canopy on brick columns on the east (car park) side"
+   ],
+   "source": "KartaView 123831/1622, 122613/882, 1293153/2652, 1293147/76",
+   "imagery_date": "2018-09",
+   "confidence": "high"
+  },
+  {
+   "osm": 126010090,
+   "x": 756,
+   "z": -369,
+   "name": "Penningtons",
+   "storeys": 2,
+   "type": "shop",
+   "facades_seen": [
+    "N",
+    "W"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#97705c"
+    },
+    "roof": {
+     "mat": "standing-seam metal",
+     "col": "#4f8578"
+    }
+   },
+   "roof": {
+    "form": "teal-green gables and hipped eaves with cornice brackets",
+    "col": "#4f8578"
+   },
+   "ground_floor": "white fascia, large display windows",
+   "source": "KartaView 122613/890",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 126010093,
+   "x": 795,
+   "z": -392,
+   "storeys": 1,
+   "type": "shops (Landing at the Bend)",
+   "facades_seen": [
+    "N",
+    "W"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "stucco/brick",
+     "col": "#a59a86"
+    },
+    "roof": {
+     "mat": "metal",
+     "col": "#4f8578"
+    }
+   },
+   "roof": {
+    "form": "long teal-green metal roof with a row of small gables"
+   },
+   "ground_floor": "dark shop windows under a covered walk",
+   "source": "KartaView 1293153/2667,2674",
+   "imagery_date": "2018-09",
+   "confidence": "medium"
+  },
+  {
+   "osm": 126010091,
+   "x": 841,
+   "z": -427,
+   "storeys": 1,
+   "type": "restaurant",
+   "facades_seen": [
+    "N",
+    "W"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "wood/dark",
+     "col": "#3f3a35"
+    },
+    "roof": {
+     "mat": "metal",
+     "col": "#4f8578"
+    }
+   },
+   "roof": {
+    "form": "teal-green gabled metal roof"
+   },
+   "source": "KartaView 1293153/2674",
+   "imagery_date": "2018-09",
+   "confidence": "medium"
+  },
+  {
+   "osm": 97338330,
+   "x": 951,
+   "z": -489,
+   "name": "Chateau Moncton",
+   "storeys": 6,
+   "type": "hotel (Chateau Moncton)",
+   "facades_seen": [
+    "N",
+    "W"
+   ],
+   "height_m": 27,
+   "massing": "polygonal corner tower with steep roof at the west end, long wing behind; whole hotel stands on OPEN CONCRETE COLUMNS over parking",
+   "cladding": {
+    "main": {
+     "mat": "stucco",
+     "col": "#d9d0bd"
+    },
+    "quoins": {
+     "mat": "stucco/stone",
+     "col": "#c79f86"
+    }
+   },
+   "windows": "white-framed 4-pane windows in groups, 5 floors",
+   "roof": {
+    "form": "steep faceted hip (chateau) with small dormers",
+    "col": "#b5442c"
+   },
+   "source": "KartaView 1293153/2667,2674; 1293147/134",
+   "imagery_date": "2018-09",
+   "confidence": "high"
+  },
+  {
+   "osm": 97338332,
+   "x": 806,
+   "z": -549,
+   "name": "Staples",
+   "storeys": 1,
+   "type": "big box (office supplies)",
+   "facades_seen": [
+    "S"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "block/stucco",
+     "col": "#cfcac0"
+    },
+    "band": {
+     "mat": "metal",
+     "col": "#a8322c"
+    }
+   },
+   "features": [
+    "twin-post red pylon sign about 14 m high near (812,-470)"
+   ],
+   "source": "KartaView 122613/890, 1293153/2674",
+   "imagery_date": "2018-09",
+   "confidence": "medium"
+  },
+  {
+   "osm": 674105558,
+   "x": -988,
+   "z": 389,
+   "storeys": 2,
+   "type": "computer repair",
+   "facades_seen": [
+    "W",
+    "N"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "board (dark-stained)",
+     "col": "#4b423b"
+    }
+   },
+   "windows": "few white-framed small windows",
+   "roof": {
+    "form": "flat/low",
+    "parapet": "stepped false front with small finials on the west side"
+   },
+   "ground_floor": "blue-white sign panel, black message board",
+   "source": "KartaView 122613/804",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 674105717,
+   "x": -1016,
+   "z": 350,
+   "storeys": 1,
+   "type": "garage (2017), brewery taproom now",
+   "facades_seen": [
+    "S"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "painted block",
+     "col": "#e0dfda"
+    }
+   },
+   "windows": "multi-pane glazed bays",
+   "roof": {
+    "form": "flat"
+   },
+   "note": "renovated since as Tide & Boar Brewing; new look not seen",
+   "source": "KartaView 122613/804,806",
+   "imagery_date": "2017-04",
+   "confidence": "medium"
+  },
+  {
+   "osm": 674105529,
+   "x": -1041,
+   "z": 385,
+   "storeys": 1,
+   "type": "house",
+   "facades_seen": [
+    "S"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#ecebe6"
+    }
+   },
+   "roof": {
+    "form": "low gable",
+    "col": "#3f3e3d"
+   },
+   "source": "KartaView 122613/802",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 674105635,
+   "x": -1071,
+   "z": 416,
+   "storeys": 2,
+   "type": "grocery",
+   "facades_seen": [
+    "E",
+    "S"
+   ],
+   "height_m": 7.5,
+   "cladding": {
+    "main": {
+     "mat": "painted siding",
+     "col": "#a7a32f"
+    }
+   },
+   "windows": "row of white-framed paired windows upstairs",
+   "roof": {
+    "form": "flat"
+   },
+   "ground_floor": "dark band with big pale capital letters along the whole side",
+   "note": "olive-yellow colour in 2017",
+   "source": "KartaView 467340/29",
+   "imagery_date": "2017-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 674105701,
+   "x": -1018,
+   "z": 421,
+   "storeys": 2,
+   "type": "house",
+   "facades_seen": [
+    "W",
+    "N"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#e8e6de"
+    }
+   },
+   "roof": {
+    "form": "steep gable, gable end to the street",
+    "col": "#4a4a4a"
+   },
+   "source": "KartaView 467340/29, 122613/802",
+   "imagery_date": "2017-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 559772797,
+   "x": -1081,
+   "z": 493,
+   "storeys": 4,
+   "type": "apartments",
+   "facades_seen": [
+    "N",
+    "W"
+   ],
+   "height_m": 12,
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#cfc8b8"
+    },
+    "entrance bay": {
+     "mat": "brick",
+     "col": "#80503f"
+    }
+   },
+   "windows": "white sliders in pairs; arched window over the entrance",
+   "roof": {
+    "form": "flat; gabled entrance bay"
+   },
+   "features": [
+    "stacks of white-railed balconies on the west side"
+   ],
+   "source": "KartaView 122613/799, 467340/32",
+   "imagery_date": "2017-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 674105517,
+   "x": -1120,
+   "z": 530,
+   "storeys": 3,
+   "type": "large old house",
+   "facades_seen": [
+    "N",
+    "W"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "vinyl/clapboard",
+     "col": "#ddd3b2"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#6a4a38"
+    }
+   },
+   "roof": {
+    "form": "hip with round corner turret (cone)",
+    "col": "#4a4643"
+   },
+   "features": [
+    "two-storey front verandahs"
+   ],
+   "source": "KartaView 467340/33, 122613/797",
+   "imagery_date": "2017-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 674105620,
+   "x": -1135,
+   "z": 481,
+   "storeys": 2,
+   "type": "house",
+   "facades_seen": [
+    "S",
+    "E"
+   ],
+   "height_m": 8,
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#9a9a92"
+    }
+   },
+   "windows": "small white-trimmed sashes, 6-pane look",
+   "roof": {
+    "form": "steep gable with a front cross-gable",
+    "col": "#33343a"
+   },
+   "source": "KartaView 467340/32,33; 122613/799",
+   "imagery_date": "2017-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 633879940,
+   "x": -1286,
+   "z": 766,
+   "storeys": 4,
+   "type": "apartments",
+   "facades_seen": [
+    "N",
+    "W"
+   ],
+   "height_m": 12,
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#8e6748"
+    }
+   },
+   "windows": "small wide horizontal sliders, few per floor",
+   "roof": {
+    "form": "flat, white fascia"
+   },
+   "features": [
+    "black steel balconies / fire stairs stacked on the street (west) face"
+   ],
+   "source": "KartaView 122613/790, 467340/44",
+   "imagery_date": "2017-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 633879943,
+   "x": -1389,
+   "z": 815,
+   "storeys": 6,
+   "type": "apartments",
+   "facades_seen": [
+    "E",
+    "S"
+   ],
+   "height_m": 19,
+   "cladding": {
+    "body": {
+     "mat": "vinyl/panel",
+     "col": "#8f9695"
+    },
+    "end bays": {
+     "mat": "brick",
+     "col": "#8a4537"
+    }
+   },
+   "windows": "white; round-topped window at the head of each brick bay",
+   "roof": {
+    "form": "low pitched with a row of small gables along the eaves",
+    "col": "#4c4c50"
+   },
+   "features": [
+    "recessed white-railed balconies on every floor"
+   ],
+   "note": "game shows 4-5 flat-roofed white storeys",
+   "source": "KartaView 467340/44, 122613/784,787",
+   "imagery_date": "2017-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 674024334,
+   "x": -1343,
+   "z": 857,
+   "storeys": 2,
+   "type": "house",
+   "facades_seen": [
+    "W",
+    "S"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "clapboard",
+     "col": "#e6dfc0"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#3a3b3d"
+   },
+   "features": [
+    "dark-red porch steps and rails"
+   ],
+   "source": "KartaView 122613/787",
+   "imagery_date": "2017-04",
+   "confidence": "medium"
+  },
+  {
+   "osm": 674024371,
+   "x": -1351,
+   "z": 870,
+   "storeys": 2,
+   "type": "house",
+   "facades_seen": [
+    "W",
+    "N"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#cfc8bd"
+    }
+   },
+   "roof": {
+    "form": "hip/low gable",
+    "col": "#4b4a49"
+   },
+   "windows": "1-over-1 sashes",
+   "source": "KartaView 122613/787",
+   "imagery_date": "2017-04",
+   "confidence": "medium"
+  },
+  {
+   "osm": 674024329,
+   "x": -1403,
+   "z": 962,
+   "storeys": 2,
+   "type": "house with small business",
+   "facades_seen": [
+    "W"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#e7e7e2"
+    }
+   },
+   "roof": {
+    "form": "low hip",
+    "col": "#5a5652"
+   },
+   "features": [
+    "small round green hanging sign on a post, white-railed porch"
+   ],
+   "source": "KartaView 122613/784",
+   "imagery_date": "2017-04",
+   "confidence": "medium"
+  },
+  {
+   "osm": 674024348,
+   "x": -1436,
+   "z": 1019,
+   "storeys": 2,
+   "type": "house",
+   "facades_seen": [
+    "W",
+    "S"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#b9c4d2"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#eeeeea"
+    }
+   },
+   "roof": {
+    "form": "gable with lower front wing",
+    "col": "#50545c"
+   },
+   "windows": "wide white-framed window groups on the enclosed porch",
+   "source": "KartaView 122613/782",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 674024372,
+   "x": -1428,
+   "z": 1005,
+   "storeys": 2,
+   "type": "house",
+   "facades_seen": [
+    "W",
+    "S"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#d9dce0"
+    }
+   },
+   "roof": {
+    "form": "steep gable",
+    "col": "#33363c"
+   },
+   "source": "KartaView 122613/782",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 674012696,
+   "x": -1495,
+   "z": 1033,
+   "storeys": 1,
+   "type": "transmission shop",
+   "facades_seen": [
+    "E",
+    "S"
+   ],
+   "height_m": 6,
+   "cladding": {
+    "main": {
+     "mat": "metal/block",
+     "col": "#e3e3df"
+    },
+    "top band": {
+     "mat": "metal",
+     "col": "#d14f2c"
+    }
+   },
+   "roof": {
+    "form": "flat, deep orange-red band all round"
+   },
+   "windows": "orange-red door and small window, service doors",
+   "source": "KartaView 467340/54",
+   "imagery_date": "2017-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 674012917,
+   "x": -1533,
+   "z": 1068,
+   "storeys": 2,
+   "type": "commercial/flats",
+   "facades_seen": [
+    "S",
+    "W"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#b59a6d"
+    }
+   },
+   "windows": "white-framed vertical window strips over both floors",
+   "roof": {
+    "form": "low hip",
+    "col": "#6b6257"
+   },
+   "source": "KartaView 122613/778",
+   "imagery_date": "2017-04",
+   "confidence": "medium"
+  },
+  {
+   "osm": 674013090,
+   "x": -1746,
+   "z": 1179,
+   "storeys": 1,
+   "type": "dealer / trailer rental",
+   "facades_seen": [
+    "S"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "metal",
+     "col": "#cfcfca"
+    }
+   },
+   "roof": {
+    "form": "shallow gable",
+    "col": "#8d2f2a"
+   },
+   "features": [
+    "row of white letter boxes on a twin-post sign frame (2017)"
+   ],
+   "source": "KartaView 467340/65, 122613/768",
+   "imagery_date": "2017-06",
+   "confidence": "low"
+  },
+  {
+   "osm": 674013577,
+   "x": -1974,
+   "z": 1309,
+   "storeys": 1,
+   "type": "office/retail",
+   "facades_seen": [
+    "S",
+    "E"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "stucco",
+     "col": "#b7ab92"
+    }
+   },
+   "roof": {
+    "form": "big hip with small cupola",
+    "col": "#5c4438"
+   },
+   "windows": "wide shop windows with green sign band",
+   "source": "KartaView 122613/762, 467340/72",
+   "imagery_date": "2017-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 674013356,
+   "x": -1953,
+   "z": 1278,
+   "name": "Brian Pellerins Moncton rust Check and Auto Service Centre",
+   "storeys": 1,
+   "type": "gas station (2017)",
+   "facades_seen": [
+    "S"
+   ],
+   "features": [
+    "long canopy, white with red edge, round white columns"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "block",
+     "col": "#cfcac0"
+    }
+   },
+   "source": "KartaView 467340/72",
+   "imagery_date": "2017-06",
+   "confidence": "medium"
+  },
+  {
+   "osm": 674013564,
+   "x": -1934,
+   "z": 1354,
+   "storeys": 1,
+   "type": "service garage",
+   "facades_seen": [
+    "W",
+    "N"
+   ],
+   "height_m": 6,
+   "cladding": {
+    "main": {
+     "mat": "metal",
+     "col": "#8b979c"
+    }
+   },
+   "windows": "row of 4-5 white overhead doors facing west",
+   "roof": {
+    "form": "low hip with raised clerestory ridge",
+    "col": "#7e878b"
+   },
+   "source": "KartaView 122613/762, 467340/72",
+   "imagery_date": "2017-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 71495396,
+   "x": -2052,
+   "z": 1280,
+   "storeys": 2,
+   "type": "motel",
+   "facades_seen": [
+    "E"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "stucco",
+     "col": "#cfc8b8"
+    }
+   },
+   "roof": {
+    "form": "low gable wings",
+    "col": "#6d6a66"
+   },
+   "features": [
+    "green vehicle-rental sign on the street end in 2017"
+   ],
+   "source": "KartaView 467340/75",
+   "imagery_date": "2017-06",
+   "confidence": "medium"
+  },
+  {
+   "osm": 297677264,
+   "x": -2269,
+   "z": 1381,
+   "name": "McDonald's",
+   "storeys": 1,
+   "type": "fast food",
+   "facades_seen": [
+    "E"
+   ],
+   "features": [
+    "tall yellow double-arch pylon beside the road; use a plain yellow shape or omit, no logo"
+   ],
+   "source": "KartaView 467340/81",
+   "imagery_date": "2017-06",
+   "confidence": "low"
+  }
+ ],
+ "street": {
+  "widths": "Core (x -230..380): one lane each way plus parking bays and turn lanes, ~13 m kerb to kerb; feels tight, buildings on the pavement line. West of -230 and east of 400: 4-5 lanes. Single solid YELLOW centre line, not double, through the core; white dashed lanes on the 4-lane parts; hatched yellow medians near junctions.",
+  "paving": "Core sidewalks are RED-BROWN CLAY BRICK across the FULL WIDTH (#8c5a4c weathered, herringbone/running bond), with granite-grey concrete kerbs, from about x -700 to 620 both sides. The game has pale concrete slabs with only a narrow brick strip. Plain concrete further out. Asphalt is worn mid-grey with many black tar-sealed cracks.",
+  "lamps": "Dark blue-grey (#3a4656) fluted cast posts ~4 m, single clear acorn globe with small finial, heavy flared base, every ~25 m on both sides; double globes at plazas. Small vertical banners (white/lime). West Main: grey cobra heads on wooden poles; Vaughan Harvey junction: tall black shepherd-crook lamps.",
+  "poles": "No overhead wires in the core between x -200 and 620 (one crossing bundle at Lutz). West of x -930 wooden poles with crossarms and transformers: N/W side carries main lines + lamps, S/E side smaller poles.",
+  "trees": "Core: young street maples/lindens 5-8 m in square grates every 15-20 m, thin. Dense dark spruce on both banks of the subway, big maples on the south side x -460..-330, mature pines in the park at x 440..560.",
+  "signals": "Yellow housings, horizontal on long curved arms over the road plus vertical on the post; near-side posts on rough concrete bases.",
+  "furniture": [
+   "Glass bus shelters with dark-brown metal frames and arched roofs: (-118,-15) S side, (105,-105) N side, (-140,-35) N side",
+   "Rounded advertising/information kiosks on pavement: (55,-68), (245,-138)",
+   "flags: Canada on green poles by the plaza at (60,-68)",
+   "round yellow P parking signs",
+   "black litter bins; big planters with mixed flowers and benches at (490,-255) in summer"
+  ],
+  "distinctive": [
+   {
+    "what": "SKYWALK over Main Street",
+    "x": 258,
+    "z": -155,
+    "detail": "Enclosed white steel-truss glass bridge from Moncton Place (2F) to Blue Cross Centre (2F); underside ~5.5 m above road, ~3.5 m high, white top and bottom chords, diagonal braces visible through teal glass, slightly bent/arched; one square concrete pillar on the south kerb. MISSING in game (an arch shape stands further on).",
+    "source": "KartaView 121588/653, 122613/866, 123831/1641-1644",
+    "confidence": "high"
+   },
+   {
+    "what": "SUBWAY railway underpass",
+    "x": -252,
+    "z": 28,
+    "detail": "Weathered pale-grey CONCRETE beam bridge, 4 openings: two road spans divided by a central concrete pier line plus separate raised pedestrian tunnels each side; parapet about 1.2 m; small yellow lights/signs on the beam; rough pale concrete abutments with patches. Road dips under. The game has a thin rust-brown deck and dark walls.",
+    "source": "KartaView 121588/620,623; 123831/1678",
+    "confidence": "high"
+   },
+   {
+    "what": "Tidal Bore sign",
+    "x": 548,
+    "z": -277,
+    "detail": "Teal-green angled totem ~5 m, white oval with wave shape, electronic time panel below, small blue info signs; in pine-planted bed by the brick path",
+    "confidence": "high"
+   },
+   {
+    "what": "Landing at the Bend sign",
+    "x": 716,
+    "z": -372,
+    "detail": "Large arched wood-look oval in blue/green with cream letters on a stone-edged shrub bed",
+    "confidence": "high"
+   },
+   {
+    "what": "Superstore pylon",
+    "x": 862,
+    "z": -492,
+    "detail": "Orange top panel over stacked white tenant panels, ~12 m",
+    "confidence": "high"
+   },
+   {
+    "what": "Plaza by City Hall",
+    "x": 215,
+    "z": -160,
+    "detail": "Open brick-paved square, young trees, row of 6 tall white flagpoles near the street, no fence",
+    "confidence": "high"
+   },
+   {
+    "what": "Bell Aliant tower",
+    "detail": "White, visible on the axis looking east from x -450 to -60; reads as a white cylinder with stacked round galleries, much paler than in the game",
+    "confidence": "high"
+   }
+  ]
+ }
+}

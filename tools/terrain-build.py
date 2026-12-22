@@ -199,12 +199,18 @@ json.dump(dict(samples=int(len(hh)), riverY=RIVER_Y, marsh=MARSH, waters=[[w['k'
 cand = [k for k in stre if seqs[k]['c'] in ('residential', 'tertiary', 'unclassified', 'secondary', 'living_street', 'primary')]; m = np.isin(own, cand); Gc = G[m]; oc = own[m]; t3 = STRtree(Gc)
 sv = STRtree([shapely.LineString(xy(r['p'])) for r in roads if r['c'] == 'service']); lots = STRtree([poly(a) for a in areas if a['t'].get('amenity') == 'parking'])
 hs = [k for k in range(len(bp)) if 55 < ba[k] < 330 and blds[k]['t'].get('building') not in ('garage', 'garages', 'shed', 'commercial', 'retail', 'industrial', 'church', 'school', 'roof')]
+JP = (-7620, -2650, -6700, -1600)
 (qi, qj) = t3.query_nearest(bc[hs], max_distance=48, all_matches=False); dr = []
 for a, b in zip(qi, qj):
     k = hs[a]; r = roads[oc[b]]; c = bc[k]; q = shapely.line_interpolate_point(Gc[b], shapely.line_locate_point(Gc[b], c)); n = np.array([c.x-q.x, c.y-q.y]); l = math.hypot(*n)
     if l < r['w']/2+4: continue
     n /= l; t = np.array([-n[1], n[0]]); e = np.asarray(bp[k].exterior.coords)-[q.x, q.y]; u, v = e@t, e@n; front = v.min(); depth = v.max()-front; base = np.array([q.x, q.y])
     if front < r['w']/2+1.5: continue
+    if JP[0] < c.x < JP[2] and JP[1] < c.y < JP[3] and blds[k]['id'] % 100 < 88: # Jonathan Park (street survey): wide drives run straight up to a garage door in the front wall
+        E = [(u[i], u[i+1], v[i], v[i+1]) for i in range(len(u)-1)]; E = [(min(x[0], x[1]), max(x[0], x[1]), (x[2]+x[3])/2) for x in E if abs(x[2]-x[3]) < .35*abs(x[0]-x[1]) and abs(x[0]-x[1]) > 3.6 and (x[2]+x[3])/2 < front+3.5]
+        if E:
+            u0, u1, ve = min(E, key=lambda x: x[2]-.12*min(x[1]-x[0], 8)); W_ = u1-u0; g2 = (blds[k]['id'] // 7 % 10 < 6 and W_ > 8.8) or 5.4 < W_ < 7.2; w = 5.4 if g2 else 3.2; gw = w+.4
+            off = (u0+u1)/2 if W_ < gw+3.4 else (u1-gw/2-.2 if blds[k]['id'] % 2 else u0+gw/2+.2); dr.append((*(base+t*off+n*(r['w']/2-1.)), *(n*(ve-.1-r['w']/2+1.)), w)); continue
     best = None; flip = 1 if (blds[k]['id'] % 2) else -1; w = 5.4 if blds[k]['id'] % 7 == 0 else 3.0
     for sd in (flip, -flip):
         off = (u.max()+w/2+.5) if sd > 0 else (u.min()-w/2-.5)

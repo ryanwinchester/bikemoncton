@@ -117,7 +117,7 @@ export function createGame(ctx, q) {
   return {
     progress(p, t) { $('#load').textContent = `${t}, ${Math.round(p * 100)}%`; $('#bar i').style.transform = `scaleX(${p})`; }, fail(e) { menu.fail(); $('#load').textContent = 'Could not load: ' + e.message; },
     async start(settle) {
-      settleAll = settle; map = createMap(ctx); ctx.say = say; $('#credit').textContent = 'Map data © OpenStreetMap contributors (ODbL). Elevation: Terrain Tiles, Mapzen and NRCan.'; const p0 = PLACES[0]; placeAt(...p0.slice(2));
+      settleAll = settle; map = createMap(ctx); ctx.say = say; $('#credit').textContent = 'Map data © OpenStreetMap contributors (ODbL). Elevation: Terrain Tiles, Mapzen and NRCan. Tree cover: © ESA WorldCover 2021.'; const p0 = PLACES[0]; placeAt(...p0.slice(2));
       if (shot) { spawn(player.pos.x, player.pos.z, 0); return; }
       this.progress(.92, 'Opening the streets'); await new Promise(r => setTimeout(r, 20)); await settle(); $('#bar').hidden = true;
       const L = $('#places'); L.hidden = false; L.innerHTML = PLACES.map((p, i) => `<button data-i="${i}"><b>${p[0]}</b><span>${p[1]}</span>${i ? '' : '<em>Start here</em>'}</button>`).join(''); menu.ready(); L.addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; sound.start(); b.blur(); const p = PLACES[b.dataset.i]; go(...p.slice(2)); }); if (demo || q.has('go')) go(+q.get('x') || PLACES[0][2], +q.get('z') || PLACES[0][3], +q.get('yaw') || PLACES[0][4]);

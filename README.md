@@ -25,9 +25,14 @@ Resolution drops by itself when frames run long. On a slow computer also add `?q
 
 ## Layout
 - `src/core` bike, camera, interface, sky. `src/terrain`, `src/buildings`, `src/trees`, `src/cars`: the world.
+- `docs/survey` what is really there, street by street; `tools/survey-build.py` (with `tools/survey_hand/`) compiles it into `public/buildings/survey.json`.
 - `docs/CONTRACT.md` how the pieces fit together.
 - `tools/fetch-data.sh` downloads raw map data; `tools/build-data.py` compiles it into `public/data`.
 
 ## Credits
 Map data © OpenStreetMap contributors, under the Open Database License (ODbL): keep this credit visible if you publish the game.
 Elevation: Terrain Tiles on AWS (Mapzen/Tilezen, including NRCan data).
+Tree cover: © ESA WorldCover project 2021 (CC BY 4.0), contains modified Copernicus Sentinel data. Applied by `tools/build-woods.py` after `build-data.py`.
+
+Building appearance surveyed from KartaView contributors' street imagery (CC BY-SA), with Mapillary, Wikimedia Commons, the Canadian Register of
+Historic Places and the other sources listed in `docs/survey`. The images themselves are not included.

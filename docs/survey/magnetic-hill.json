@@ -1,0 +1,488 @@
+{
+ "area": "magnetic-hill",
+ "coverage": {
+  "seen": 14,
+  "total": 35,
+  "years": "2017-06 (Commons), 2017-08 (KartaView 510501, 510511), 2019-11 (KartaView 2051378, at dusk)",
+  "gaps": [
+   "Magic Mountain slides and entrance, and the zoo gate building: not visible from any open pass (only car parks and fences)",
+   "wharf village seen only from outside, across the pond, so door-level detail is missing",
+   "casino main entrance not seen close up",
+   "Mapillary covers only Route 2, Mountain Road east of Route 2 and part of the casino lot"
+  ],
+  "colour_note": "colours estimated by eye"
+ },
+ "buildings": [
+  {
+   "osm": 1592390128,
+   "x": -8517,
+   "z": -5366,
+   "storeys": 1,
+   "type": "covered bridge",
+   "facades_seen": [
+    "S",
+    "inside"
+   ],
+   "height_m": 6.5,
+   "massing": "WOODEN COVERED BRIDGE that the one-lane exit road (Magic Mountain Road, bridge way) runs THROUGH, heading roughly 18 deg from (-8520,-5345) to (-8513,-5376)",
+   "cladding": {
+    "main": {
+     "mat": "board (vertical, unpainted weathered)",
+     "col": "#4a4038"
+    }
+   },
+   "roof": {
+    "form": "gable along the road, gable portal with a square opening",
+    "col": "#4c4742"
+   },
+   "features": [
+    "inside: dark heavy timber X-truss walls, white-worn plank deck laid lengthways with guard timbers, cross braces under the roof, light slits between boards at the eaves"
+   ],
+   "note": "tagged building=roof, so it renders as a flat canopy now; must stay rideable",
+   "source": "KartaView 510501/303,435,438",
+   "imagery_date": "2017-08",
+   "confidence": "high"
+  },
+  {
+   "osm": 673256515,
+   "x": -8543,
+   "z": -5465,
+   "storeys": 2,
+   "type": "wharf village shop",
+   "facades_seen": [
+    "S"
+   ],
+   "height_m": 7.5,
+   "cladding": {
+    "main": {
+     "mat": "board",
+     "col": "#5f86ad"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0f0ec"
+    }
+   },
+   "roof": {
+    "form": "steep gable to the south",
+    "col": "#6d7478"
+   },
+   "windows": "white multi-pane, porch with white rails",
+   "source": "KartaView 510501/303,435",
+   "imagery_date": "2017-08",
+   "confidence": "medium"
+  },
+  {
+   "osm": 673256402,
+   "x": -8549,
+   "z": -5491,
+   "storeys": 2,
+   "type": "wharf village building",
+   "facades_seen": [
+    "S"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "board",
+     "col": "#8d9296"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0f0ec"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#5a5d60"
+   },
+   "source": "KartaView 510501/303",
+   "imagery_date": "2017-08",
+   "confidence": "low"
+  },
+  {
+   "osm": 673256523,
+   "x": -8528,
+   "z": -5518,
+   "storeys": 1,
+   "type": "wharf village shop",
+   "facades_seen": [
+    "S"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "board",
+     "col": "#b8322e"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f4f4f0"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#a8413a"
+   },
+   "note": "red cabin with white trim beside the blue one; exact footprint not certain",
+   "source": "KartaView 510501/303,435",
+   "imagery_date": "2017-08",
+   "confidence": "low"
+  },
+  {
+   "osm": 673256619,
+   "x": -8480,
+   "z": -5445,
+   "storeys": 2,
+   "type": "barn-like shop",
+   "facades_seen": [
+    "S"
+   ],
+   "height_m": 9,
+   "cladding": {
+    "main": {
+     "mat": "board/shingle",
+     "col": "#6e4a38"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#ecebe4"
+    }
+   },
+   "roof": {
+    "form": "barn gable with a raised monitor (clerestory) along the ridge",
+    "col": "#9c4338"
+   },
+   "windows": "many small white-framed panes",
+   "source": "KartaView 510501/303,435",
+   "imagery_date": "2017-08",
+   "confidence": "medium"
+  },
+  {
+   "osm": 71697423,
+   "x": -8419,
+   "z": -5227,
+   "name": "Hotel Moncton",
+   "storeys": 2,
+   "type": "hotel (Hotel Moncton)",
+   "facades_seen": [
+    "S"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "stucco/vinyl",
+     "col": "#e6e4dc"
+    }
+   },
+   "roof": {
+    "form": "low gable",
+    "col": "#8b8983"
+   },
+   "features": [
+    "set back up a grassy slope behind spruces, only the white upper part shows",
+    "twin-post white sign with red and yellow capitals at (-8475,-5205)",
+    "row of 4+3 white flagpoles with Canadian flags along the road, x -8440..-8370"
+   ],
+   "source": "KartaView 510501/285, 510511/145",
+   "imagery_date": "2017-08",
+   "confidence": "medium"
+  },
+  {
+   "osm": 377210608,
+   "x": -8311,
+   "z": -5063,
+   "name": "Irving",
+   "storeys": 1,
+   "type": "fuel canopy",
+   "facades_seen": [
+    "S",
+    "W"
+   ],
+   "height_m": 5.5,
+   "cladding": {
+    "fascia": {
+     "mat": "metal",
+     "col": "#2b3f9e"
+    }
+   },
+   "features": [
+    "bright blue sloping-edged fascia, white pumps with curved white surrounds",
+    "tall blue price pylon at (-8330,-5055)"
+   ],
+   "source": "KartaView 510501/279",
+   "imagery_date": "2017-08",
+   "confidence": "high"
+  },
+  {
+   "osm": 43347811,
+   "x": -8364,
+   "z": -5006,
+   "name": "McDonald's",
+   "storeys": 1,
+   "type": "fast food",
+   "facades_seen": [
+    "E"
+   ],
+   "features": [
+    "yellow-arch roadside sign over a green highway sign; use a plain yellow shape"
+   ],
+   "source": "KartaView 510501/279",
+   "imagery_date": "2017-08",
+   "confidence": "low"
+  },
+  {
+   "osm": 549150383,
+   "x": -8000,
+   "z": -4737,
+   "name": "Petro-Canada",
+   "storeys": 1,
+   "type": "fuel + shop",
+   "facades_seen": [
+    "E"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "stucco",
+     "col": "#c9bfae"
+    },
+    "fascia": {
+     "mat": "metal",
+     "col": "#c4262c"
+    }
+   },
+   "roof": {
+    "form": "flat, with red-white canopy"
+   },
+   "features": [
+    "red and white price pylon"
+   ],
+   "source": "KartaView 510501/261, 510511/157",
+   "imagery_date": "2017-08",
+   "confidence": "medium"
+  },
+  {
+   "osm": 175681959,
+   "x": -7823,
+   "z": -4542,
+   "name": "Casino New Brunswick",
+   "storeys": 5,
+   "type": "casino + hotel",
+   "facades_seen": [
+    "N (far)",
+    "W (far)",
+    "E (back)"
+   ],
+   "massing": "hotel block of about 5 storeys with a long bright RED ROOF that dominates the skyline all along Mountain Road; big plain sheds behind",
+   "cladding": {
+    "hotel": {
+     "mat": "stucco",
+     "col": "#d8cbb0"
+    },
+    "back (E)": {
+     "mat": "precast panel",
+     "col": "#dcd8cd"
+    },
+    "back base stripe": {
+     "mat": "metal",
+     "col": "#8a5a55"
+    }
+   },
+   "roof": {
+    "form": "long hipped/gabled red roof on the hotel; sheds flat",
+    "col": "#b3392f"
+   },
+   "features": [
+    "tall timber noise fence along the east edge of the rear lot, then forest"
+   ],
+   "source": "KartaView 510511/141,145,149,157; 2051378/20,30",
+   "imagery_date": "2017-08, 2019-11",
+   "confidence": "high"
+  },
+  {
+   "osm": 175683786,
+   "x": -7622,
+   "z": -4626,
+   "name": "Quality Inn",
+   "storeys": 4,
+   "type": "hotel (Quality Inn)",
+   "facades_seen": [
+    "N",
+    "W",
+    "E"
+   ],
+   "height_m": 13,
+   "cladding": {
+    "main": {
+     "mat": "stucco",
+     "col": "#e4e2da"
+    }
+   },
+   "windows": "small punched windows; dark balcony band on the end",
+   "roof": {
+    "form": "dark hipped/mansard top",
+    "col": "#4a4a4d"
+   },
+   "source": "KartaView 510501/255, 2051378/156",
+   "imagery_date": "2017-08, 2019-11",
+   "confidence": "medium"
+  },
+  {
+   "osm": 175683782,
+   "x": -7550,
+   "z": -4718,
+   "storeys": 4,
+   "type": "apartments",
+   "facades_seen": [
+    "S",
+    "E",
+    "W"
+   ],
+   "height_m": 13,
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#8b3a30"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#ecebe6"
+    }
+   },
+   "windows": "white sliders",
+   "roof": {
+    "form": "hip with small gables, grey shingle",
+    "col": "#7c7f82"
+   },
+   "features": [
+    "white-railed balconies on every floor at the corners"
+   ],
+   "source": "KartaView 510501/249, 2051378/164",
+   "imagery_date": "2017-08, 2019-11",
+   "confidence": "high"
+  },
+  {
+   "osm": 175683783,
+   "x": -7400,
+   "z": -4701,
+   "name": "Home Hardware Building Centre",
+   "storeys": 1,
+   "type": "building supplies",
+   "facades_seen": [
+    "S",
+    "W"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "metal",
+     "col": "#d9d8d2"
+    },
+    "fascia": {
+     "mat": "metal",
+     "col": "#3f2a22"
+    }
+   },
+   "roof": {
+    "form": "low gable",
+    "col": "#a9a49a"
+   },
+   "features": [
+    "dark-brown tall sign tower by the road, yellow-red feather flags on the lawn"
+   ],
+   "source": "KartaView 510501/243",
+   "imagery_date": "2017-08",
+   "confidence": "medium"
+  },
+  {
+   "osm": 656303677,
+   "x": -8570,
+   "z": -5213,
+   "storeys": 1,
+   "type": "roadside restaurant / boardwalk office",
+   "facades_seen": [
+    "E",
+    "N"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "board",
+     "col": "#c9c2b2"
+    },
+    "awning/roof edge": {
+     "mat": "metal",
+     "col": "#a5382f"
+    }
+   },
+   "roof": {
+    "form": "low hip with deep covered porch",
+    "col": "#7a4a42"
+   },
+   "features": [
+    "gravel and asphalt lot in front, green and white driving-range boards by the road"
+   ],
+   "source": "KartaView 510501/291, 510511/141",
+   "imagery_date": "2017-08",
+   "confidence": "medium"
+  }
+ ],
+ "street": {
+  "hill road": "Magnetic Hill Road from (-8615,-5360) NW to (-8860,-5725): straight, one worn unmarked lane-and-a-half (~6 m), pinkish-grey old asphalt with darker wheel paths, long cracks and patches, NO lines, NO kerbs; soft gravel edges. The upper 80 m turns into pale gravel/chip-seal. It dips, then rises like a ramp ahead. Hedge of birch, alder, maple and poplar 5-9 m tall comes right to the grass edge both sides (1-1.5 m of grass), so it is a green corridor open to the sky, not a tall dark forest. Low bushes in front, no visible trunks. One old white wooden post on the west side about (-8722,-5517). Wooden utility poles behind the hedge on the west side.",
+  "gate": {
+   "x": -8610,
+   "z": -5352,
+   "what": "Small open-sided ticket booth: red roof, white posts, red-white walls, on the right when entering; orange cones on a single yellow line; big maple and tall spruce beside it. A second red-roofed gazebo-like booth is seen on the rise at about (-8605,-5385).",
+   "confidence": "medium"
+  },
+  "signs": [
+   {
+    "what": "MAGNETIC HILL letters",
+    "x": -8500,
+    "z": -5312,
+    "detail": "On a mown grass mound: a large HORSESHOE MAGNET lying on its side (~3 m high, opening to the right; red curve, dark-blue tips), then free-standing dark-blue 3D block capitals ~1.4 m high in a shallow arc that follows the slope DOWN to the right, each letter with lighter blue sides; red and white flower bed at their feet; a straight row of 8-12 m spruces directly behind. Faces south-west towards Mountain Road.",
+    "source": "Wikimedia Commons File:Magnetic_Hill-Moncton-New_Brunswick-20170620.jpg; KartaView 510501/430",
+    "confidence": "high"
+   },
+   {
+    "what": "main entrance sign",
+    "x": -8562,
+    "z": -5254,
+    "detail": "Two-post white tower sign ~5 m with dark-blue sides and a tilted blue-green square block on top, coloured strips below the name",
+    "source": "KartaView 510501/297, 510511/141",
+    "confidence": "high"
+   },
+   {
+    "what": "direction board",
+    "x": -8527,
+    "z": -5347,
+    "detail": "White/blue/red board ~3 x 3.5 m on the grass island between the road and the covered bridge: two round arrow discs on top, panels for hill / wharf village / Magic Mountain / zoo; flowers at the base",
+    "source": "KartaView 510501/435",
+    "confidence": "high"
+   },
+   {
+    "what": "blade signs",
+    "points": [
+     [
+      -8550,
+      -5290
+     ],
+     [
+      -8534,
+      -5268
+     ]
+    ],
+    "detail": "Bright blue round posts ~5 m with stacked red, light-blue, grey and dark-blue panels (WHARF VILLAGE, MAGIC MOUNTAIN, ZOO, EXIT); round grey concrete feet; one carries a solar panel",
+    "confidence": "high"
+   },
+   {
+    "what": "wharf village sign",
+    "x": -8556,
+    "z": -5432,
+    "detail": "Low red panel with a shallow peaked top on a grey stone base, blue arrow, at the car-park entrance",
+    "confidence": "high"
+   }
+  ],
+  "lamps": "All through the attraction area: BRIGHT BLUE (#2b62b8) slim posts ~6 m with a bell-shaped blue lamp on a short arm and a small green/white banner. Along Magic Mountain Road they stand on the NW side every ~50 m.",
+  "planting": "Lots of round PURPLE-LEAVED (copper) Norway maples, dark spruce rows, birch, weeping willow; dry yellow-green mown grass in August; columnar poplars at (-8255,-5720). No tall meadow.",
+  "Magic Mountain Road": "2-3 lanes, new dark asphalt, single yellow line, no kerb, gravel shoulder on the SE side. SE side from (-8480,-5570) to (-8420,-5610): tall grey timber zoo fence with a row of blue framed panels and shrubs with white hydrangea in front, trees behind. NW side: big car parks with chain-link/low fence. Painted crossing hatches near the zoo gate.",
+  "car park at hill": "pinkish-grey asphalt, white lines, grassy islands with small trees, tall dark box lights",
+  "pond fence": "black mesh fence ~1.6 m around the area north of the bridge, orange-red shade sails and playground behind at (-8490,-5440)",
+  "Mountain Road": "4-5 lanes, single or double yellow, turn-lane hatching, concrete kerb and sidewalk on the N/E side west of the highway; grass verge other side; wooden poles with wires on the S/W side; fields and forest hills on the horizon. Route 2 crosses on a flat concrete girder bridge at (-8130,-4875) with diamond-pattern concrete panel abutments and green overhead signs."
+ }
+}

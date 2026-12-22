@@ -175,10 +175,10 @@ for pas in (0, 1):
     for r in roads:
         if r['car'] == pas and not r.get('tunnel') and not (r.get('bridge') and not r['car']): d.line(P(r['p']), 1 if pas else 13, max(1, round(r['w']/LC)))
 for b in buildings: d.polygon(P(b['p']), 2)
-binz('landcover', np.asarray(im))
+binz('landcover', np.asarray(im)); open(f'{RAW}/landcover-osm.binz', 'wb').write(open(f'{OUT}/landcover.binz', 'rb').read())  # then run tools/build-woods.py
 
 J = lambda n, o: json.dump(o, open(f'{OUT}/{n}.json', 'w'), separators=(',', ':'), ensure_ascii=False)
 J('roads', roads); J('rails', rails); J('lines', lines); J('points', points); J('areas', areas); J('buildings', buildings); J('parts', parts)
 J('meta', dict(lat0=LAT0, lon0=LON0, kx=KX, ky=KY, x0=X0, x1=X1, z0=Z0, z1=Z1, height=dict(nx=nx, nz=nz, step=STEP, unit=0.01, min=float(h.min()), max=float(h.max())),
-     landcover=dict(nx=lx, nz=lz, step=LC, classes=CL), attribution='© OpenStreetMap contributors (ODbL); elevation: Terrain Tiles on AWS (Mapzen/Tilezen, NRCan CDEM and others)'))
+     landcover=dict(nx=lx, nz=lz, step=LC, classes=CL), attribution='© OpenStreetMap contributors (ODbL); elevation: Terrain Tiles on AWS (Mapzen/Tilezen, NRCan CDEM and others); tree cover: © ESA WorldCover 2021 (CC BY 4.0), contains modified Copernicus Sentinel data'))
 print(dict(roads=len(roads), rails=len(rails), lines=len(lines), points=len(points), areas=len(areas), buildings=len(buildings), parts=len(parts)), 'h', h.min(), h.max(), 'grid', nx, nz, lx, lz)
