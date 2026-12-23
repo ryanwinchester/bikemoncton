@@ -25,7 +25,7 @@ export function createField(data, net, raw, main) {
   T.set(Q);
   for (let j = 1; j < NZ; j++) for (let i = 0; i < NX; i++) T[j * NX + i] += T[(j - 1) * NX + i];
   for (let j = 0; j < NZ; j++) for (let i = 1; i < NX; i++) T[j * NX + i] += T[j * NX + i - 1];
-  for (let k = 0; k < T.length; k++) T[k] *= .02;
+  for (let k = 0; k < T.length; k++) T[k] *= .02; data.liftGround?.(T); // terraces at Mapleton Road
   const wl = new Int16Array(raw.water, 0, NX * NZ), run = new Uint8Array(raw.water, NX * NZ * 2);
   // smooth ground without roads: uniform cubic B-spline over the 10 m grid; rolling woodland beyond the map
   function terrain(x, z) {
@@ -95,7 +95,7 @@ export function createField(data, net, raw, main) {
     const cut = x > -4520 && x < -4310 && z > -2900 && z < -2680 ? bank(x, z, sg) : 0, cross = Math.min(fs, fa); let y = terrain(x, z), wy = NOWATER, mud = 0; const flat = y;
     if (b.py) for (const p of b.py) { const d = polyDist(p, x, z); if (p.kind === 1) { const e = Math.max(d, .5 - fb); if (e < fa) fa = e; } else if (d < 26) { const L = g10(wl, x, z) * .01, R = g10(run, x, z) * .1 || 3; if (d < 5) wy = L; if (d < 0) { const n = .5 + .5 * Math.sin(x * .31 + Math.sin(z * .17) * 2) * Math.sin(z * .27 + 1.3 * Math.sin(x * .12)), u = -d / (R * (.8 + .35 * n)), a = Math.max(.5, y - L), sc = Math.max(.14, 2 / R); mud = (.25 + .75 * smooth(3.1, 5, R)) * smooth(.12, .3, a * (.3 * smooth(0, sc, u) + .7 * u)); y = u < 1 ? y - a * (.3 * smooth(0, sc, u) + .7 * u) : y - a - Math.min(2.5, (u - 1) * R * .12); } } }
     for (const d of b.dr) { const e = segD(x, z, d.x0, d.z0, d.x1 - d.x0, d.z1 - d.z0) - d.w / 2, l2 = (d.x1 - d.x0) ** 2 + (d.z1 - d.z0) ** 2, t = ((x - d.x0) * (d.x1 - d.x0) + (z - d.z0) * (d.z1 - d.z0)) / l2, l = Math.sqrt(l2), q = Math.max(e, (t - 1) * l, -t * l); if (q < fa) fa = q; } // square-ended
-    let W = 0; if (em < 44 && b.sm.length) { const h = roadH(b.sm, x, z, ref); const cut = near >= 0 && net.segs[sg[near + 8]].fa & 1 && net.segs[sg[near + 8]].c.r.vh !== 1 /* open grass banks by the railway */ ? smooth(.9, 2, flat - h) : 0, e0 = 3.5 + 1.9 * cut, e1 = 11.5 + 3 * Math.abs(h - flat); W = 1 - smooth(e0, e1 + (8.3 - e1) * cut, em); y += (h - y) * W; }
+    let W = 0; if (em < 44 && b.sm.length) { const h = roadH(b.sm, x, z, ref); const cut = near >= 0 && net.segs[sg[near + 8]].fa & 1 && net.segs[sg[near + 8]].c.r.vh !== 1 /* open grass banks by the railway */ ? smooth(.9, 2, flat - h) : 0, e0 = 3.5 + 1.9 * cut, e1 = 11.5 + 3 * Math.abs(h - flat); W = 1 - smooth(e0, e1 + (8.3 - e1) * cut, em); if (near >= 0 && em === ner && net.segs[sg[near + 8]].c.r.mpb) W = 1 - smooth(2.2, 5.5, em); /* the banks of Mapleton Road start right behind the sidewalk */ y += (h - y) * W; }
     for (const c of b.cr) { const d = segD(x, z, c[0], c[1], c[2], c[3]); if (c[4] < 0) y += 1.3 * Math.exp(-d * d / 7) * (1 - W) * (1 - mud); else if (wy === NOWATER && d < 8) { const k = c[4] * (1 - W), g = 1.05 * k * (1 - smooth(.7, 3.6, d)); if (d < 2.6 && k > .5) wy = y - .72 * k; y -= g; mud = Math.max(mud, k * (1 - smooth(1.2, 2.6, d)) * .8); } }
     if (cut) y = cut(y);
     if (fb < 1.4) y += .2 * (1 - smooth(-.2, 1.3, fb)) * smooth(.2, 3, cross);

@@ -14,7 +14,7 @@ const CROSS = [[[-2914, 24], [-3283, 24], [-3606, 16], [-3772, 24], [-4156, 22],
 
 export function fixMapleton(d) {
   const R = d.roads.filter(r => r.car && r.name === 'Chemin Mapleton Road'); if (!R.length) return; MPL_LOTS.length = 0;
-  for (const r of R) { const z = (r.p[1] + r.p[r.p.length - 1]) / 2; if (z > -4350) r.nolamp = 1; if (r.bridge) { if (!r.one) r.boul = 1; continue; }
+  for (const r of R) { const z = (r.p[1] + r.p[r.p.length - 1]) / 2; if (z > -4350) r.nolamp = 1; if (z < -3292 && z > -3800) r.mpb = 1; if (r.bridge) { if (!r.one) r.boul = 1; continue; }
     if (z > -2835) { r.w = r.l === 3 ? 12.4 : 11.4; r.town = 1; delete r.cycleway; } // a wide lane each way under one unbroken yellow line
     else if (z > -4500) { if (!r.one) r.boul = 1; else r.w = r.id === 475843885 ? 9.6 : 8.6; if (z > -3290) delete r.cycleway; }
     if (r.one && z < -3300 && z > -4150 && r.id !== 475843885) r.cycleway = 'lane'; }
@@ -36,7 +36,7 @@ export function fixMapleton(d) {
   for (const l of LOTS) MPL_LOTS.push(strip(...l));
 }
 // asphalt from the sidewalk to the doors, seen by the survey and missing on the map: [z from, z to, d from, d to]
-const LOTS = [[-2098, -2112, 8, 16], [-2128, -2160, 8, 15], [-2172, -2190, 8, 34], [-2182, -2206, -8, -14], [-2384, -2424, -8.4, -40], [-2459, -2467, 8.4, 36], [-2608, -2660, 8.4, 46], [-2676, -2700, 8.4, 60], [-2716, -2812, 26, 60], [-2806, -2872, 9.6, 52], [-2712, -2716, -8, -20], [-3002, -3084, 16.4, 27], [-3548, -3590, 34, 66], [-3592, -3700, 16.5, 62], [-3700, -3762, 24, 64], [-4048, -4062, 44, 112], [-4184, -4250, 17, 74], [-4250, -4262, 30, 74], [-4384, -4446, 78, 146], [-4376, -4412, -44, -92], [-4812, -4868, -16, -40]];
+const LOTS = [[-2098, -2112, 8, 16], [-2128, -2160, 8, 15], [-2172, -2190, 8, 34], [-2182, -2206, -8, -14], [-2384, -2424, -8.4, -40], [-2459, -2467, 8.4, 36], [-2608, -2660, 8.4, 46], [-2676, -2700, 8.4, 60], [-2716, -2812, 26, 60], [-2806, -2872, 9.6, 52], [-2712, -2716, -8, -20], [-3002, -3084, 16.4, 27], [-3548, -3590, 34, 66], [-3592, -3700, 16.5, 62], [-3700, -3762, 24, 64], [-4048, -4062, 44, 112], [-4184, -4250, 17, 74], [-4250, -4262, 30, 74], [-4384, -4446, 78, 146], [-4376, -4412, -44, -92], [-4812, -4868, -16, -40], [-2922, -2990, -14.5, -76]];
 
 // ---------- terraces: the shops were built on levelled ground that the ten-metre height grid smooths away. The old warehouse store stands on a high bank west of the road, Wyse Street's shops lie below it on the east side.
 const UH = [-3946.2, -3418.8, -3933.7, -3379.8, -3944.7, -3376.5, -3928.3, -3324.3, -3908, -3313.6, -3822.5, -3351.9, -3858.7, -3468, -3911.7, -3451.4], M5 = [-3997, -3683, -3978, -3620, -3936, -3633, -3956, -3701, -3990, -3704];
@@ -45,11 +45,12 @@ const off = (p, x, z) => { let c = false, d = 1e9; for (let i = 0, j = p.length 
 export function fixMapletonGround(d) {
   const m = d.meta, H = d.heightGrid, { nx, step } = m.height, I = v => Math.round((v - m.x0) / step), J = v => Math.round((v - m.z0) / step), i0 = I(-4060), i1 = I(-3490), j0 = J(-3820), j1 = J(-3290), W = i1 - i0 + 1, G = new Float32Array(W * (j1 - j0 + 1)), dem = d.demAt;
   for (let j = j0; j <= j1; j++) for (let i = i0; i <= i1; i++) { const x = m.x0 + i * step, z = m.z0 + j * step, f0 = mpl(x, z), f = f0 && { ...f0 }, a = f ? Math.abs(f.d) : 200, s = f ? Math.sign(f.d) : 1, h = dem(x, z); let v = 0;
-    if (s < 0 || !f) { const u = off(UH, x, z); if (u < 58) v += Math.max(0, 38.4 - h) * (1 - st(12, 58, u)) * st(11, 20, a); const w = off(M5, x, z); if (w < 30) v += (26.2 - h) * (1 - st(4, 30, w)) * st(11, 29, a); }
+    if (s < 0 || !f) { const u = off(UH, x, z); if (u < 58) v += Math.max(0, 38.4 - h) * (1 - st(12, 58, u)) * st(12, 21.5, a); const w = off(M5, x, z); if (w < 30) v += (26.2 - h) * (1 - st(4, 30, w)) * st(11, 29, a); }
     if ((s > 0 || !f) && x > -3850) { v += Math.min(0, 28 - h) * st(-3312, -3332, z) * st(-3550, -3500, z) * st(11, 24, a); if (f && z < -3560) v += (dem(...mplAt(f.z, 0)) - .8 - h) * st(11, 15, a) * (1 - st(58, 98, a)) * st(-3562, -3592, z) * st(-3792, -3764, z); }
     else if (s > 0 && f && z < -3560) v += (dem(...mplAt(f.z, 0)) - .8 - h) * st(11, 15, a) * (1 - st(58, 98, a)) * st(-3562, -3592, z) * st(-3792, -3764, z);
     G[(j - j0) * W + i - i0] = v; }
   for (let j = j0; j <= j1; j++) for (let i = i0; i <= i1; i++) H[j * nx + i] += Math.round(G[(j - j0) * W + i - i0] * 100);
+  d.liftGround = T => { for (let j = j0; j <= j1; j++) for (let i = i0; i <= i1; i++) T[j * nx + i] += G[(j - j0) * W + i - i0]; }; // the ground module keeps a smoothed grid of its own
   // the same shift for the solved heights of the aisles and side streets that run over the terraces
   d.lift = (X, Z, h) => { for (let k = 0; k < X.length; k++) { const a = (X[k] - m.x0) / step - i0, b = (Z[k] - m.z0) / step - j0; if (a < 0 || b < 0 || a >= W - 1 || b >= j1 - j0) continue; const i = a | 0, j = b | 0, u = a - i, v = b - j, o = j * W + i; h[k] += (G[o] * (1 - u) + G[o + 1] * u) * (1 - v) + (G[o + W] * (1 - u) + G[o + W + 1] * u) * v; } };
 }
