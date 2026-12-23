@@ -9,6 +9,8 @@ HAND = {
      ['portal', 'S', [1322, -799], 15, 11.8, 2.6, 'e6e0d2', 'd8d0bf', 5, 6.4], ['pan', 'S', [1250, -820], 11, 3.4, 4.9, 'b3262a', .3],
      ['portal', 'N', [1222, -1010], 20, 9.4, .6, '232324', None, 0], ['txt', 'N', [1222, -1010], 7, 13, 1.7, 'Sport Chek', '#f6f6f4', None, .65],
      ['portal', '', [1282, -1006], 14, 9.6, 2.2, 'c4b9a4', '7f7364', 7, 5.4], ['pan', 'W', [1141, -832], 62, -.4, 7.8, '6e675e', .06], ['txt', 'W', [1141, -832], 6, 12, 1.9, 'Sobeys', '#3f8f4a', None, .1]]),
+# Bass Pro Shops and Chapters share this footprint. No open picture of today's fronts: plain walls and glass entrances where the map puts each shop, a placeholder until someone sends a photo.
+96674488: dict(H=9.6, f=1, m='smooth', c='b5ab9a', w='none', g=dict(k='plain', h=1.1, c='7d7468', m='block'), gs='', o={}, par=.6, hv=12, x=[['portal', 'S', [1200, -1147], 17, 10.6, 1.4, '3c4246', 'e4e4e0', 11, 5], ['portal', 'E', [1245.4, -1206], 14, 12.5, 2.4, '6b4a33', 'd8ccb4', 9, 5.6]]),
 458330650: dict(H=11.6, f=1, m='metal', c='58554f', w='none', g=None, gs='', o={}, par=.5, z=[dict(s='S', m='smooth', c='c4aa78')], hv=12, x=[['portal', 'S', [1108, -1110], 13, 13, 1.6, 'dfe3e4', 'eef0f0', 10, 10]]),
 121292121: dict(H=4.4, f=1, m='brick', c='7a4a3a', w='none', g=dict(k='glass', h=3.2, c='6a4034'), gs='NEWS', r=dict(k='hip', c='6fa08b', seam=1, sl=.38, ea=.5), b=[[3.2, 1.2, .18, 'd8c9a4', 'A']], x=[['pan', 'E', .4, .6, 0, 3.2, 'a82a26', .3]]),
 121292122: dict(H=8.4, f=2, m='smooth', c='c8681f', t='3a3d40', front='E', w='square', wo=dict(bay=3.4, ww=1.4, wh=1.5, sill=1), g=dict(k='shop', h=4.4, c='e9e7e0', m='smooth', mc='c9bfae'), gs='E', o=dict(p=.3, c='b5a58c'), par=.4,
@@ -23,6 +25,7 @@ HAND = {
 123743690: dict(H=7.6, f=1, m='smooth', c='a9987d', w='none', g=None, gs='', o={}, cop='3a3632', x=[['portal', 'S', .5, 14, 8.6, 1.2, 'c4b490', None, 8, 4.2]]),
 }
 OBJECTS = [
+dict(k='letters', wall=1, x=1200.65, z=-1145.55, yaw=157.5, w=9, h=1.7, y=7, s='Chapters', c='f4f2ea'), dict(k='letters', wall=1, x=1248.05, z=-1206.4, yaw=92.5, w=12, h=1.6, y=8.6, s='BASS PRO SHOPS', c='f1e6c8'),
 dict(k='pylon', x=1690, z=-821, yaw=65, w=3.2, h=9.3, posts=2, pc='3a3d40', cap='3a3d40', pn=[[1.6+i*.8, 2.3+i*.8, c] for i, c in enumerate(['e9e7e0', 'c4362c', 'e9e7e0', '2f5f9a', 'e9e7e0', 'd8b23a', 'e9e7e0', '3f7f4a', 'e9e7e0'])]),
 dict(k='pylon', x=1672, z=-985, yaw=250, w=3.4, h=8.5, posts=2, pc='d9dad6', pn=[[5, 8.5, 'f2f1ec'], [6.4, 7.6, 'c4262c', None, None, 2.4]]),
 dict(k='pylon', x=1300, z=-611, yaw=160, w=3.2, h=8, posts=2, pc='2f6b45', cap='2f6b45', pn=[[4.8, 7.8, 'b5281f'], [3.4, 4.6, 'f1efe8'], [2, 3.2, 'f1efe8']]),
