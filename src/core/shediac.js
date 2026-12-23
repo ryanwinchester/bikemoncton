@@ -31,6 +31,7 @@ export function fixShediac(d) {
   if (d.roads.some(r => r.gone)) d.roads = d.roads.filter(r => !r.gone);
   // traffic lights at Scott Street and Harrisville Boulevard, seen by the survey and missing on the map
   const have = new Set(d.points.map(p => p.id)); for (const [id, t] of [[848289946, 941], [871281647, 4175]]) if (!have.has(id)) { const a = shedAt(t, 0); d.points.push({ id, x: +a[0].toFixed(1), z: +a[1].toFixed(1), t: { highway: 'traffic_signals' } }); }
+  for (const p of d.points) if (p.t.power === 'tower') { const m = shed(p.x, p.z); if (m && m.t > 3400 && m.t < 3760) p.t.material = 'wood'; } // the transmission line crosses on paired wooden poles, not steel lattice
   for (const l of LOTS) SHED_LOTS.push(quad(...l));
   // bare poles opposite the main line
   const clear = (x, z) => !d.roads.some(r => r.car && !r.shed && Math.abs(r.p[0] - x) < 500 && Math.abs(r.p[1] - z) < 500 && near(r.p, x, z, r.w / 2 + 2)); for (const [a, b, s, o] of [[236, 2200, 92, 10.4], [3215, 4150, 74, -8.4]]) for (let t = a; t < b; t += s) { const p = shedAt(t, o); if (clear(p[0], p[1])) SHED_POLES.push(p); }

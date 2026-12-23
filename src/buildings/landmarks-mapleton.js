@@ -4,6 +4,7 @@ import { L, WIN as N } from './geom.js';
 import { pt } from './emit.js';
 import { base, vol, band, sign, rectE } from './landmarks.js';
 import { kit } from './landmarks-killam.js';
+import { mplAt } from '../core/mapleton.js';
 const NO = [-.287, -.958], SO = [.287, .958], WE = [-.958, .287], EA = [.958, -.287]; // the road runs a little west of north
 const dot = (e, n) => e.nx * n[0] + e.nz * n[1], best = (E, n, min = 0) => E.filter(e => e.l >= min).reduce((b, e) => dot(e, n) > dot(b, n) + .03 || Math.abs(dot(e, n) - dot(b, n)) <= .03 && e.l > b.l ? e : b);
 const start = (T, id) => { const E = T.get(id), { lo, fy } = base(T, E); return { B: T.B, E, lo, fy, K: kit(T, fy), y0: lo - fy - .5 }; };
@@ -31,7 +32,7 @@ export const MAPLETON = [
   const { B, E, fy, K, y0 } = start(T, 96775072), CH = 0x2f2e2e, ST = 0x82766a, RD = 0xa8322c, TM = 0x6a3f2c;
   vol(T, E, fy, y0, 7, { layer: L.BOARD, col: CH, win: 0 }, { par: .5, cope: 0x1c1c1d, hvac: 3 }); K.put(E[0], E[0].l / 2, E[0].l, y0, .8 - y0, .08, ST, L.STONE);
   const c = [-3636, -2955], sF = best(E, SO, 10), wF = best(E, WE, 15), nF = best(E, NO, 2), eF = best(E, EA, 10);
-  const all = E.filter(e => dot(e, SO) > .8 && e.l > 4), ends = [sF.ax, sF.az, sF.bx, sF.bz];
+  const all = E.filter(e => dot(e, SO) > .8 && e.l > 4);
   { const m = pt(sF, sF.l / 2, .9), R = rectE(m[0], m[1], sF.dx, sF.dz, 4.7, 1.1), R2 = rectE(m[0], m[1], sF.dx, sF.dz, 3.5, 1.15); vol(T, R, fy, y0, 8.3, { layer: L.STONE, col: ST, win: 0 }, { par: .05, cope: 0x3a322c }); vol(T, R2, fy, 8.3, 9.3, { layer: L.STONE, col: ST, win: 0 }, { par: .05, cope: 0x3a322c }); for (const e of R) K.put(e, e.l / 2, e.l + .3, 8.2, .22, .16, 0x3a322c); for (const e of R2) K.put(e, e.l / 2, e.l + .3, 9.25, .22, .16, 0x3a322c); const f = best(R, SO); sign(T, f, f.l / 2, fy + 7.5, 7.4, 1.5, "MONTANA'S", { fg: '#e0c067', d: .1, font: 'Georgia, serif', weight: 700 }); sign(T, f, f.l / 2, fy + 5.9, 5, .8, 'BBQ & BAR', { fg: '#d2473c', d: .1 }); }
   for (const e of all.concat(eF)) for (let i = 0, n = Math.max(1, Math.round(e.l / 5)); i < n; i++) { K.win(e, (i + .5) * e.l / n, 2.6, .9, 1.8, .04, 0x5a2a22, 0x55483a, 2); if (Math.abs((i + .5) * e.l / n - e.l / 2) > 3.6 || e !== sF) K.win(e, (i + .5) * e.l / n, 2, 4.9, 1.4, .04, 0x5a2a22, 0x4b5a63, 1); }
   porch(B, fy, sF, -2, sF.l + 2, 3.6, 4.3, 3, RD, TM); porch(B, fy, eF, 0, eF.l + 1, 2.8, 4.3, 3.1, RD, TM); porch(B, fy, wF, Math.min(from(wF, SO, 0), from(wF, SO, 12)), Math.max(from(wF, SO, 0), from(wF, SO, 12)), 2.6, 4.2, 3.1, RD, TM);
@@ -80,5 +81,5 @@ export const MAPLETON = [
 { name: '555 Mapleton', ids: [71270405], x: -3896, z: -4005, build(T) { // low flat offices: grey split block, bronze upper band, corner glazing, three black frames with the number at the drive
   const { B, E, fy, K, y0 } = start(T, 71270405), BZ = 0x5b5243, GR = 0x9a9a96, G = 0x3f5660; vol(T, E, fy, y0, 5, { layer: L.BLOCK, col: GR, win: 0 }, { par: .5, cope: 0x3f3a32, roof: 0x8d7d6c, hvac: 8 });
   for (const e of E) { if (e.l < 6) continue; const n = Math.max(1, Math.round(e.l / 11)); for (let i = 0; i < n; i++) { const u = (i + .5) * e.l / n; if (i === 0 || i === n - 1) { K.put(e, u, e.l / n, 3.1, 2.5, .3, BZ, L.SEAM); K.win(e, u, e.l / n - .8, .2, 2.9, .08, 0x2a2c2e, G, 4); } else K.win(e, u, 3, .6, 2.4, .06, 0x2a2c2e, G, 1); } }
-  B.mat(0, 0x202224); [[-3955, 14.5, 3.4], [-3957.5, 16.6, 3], [-3960, 18.7, 3.7]].forEach(([z, d, h], i) => { const x = -3986 - (z + 3940) * -.3 + d, X = x + 3.4, g = T.hAt(X, z); for (const s of [-1, 1]) B.box(X + s * 1.2, g - .4, z, 1, 0, .16, h + .4, .16); B.box(X, g + h - .3, z, 1, 0, 1.36, .32, .16, true); if (i === 0) for (const s of [1]) T.S.push({ c: [X, g + 1.7, z + .2], ux: 1, uz: 0, nx: 0, nz: 1, w: 1.5, h: .7, text: { text: '555', bg: null, fg: '#e9ebec', aspect: 2.1 } }); }); } },
+  B.mat(0, 0x202224); [[-3955, 14.5, 3.4], [-3957.5, 16.6, 3], [-3960, 18.7, 3.7]].forEach(([z, d, h], i) => { const [X, Z] = mplAt(z, d), g = T.hAt(X, Z); for (const s of [-1, 1]) B.box(X + s * 1.2, g - .4, Z, 1, 0, .16, h + .4, .16); B.box(X, g + h - .3, Z, 1, 0, 1.36, .32, .16, true); if (i === 0) for (const s of [1]) T.S.push({ c: [X, g + 1.7, Z + .2], ux: 1, uz: 0, nx: 0, nz: 1, w: 1.5, h: .7, text: { text: '555', bg: null, fg: '#e9ebec', aspect: 2.1 } }); }); } },
 ];

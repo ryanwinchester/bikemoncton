@@ -16,6 +16,7 @@ import { fixVaughan, fixVaughanGround } from './vaughan.js';
 import { fixShediac } from './shediac.js';
 import { fixKillam } from './killam.js';
 import { fixTwinOaks } from './twinoaks.js';
+import { fixMapleton, fixMapletonGround } from './mapleton.js';
 const base = import.meta.env.BASE_URL + 'data/';
 const json = n => fetch(base + n + '.json').then(r => { if (!r.ok) throw Error(n + ' ' + r.status); return r.json(); });
 async function binz(n) {
@@ -28,7 +29,7 @@ export async function loadData(onProgress = () => {}) {
   let done = 0; const tick = p => p.then(v => (onProgress(++done / 10), v));
   const [js, h, lc] = await Promise.all([Promise.all(names.map(n => tick(json(n)))), tick(binz('height')), tick(binz('landcover'))]);
   const d = Object.fromEntries(names.map((n, i) => [n, js[i]]));
-  fixRoads(d); fixHildegard(d); fixMaplehurst(d); fixMountain(d); fixLewisville(d); fixShediac(d); fixElmwood(d); fixMclaughlin(d); fixStGeorge(d); fixMillennium(d); fixChamplain(d); fixVaughan(d); fixMainWest(d); fixQueen(d); fixKillam(d); fixTwinOaks(d); // before anything reads widths or paths
+  fixRoads(d); fixHildegard(d); fixMaplehurst(d); fixMountain(d); fixLewisville(d); fixShediac(d); fixElmwood(d); fixMclaughlin(d); fixStGeorge(d); fixMillennium(d); fixChamplain(d); fixVaughan(d); fixMainWest(d); fixQueen(d); fixKillam(d); fixTwinOaks(d); fixMapleton(d); // before anything reads widths or paths
   const m = d.meta, H = new Int16Array(h), { nx, nz, step } = m.height;
   d.heightGrid = H;
   // raw DEM height, bilinear, metres. Terrain may refine it: gameplay code uses ctx.terrain.heightAt.
@@ -44,6 +45,7 @@ export async function loadData(onProgress = () => {}) {
     const i = ((x - m.x0) / lm.step) | 0, j = ((z - m.z0) / lm.step) | 0;
     return i < 0 || j < 0 || i >= lm.nx || j >= lm.nz ? 0 : L[j * lm.nx + i];
   };
+  fixMapletonGround(d);
   // spatial hash of road segments: roadsNear(x,z) -> [{r: roadIndex, i: segment index}]
   const CELL = 50, hash = new Map(), key = (a, b) => a * 100003 + b;
   d.roads.forEach((r, ri) => {

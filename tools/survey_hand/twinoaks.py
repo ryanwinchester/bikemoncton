@@ -114,4 +114,4 @@ def frontwall(i): # longest wall that looks at the road
         d0, d1 = side(mx, mz)[0], side(mx+nx*3, mz+nz*3)[0]; s = l+(d0-d1)*3-d0*.4
         if d0-d1 > 2 and (best is None or s > best[0]): best = (s, mx, mz, math.degrees(math.atan2(nx, -nz)) % 360, l)
     return best[1:]
-x, z, y, l = frontwall(672584449); OBJECTS.append(dict(k='porch', x=round(x, 2), z=round(z, 2), yaw=round(y, 1), w=round(min(l, 7.2), 1), d=1.9, y=.35, top=6.3, c='f4f4f0', rc='35363a'))
+x, z, y, l = frontwall(672584449); OBJECTS.append(dict(k='porch', x=round(x, 2), z=round(z, 2), yaw=round(y, 1), w=round(min(l, 7.2), 1), d=1.9, y=.35, top=5.95, c='f4f4f0', rc='35363a'))

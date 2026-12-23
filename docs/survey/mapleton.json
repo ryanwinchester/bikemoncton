@@ -1,0 +1,1511 @@
+{
+ "area": "mapleton",
+ "coverage": {
+  "seen": 62,
+  "total": 106,
+  "years": "2017-04 and 2017-09, 2018-08, 2019-06, 2019-11 (KartaView); 2020s listings and company pages",
+  "gaps": [
+   "everything north of the Queensway Drive roundabout but one listing",
+   "car park side of Home Depot, Value Village and Princess Auto",
+   "Wyse Street except the road side",
+   "U-Haul signs of 2023, Kent, Holiday Inn Express from the road"
+  ],
+  "colour_note": "by eye; April 2017 pictures are overcast"
+ },
+ "buildings": [
+  {
+   "osm": 96667398,
+   "x": -3464,
+   "z": -2125,
+   "name": "Rossano's",
+   "storeys": 1,
+   "type": "restaurant",
+   "facades_seen": [
+    "E",
+    "S"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#7c3f31"
+    }
+   },
+   "note": "Red-brown brick with a square corner tower: dark green panels, pale cornice, green pyramid roof, round sign.",
+   "source": "KartaView 121310/143,145",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 96667399,
+   "x": -3479,
+   "z": -2182,
+   "name": "Lawtons Drugs",
+   "storeys": 2,
+   "type": "store",
+   "facades_seen": [
+    "E",
+    "S"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "stucco",
+     "col": "#b3a68c"
+    }
+   },
+   "note": "Tall beige block (about 8 m) with small square windows high up, blue square boards, tall white sign board on the road front.",
+   "source": "KartaView 121310/145,147,149",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 121481477,
+   "x": -3549,
+   "z": -2436,
+   "storeys": 1,
+   "type": "petrol station",
+   "facades_seen": [
+    "E"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "stucco",
+     "col": "#cfc3a8"
+    }
+   },
+   "note": "Small beige shop; dark blue canopy with a thin red line, about 20 m, missing on the map.",
+   "source": "KartaView 121310/153,155",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 121478607,
+   "x": -3604,
+   "z": -2570,
+   "storeys": 2,
+   "type": "apartments",
+   "facades_seen": [
+    "E"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "vinyl siding",
+     "col": "#e9eae5"
+    }
+   },
+   "note": "150: white siding, dark green shutters, dark green timber stairs and balconies in the angles, low dark green-black gabled roof; young maples along the road.",
+   "roof": {
+    "form": "low gable",
+    "col": "#33473f"
+   },
+   "source": "KartaView 121310/159-171",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 121478611,
+   "x": -3634,
+   "z": -2628,
+   "storeys": 2,
+   "type": "apartments",
+   "facades_seen": [
+    "E"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "vinyl siding",
+     "col": "#e9eae5"
+    }
+   },
+   "note": "170: white siding, dark green shutters, dark green timber stairs and balconies in the angles, low dark green-black gabled roof; young maples along the road.",
+   "roof": {
+    "form": "low gable",
+    "col": "#33473f"
+   },
+   "source": "KartaView 121310/159-171",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 121478603,
+   "x": -3649,
+   "z": -2674,
+   "storeys": 2,
+   "type": "apartments",
+   "facades_seen": [
+    "E"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "vinyl siding",
+     "col": "#e9eae5"
+    }
+   },
+   "note": "180: white siding, dark green shutters, dark green timber stairs and balconies in the angles, low dark green-black gabled roof; young maples along the road.",
+   "roof": {
+    "form": "low gable",
+    "col": "#33473f"
+   },
+   "source": "KartaView 121310/159-171",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 121478599,
+   "x": -3657,
+   "z": -2742,
+   "storeys": 2,
+   "type": "apartments",
+   "facades_seen": [
+    "E"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "vinyl siding",
+     "col": "#e9eae5"
+    }
+   },
+   "note": "200: white siding, dark green shutters, dark green timber stairs and balconies in the angles, low dark green-black gabled roof; young maples along the road.",
+   "roof": {
+    "form": "low gable",
+    "col": "#33473f"
+   },
+   "source": "KartaView 121310/159-171",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 121478593,
+   "x": -3704,
+   "z": -2723,
+   "storeys": 2,
+   "type": "apartments",
+   "facades_seen": [
+    "E"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "vinyl siding",
+     "col": "#e9eae5"
+    }
+   },
+   "note": "190: white siding, dark green shutters, dark green timber stairs and balconies in the angles, low dark green-black gabled roof; young maples along the road. Same estate, seen from a distance.",
+   "roof": {
+    "form": "low gable",
+    "col": "#33473f"
+   },
+   "source": "KartaView 121310/159-171",
+   "imagery_date": "2017-04",
+   "confidence": "medium"
+  },
+  {
+   "osm": 121477444,
+   "x": -3757,
+   "z": -2721,
+   "storeys": 2,
+   "type": "apartments",
+   "facades_seen": [
+    "E"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "vinyl siding",
+     "col": "#e9eae5"
+    }
+   },
+   "note": "186: white siding, dark green shutters, dark green timber stairs and balconies in the angles, low dark green-black gabled roof; young maples along the road. Same estate, seen from a distance.",
+   "roof": {
+    "form": "low gable",
+    "col": "#33473f"
+   },
+   "source": "KartaView 121310/159-171",
+   "imagery_date": "2017-04",
+   "confidence": "medium"
+  },
+  {
+   "osm": 121478601,
+   "x": -3663,
+   "z": -2569,
+   "storeys": 2,
+   "type": "apartments",
+   "facades_seen": [
+    "E"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "vinyl siding",
+     "col": "#e9eae5"
+    }
+   },
+   "note": "35 Fairlane: white siding, dark green shutters, dark green timber stairs and balconies in the angles, low dark green-black gabled roof; young maples along the road. Same estate, seen from a distance.",
+   "roof": {
+    "form": "low gable",
+    "col": "#33473f"
+   },
+   "source": "KartaView 121310/159-171",
+   "imagery_date": "2017-04",
+   "confidence": "medium"
+  },
+  {
+   "osm": 121481479,
+   "x": -3607,
+   "z": -2424,
+   "storeys": 2,
+   "type": "apartments",
+   "facades_seen": [
+    "E"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "vinyl siding",
+     "col": "#e9eae5"
+    }
+   },
+   "note": "22 Fairlane: white siding, dark green shutters, dark green timber stairs and balconies in the angles, low dark green-black gabled roof; young maples along the road. Same estate, seen from a distance.",
+   "roof": {
+    "form": "low gable",
+    "col": "#33473f"
+   },
+   "source": "KartaView 121310/159-171",
+   "imagery_date": "2017-04",
+   "confidence": "medium"
+  },
+  {
+   "osm": 121481476,
+   "x": -3643,
+   "z": -2440,
+   "storeys": 2,
+   "type": "apartments",
+   "facades_seen": [
+    "E"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "vinyl siding",
+     "col": "#e9eae5"
+    }
+   },
+   "note": "30 Fairlane: white siding, dark green shutters, dark green timber stairs and balconies in the angles, low dark green-black gabled roof; young maples along the road. Same estate, seen from a distance.",
+   "roof": {
+    "form": "low gable",
+    "col": "#33473f"
+   },
+   "source": "KartaView 121310/159-171",
+   "imagery_date": "2017-04",
+   "confidence": "medium"
+  },
+  {
+   "osm": 121481480,
+   "x": -3675,
+   "z": -2463,
+   "storeys": 2,
+   "type": "apartments",
+   "facades_seen": [
+    "E"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "vinyl siding",
+     "col": "#e9eae5"
+    }
+   },
+   "note": "34 Fairlane: white siding, dark green shutters, dark green timber stairs and balconies in the angles, low dark green-black gabled roof; young maples along the road. Same estate, seen from a distance.",
+   "roof": {
+    "form": "low gable",
+    "col": "#33473f"
+   },
+   "source": "KartaView 121310/159-171",
+   "imagery_date": "2017-04",
+   "confidence": "medium"
+  },
+  {
+   "osm": 121476850,
+   "x": -3385,
+   "z": -2081,
+   "storeys": 1,
+   "type": "house",
+   "facades_seen": [
+    "W",
+    "S"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "vinyl siding",
+     "col": "#e6d8ae"
+    }
+   },
+   "note": "Cream bungalow, dark roof, wire fence round the garden.",
+   "source": "KartaView 121310/143-158",
+   "imagery_date": "2017-04",
+   "confidence": "medium"
+  },
+  {
+   "osm": 121476856,
+   "x": -3390,
+   "z": -2100,
+   "storeys": 1.5,
+   "type": "house",
+   "facades_seen": [
+    "W",
+    "S"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "vinyl siding",
+     "col": "#6f5648"
+    }
+   },
+   "note": "Brown siding, steep grey roof, glazed shop porch with black sign boards.",
+   "source": "KartaView 121310/143-158",
+   "imagery_date": "2017-04",
+   "confidence": "medium"
+  },
+  {
+   "osm": 121476843,
+   "x": -3396,
+   "z": -2119,
+   "storeys": 1.5,
+   "type": "house",
+   "facades_seen": [
+    "W",
+    "S"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "vinyl siding",
+     "col": "#ece7d3"
+    }
+   },
+   "note": "Cream, steep black roof, white porch.",
+   "source": "KartaView 121310/143-158",
+   "imagery_date": "2017-04",
+   "confidence": "medium"
+  },
+  {
+   "osm": 121476835,
+   "x": -3399,
+   "z": -2131,
+   "storeys": 2,
+   "type": "house",
+   "facades_seen": [
+    "W",
+    "S"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "vinyl siding",
+     "col": "#efeee9"
+    }
+   },
+   "note": "White, porch with rail.",
+   "source": "KartaView 121310/143-158",
+   "imagery_date": "2017-04",
+   "confidence": "medium"
+  },
+  {
+   "osm": 121476836,
+   "x": -3404,
+   "z": -2151,
+   "storeys": 2,
+   "type": "house",
+   "facades_seen": [
+    "W",
+    "S"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "vinyl siding",
+     "col": "#e9e2c4"
+    }
+   },
+   "note": "Cream siding, brown trim, window film shop, yellow sign on a post.",
+   "source": "KartaView 121310/143-158",
+   "imagery_date": "2017-04",
+   "confidence": "medium"
+  },
+  {
+   "osm": 121476846,
+   "x": -3410,
+   "z": -2168,
+   "storeys": 1.5,
+   "type": "house",
+   "facades_seen": [
+    "W",
+    "S"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "vinyl siding",
+     "col": "#a9b2c0"
+    }
+   },
+   "note": "Blue-grey siding, grey-green roof, hood over the door.",
+   "source": "KartaView 121310/143-158",
+   "imagery_date": "2017-04",
+   "confidence": "medium"
+  },
+  {
+   "osm": 121476837,
+   "x": -3426,
+   "z": -2213,
+   "storeys": 1.5,
+   "type": "house",
+   "facades_seen": [
+    "W",
+    "S"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "vinyl siding",
+     "col": "#bcc5c6"
+    }
+   },
+   "note": "Pale grey siding, brown roof, porch on dark posts.",
+   "source": "KartaView 121310/143-158",
+   "imagery_date": "2017-04",
+   "confidence": "medium"
+  },
+  {
+   "osm": 121476852,
+   "x": -3427,
+   "z": -2230,
+   "storeys": 1,
+   "type": "house",
+   "facades_seen": [
+    "W",
+    "S"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "vinyl siding",
+     "col": "#a3937c"
+    }
+   },
+   "note": "Tan bungalow, brown roof, two brick chimneys.",
+   "source": "KartaView 121310/143-158",
+   "imagery_date": "2017-04",
+   "confidence": "medium"
+  },
+  {
+   "osm": 121476841,
+   "x": -3432,
+   "z": -2248,
+   "storeys": 1,
+   "type": "house",
+   "facades_seen": [
+    "W",
+    "S"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "vinyl siding",
+     "col": "#e6ddbb"
+    }
+   },
+   "note": "Cream, shop boards along the eaves.",
+   "source": "KartaView 121310/143-158",
+   "imagery_date": "2017-04",
+   "confidence": "medium"
+  },
+  {
+   "osm": 121476847,
+   "x": -3437,
+   "z": -2263,
+   "storeys": 1,
+   "type": "house",
+   "facades_seen": [
+    "W",
+    "S"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "vinyl siding",
+     "col": "#8fa3b5"
+    }
+   },
+   "note": "Pale blue, big brick chimney.",
+   "source": "KartaView 121310/143-158",
+   "imagery_date": "2017-04",
+   "confidence": "medium"
+  },
+  {
+   "osm": 121476842,
+   "x": -3442,
+   "z": -2280,
+   "storeys": 1,
+   "type": "house",
+   "facades_seen": [
+    "W",
+    "S"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "vinyl siding",
+     "col": "#c3c8c6"
+    }
+   },
+   "note": "Pale grey.",
+   "source": "KartaView 121310/143-158",
+   "imagery_date": "2017-04",
+   "confidence": "medium"
+  },
+  {
+   "osm": 121476849,
+   "x": -3446,
+   "z": -2299,
+   "storeys": 1,
+   "type": "house",
+   "facades_seen": [
+    "W",
+    "S"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "vinyl siding",
+     "col": "#b3a996"
+    }
+   },
+   "note": "Tan, brick chimney.",
+   "source": "KartaView 121310/143-158",
+   "imagery_date": "2017-04",
+   "confidence": "medium"
+  },
+  {
+   "osm": 121476845,
+   "x": -3452,
+   "z": -2320,
+   "storeys": 1,
+   "type": "house",
+   "facades_seen": [
+    "W",
+    "S"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "vinyl siding",
+     "col": "#cfccbf"
+    }
+   },
+   "note": "Greige, dark shutters.",
+   "source": "KartaView 121310/143-158",
+   "imagery_date": "2017-04",
+   "confidence": "medium"
+  },
+  {
+   "osm": 121476838,
+   "x": -3460,
+   "z": -2334,
+   "storeys": 1,
+   "type": "house",
+   "facades_seen": [
+    "W",
+    "S"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "vinyl siding",
+     "col": "#6d8094"
+    }
+   },
+   "note": "Slate blue, brick chimney.",
+   "source": "KartaView 121310/143-158",
+   "imagery_date": "2017-04",
+   "confidence": "medium"
+  },
+  {
+   "osm": 121476853,
+   "x": -3464,
+   "z": -2351,
+   "storeys": 1,
+   "type": "house",
+   "facades_seen": [
+    "W",
+    "S"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "vinyl siding",
+     "col": "#c9d8c9"
+    }
+   },
+   "note": "Pale green, veranda, brick chimney.",
+   "source": "KartaView 121310/143-158",
+   "imagery_date": "2017-04",
+   "confidence": "medium"
+  },
+  {
+   "osm": 121476839,
+   "x": -3470,
+   "z": -2369,
+   "storeys": 1,
+   "type": "house",
+   "facades_seen": [
+    "W",
+    "S"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "vinyl siding",
+     "col": "#e6ddb8"
+    }
+   },
+   "note": "Cream, brown shutters, stepped brick chimney.",
+   "source": "KartaView 121310/143-158",
+   "imagery_date": "2017-04",
+   "confidence": "medium"
+  },
+  {
+   "osm": 121476848,
+   "x": -3478,
+   "z": -2388,
+   "storeys": 1,
+   "type": "house",
+   "facades_seen": [
+    "W",
+    "S"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "vinyl siding",
+     "col": "#ebeae5"
+    }
+   },
+   "note": "White, black shutters, veranda.",
+   "source": "KartaView 121310/143-158",
+   "imagery_date": "2017-04",
+   "confidence": "medium"
+  },
+  {
+   "osm": 121476854,
+   "x": -3479,
+   "z": -2408,
+   "storeys": 1,
+   "type": "house",
+   "facades_seen": [
+    "W",
+    "S"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "vinyl siding",
+     "col": "#ebe9e2"
+    }
+   },
+   "note": "White, dark roof.",
+   "source": "KartaView 121310/143-158",
+   "imagery_date": "2017-04",
+   "confidence": "medium"
+  },
+  {
+   "osm": 121476840,
+   "x": -3413,
+   "z": -2194,
+   "storeys": 3,
+   "type": "apartments",
+   "facades_seen": [
+    "W",
+    "S"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#a99c82"
+    }
+   },
+   "note": "Beige brick, brown brick panels between the windows, weathered timber balconies, white eaves, low hipped brown roof.",
+   "source": "KartaView 121310/147,148",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 121476833,
+   "x": -3498,
+   "z": -2511,
+   "storeys": 1,
+   "type": "offices",
+   "facades_seen": [
+    "W",
+    "S"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "stucco",
+     "col": "#a8845c"
+    }
+   },
+   "note": "Long low L with a hipped brown roof and wide eaves, dark red brick to the sills, tan above, tall narrow windows, raised block with a flag in front.",
+   "height_m": 3.7,
+   "source": "KartaView 121310/159-163, KartaView 69639/3",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 121476855,
+   "x": -3536,
+   "z": -2633,
+   "name": "Quick Mart",
+   "storeys": 1,
+   "type": "convenience store",
+   "facades_seen": [
+    "S",
+    "W"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "vinyl siding",
+     "col": "#8096a6"
+    }
+   },
+   "note": "Blue-grey siding, red gabled roof.",
+   "source": "KartaView 121310/163-166",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 673972165,
+   "x": -3554,
+   "z": -2625,
+   "storeys": 1,
+   "type": "fuel canopy",
+   "facades_seen": [
+    "W",
+    "S"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "metal",
+     "col": "#e6b012"
+    }
+   },
+   "note": "White and yellow canopy with a red line.",
+   "source": "KartaView 121310/165,166",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 121476834,
+   "x": -3557,
+   "z": -2774,
+   "name": "Be Clean Car Wash",
+   "storeys": 1,
+   "type": "car wash",
+   "facades_seen": [
+    "S",
+    "W"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#5b4f48"
+    }
+   },
+   "note": "Bright blue metal roof with a deep yellow edge, brown brick walls.",
+   "source": "KartaView 121310/168-172",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 673972991,
+   "x": -3563,
+   "z": -2754,
+   "storeys": 1,
+   "type": "car wash office",
+   "facades_seen": [
+    "S"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "stucco",
+     "col": "#e6c12c"
+    }
+   },
+   "note": "Yellow gabled front under the same blue roof.",
+   "source": "KartaView 121310/171",
+   "imagery_date": "2017-04",
+   "confidence": "low"
+  },
+  {
+   "osm": 673971551,
+   "x": -3602,
+   "z": -2843,
+   "storeys": 1,
+   "type": "restaurant",
+   "facades_seen": [
+    "S",
+    "W"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "stucco",
+     "col": "#a8977c"
+    }
+   },
+   "note": "Skipper Jack's: bright red metal hipped roof, tan walls, red band, small white windows; road sign on two posts.",
+   "source": "KartaView 121310/174-180",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 96775072,
+   "x": -3634,
+   "z": -2951,
+   "name": "Montana's",
+   "storeys": 2,
+   "type": "restaurant",
+   "facades_seen": [
+    "S",
+    "W",
+    "N"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "wood siding",
+     "col": "#2f2e2e"
+    }
+   },
+   "note": "Montana's: stepped fieldstone front to the crossing, two-storey board walls (brown in 2017, charcoal in 2019), red porch roof on timber posts, stepped sign wall and board fence at the north end.",
+   "height_m": 7.5,
+   "source": "KartaView 121310/182,184; KartaView 1526501/312-314",
+   "imagery_date": "2017-2019",
+   "confidence": "high"
+  },
+  {
+   "osm": 96775073,
+   "x": -3629,
+   "z": -3078,
+   "name": "The Home Depot",
+   "storeys": 1,
+   "type": "big-box store",
+   "facades_seen": [
+    "W",
+    "N"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "precast",
+     "col": "#d9d6cc"
+    }
+   },
+   "note": "Home Depot: the long pale back wall runs along the road above an iron fence and stacks of building material; thin orange line along the top, two grey doors. Orange fascia at the garden centre (north). Front on the car park side not seen: orange portal assumed.",
+   "source": "KartaView 1526501/298-308; KartaView 2051334/219",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 96774828,
+   "x": -3756,
+   "z": -3028,
+   "name": "Value Village",
+   "storeys": 1,
+   "type": "store",
+   "facades_seen": [
+    "E",
+    "N"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "ribbed metal",
+     "col": "#a9adae"
+    }
+   },
+   "note": "Value Village: grey ribbed metal over a dark grey foot, maroon and green boards on the road side; stands above a mown bank. Entrance side not seen.",
+   "source": "KartaView 1526501/301-307; KartaView 2051334/219,222",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 96774827,
+   "x": -3776,
+   "z": -3106,
+   "name": "Ritchie's Flooring Warehouse",
+   "storeys": 1,
+   "type": "store",
+   "facades_seen": [
+    "N",
+    "E"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "metal",
+     "col": "#c3c1ba"
+    }
+   },
+   "note": "Low flat box, dark lower wall. Name from the map.",
+   "source": "KartaView 1526501/295,298",
+   "imagery_date": "2019-06",
+   "confidence": "medium"
+  },
+  {
+   "osm": 121475904,
+   "x": -3718,
+   "z": -2946,
+   "storeys": 1,
+   "type": "fuel canopy",
+   "facades_seen": [
+    "E"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "metal",
+     "col": "#c4262c"
+    }
+   },
+   "note": "Red canopy.",
+   "source": "KartaView 1526501/307,311",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 121475906,
+   "x": -3696,
+   "z": -2867,
+   "name": "Tim Hortons",
+   "storeys": 1,
+   "type": "coffee shop",
+   "facades_seen": [
+    "N",
+    "E"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#6e4636"
+    }
+   },
+   "note": "Brown brick box with a cream band.",
+   "source": "KartaView 1526501/307; KartaView 121831/119",
+   "imagery_date": "2019-06",
+   "confidence": "medium"
+  },
+  {
+   "osm": 96778171,
+   "x": -3900,
+   "z": -3380,
+   "name": "U-Haul",
+   "storeys": 1,
+   "type": "self storage (former warehouse store)",
+   "facades_seen": [
+    "E",
+    "N"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "ribbed metal",
+     "col": "#dfe0dd"
+    }
+   },
+   "note": "Huge white ribbed box with one thin red line, on a high grass and scrub bank west of the road; stone block retaining wall at Trinity Drive. Was a Costco in the pictures; U-Haul since 2023, its present signs not seen.",
+   "height_m": 10,
+   "source": "KartaView 1279149/77-92; KartaView 562945/633,636",
+   "imagery_date": "2018-08",
+   "confidence": "high"
+  },
+  {
+   "osm": 175822477,
+   "x": -3974,
+   "z": -3656,
+   "storeys": 2,
+   "type": "offices and shops",
+   "facades_seen": [
+    "E",
+    "N"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "precast",
+     "col": "#d0c9bc"
+    }
+   },
+   "note": "Pale panels, dark curtain glass wrapped round the raised north-east corner, window band along the road side; stands on a mown bank with a grey slab pylon.",
+   "height_m": 9,
+   "source": "KartaView 1279149/64-71; listing 2020s",
+   "imagery_date": "2018",
+   "confidence": "high"
+  },
+  {
+   "osm": 321709656,
+   "x": -3782,
+   "z": -3421,
+   "storeys": 1,
+   "type": "store",
+   "facades_seen": [
+    "W"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "stucco",
+     "col": "#9fa2a1"
+    }
+   },
+   "note": "Back towards the road, grey with tan stripes; the roof is hardly higher than the road, the shops lie in a hollow behind a guardrail.",
+   "source": "KartaView 562945/633,635",
+   "imagery_date": "2017-09",
+   "confidence": "medium"
+  },
+  {
+   "osm": 673971345,
+   "x": -3834,
+   "z": -3617,
+   "storeys": 1,
+   "type": "shops",
+   "facades_seen": [
+    "W",
+    "S"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "stucco",
+     "col": "#c9c0a6"
+    }
+   },
+   "note": "30 Wyse: white frame with charcoal panels and a tall red sign block at the road end, beige behind, grey block foot.",
+   "source": "KartaView 562945/638-641",
+   "imagery_date": "2017-09",
+   "confidence": "high"
+  },
+  {
+   "osm": 341440094,
+   "x": -3847,
+   "z": -3649,
+   "name": "Sleep Country",
+   "storeys": 1,
+   "type": "store",
+   "facades_seen": [
+    "W",
+    "S"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "stucco",
+     "col": "#d6d0c1"
+    }
+   },
+   "note": "Glass front in grey frames, red doorway tower, red board on the pale end wall.",
+   "source": "KartaView 562945/641-643, KartaView 479472/330",
+   "imagery_date": "2017-09",
+   "confidence": "high"
+  },
+  {
+   "osm": 341434520,
+   "x": -3866,
+   "z": -3719,
+   "name": "Moxie's",
+   "storeys": 1,
+   "type": "restaurant",
+   "facades_seen": [
+    "W",
+    "S"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "stucco",
+     "col": "#2f3236"
+    }
+   },
+   "note": "Charcoal box, white sign wall with black letters, brown timber pergola along the terrace.",
+   "source": "KartaView 562945/642-644, KartaView 479472/330",
+   "imagery_date": "2017-09",
+   "confidence": "high"
+  },
+  {
+   "osm": 863217560,
+   "x": -3800,
+   "z": -3551,
+   "name": "Cannabis NB",
+   "storeys": 1,
+   "type": "store",
+   "facades_seen": [],
+   "cladding": {
+    "main": {
+     "mat": "stucco",
+     "col": "#b9ad94"
+    }
+   },
+   "note": "Not seen. Names from the map, walls and entrances are placeholders. built after the pictures",
+   "source": "map only",
+   "imagery_date": "-",
+   "confidence": "low"
+  },
+  {
+   "osm": 341418537,
+   "x": -3697,
+   "z": -3341,
+   "storeys": 1,
+   "type": "store",
+   "facades_seen": [],
+   "cladding": {
+    "main": {
+     "mat": "stucco",
+     "col": "#b9ad94"
+    }
+   },
+   "note": "Not seen. Names from the map, walls and entrances are placeholders. ",
+   "source": "map only",
+   "imagery_date": "-",
+   "confidence": "low"
+  },
+  {
+   "osm": 175822498,
+   "x": -3573,
+   "z": -3329,
+   "storeys": 1,
+   "type": "store",
+   "facades_seen": [],
+   "cladding": {
+    "main": {
+     "mat": "stucco",
+     "col": "#b9ad94"
+    }
+   },
+   "note": "Not seen. Names from the map, walls and entrances are placeholders. ",
+   "source": "map only",
+   "imagery_date": "-",
+   "confidence": "low"
+  },
+  {
+   "osm": 341430795,
+   "x": -3574,
+   "z": -3451,
+   "storeys": 1,
+   "type": "store",
+   "facades_seen": [],
+   "cladding": {
+    "main": {
+     "mat": "stucco",
+     "col": "#b9ad94"
+    }
+   },
+   "note": "Not seen. Names from the map, walls and entrances are placeholders. ",
+   "source": "map only",
+   "imagery_date": "-",
+   "confidence": "low"
+  },
+  {
+   "osm": 96772847,
+   "x": -3968,
+   "z": -2951,
+   "name": "Walmart",
+   "storeys": 1,
+   "type": "big-box store",
+   "facades_seen": [],
+   "cladding": {
+    "main": {
+     "mat": "stucco",
+     "col": "#b9b0a0"
+    }
+   },
+   "note": "Walmart. Not seen from the road; placeholder with the name.",
+   "source": "map only",
+   "imagery_date": "-",
+   "confidence": "low"
+  },
+  {
+   "osm": 71270405,
+   "x": -3900,
+   "z": -3994,
+   "storeys": 1,
+   "type": "offices",
+   "facades_seen": [
+    "S",
+    "W"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "block",
+     "col": "#9a9a96"
+    }
+   },
+   "note": "555: low flat offices, grey split block, bronze metal upper band, corner glazing; three black open frames with the number at the drive.",
+   "source": "KartaView 562945/658, KartaView 479472/341, broker listing (aerial)",
+   "imagery_date": "2017-2024",
+   "confidence": "high"
+  },
+  {
+   "osm": 323720981,
+   "x": -3980,
+   "z": -4068,
+   "name": "The Oaks Veterinary",
+   "storeys": 1,
+   "type": "veterinary clinic",
+   "facades_seen": [
+    "S",
+    "W"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "vinyl siding",
+     "col": "#8d8173"
+    }
+   },
+   "note": "Taupe siding, white trim, hipped grey-brown roof, small gable.",
+   "source": "KartaView 562945/659-661",
+   "imagery_date": "2017-09",
+   "confidence": "high"
+  },
+  {
+   "osm": 323720979,
+   "x": -4008,
+   "z": -4120,
+   "storeys": 4,
+   "type": "medical centre",
+   "facades_seen": [
+    "S",
+    "W",
+    "N",
+    "E"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "metal panel",
+     "col": "#bfc2c4"
+    }
+   },
+   "note": "585: light grey, mid grey and black panels in steps, long window bands, lime-green sign slab on the south front, lime-framed glass stair tower on the road, ground floor behind round columns under a white band.",
+   "height_m": 17,
+   "source": "KartaView 562945/658-663, KartaView 562689/2,8,9; aanb.org (Architects Four)",
+   "imagery_date": "2017-09",
+   "confidence": "high"
+  },
+  {
+   "osm": 323720980,
+   "x": -3818,
+   "z": -4139,
+   "name": "Four Points by Sheraton Moncton",
+   "storeys": 4,
+   "type": "hotel",
+   "facades_seen": [
+    "W"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "stucco",
+     "col": "#9c9a93"
+    }
+   },
+   "note": "Four Points: long four-storey block, stone foot, three red panels, the middle one higher.",
+   "source": "KartaView 562689/6, KartaView 562945/668",
+   "imagery_date": "2017-09",
+   "confidence": "high"
+  },
+  {
+   "osm": 673973011,
+   "x": -4026,
+   "z": -4232,
+   "name": "Irving",
+   "storeys": 1,
+   "type": "coffee shop and store",
+   "facades_seen": [
+    "S",
+    "W"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#7a2c30"
+    }
+   },
+   "note": "Dark red coffee shop end, beige store end.",
+   "source": "KartaView 562945/663-666",
+   "imagery_date": "2017-09",
+   "confidence": "high"
+  },
+  {
+   "osm": 673971381,
+   "x": -4016,
+   "z": -4200,
+   "name": "Irving",
+   "storeys": 1,
+   "type": "fuel canopy",
+   "facades_seen": [
+    "S"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "metal",
+     "col": "#27327a"
+    }
+   },
+   "note": "Very long dark blue canopy.",
+   "source": "KartaView 562945/664-666",
+   "imagery_date": "2017-09",
+   "confidence": "high"
+  },
+  {
+   "osm": 673972284,
+   "x": -4187,
+   "z": -4398,
+   "name": "Ultramar",
+   "storeys": 1,
+   "type": "petrol station shop",
+   "facades_seen": [
+    "S",
+    "E"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "stucco",
+     "col": "#cfc3a2"
+    }
+   },
+   "note": "Beige with a deep blue band.",
+   "source": "KartaView 562689/18,20",
+   "imagery_date": "2017-09",
+   "confidence": "high"
+  },
+  {
+   "osm": 673970629,
+   "x": -4177,
+   "z": -4369,
+   "name": "Ultramar",
+   "storeys": 1,
+   "type": "fuel canopy",
+   "facades_seen": [
+    "E"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "metal",
+     "col": "#1f4a9a"
+    }
+   },
+   "note": "Bright blue canopy.",
+   "source": "KartaView 562689/18,20; KartaView 1279149/36",
+   "imagery_date": "2017-09",
+   "confidence": "high"
+  },
+  {
+   "osm": 389110357,
+   "x": -4244,
+   "z": -4404,
+   "name": "Princess Auto",
+   "storeys": 1,
+   "type": "big-box store",
+   "facades_seen": [
+    "N",
+    "E"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "ribbed metal",
+     "col": "#d9dbd9"
+    }
+   },
+   "note": "White box with a blue name board. Front not seen.",
+   "source": "KartaView 1279149/32,35",
+   "imagery_date": "2018-08",
+   "confidence": "medium"
+  },
+  {
+   "osm": 1105642941,
+   "x": -3912,
+   "z": -4382,
+   "name": "Kent Building Supplies",
+   "storeys": 1,
+   "type": "big-box store",
+   "facades_seen": [],
+   "cladding": {
+    "main": {
+     "mat": "metal",
+     "col": "#c9cbc8"
+    }
+   },
+   "note": "Kent, built after the pictures. Placeholder with the name.",
+   "source": "map only",
+   "imagery_date": "-",
+   "confidence": "low"
+  },
+  {
+   "osm": 441779660,
+   "x": -4327,
+   "z": -4720,
+   "name": "Hampton Inn & Suites by Hilton Moncton",
+   "storeys": 6,
+   "type": "hotel",
+   "facades_seen": [
+    "S",
+    "E"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "stucco",
+     "col": "#8d8a84"
+    }
+   },
+   "note": "Hampton Inn: six storeys, taupe, cream piers and cornices, capped bays, brown-red stone foot, drive-through porch on the south side.",
+   "height_m": 20,
+   "source": "KartaView 562689/29-33, KartaView 1279181/14,17; hotel page",
+   "imagery_date": "2017-now",
+   "confidence": "high"
+  },
+  {
+   "osm": 441779661,
+   "x": -4322,
+   "z": -4830,
+   "name": "Mapleton Suites",
+   "storeys": 1,
+   "type": "motel",
+   "facades_seen": [
+    "S",
+    "E"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "vinyl siding",
+     "col": "#e3e0d6"
+    }
+   },
+   "note": "Mapleton Suites: long low motel, white and grey-brown walls, brown-red roof, white-gabled end.",
+   "source": "KartaView 1279149/11-17, KartaView 562689/32",
+   "imagery_date": "2018-08",
+   "confidence": "high"
+  },
+  {
+   "osm": 610234822,
+   "x": -4123,
+   "z": -4831,
+   "name": "Holiday Inn Express & Suites",
+   "storeys": 4,
+   "type": "hotel",
+   "facades_seen": [
+    "front"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "stucco",
+     "col": "#3c4654"
+    }
+   },
+   "note": "Holiday Inn Express: four storeys, dark blue-grey with pale bays, stone foot.",
+   "source": "travel site picture (small)",
+   "imagery_date": "2020s",
+   "confidence": "medium"
+  },
+  {
+   "osm": 673255028,
+   "x": -4342,
+   "z": -5173,
+   "storeys": 1,
+   "type": "split-level house",
+   "facades_seen": [
+    "W"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "cedar shingle",
+     "col": "#bdb29c"
+    }
+   },
+   "note": "Beige shingles, white trim, small gabled porch. Pin 20 m off, best match.",
+   "source": "rew.ca listing, 857 Mapleton Road",
+   "imagery_date": "2026",
+   "confidence": "medium"
+  }
+ ],
+ "street": {
+  "lanes": "Mountain Road to Hopper Street: one wide lane each way, one unbroken yellow line, turn pockets at Kendra Street and Karen Drive. Plaza Boulevard to Trinity Drive: six lanes, one thick yellow line. Trinity Drive to Millennium Boulevard and on to Lady Ada Boulevard: two carriageways, two lanes each with a bicycle strip behind a white line, narrow concrete median. Then five and six lanes to the Trans-Canada bridges, three under them with gravel shoulders; plain two-lane road beyond.",
+  "sidewalks": "Both sides to the Trans-Canada. South of Hopper Street a strip of grass lies between kerb and sidewalk on the east side; from Plaza Boulevard north the sidewalk stands right behind the kerb.",
+  "poles": "Wooden poles with lamps and heavy wires: EAST side from Mountain Road to Plaza Boulevard, WEST side from Plaza Boulevard to Millennium Boulevard (a second line stands east by the Home Depot), EAST side again from there to the Trans-Canada. Steel lamps stand on the other side north of Trinity Drive.",
+  "ground": "The old warehouse store stands 6-8 m above the road on the west side, 500 Mapleton 4 m; Wyse Street shops lie 4-5 m below it on the east side behind a guardrail.",
+  "planting": "Few street trees. Maples by the white apartments, scrub before Plaza Boulevard on the west side, dense mixed wood on the west side from the creek to Cabela Court.",
+  "signs": "About 35 pylons and boards, see tools/survey_hand/mapleton.py."
+ }
+}

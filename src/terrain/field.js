@@ -11,6 +11,7 @@ import { MCL_LOTS } from '../core/mclaughlin.js';
 import { MIL_LOTS } from '../core/millennium.js';
 import { STG_LOTS } from '../core/stgeorge.js';
 import { CHP_LOTS } from '../core/champlain.js';
+import { MPL_LOTS } from '../core/mapleton.js';
 import { ELM_LOTS } from '../core/elmwood.js';
 import { SHED_LOTS } from '../core/shediac.js';
 import { KIL_LOTS } from '../core/killam.js';
@@ -38,7 +39,7 @@ export function createField(data, net, raw, main) {
   // ---------- polygons whose outline matters: water, asphalt lots ----------
   const polys = [], ph = new Hash(32), add = (kind, rings, pad) => { const id = polys.length; let a = 1e9, b = 1e9, c = -1e9, d = -1e9; const E = []; for (const r of rings) for (let i = 0, n = r.length; i < n; i += 2) { const x = r[i], z = r[i + 1], x2 = r[(i + 2) % n], z2 = r[(i + 3) % n]; if (x === x2 && z === z2) continue; a = Math.min(a, x); c = Math.max(c, x); b = Math.min(b, z); d = Math.max(d, z); ph.add(x, z, x2, z2, 0, edges.length); edges.push({ id, x, z, x2, z2 }); E.push(x, z, x2, z2); } polys.push({ kind, b: [a, b, c, d], E: new Float64Array(E) }); }, edges = [];
   for (const w of raw.waters) add(0, w.map(r => r.map(v => v / 10)));
-  const lots = data.areas.filter(a => (a.t.amenity === 'parking' && !['underground', 'multi-storey', 'rooftop'].includes(a.t.parking)) || a.t.amenity === 'fuel' || a.t['area:highway'] === 'service' || (a.t.highway === 'service')); for (const a of lots) add(1, [a.p, ...(a.h || [])]); for (const p of [...MTN_LOTS, ...LEW_LOTS, ...ELM_LOTS, ...MCL_LOTS, ...MIL_LOTS, ...CHP_LOTS, ...SHED_LOTS, ...KIL_LOTS]) add(1, [p]); for (const p of STG_LOTS) add(1, [p]);
+  const lots = data.areas.filter(a => (a.t.amenity === 'parking' && !['underground', 'multi-storey', 'rooftop'].includes(a.t.parking)) || a.t.amenity === 'fuel' || a.t['area:highway'] === 'service' || (a.t.highway === 'service')); for (const a of lots) add(1, [a.p, ...(a.h || [])]); for (const p of [...MTN_LOTS, ...LEW_LOTS, ...ELM_LOTS, ...MCL_LOTS, ...MIL_LOTS, ...CHP_LOTS, ...MPL_LOTS, ...SHED_LOTS, ...KIL_LOTS]) add(1, [p]); for (const p of STG_LOTS) add(1, [p]);
   const inside = (p, x, z) => { let c = false; const E = p.E; for (let i = 0; i < E.length; i += 4) if ((E[i + 1] > z) !== (E[i + 3] > z) && x < (E[i + 2] - E[i]) * (z - E[i + 1]) / (E[i + 3] - E[i + 1]) + E[i]) c = !c; return c; };
   const polyCell = new Hash(256); polys.forEach((p, i) => polyCell.add(p.b[0], p.b[1], p.b[2], p.b[3], 0, i));
   // ---------- driveways, crossings, creeks, dykes ----------
@@ -94,7 +95,7 @@ export function createField(data, net, raw, main) {
     const cut = x > -4520 && x < -4310 && z > -2900 && z < -2680 ? bank(x, z, sg) : 0, cross = Math.min(fs, fa); let y = terrain(x, z), wy = NOWATER, mud = 0; const flat = y;
     if (b.py) for (const p of b.py) { const d = polyDist(p, x, z); if (p.kind === 1) { const e = Math.max(d, .5 - fb); if (e < fa) fa = e; } else if (d < 26) { const L = g10(wl, x, z) * .01, R = g10(run, x, z) * .1 || 3; if (d < 5) wy = L; if (d < 0) { const n = .5 + .5 * Math.sin(x * .31 + Math.sin(z * .17) * 2) * Math.sin(z * .27 + 1.3 * Math.sin(x * .12)), u = -d / (R * (.8 + .35 * n)), a = Math.max(.5, y - L), sc = Math.max(.14, 2 / R); mud = (.25 + .75 * smooth(3.1, 5, R)) * smooth(.12, .3, a * (.3 * smooth(0, sc, u) + .7 * u)); y = u < 1 ? y - a * (.3 * smooth(0, sc, u) + .7 * u) : y - a - Math.min(2.5, (u - 1) * R * .12); } } }
     for (const d of b.dr) { const e = segD(x, z, d.x0, d.z0, d.x1 - d.x0, d.z1 - d.z0) - d.w / 2, l2 = (d.x1 - d.x0) ** 2 + (d.z1 - d.z0) ** 2, t = ((x - d.x0) * (d.x1 - d.x0) + (z - d.z0) * (d.z1 - d.z0)) / l2, l = Math.sqrt(l2), q = Math.max(e, (t - 1) * l, -t * l); if (q < fa) fa = q; } // square-ended
-    let W = 0; if (em < 44 && b.sm.length) { const h = roadH(b.sm, x, z, ref); const cut = near >= 0 && net.segs[sg[near + 8]].fa & 1 ? smooth(.9, 2, flat - h) : 0, e0 = 3.5 + 1.9 * cut, e1 = 11.5 + 3 * Math.abs(h - flat); W = 1 - smooth(e0, e1 + (8.3 - e1) * cut, em); y += (h - y) * W; }
+    let W = 0; if (em < 44 && b.sm.length) { const h = roadH(b.sm, x, z, ref); const cut = near >= 0 && net.segs[sg[near + 8]].fa & 1 && net.segs[sg[near + 8]].c.r.vh !== 1 /* open grass banks by the railway */ ? smooth(.9, 2, flat - h) : 0, e0 = 3.5 + 1.9 * cut, e1 = 11.5 + 3 * Math.abs(h - flat); W = 1 - smooth(e0, e1 + (8.3 - e1) * cut, em); y += (h - y) * W; }
     for (const c of b.cr) { const d = segD(x, z, c[0], c[1], c[2], c[3]); if (c[4] < 0) y += 1.3 * Math.exp(-d * d / 7) * (1 - W) * (1 - mud); else if (wy === NOWATER && d < 8) { const k = c[4] * (1 - W), g = 1.05 * k * (1 - smooth(.7, 3.6, d)); if (d < 2.6 && k > .5) wy = y - .72 * k; y -= g; mud = Math.max(mud, k * (1 - smooth(1.2, 2.6, d)) * .8); } }
     if (cut) y = cut(y);
     if (fb < 1.4) y += .2 * (1 - smooth(-.2, 1.3, fb)) * smooth(.2, 3, cross);

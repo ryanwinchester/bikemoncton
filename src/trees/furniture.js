@@ -11,6 +11,7 @@ import { T, strHash, hash2 } from './geo.js';
 import { MALL, HILL, poleSide, POLE_START, HYDRANTS } from './survey.js';
 import { SPOTS } from '../core/hildegard.js';
 import { chpSpots } from '../core/champlain.js';
+import { mplSpots } from '../core/mapleton.js';
 import { vhSpots } from '../core/vaughan.js';
 import { planLife, LIFE, LIFE_RANGE, LIFE_SOLID } from './mainlife.js';
 import { MSPOTS, SERVICE, noPoles } from '../core/maplehurst.js';
@@ -179,7 +180,7 @@ export function createFurniture(ctx, geo, place) {
       run -= Ls; acc += Ls; if (geoSt && ax > -1000 && ax < 200) for (let t = 14; t < Ls - 8; t += 38) { const s = hash2(ax, t) < .5 ? 1 : -1, [x, z] = at(t, s * (r.w / 2 + 1.9)); P(x, z, 'bed', { yaw: yawOf(s), wall: 2.1, road: 1, corner: 8, urban: 1 }); } } }
   for (let t = tOf(-1205), e = tOf(-2560); t < e; t += 45) { const [x, z, nx, nz] = mtnAt(t, -8.75); P(x, z, 'steel', { yaw: Math.atan2(nx, nz), wall: .5, road: .5, corner: 5 }); } // Mountain Road's steel lamps, south side
   for (const [x, z, n, o] of planLife(data, ctx.terrain.main)?.objs || []) if (!low || (o.out ? /^(lantern.?|bin|bench)$/ : /^(lantern.?|bin|bench|grate|planterd|psign|umb|cset|mail|hydrant)$/).test(n)) P(x, z, n, o); // the planned part of Main Street
-  for (const [x, z, n, yaw, o] of [...SPOTS, ...MSPOTS, ...chpSpots(), ...vhSpots(), ...kilSpots(), ...twinSpots()]) P(x, z, n, { yaw, wall: .8, road: .5, ...(n === 'stakes' ? { any: 1 } : null), ...o }); // Hildegard Drive
+  for (const [x, z, n, yaw, o] of [...SPOTS, ...MSPOTS, ...chpSpots(), ...mplSpots(), ...vhSpots(), ...kilSpots(), ...twinSpots()]) P(x, z, n, { yaw, wall: .8, road: .5, ...(n === 'stakes' ? { any: 1 } : null), ...o }); // Hildegard Drive
   // surveyed lamps: baskets of pink petunias on the north side of Champlain Street, bright blue posts around Magnetic Hill
   for (const r of data.roads) { const n = r.name || '', ch = /Champlain/.test(n) && r.p[0] > 1100 && r.p[0] < 1800 && r.p[1] < -500, mm = !ch && /Magic Mountain Road/.test(n); if (!ch && !mm) continue; let run = 12; for (let i = 0; i < r.p.length - 2; i += 2) { const ax = r.p[i], az = r.p[i + 1], dx = r.p[i + 2] - ax, dz = r.p[i + 3] - az, Ls = Math.hypot(dx, dz); if (Ls < .3) continue; for (; run < Ls; run += ch ? 36 : 46) { const s = ch ? (dx > 0 ? -1 : 1) : (dx + dz * .2 > 0 ? -1 : 1), off = s * (r.w / 2 + (ch ? 3.6 : 1.6)), x = ax + dx * run / Ls - dz / Ls * off, z = az + dz * run / Ls + dx / Ls * off; if (mm && !HILL(x, z)) continue; P(x, z, ch ? 'pinklamp' : 'bluelamp', { yaw: Math.atan2(dz * s, -dx * s), wall: 1, road: .7 }); } run -= Ls; } }
   for (const [n, x, z] of [['hydrantr', -6605.3, -1811.0], ['hydrantr', -6695.2, -1877.0], ['hydrantr', -6780.2, -1940.1], ['hydrantr', -6870.2, -2006.9], ['stop', -7108.2, -2184.5]]) P(x, z, n, { yaw: -.64, wall: .8, road: .5 }); // Ryan Street, surveyed
