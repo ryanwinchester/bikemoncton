@@ -5,7 +5,7 @@ import sys, json
 from playwright.sync_api import sync_playwright
 PORT = sys.argv[1] if len(sys.argv) > 1 else '5199'; Q = {'both': ['high', 'low']}.get(sys.argv[2] if len(sys.argv) > 2 else 'both', [sys.argv[2]] if len(sys.argv) > 2 else [])
 JS = '''async()=>{const c=__ctx,B=c.buildings,D=c.data,city=B.city,T=c.terrain,P=c.player.pos,cam=c.camera,ST=/Main Street|Mountain Road|Champlain|St\\.? ?George|Saint-George/;
-B.settle();const jobs=[];for(let i=0;i<D.buildings.length;i++){const p=city.plan(i);if(!p.E||p.kind==='none'||!(p.gs===1||p.gs===2))continue;const W=[];for(const e of p.E){if(e.party||e.front<1||e.l<1.2)continue;const mx=(e.ax+e.bx)/2,mz=(e.az+e.bz)/2;W.push(e)}
+B.settle();const jobs=[];for(let i=0;i<D.buildings.length;i++){const p=city.plan(i);if(!p.E||p.kind==='none'||!(p.gs===1||p.gs===2))continue;const W=[];for(const e of p.E){if(e.party||e.l<1.2||e.front<1&&!p.cut?.[p.E.indexOf(e)]?.some(c=>c[2].g))continue;const mx=(e.ax+e.bx)/2,mz=(e.az+e.bz)/2;W.push(e)}
  if(!W.length||!D.nearestRoad(city.cx[i],city.cz[i],90,r=>r.car&&ST.test(r.name||'')))continue;jobs.push([i,p,W])}
 const C=2,out={buildings:jobs.length,walls:0,rays:0,open:[]};
 for(const d of [10,40,120])for(const [i,p,W] of jobs){const F=W.reduce((a,b)=>b.l>a.l?b:a),px=(F.ax+F.bx)/2+F.nx*d,pz=(F.az+F.bz)/2+F.nz*d;P.set(px,T.heightAt(px,pz),pz);cam.position.set(px,P.y+1.7,pz);B.settle();B.shops.tick();
@@ -22,9 +22,9 @@ with sync_playwright() as p:
         g = b.new_page(viewport={'width': 320, 'height': 200}); g.set_default_timeout(3000000); g.on('pageerror', lambda e: print('ERR', e)); g.add_init_script('window.__keepGeometry=true')
         g.goto(f'http://localhost:{PORT}/?shot=1&mods=terrain,buildings&q={q}&x=-700&z=250'); g.wait_for_function('window.__ready', timeout=600000)
         r = g.evaluate(JS); o = r.pop('open'); bad += len(o); print(q, r, 'open rays:', len(o), 'in', len({x[0] for x in o}), 'buildings', flush=True)
-        seen = set()
-        for x in o:
-            if (x[0], x[1]) not in seen: seen.add((x[0], x[1])); print('   building %d from %d m: open %.1f of %.1f m along, at (%.1f, %.1f) %s' % tuple(x))
+        by = {}
+        for x in o: by.setdefault(x[0], []).append(x)
+        for k, v in list(by.items())[:40]: print('   building %d (%s): %d rays, from %s m, first at %.1f of %.1f m along a wall, (%.1f, %.1f)' % (k, v[0][6], len(v), '/'.join(str(d) for d in sorted({x[1] for x in v})), *v[0][2:6]))
         g.close()
     b.close()
 sys.exit(1 if bad else 0)

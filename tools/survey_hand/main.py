@@ -32,8 +32,10 @@ HAND = {
 97912540: dict(H=5.6, w='punch', t='6b3c2a', par=.5, g=dict(k='shop', h=4.2, c='e9e8e3'), z=[dict(s='S', a=.62, b=1, m='smooth', c='a98b6c')], o=dict(p=.1), hv=4),
 97912537: dict(H=10.8, w='square', p=.3, t='6a3627', wo=dict(bay=2.6, ww=.95, wh=1, sill=1.3), g=None, cop='2b2928', par=.4, x=[['pan', 'W', .15, .85, 3.5, 9, 'd7cfb8', .08]], o=dict(p=.25)),
 # ---- south side
-97337250: dict(H=5.6, t='ddd3bd', par=1, gs='NW', g=dict(k='shop', h=4.2, c='5b3d2c'), w='none', cor='plain', cc='ddd3bd', o=dict(p=0), hv=12,
-  x=[['up', 'N', .2, 11, 2.6, 'tri', 'ddd3bd'], ['up', 'N', .78, 11, 2.6, 'tri', 'ddd3bd'], ['up', 'W', .12, 13, 2.9, 'tri', 'ddd3bd'], ['up', 'W', .3, 13, 2.9, 'tri', 'ddd3bd'], ['up', 'W', .72, 13, 2.9, 'tri', 'ddd3bd'], ['awn', 'N', .08, .92, 3.6, '4a3226', 1.6, .9], ['awn', 'W', .05, .4, 3.6, '4a3226', 1.6, .9], ['awn', 'W', .55, .95, 3.6, '4a3226', 1.6, .9]]),
+97337250: dict(H=5.6, t='ddd3bd', par=1, gs='NWE',  # E: the lot on that side is not in the survey, shopfronts there by the owner's wish
+   g=dict(k='shop', h=4.2, c='5b3d2c'), w='none', cor='plain', cc='ddd3bd', o=dict(p=0), hv=12,
+  x=[['up', 'N', .2, 11, 2.6, 'tri', 'ddd3bd'], ['up', 'N', .78, 11, 2.6, 'tri', 'ddd3bd'], ['up', 'W', .12, 13, 2.9, 'tri', 'ddd3bd'], ['up', 'W', .3, 13, 2.9, 'tri', 'ddd3bd'], ['up', 'W', .72, 13, 2.9, 'tri', 'ddd3bd'], ['awn', 'N', .08, .92, 3.6, '4a3226', 1.6, .9], ['awn', 'W', .05, .4, 3.6, '4a3226', 1.6, .9], ['awn', 'W', .55, .95, 3.6, '4a3226', 1.6, .9],
+     ['up', 'E', .14, 13, 2.9, 'tri', 'ddd3bd'], ['up', 'E', .55, 13, 2.9, 'tri', 'ddd3bd'], ['up', 'E', .8, 13, 2.9, 'tri', 'ddd3bd'], ['awn', 'E', .03, .27, 3.6, '4a3226', 1.6, .9], ['awn', 'E', .42, .92, 3.6, '4a3226', 1.6, .9]]),
 97337644: dict(H=9.2, t='8a5340', w='square', wo=dict(bay=6.2, ww=1.35, wh=1.6, sill=1.2, k=2, gap=.3), g=None, gs='', o={}, par=.7, cor='thin', cc='8f8880', z=[dict(s='W', a=.0, b=.35, g=dict(k='glass', h=4.4, c='8a5340'))],
   x=[['pan', 'N', .02, .055, 2.6, 8.6, 'b3202a', .35], ['pan', 'E', .93, .965, 2.6, 8.6, 'b3202a', .35]]),
 560099475: dict(H=7.8, m='smooth', c='73777a', t='202224', w='square', wo=dict(bay=4.6, ww=1, wh=1.1, sill=1.2, k=2, gap=.25), par=.5, gs='N', g=dict(k='win', h=3.8, w='square', c='202224', wo=dict(bay=4.6, ww=1.1, wh=1.7, sill=.7, k=2, gap=.25)), o=dict(p=1), z=[dict(s='N', tp=dict(m='rib', c='41464a', w='square', wo=dict(bay=4.6, ww=1, wh=1.1, sill=1.2, k=2, gap=.25)))],
