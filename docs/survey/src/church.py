@@ -1,0 +1,15 @@
+#!/usr/bin/env python3
+"""Writes docs/survey/church.json and queen.json from the rows kept in tools/survey_hand/church.py."""
+import importlib.util, os, re
+R = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', '..')
+def load(n, p): q = importlib.util.spec_from_file_location(n, p); m = importlib.util.module_from_spec(q); q.loader.exec_module(m); return m
+W = load('survey_write', R+'/tools/survey-write.py'); H = load('hand_church', R+'/tools/survey_hand/church.py')
+SRC = 'Mapillary (walk of 30 May 2014, ride of 13 June 2019), KartaView 121829, 123831, 1324945, 2058866, 121431, 121312, 122613; historicplaces.ca; Wikimedia Commons; an owner\'s rental page and listing texts'
+STREET = {
+ 'church': {'lanes': 'residential part (z -68 to -761): 2 lanes, about 8.4 m; no centre line below Queen, yellow line north of it; tertiary north of Mountain Road, not seen', 'sidewalks': 'both sides, straight behind the kerbs, concrete; clay brick from Main Street to the lane at z -135', 'poles': 'wooden line on the WEST side from the lane to Queen, on the EAST side above Queen (89 Church, Commons photo); slate lantern posts below the lane', 'signals': 'yellow flasher and four-way stop at Queen', 'bridges': 'concrete beam bridge over Wheeler Boulevard, seen from below (KartaView 121431)'},
+ 'queen': {'lanes': '2 lanes, about 8.4-9 m, one unbroken yellow line from Robinson to Steadman', 'sidewalks': 'both sides, straight behind the kerbs', 'poles': 'wooden line on the SOUTH side from Robinson to Botsford; from there east steel cobra lamps on the SOUTH side and no wires', 'trees': "large maples on the lawn of St. George's and at the lodge; none in front of the two sandstone churches", 'lots': 'gravel parking lot north side from Alma to Botsford; lots both sides from Orange Lane to Lewis'}}
+GAPS = {'church': ['z -230 to -430: only the heritage houses 88 and 89', 'z -470 to -740: 134 and 140 seen, two more by listing text', 'north of Mountain Road (z -780 to -1484): only the Hester Street apartments; nothing driven', 'the clinic at 1080 Mountain and the high school belong to mountain.md'], 'queen': ['west of Robinson Street (x -385 to -215): only 201 and 191 Queen', '45 Lewis (1576464753) is under construction', 'three houses south of Queen near Alma seen in 2014 are gone from the map', 'the cream block at Steadman seen in 2019 is not on the map']}
+for a, S in (('church', H.CH), ('queen', H.QU)):
+    out = [W.B(i, r['f'], r['kind'], src=r['src'], date=', '.join(sorted(set(re.findall(r'20\d\d', r['src'])))) or 'undated', conf=r['conf'], cladding={'main': {'mat': r['mat'], 'col': '#'+r['col']}}, note=r['note']) for i, r in S['ROWS'].items()]
+    W.save(a, {'seen': len(out), 'total': len(out)+len(S['STATS']), 'high_confidence': sum(o['confidence'] == 'high' for o in out), 'years': '2014, 2019, 2017-2022', 'sources': SRC, 'gaps': GAPS[a], 'colour_note': 'by eye; the 2014 walk was at dusk under cloud'}, out, STREET[a])
+    print(a, 'unseen houses by shares', len(S['STATS']))

@@ -1,0 +1,300 @@
+{
+ "area": "queen",
+ "coverage": {
+  "seen": 16,
+  "total": 19,
+  "high_confidence": 12,
+  "years": "2014, 2019, 2017-2022",
+  "sources": "Mapillary (walk of 30 May 2014, ride of 13 June 2019), KartaView 121829, 123831, 1324945, 2058866, 121431, 121312, 122613; historicplaces.ca; Wikimedia Commons; an owner's rental page and listing texts",
+  "gaps": [
+   "west of Robinson Street (x -385 to -215): only 201 and 191 Queen",
+   "45 Lewis (1576464753) is under construction",
+   "three houses south of Queen near Alma seen in 2014 are gone from the map",
+   "the cream block at Steadman seen in 2019 is not on the map"
+  ],
+  "colour_note": "by eye; the 2014 walk was at dusk under cloud"
+ },
+ "buildings": [
+  {
+   "osm": 360438592,
+   "x": -43,
+   "z": -174,
+   "name": "Central United Church",
+   "storeys": 1,
+   "type": "church",
+   "cladding": {
+    "main": {
+     "mat": "stone",
+     "col": "#574d40"
+    }
+   },
+   "note": "Central United: soot-black rock-faced sandstone, crow-stepped gables, two gabled porches with stone stairs on Church Street, tower at the north-west corner",
+   "source": "historicplaces.ca 4948, Mapillary (May 2014)",
+   "imagery_date": "2014",
+   "confidence": "high"
+  },
+  {
+   "osm": 553292029,
+   "x": 34,
+   "z": -256,
+   "storeys": 2,
+   "type": "lodge",
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#8a432f"
+    }
+   },
+   "note": "Masonic Temple, 115 Queen: red-brown brick, round windows in stone rings above, sashes under blind arches below, columned porch with balustrade, front to Queen Street",
+   "source": "historicplaces.ca 4013, Wikimedia Commons (2020-2022), Mapillary (May 2014)",
+   "imagery_date": "2014, 2020, 2022",
+   "confidence": "high"
+  },
+  {
+   "osm": 559786235,
+   "x": 157,
+   "z": -284,
+   "name": "St. Bernard's Rectory",
+   "storeys": 2,
+   "type": "rectory",
+   "cladding": {
+    "main": {
+     "mat": "stone",
+     "col": "#7a6a4c"
+    }
+   },
+   "note": "St. Bernard's rectory: tan-brown stone, castle tower on the Queen Street corner, stepped gable, arched porch; faces Botsford Street",
+   "source": "Wikimedia Commons (2020-2022)",
+   "imagery_date": "2020, 2022",
+   "confidence": "high"
+  },
+  {
+   "osm": 560099356,
+   "x": -291,
+   "z": -147,
+   "storeys": 2,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "siding",
+     "col": "#eeede8"
+    }
+   },
+   "note": "201 Queen: white house, round corner turret with pointed cap, steep gables, glazed porches; hotel parking around it",
+   "source": "historicplaces.ca 9643",
+   "imagery_date": "undated",
+   "confidence": "high"
+  },
+  {
+   "osm": 559786231,
+   "x": 3,
+   "z": -190,
+   "storeys": 2,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#5f7382"
+    }
+   },
+   "note": "corner of Church: blue-grey two-storey house, hipped charcoal roof, white trim, cars in front",
+   "source": "Mapillary (May 2014)",
+   "imagery_date": "2014",
+   "confidence": "high"
+  },
+  {
+   "osm": 559786230,
+   "x": 56,
+   "z": -188,
+   "storeys": 2,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#2c4788"
+    }
+   },
+   "note": "corner of Alma: bright blue foursquare, hipped roof with dormer, cream-trimmed front porch",
+   "source": "Mapillary (May 2014)",
+   "imagery_date": "2014",
+   "confidence": "high"
+  },
+  {
+   "osm": 674109644,
+   "x": -82,
+   "z": -161,
+   "storeys": 2,
+   "type": "building",
+   "cladding": {
+    "main": {
+     "mat": "smooth",
+     "col": "#d8bb84"
+    }
+   },
+   "note": "154 Queen, manse of Central United: cream stucco on red stone, hipped roof with dormers, two-storey veranda with white columns and balusters on the west half",
+   "source": "historicplaces.ca 5411, Mapillary (May 2014)",
+   "imagery_date": "2014",
+   "confidence": "high"
+  },
+  {
+   "osm": 560099268,
+   "x": -95,
+   "z": -155,
+   "storeys": 3,
+   "type": "building",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#4f7e96"
+    }
+   },
+   "note": "three-storey siding block, teal blue with white trim, flat roof",
+   "source": "Mapillary (May 2014)",
+   "imagery_date": "2014",
+   "confidence": "medium"
+  },
+  {
+   "osm": 321476693,
+   "x": -114,
+   "z": -138,
+   "storeys": 3,
+   "type": "building",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#c6c4ba"
+    }
+   },
+   "note": "three-storey grey-white siding block seen from the north-east",
+   "source": "Mapillary (May 2014)",
+   "imagery_date": "2014",
+   "confidence": "low"
+  },
+  {
+   "osm": 553292566,
+   "x": 318,
+   "z": -344,
+   "storeys": 1,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#eae9e3"
+    }
+   },
+   "note": "low white house with dark roof and shutters behind the parking lot",
+   "source": "Mapillary (Jun 2019)",
+   "imagery_date": "2019",
+   "confidence": "medium"
+  },
+  {
+   "osm": 553292550,
+   "x": 405,
+   "z": -362,
+   "storeys": 2,
+   "type": "building",
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#7a3526"
+    }
+   },
+   "note": "red brick foursquare, hipped brown roof, white two-storey galleries at the street corner",
+   "source": "Mapillary (Jun 2019)",
+   "imagery_date": "2019",
+   "confidence": "high"
+  },
+  {
+   "osm": 553292549,
+   "x": 419,
+   "z": -363,
+   "storeys": 3,
+   "type": "building",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#a09b86"
+    }
+   },
+   "note": "three-storey block in olive-grey siding, white galleries on every floor",
+   "source": "Mapillary (Jun 2019)",
+   "imagery_date": "2019",
+   "confidence": "high"
+  },
+  {
+   "osm": 553292548,
+   "x": 411,
+   "z": -380,
+   "storeys": 2,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#e9e8e2"
+    }
+   },
+   "note": "white house, dark roof, red chimney",
+   "source": "Mapillary (Jun 2019)",
+   "imagery_date": "2019",
+   "confidence": "medium"
+  },
+  {
+   "osm": 553292568,
+   "x": 430,
+   "z": -317,
+   "storeys": 2,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "cedar",
+     "col": "#4b4038"
+    }
+   },
+   "note": "dark brown shingled house, gable to the west, wooden stairs outside",
+   "source": "Mapillary (Jun 2019)",
+   "imagery_date": "2019",
+   "confidence": "high"
+  },
+  {
+   "osm": 553292569,
+   "x": 438,
+   "z": -299,
+   "storeys": 3,
+   "type": "building",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#e6e6e1"
+    }
+   },
+   "note": "white three-storey house with low gabled roof, galleries on the east side",
+   "source": "Mapillary (Jun 2019)",
+   "imagery_date": "2019",
+   "confidence": "high"
+  },
+  {
+   "osm": 559786243,
+   "x": 391,
+   "z": -291,
+   "storeys": 2,
+   "type": "building",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#ab9f86"
+    }
+   },
+   "note": "taupe siding apartments with wooden galleries under a low brown gable roof",
+   "source": "Mapillary (Jun 2019)",
+   "imagery_date": "2019",
+   "confidence": "high"
+  }
+ ],
+ "street": {
+  "lanes": "2 lanes, about 8.4-9 m, one unbroken yellow line from Robinson to Steadman",
+  "sidewalks": "both sides, straight behind the kerbs",
+  "poles": "wooden line on the SOUTH side from Robinson to Botsford; from there east steel cobra lamps on the SOUTH side and no wires",
+  "trees": "large maples on the lawn of St. George's and at the lodge; none in front of the two sandstone churches",
+  "lots": "gravel parking lot north side from Alma to Botsford; lots both sides from Orange Lane to Lewis"
+ }
+}

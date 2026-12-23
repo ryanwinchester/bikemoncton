@@ -12,6 +12,8 @@ import { MIL_LOTS } from '../core/millennium.js';
 import { STG_LOTS } from '../core/stgeorge.js';
 import { CHP_LOTS } from '../core/champlain.js';
 import { ELM_LOTS } from '../core/elmwood.js';
+import { SHED_LOTS } from '../core/shediac.js';
+import { KIL_LOTS } from '../core/killam.js';
 export const G = 0, K = 1, FS = 2, FA = 3, FB = 4, P = 5, U = 6, KF = 7, S = 8, W0 = 9, WY = 13, RI = 14, HW = 15, NF = 16; // ground, kerb lift, street/asphalt/ballast distance, sidewalk, paved frontage, kerbed, along-road, 4 ground weights, water level, road, half width
 export const MSW = 12.5; // paved right up to the shopfronts on the planned part of Main Street
 export const KERB = .15, SW0 = 1.3, SW1 = 2.95, PATH_LIFT = .02, NOWATER = -1000;
@@ -36,7 +38,7 @@ export function createField(data, net, raw, main) {
   // ---------- polygons whose outline matters: water, asphalt lots ----------
   const polys = [], ph = new Hash(32), add = (kind, rings, pad) => { const id = polys.length; let a = 1e9, b = 1e9, c = -1e9, d = -1e9; const E = []; for (const r of rings) for (let i = 0, n = r.length; i < n; i += 2) { const x = r[i], z = r[i + 1], x2 = r[(i + 2) % n], z2 = r[(i + 3) % n]; if (x === x2 && z === z2) continue; a = Math.min(a, x); c = Math.max(c, x); b = Math.min(b, z); d = Math.max(d, z); ph.add(x, z, x2, z2, 0, edges.length); edges.push({ id, x, z, x2, z2 }); E.push(x, z, x2, z2); } polys.push({ kind, b: [a, b, c, d], E: new Float64Array(E) }); }, edges = [];
   for (const w of raw.waters) add(0, w.map(r => r.map(v => v / 10)));
-  const lots = data.areas.filter(a => (a.t.amenity === 'parking' && !['underground', 'multi-storey', 'rooftop'].includes(a.t.parking)) || a.t.amenity === 'fuel' || a.t['area:highway'] === 'service' || (a.t.highway === 'service')); for (const a of lots) add(1, [a.p, ...(a.h || [])]); for (const p of [...MTN_LOTS, ...LEW_LOTS, ...ELM_LOTS, ...MCL_LOTS, ...MIL_LOTS, ...CHP_LOTS]) add(1, [p]); for (const p of STG_LOTS) add(1, [p]);
+  const lots = data.areas.filter(a => (a.t.amenity === 'parking' && !['underground', 'multi-storey', 'rooftop'].includes(a.t.parking)) || a.t.amenity === 'fuel' || a.t['area:highway'] === 'service' || (a.t.highway === 'service')); for (const a of lots) add(1, [a.p, ...(a.h || [])]); for (const p of [...MTN_LOTS, ...LEW_LOTS, ...ELM_LOTS, ...MCL_LOTS, ...MIL_LOTS, ...CHP_LOTS, ...SHED_LOTS, ...KIL_LOTS]) add(1, [p]); for (const p of STG_LOTS) add(1, [p]);
   const inside = (p, x, z) => { let c = false; const E = p.E; for (let i = 0; i < E.length; i += 4) if ((E[i + 1] > z) !== (E[i + 3] > z) && x < (E[i + 2] - E[i]) * (z - E[i + 1]) / (E[i + 3] - E[i + 1]) + E[i]) c = !c; return c; };
   const polyCell = new Hash(256); polys.forEach((p, i) => polyCell.add(p.b[0], p.b[1], p.b[2], p.b[3], 0, i));
   // ---------- driveways, crossings, creeks, dykes ----------

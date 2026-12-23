@@ -1,0 +1,17 @@
+import sys, os; R = os.path.join(os.path.dirname(os.path.abspath(__file__)), '../../..'); sys.path[:0] = [R+'/tools', R+'/tools/survey_hand']
+from importlib import import_module
+W = import_module('survey-write'); H = import_module(sys.argv[1] if len(sys.argv) > 1 else 'killam'); B = W.B
+MAT = dict(rib='ribbed metal', board='board', cedar='shingle')
+def entry(i, v, date):
+    e, st, ty, src, conf, note = v; r = e.get('r') or {}; form = {'hip': 'hip', 'gable': 'gable'}.get(r.get('k')) or ('hip' if e.get('end') == 2 else 'gable') if e.get('house') or r else 'flat'
+    k = dict(cladding={'main': {'mat': MAT.get(e['m'], e['m']), 'col': '#'+e['c']}, 'trim': {'mat': 'vinyl', 'col': '#'+(e.get('t') or 'f0efea')}}, roof={'form': form, 'col': '#'+(e.get('rc') or r.get('c') or '8b8780')})
+    if note: k['note'] = note
+    return B(i, st, ty, src=src, date=date, conf=conf, **k)
+if __name__ == '__main__':
+    KV = 'KartaView 162366/'; b = [entry(i, v, '2017-04') for i, v in H.SEEN.items()]
+    b += [B(9365803, 3.5, 'arena and trade show halls', src='City of Moncton page; qmjhlarenaguide.com; KartaView 162366/401', date='2005-2017', conf='high', massing='two long low halls joined by a brick lobby in the fold on the east side; arena roof rises in a hump; stairs up a grass bank to the side doors', cladding={'main': {'mat': 'brick', 'col': '#8a5540'}, 'band': {'mat': 'dark bronze ribbed metal', 'col': '#45453d'}}, features=['five flags', 'white name board on the corner'], note='heights by eye'),
+      B(71270402, 2, 'industrial halls with shops', src=KV+'399-402; KartaView 121312/167; KartaView 162418/174', date='2017-04', conf='high', height_m=11, cladding={'main': {'mat': 'ribbed metal', 'col': '#27405e'}}, massing='two sheds with pale roofs falling to the road, then a flat blue block with small upper windows and a dark higher part'),
+      B(673982410, 1, 'steel dealer', src='KartaView 121312/167,170', date='2017-04', conf='high', height_m=11, cladding={'main': {'mat': 'ribbed metal', 'col': '#27405e'}}, features=['Metalium, Steel and Aluminum on the high box', 'gabled office of brick and blue panels, number 300']),
+      B(674020526, 1, 'building supply store', src=KV+'357,359; Home Hardware store page (170 Killam Drive)', date='2017-04', conf='high', cladding={'main': {'mat': 'ribbed metal', 'col': '#e3e4e1'}, 'band': {'mat': 'metal', 'col': '#b5282d'}}, features=['stone-coloured piers round the entrance'], note='seen at an angle from the roundabout')]
+    W.save('killam', {'seen': len(b), 'total': len(b)+len(H.STATS), 'years': '2017 (KartaView both ways), 2018 at the highway', 'gaps': ['x -2775 to -2860, both sides: only from a distance', 'shops may have changed since 2017', 'roundabout island and Russ Howard Drive side']}, b,
+      {'lanes': 'Mountain Road to the roundabout: one lane and one bicycle lane each way, broken yellow line. Roundabout to the highway: shared left-turn lane between yellow lines, bicycle lanes', 'width_m': '10 east of the roundabout, about 13 west of it (by eye)', 'sidewalks': 'east of the roundabout both sides behind a grass strip; west of it only the north side; asphalt trail on the south side from the signals west', 'poles': 'main line with crossarms and lamps on the SOUTH side as far as x -4150, then on the north side; second lower cable line on the north side', 'signals': 'at the Coliseum entrance (x -4044) and Mountain Road', 'south_side': 'industrial: yards, billboards, open rough field between x -3640 and -3460', 'unseen_first_row': H.STATS})

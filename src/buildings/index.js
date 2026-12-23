@@ -39,8 +39,10 @@ export async function create(ctx) {
   // landmarks: built once, nearest first, always visible
   const P = ctx.player.pos, lm = LANDMARKS.map(m => ({ m, d: 0, o: null, tall: !low || TALL.test(m.name) || m.ids.some(id => { const b = data.buildings[city.byId.get(id)], t = b && b.t; return t && (parseFloat(t.height) > 20 || +t['building:levels'] > 6); }) })); let lj = null; const LR = LEAN.tier > 1 ? 650 : 1000;
   const thin = () => { for (const l of lm) if (!l.tall && l.o && (l.m.x - P.x) ** 2 + (l.m.z - P.z) ** 2 > (LR * 1.35) ** 2) { l.o.removeFromParent(); l.o.traverse(c => { if (c.geometry) c.geometry.dispose(); if (c.userData.slots) for (const s of c.userData.slots) signs.release(s); }); l.o = l.q = null; } }; // phones keep only the landmarks around the rider, and the tall ones
-  function* landmark(l) { const B = new Buf(16384), S = [], g = new THREE.Group(), T = landmarkT(B, S); B.front = shops.hook(l.m); const r = l.m.build(T); if (r && r.next) while (!r.next().done) yield; const m = B.build(mat); if (m) g.add(m); yield; const Q = []; for (const s of S) { s.slot = signs.slot(s.text); if (s.slot >= 0) Q.push(s); } const q = signs.mesh(Q); if (q) g.add(q); group.add(g); l.o = g; l.q = q; }
-  const lettering = () => { for (const l of lm) if (l.q) l.q.visible = (l.m.x - ctx.player.pos.x) ** 2 + (l.m.z - ctx.player.pos.z) ** 2 < 360000; }; // names on landmarks are not legible beyond 600 m: spares a draw each
+  function* landmark(l) { const B = new Buf(16384), S = [], g = new THREE.Group(), T = landmarkT(B, S); B.front = shops.hook(l.m); const r = l.m.build(T); if (r && r.next) while (!r.next().done) yield; const m = B.build(mat); if (m) g.add(m); yield; group.add(g); l.o = g; l.S = S; l.q = null; }
+  // names on landmarks are not legible beyond 600 m, and the sign boards of all landmarks together are more than there are layers: letter only those nearby and give the layers back
+  const letter = l => { const Q = []; for (const s of l.S) { s.slot = signs.slot(s.text); if (s.slot >= 0) Q.push(s); } const q = signs.mesh(Q); if (q) l.o.add(q); l.q = q; }, unletter = l => { l.q.removeFromParent(); l.q.geometry.dispose(); for (const s of l.q.userData.slots) signs.release(s); l.q = null; };
+  const lettering = all => { for (const l of lm) if (l.o && l.S?.length) { const d = (l.m.x - P.x) ** 2 + (l.m.z - P.z) ** 2; if (l.q) { if (d > 490000) unletter(l); else l.q.visible = d < 360000; } } for (const l of lm) if (l.o && l.S?.length && !l.q && (l.m.x - P.x) ** 2 + (l.m.z - P.z) ** 2 < 360000) { letter(l); if (!all) return; } };
   function landmarks(budget) { const t0 = performance.now(); for (;;) { if (!lj) { let best = null, bd = 1e12; for (const l of lm) if (!l.o && !l.bad) { const d = (l.m.x - ctx.player.pos.x) ** 2 + (l.m.z - ctx.player.pos.z) ** 2; if (d < bd && (l.tall || d < LR * LR)) { bd = d; best = l; } } if (!best) return true; lj = { l: best, g: landmark(best) }; } try { if (lj.g.next().done) lj = null; } catch (e) { console.error('[buildings] landmark', lj.l.m.name, e); lj.l.bad = 1; lj = null; } if (performance.now() - t0 > budget) return false; } }
   signs.ready = true;
   const hit = { nx: 0, nz: 0, depth: 0 };
@@ -57,6 +59,6 @@ export async function create(ctx) {
   return {
     collide, city, group, shops,
     update() { shops.tick(); lettering(); if (low && ++tk % 90 === 0) thin(); let b = 2.6; const t = performance.now(), left = () => Math.max(0, b - (performance.now() - t)); reveal(false); if (!mid.update(P.x, P.z, left())) return; if (!shops.update(P.x, P.z, left())) return; if (!near.update(P.x, P.z, left())) return; if (!landmarks(left())) return; far.update(P.x, P.z, left()); },
-    settle() { if (low) thin(); mid.settle(P.x, P.z); reveal(true); shops.settle(P.x, P.z); near.settle(P.x, P.z); landmarks(1e9); lettering(); far.settle(P.x, P.z); reveal(true); },
+    settle() { if (low) thin(); mid.settle(P.x, P.z); reveal(true); shops.settle(P.x, P.z); near.settle(P.x, P.z); landmarks(1e9); lettering(true); far.settle(P.x, P.z); reveal(true); },
   };
 }

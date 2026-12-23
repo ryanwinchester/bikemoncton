@@ -1,0 +1,1737 @@
+{
+ "area": "killam",
+ "coverage": {
+  "seen": 67,
+  "total": 117,
+  "years": "2017 (KartaView both ways), 2018 at the highway",
+  "gaps": [
+   "x -2775 to -2860, both sides: only from a distance",
+   "shops may have changed since 2017",
+   "roundabout island and Russ Howard Drive side"
+  ]
+ },
+ "buildings": [
+  {
+   "osm": 674020493,
+   "x": -2664,
+   "z": -1394,
+   "storeys": 2.5,
+   "type": "restaurant",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#cdb27c"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f3f2ee"
+    }
+   },
+   "roof": {
+    "form": "hip",
+    "col": "#37383b"
+   },
+   "note": "tan house with a brick shopfront, red curtains, white sign board; hipped dormer on the roof",
+   "source": "KartaView 162366/339",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 674021104,
+   "x": -2687,
+   "z": -1380,
+   "storeys": 2,
+   "type": "four-square house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#eeede6"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f3f2ee"
+    }
+   },
+   "roof": {
+    "form": "hip",
+    "col": "#2f3033"
+   },
+   "note": "bushes hide the front",
+   "source": "KartaView 162366/339",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 674020896,
+   "x": -2698,
+   "z": -1374,
+   "storeys": 2,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#efe9da"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#6b3f30"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#303134"
+   },
+   "note": "brown trim, covered porch",
+   "source": "KartaView 162366/339",
+   "imagery_date": "2017-04",
+   "confidence": "medium"
+  },
+  {
+   "osm": 674020174,
+   "x": -2714,
+   "z": -1363,
+   "storeys": 1.5,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#eeeeea"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f3f2ee"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#77776f"
+   },
+   "note": "flat-roofed porch wing with rust-red posts",
+   "source": "KartaView 162366/341",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 674019965,
+   "x": -2728,
+   "z": -1356,
+   "storeys": 2,
+   "type": "four-square house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#6f8890"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f3f2ee"
+    }
+   },
+   "roof": {
+    "form": "hip",
+    "col": "#4b4e50"
+   },
+   "note": "white corner porch",
+   "source": "KartaView 162366/341",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 674021026,
+   "x": -2741,
+   "z": -1345,
+   "storeys": 1,
+   "type": "bungalow",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#e6e6e0"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f3f2ee"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#55575a"
+   },
+   "note": "only an eave behind cedars",
+   "source": "KartaView 162366/342",
+   "imagery_date": "2017-04",
+   "confidence": "low"
+  },
+  {
+   "osm": 674020904,
+   "x": -2764,
+   "z": -1330,
+   "storeys": 1.5,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#6a4a38"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f3f2ee"
+    }
+   },
+   "roof": {
+    "form": "hip",
+    "col": "#48494c"
+   },
+   "note": "brown siding, white trim, several dormers",
+   "source": "KartaView 162366/342",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 674020182,
+   "x": -2775,
+   "z": -1322,
+   "storeys": 2,
+   "type": "house with a small business",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#e6dcc0"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f3f2ee"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#6b3a34"
+   },
+   "note": "dark red porch roof, white stairs, hanging sign",
+   "source": "KartaView 162366/343",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 674019974,
+   "x": -2791,
+   "z": -1317,
+   "storeys": 2,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#e2e2dc"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f3f2ee"
+    }
+   },
+   "roof": {
+    "form": "hip",
+    "col": "#3a3b3e"
+   },
+   "note": "dark hipped roof behind a large tree",
+   "source": "KartaView 162366/343",
+   "imagery_date": "2017-04",
+   "confidence": "low"
+  },
+  {
+   "osm": 674020592,
+   "x": -2805,
+   "z": -1308,
+   "storeys": 1,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#eae6d8"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f3f2ee"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#57483f"
+   },
+   "source": "KartaView 162366/343",
+   "imagery_date": "2017-04",
+   "confidence": "low"
+  },
+  {
+   "osm": 674020605,
+   "x": -2822,
+   "z": -1298,
+   "storeys": 2,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#e8dcae"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f3f2ee"
+    }
+   },
+   "roof": {
+    "form": "hip",
+    "col": "#8a3a3c"
+   },
+   "note": "yellow with a red roof line, far off",
+   "source": "KartaView 162366/343",
+   "imagery_date": "2017-04",
+   "confidence": "low"
+  },
+  {
+   "osm": 674019985,
+   "x": -2941,
+   "z": -1229,
+   "storeys": 1,
+   "type": "brick bungalow with carport",
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#d6cdb2"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f3f2ee"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#2c2b2d"
+   },
+   "note": "pale brick, chain-link fence at the corner",
+   "source": "KartaView 162366/348",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 674020404,
+   "x": -2953,
+   "z": -1215,
+   "storeys": 2,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "shingle",
+     "col": "#8f928f"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f3f2ee"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#35363a"
+   },
+   "note": "behind a tree",
+   "source": "KartaView 162366/349",
+   "imagery_date": "2017-04",
+   "confidence": "medium"
+  },
+  {
+   "osm": 674021123,
+   "x": -2964,
+   "z": -1204,
+   "storeys": 1.5,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#ece4c6"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f3f2ee"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#5b463a"
+   },
+   "note": "low cream house, red-painted base and fence",
+   "source": "KartaView 162366/348,349",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 674020834,
+   "x": -2974,
+   "z": -1192,
+   "storeys": 2,
+   "type": "four-square house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#93948a"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f3f2ee"
+    }
+   },
+   "roof": {
+    "form": "hip",
+    "col": "#6e1f2a"
+   },
+   "note": "dark red metal roof",
+   "source": "KartaView 162366/349",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 674020221,
+   "x": -3012,
+   "z": -1174,
+   "storeys": 2,
+   "type": "house with glazed veranda",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#f1f1ec"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f3f2ee"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#85867f"
+   },
+   "note": "grey metal roof, long veranda with windows, corner of Atkinson Avenue",
+   "source": "KartaView 162366/350,351",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 674020430,
+   "x": -3021,
+   "z": -1160,
+   "storeys": 1.5,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#d5d6cf"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f3f2ee"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#6f726c"
+   },
+   "note": "steep gable",
+   "source": "KartaView 162366/351",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 674020323,
+   "x": -3033,
+   "z": -1151,
+   "storeys": 2,
+   "type": "corner shop",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#d9d8ce"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#3b3c3f"
+   },
+   "note": "Chubby's Variety: low shop front under a lean-to roof, sign board on it",
+   "source": "KartaView 162366/351-353",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 674020318,
+   "x": -3073,
+   "z": -1124,
+   "storeys": 1.5,
+   "type": "house used as a shop",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#4c4b46"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f1f0eb"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#5d5347"
+   },
+   "note": "dark grey with white trim, green cross signs (HBB Medical in 2017)",
+   "source": "KartaView 162366/352,353",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 674020929,
+   "x": -3175,
+   "z": -1076,
+   "storeys": 1,
+   "type": "bungalow",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#eeeeea"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f3f2ee"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#5f625f"
+   },
+   "note": "behind a big spruce",
+   "source": "KartaView 162366/359",
+   "imagery_date": "2017-04",
+   "confidence": "medium"
+  },
+  {
+   "osm": 673982942,
+   "x": -3223,
+   "z": -1061,
+   "storeys": 1,
+   "type": "bungalow",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#f0f0ec"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f3f2ee"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#63665f"
+   },
+   "note": "white rail, hedge",
+   "source": "KartaView 162366/359",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 673983035,
+   "x": -3234,
+   "z": -1053,
+   "storeys": 1,
+   "type": "bungalow",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#9fb0bb"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f3f2ee"
+    }
+   },
+   "roof": {
+    "form": "hip",
+    "col": "#5b615e"
+   },
+   "note": "pale blue",
+   "source": "KartaView 162366/361",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 673982867,
+   "x": -3254,
+   "z": -1041,
+   "storeys": 1,
+   "type": "raised bungalow with garage",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#d3cbb0"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f3f2ee"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#6a4630"
+   },
+   "note": "brown roof, white steps",
+   "source": "KartaView 162366/361",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 673982295,
+   "x": -3275,
+   "z": -1033,
+   "storeys": 2,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#e3ddc2"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f3f2ee"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#2f3033"
+   },
+   "note": "behind young maples",
+   "source": "KartaView 162366/361",
+   "imagery_date": "2017-04",
+   "confidence": "medium"
+  },
+  {
+   "osm": 673982822,
+   "x": -3306,
+   "z": -1017,
+   "storeys": 1.5,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#ddd2ac"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f3f2ee"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#4b4037"
+   },
+   "note": "wooden porch",
+   "source": "KartaView 162366/361",
+   "imagery_date": "2017-04",
+   "confidence": "low"
+  },
+  {
+   "osm": 673982236,
+   "x": -3331,
+   "z": -1005,
+   "storeys": 2,
+   "type": "house with car accessory shop",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#f0f0ea"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#7a3a36"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#33343a"
+   },
+   "note": "white with dark red trim, low white workshop beside it",
+   "source": "KartaView 162366/364; KartaView 121312/186",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 673982124,
+   "x": -3388,
+   "z": -984,
+   "storeys": 3,
+   "type": "apartment building",
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#cda366"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f2f1ec"
+    }
+   },
+   "roof": {
+    "form": "hip",
+    "col": "#5b6160"
+   },
+   "note": "yellow brick with white window strips, west wall white siding",
+   "source": "KartaView 162366/364-366; KartaView 162418/189",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 673982762,
+   "x": -3407,
+   "z": -967,
+   "storeys": 1.5,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#eeeeea"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f3f2ee"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#4a4b4d"
+   },
+   "note": "behind a maple and a spruce",
+   "source": "KartaView 162418/187",
+   "imagery_date": "2017-04",
+   "confidence": "low"
+  },
+  {
+   "osm": 673983175,
+   "x": -3451,
+   "z": -947,
+   "storeys": 1.5,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#ebe6cf"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#7a6248"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#2f2e30"
+   },
+   "note": "corner of Jordan Crescent, wooden deck",
+   "source": "KartaView 162366/391,392",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 673982117,
+   "x": -3463,
+   "z": -942,
+   "storeys": 2,
+   "type": "four-square house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#9d4038"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f3f2ee"
+    }
+   },
+   "roof": {
+    "form": "hip",
+    "col": "#4b5250"
+   },
+   "note": "red sides and a purple front, the most coloured house of the road",
+   "source": "KartaView 162366/391,392",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 673983077,
+   "x": -3482,
+   "z": -940,
+   "storeys": 2,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#dfe8df"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f3f2ee"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#2c2d30"
+   },
+   "note": "pale mint, steep black gable, bay window",
+   "source": "KartaView 162366/393",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 673982716,
+   "x": -3493,
+   "z": -939,
+   "storeys": 2,
+   "type": "raised house over a garage",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#eeeeea"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f3f2ee"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#2f3033"
+   },
+   "note": "wooden deck and stairs on the west side",
+   "source": "KartaView 162366/393",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 673982875,
+   "x": -3531,
+   "z": -921,
+   "storeys": 2,
+   "type": "corner shop with flats",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#c4b795"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f1f0ea"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#56524a"
+   },
+   "note": "AK Convenience: brick below, beige siding above",
+   "source": "KartaView 162366/393-395",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 673982322,
+   "x": -3553,
+   "z": -902,
+   "storeys": 2,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#f0eedf"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f3f2ee"
+    }
+   },
+   "roof": {
+    "form": "hip",
+    "col": "#4a332b"
+   },
+   "note": "plain box, small windows",
+   "source": "KartaView 162366/395",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 673983064,
+   "x": -3604,
+   "z": -879,
+   "storeys": 1,
+   "type": "bungalow",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#f1f1ec"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f3f2ee"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#8a2230"
+   },
+   "note": "dark red metal roof",
+   "source": "KartaView 162366/397",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 673982635,
+   "x": -3615,
+   "z": -873,
+   "storeys": 1.5,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#f0efe9"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f3f2ee"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#3e5145"
+   },
+   "note": "long dormer, green roof",
+   "source": "KartaView 162366/398",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 673982219,
+   "x": -3635,
+   "z": -867,
+   "storeys": 2,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#b9b9b0"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f3f2ee"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#58595a"
+   },
+   "note": "large wooden deck towards the road",
+   "source": "KartaView 162366/398",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 673983263,
+   "x": -3662,
+   "z": -850,
+   "storeys": 2,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#eeeee6"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f3f2ee"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#5f4a3f"
+   },
+   "note": "on a concrete base, wooden fence behind",
+   "source": "KartaView 162366/399",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 673983358,
+   "x": -3696,
+   "z": -838,
+   "storeys": 2,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#e9e2c4"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f3f2ee"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#5b4b43"
+   },
+   "note": "grey front, yellow sides, long board fence",
+   "source": "KartaView 162366/400",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 673983522,
+   "x": -3751,
+   "z": -833,
+   "storeys": 2,
+   "type": "shop under a veranda",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#f1f1ec"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f1f0ea"
+    }
+   },
+   "roof": {
+    "form": "hip",
+    "col": "#33353a"
+   },
+   "note": "white, two-storey veranda with posts, outside stairs",
+   "source": "KartaView 162366/401",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 126847853,
+   "x": -4027,
+   "z": -960,
+   "name": "Department of Transportation and Infrastructure",
+   "storeys": 2,
+   "type": "government office",
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#8a4a3a"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#2c2d2e"
+    }
+   },
+   "roof": {
+    "form": "flat",
+    "col": "#8b8780"
+   },
+   "note": "brick with a dark band under the roof",
+   "source": "city of Moncton page on the Coliseum",
+   "imagery_date": "2017-04",
+   "confidence": "medium"
+  },
+  {
+   "osm": 71270392,
+   "x": -3276,
+   "z": -961,
+   "storeys": 1,
+   "type": "home centre of several shops",
+   "cladding": {
+    "main": {
+     "mat": "ribbed metal",
+     "col": "#c9c2ac"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#e5e3da"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#54575b"
+   },
+   "note": "long hall under a ribbed grey steel roof, stove pipes on it; Lawsons, The Fireplace Store, number 194",
+   "source": "KartaView 162366/359-364; leasing page 194 Killam",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 673983078,
+   "x": -3210,
+   "z": -1012,
+   "storeys": 1,
+   "type": "old store building",
+   "cladding": {
+    "main": {
+     "mat": "block",
+     "col": "#dedcd2"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#b3343a"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#3b3b3c"
+   },
+   "note": "white block walls, red gable to the roundabout",
+   "source": "KartaView 162366/357-361",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 674020113,
+   "x": -3141,
+   "z": -972,
+   "storeys": 1,
+   "type": "lumber shed",
+   "cladding": {
+    "main": {
+     "mat": "metal",
+     "col": "#cfcfc8"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#8a8d8b"
+   },
+   "note": "white shed roof behind Cook's",
+   "source": "KartaView 162366/351",
+   "imagery_date": "2017-04",
+   "confidence": "low"
+  },
+  {
+   "osm": 674020728,
+   "x": -3180,
+   "z": -957,
+   "storeys": 1,
+   "type": "lumber shed",
+   "cladding": {
+    "main": {
+     "mat": "metal",
+     "col": "#cfcfc8"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#8a8d8b"
+   },
+   "source": "KartaView 162366/351",
+   "imagery_date": "2017-04",
+   "confidence": "low"
+  },
+  {
+   "osm": 674021039,
+   "x": -2999,
+   "z": -1122,
+   "storeys": 1,
+   "type": "pizza shop",
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#4e3f38"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#e9e7dc"
+    }
+   },
+   "roof": {
+    "form": "hip",
+    "col": "#4c4b48"
+   },
+   "note": "low brown brick, cream siding on the east side, kitchen hood on the roof",
+   "source": "KartaView 162366/351",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 674021151,
+   "x": -2982,
+   "z": -1140,
+   "storeys": 1,
+   "type": "small house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#4e4b48"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f3f2ee"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#37383a"
+   },
+   "note": "dark, white porch",
+   "source": "KartaView 162366/350",
+   "imagery_date": "2017-04",
+   "confidence": "medium"
+  },
+  {
+   "osm": 674020915,
+   "x": -2966,
+   "z": -1144,
+   "storeys": 1.5,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#f0f0ec"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f3f2ee"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#38393b"
+   },
+   "note": "white",
+   "source": "KartaView 162366/350",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 674020715,
+   "x": -2949,
+   "z": -1161,
+   "storeys": 1,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#efefe9"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f3f2ee"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#36373a"
+   },
+   "note": "white, dark wooden deck",
+   "source": "KartaView 162366/349,350",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 674020306,
+   "x": -2916,
+   "z": -1184,
+   "storeys": 2,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#d8e2cb"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f3f2ee"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#3b3c3e"
+   },
+   "note": "pale green with an olive gable, wooden stairs",
+   "source": "KartaView 162366/348,349",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 674020502,
+   "x": -2892,
+   "z": -1203,
+   "storeys": 2,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#eff0ed"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f3f2ee"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#34363b"
+   },
+   "note": "closed porch, green-black shutters",
+   "source": "KartaView 162366/347,348",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 674020703,
+   "x": -2881,
+   "z": -1206,
+   "storeys": 1,
+   "type": "bungalow",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#eeede8"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f3f2ee"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#34363b"
+   },
+   "note": "dark red gable field",
+   "source": "KartaView 162366/347",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 674020890,
+   "x": -2850,
+   "z": -1228,
+   "storeys": 2,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#b9c0c4"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f3f2ee"
+    }
+   },
+   "roof": {
+    "form": "hip",
+    "col": "#3f454c"
+   },
+   "note": "seen at the edge",
+   "source": "KartaView 162366/347",
+   "imagery_date": "2017-04",
+   "confidence": "medium"
+  },
+  {
+   "osm": 674020283,
+   "x": -2840,
+   "z": -1235,
+   "storeys": 1,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#e9ece8"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f3f2ee"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#4a4b4d"
+   },
+   "source": "KartaView 162366/343",
+   "imagery_date": "2017-04",
+   "confidence": "low"
+  },
+  {
+   "osm": 674020394,
+   "x": -2816,
+   "z": -1251,
+   "storeys": 1.5,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#eceae2"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f3f2ee"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#4b4a4a"
+   },
+   "source": "KartaView 162366/343",
+   "imagery_date": "2017-04",
+   "confidence": "low"
+  },
+  {
+   "osm": 674021112,
+   "x": -2783,
+   "z": -1269,
+   "storeys": 1,
+   "type": "bungalow",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#d3e2e6"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f3f2ee"
+    }
+   },
+   "roof": {
+    "form": "hip",
+    "col": "#4c4b4a"
+   },
+   "note": "pale blue, flat roof, dark hedge",
+   "source": "KartaView 162366/342,343",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 674021099,
+   "x": -2773,
+   "z": -1275,
+   "storeys": 1,
+   "type": "bungalow",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#f0f0ec"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f3f2ee"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#5b5c58"
+   },
+   "note": "brick chimney",
+   "source": "KartaView 162366/343",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 674019961,
+   "x": -2760,
+   "z": -1284,
+   "storeys": 1,
+   "type": "bungalow",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#e6d9a6"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f3f2ee"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#2e2e30"
+   },
+   "note": "yellow side, tan front",
+   "source": "KartaView 162366/342",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 674020821,
+   "x": -2747,
+   "z": -1292,
+   "storeys": 1,
+   "type": "bungalow",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#f0f0ea"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f3f2ee"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#2f3034"
+   },
+   "note": "blue gable field, dark hedge",
+   "source": "KartaView 162366/341,342",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 674020619,
+   "x": -2717,
+   "z": -1314,
+   "storeys": 1,
+   "type": "bungalow",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#4f7ea3"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f3f2ee"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#45464a"
+   },
+   "note": "blue with a tall dark chimney",
+   "source": "KartaView 162366/341",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 674021234,
+   "x": -2705,
+   "z": -1323,
+   "storeys": 2,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#dfe0dc"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f3f2ee"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#3a3b3e"
+   },
+   "note": "stairs with white rail",
+   "source": "KartaView 162366/339",
+   "imagery_date": "2017-04",
+   "confidence": "medium"
+  },
+  {
+   "osm": 674021135,
+   "x": -2693,
+   "z": -1330,
+   "storeys": 2,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#e9e4cc"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f3f2ee"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#3b3c3f"
+   },
+   "note": "very tall brick chimney on the east wall",
+   "source": "KartaView 162366/339",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 674020524,
+   "x": -2681,
+   "z": -1338,
+   "storeys": 1.5,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#93ab6d"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f3f2ee"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#2b2c2f"
+   },
+   "note": "green, white trim, white lattice fence at the corner",
+   "source": "KartaView 162366/339",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 9365803,
+   "x": -3930,
+   "z": -905,
+   "name": "Moncton Coliseum",
+   "storeys": 3.5,
+   "type": "arena and trade show halls",
+   "massing": "two long low halls joined by a brick lobby in the fold on the east side; arena roof rises in a hump; stairs up a grass bank to the side doors",
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#8a5540"
+    },
+    "band": {
+     "mat": "dark bronze ribbed metal",
+     "col": "#45453d"
+    }
+   },
+   "features": [
+    "five flags",
+    "white name board on the corner"
+   ],
+   "note": "heights by eye",
+   "source": "City of Moncton page; qmjhlarenaguide.com; KartaView 162366/401",
+   "imagery_date": "2005-2017",
+   "confidence": "high"
+  },
+  {
+   "osm": 71270402,
+   "x": -3755,
+   "z": -744,
+   "storeys": 2,
+   "type": "industrial halls with shops",
+   "height_m": 11,
+   "cladding": {
+    "main": {
+     "mat": "ribbed metal",
+     "col": "#27405e"
+    }
+   },
+   "massing": "two sheds with pale roofs falling to the road, then a flat blue block with small upper windows and a dark higher part",
+   "source": "KartaView 162366/399-402; KartaView 121312/167; KartaView 162418/174",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 673982410,
+   "x": -3666,
+   "z": -762,
+   "storeys": 1,
+   "type": "steel dealer",
+   "height_m": 11,
+   "cladding": {
+    "main": {
+     "mat": "ribbed metal",
+     "col": "#27405e"
+    }
+   },
+   "features": [
+    "Metalium, Steel and Aluminum on the high box",
+    "gabled office of brick and blue panels, number 300"
+   ],
+   "source": "KartaView 121312/167,170",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 674020526,
+   "x": -3161,
+   "z": -1019,
+   "storeys": 1,
+   "type": "building supply store",
+   "cladding": {
+    "main": {
+     "mat": "ribbed metal",
+     "col": "#e3e4e1"
+    },
+    "band": {
+     "mat": "metal",
+     "col": "#b5282d"
+    }
+   },
+   "features": [
+    "stone-coloured piers round the entrance"
+   ],
+   "note": "seen at an angle from the roundabout",
+   "source": "KartaView 162366/357,359; Home Hardware store page (170 Killam Drive)",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  }
+ ],
+ "street": {
+  "lanes": "Mountain Road to the roundabout: one lane and one bicycle lane each way, broken yellow line. Roundabout to the highway: shared left-turn lane between yellow lines, bicycle lanes",
+  "width_m": "10 east of the roundabout, about 13 west of it (by eye)",
+  "sidewalks": "east of the roundabout both sides behind a grass strip; west of it only the north side; asphalt trail on the south side from the signals west",
+  "poles": "main line with crossarms and lamps on the SOUTH side as far as x -4150, then on the north side; second lower cable line on the north side",
+  "signals": "at the Coliseum entrance (x -4044) and Mountain Road",
+  "south_side": "industrial: yards, billboards, open rough field between x -3640 and -3460",
+  "unseen_first_row": [
+   673982132,
+   673982538,
+   673982615,
+   673982703,
+   673982860,
+   673982962,
+   673982998,
+   673983130,
+   673983153,
+   673983182,
+   673983269,
+   673983317,
+   673983459,
+   673983501,
+   673983521,
+   674019891,
+   674019899,
+   674019996,
+   674019998,
+   674020011,
+   674020087,
+   674020110,
+   674020142,
+   674020193,
+   674020205,
+   674020207,
+   674020294,
+   674020304,
+   674020316,
+   674020335,
+   674020381,
+   674020481,
+   674020489,
+   674020513,
+   674020582,
+   674020618,
+   674020630,
+   674020692,
+   674020726,
+   674020739,
+   674020784,
+   674020796,
+   674020807,
+   674020934,
+   674020942,
+   674020999,
+   674021012,
+   674021025,
+   674021137,
+   674021209
+  ]
+ }
+}

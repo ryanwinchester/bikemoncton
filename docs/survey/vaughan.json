@@ -1,0 +1,1065 @@
+{
+ "area": "vaughan",
+ "coverage": {
+  "seen": 36,
+  "total": 88,
+  "years": "2017 (KartaView both ways), 2020-2024 for Tannery Place",
+  "gaps": "nothing newer than 2017 for the road itself; houses on the east side north of Edmonton Avenue are hidden by trees"
+ },
+ "buildings": [
+  {
+   "osm": 123535294,
+   "x": -1779,
+   "z": -581,
+   "name": "YMCA",
+   "storeys": 2,
+   "type": "YMCA",
+   "facades_seen": [
+    "S",
+    "W"
+   ],
+   "height_m": 10.6,
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#8b4531"
+    }
+   },
+   "windows": "glass drum at the west corner under a metal crown; long band of glass over low brick",
+   "roof": {
+    "form": "flat",
+    "col": "#b3b2ac"
+   },
+   "features": [
+    "brick panel with the letter and name",
+    "grey metal upper walls to the road",
+    "name board on the lawn at the corner of Millennium Boulevard"
+   ],
+   "source": "KartaView 510471/1014,1016,1018; moncton.ymca.ca (two levels, 70,000 sq ft)",
+   "imagery_date": "2017-08",
+   "confidence": "high"
+  },
+  {
+   "osm": 297126793,
+   "x": -1466,
+   "z": -96,
+   "name": "Oulton College Dental Centre",
+   "storeys": 1,
+   "type": "college",
+   "facades_seen": [
+    "N",
+    "W"
+   ],
+   "height_m": 9.5,
+   "cladding": {
+    "main": {
+     "mat": "stucco",
+     "col": "#c9a24e"
+    }
+   },
+   "windows": "dark shopfront glass behind square yellow posts",
+   "roof": {
+    "form": "hip with cross gables",
+    "col": "#54342f"
+   },
+   "features": [
+    "two square cupolas with swept caps",
+    "brick feet to the posts"
+   ],
+   "source": "KartaView 467140/56-59, 510471/996",
+   "imagery_date": "2017-08",
+   "confidence": "high"
+  },
+  {
+   "osm": 559772792,
+   "x": -1038,
+   "z": 91,
+   "storeys": 6,
+   "type": "office",
+   "facades_seen": [
+    "S",
+    "E",
+    "W"
+   ],
+   "height_m": 22,
+   "cladding": {
+    "main": {
+     "mat": "precast fins",
+     "col": "#cfc3a4"
+    }
+   },
+   "windows": "five rows of dark slots between cream fins",
+   "roof": {
+    "form": "flat",
+    "col": "#3d3a36"
+   },
+   "features": [
+    "brick ground floor",
+    "dark ribbed concrete to the east",
+    "blank brick wall and plant room to the west"
+   ],
+   "note": "map says 5 levels, the pictures show five over a brick base",
+   "source": "KartaView 510471/976-978, KartaView 467140/75,76",
+   "imagery_date": "2017-08",
+   "confidence": "high"
+  },
+  {
+   "osm": 865465245,
+   "x": -906,
+   "z": 465,
+   "name": "Tannery Place South",
+   "storeys": 6,
+   "type": "apartments over shops",
+   "facades_seen": [
+    "E",
+    "S"
+   ],
+   "height_m": 20,
+   "cladding": {
+    "main": {
+     "mat": "siding",
+     "col": "#8f9294"
+    }
+   },
+   "windows": "pairs of large dark-framed windows in white bays",
+   "roof": {
+    "form": "flat",
+    "col": "#d6d5d0"
+   },
+   "features": [
+    "brick shop floor",
+    "glass-railed balconies between white, charcoal and brown bays",
+    "dark cornices over the bays"
+   ],
+   "source": "Stantec project page; apartments.com aerial",
+   "imagery_date": "2020-2024",
+   "confidence": "high"
+  },
+  {
+   "osm": 1152513604,
+   "x": -907,
+   "z": 405,
+   "name": "Tannery Place North",
+   "storeys": 6,
+   "type": "apartments over shops",
+   "facades_seen": [
+    "E"
+   ],
+   "height_m": 20,
+   "cladding": {
+    "main": {
+     "mat": "siding",
+     "col": "#8f9294"
+    }
+   },
+   "windows": "as Tannery Place South",
+   "roof": {
+    "form": "flat",
+    "col": "#d6d5d0"
+   },
+   "features": [
+    "as Tannery Place South, more charcoal"
+   ],
+   "source": "apartments.com aerial; Huddle 2021-06-02 (start of work)",
+   "imagery_date": "2022-2024",
+   "confidence": "high"
+  },
+  {
+   "osm": 559772779,
+   "x": -898,
+   "z": 198,
+   "storeys": 3,
+   "type": "office",
+   "facades_seen": [
+    "S",
+    "W"
+   ],
+   "height_m": 10.5,
+   "cladding": {
+    "main": {
+     "mat": "ribbed metal",
+     "col": "#c9b98a"
+    }
+   },
+   "windows": "brick ground floor with square windows, few windows above",
+   "roof": {
+    "form": "flat",
+    "col": "#8b8780"
+   },
+   "features": [
+    "dark brick part with recessed cream balconies to the east",
+    "big pines in front"
+   ],
+   "source": "KartaView 510471/972-974",
+   "imagery_date": "2017-08",
+   "confidence": "high"
+  },
+  {
+   "osm": 559772791,
+   "x": -968,
+   "z": 81,
+   "storeys": 4,
+   "type": "apartments",
+   "facades_seen": [],
+   "height_m": 12,
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#7a4a3a"
+    }
+   },
+   "windows": "",
+   "roof": {
+    "form": "flat",
+    "col": "#8b8780"
+   },
+   "features": [
+    "behind the finned tower, seen only as a brown block"
+   ],
+   "source": "KartaView 467140/65",
+   "imagery_date": "2017-08",
+   "confidence": "low"
+  },
+  {
+   "osm": 71495408,
+   "x": -1384,
+   "z": -180,
+   "storeys": 1,
+   "type": "shops",
+   "facades_seen": [
+    "S",
+    "E"
+   ],
+   "height_m": 6.5,
+   "cladding": {
+    "main": {
+     "mat": "stucco",
+     "col": "#cfc3a2"
+    }
+   },
+   "windows": "shopfronts under an arcade",
+   "roof": {
+    "form": "gable with cross gables",
+    "col": "#1f8a58"
+   },
+   "features": [
+    "bright green metal roof",
+    "two wide cream gables with a half-round window"
+   ],
+   "source": "KartaView 510471/990,992",
+   "imagery_date": "2017-08",
+   "confidence": "high"
+  },
+  {
+   "osm": 71495375,
+   "x": -1337,
+   "z": -195,
+   "storeys": 3,
+   "type": "office",
+   "facades_seen": [
+    "S"
+   ],
+   "height_m": 11,
+   "cladding": {
+    "main": {
+     "mat": "metal",
+     "col": "#7b7d7c"
+    }
+   },
+   "windows": "single square windows in two rows",
+   "roof": {
+    "form": "flat",
+    "col": "#8b8780"
+   },
+   "features": [
+    "white lower half, grey upper half",
+    "white plant room"
+   ],
+   "source": "KartaView 510471/990,992",
+   "imagery_date": "2017-08",
+   "confidence": "high"
+  },
+  {
+   "osm": 561658488,
+   "x": -1650,
+   "z": -383,
+   "storeys": 1,
+   "type": "warehouse",
+   "facades_seen": [
+    "S",
+    "W"
+   ],
+   "height_m": 8.5,
+   "cladding": {
+    "main": {
+     "mat": "metal",
+     "col": "#e6eaea"
+    }
+   },
+   "windows": "none; low glass entrance to the west",
+   "roof": {
+    "form": "flat",
+    "col": "#b9bab6"
+   },
+   "features": [
+    "thin green edge",
+    "on a mown bank"
+   ],
+   "source": "KartaView 510471/1008,1009",
+   "imagery_date": "2017-08",
+   "confidence": "high"
+  },
+  {
+   "osm": 575772641,
+   "x": -1845,
+   "z": -724,
+   "storeys": 4,
+   "type": "apartments",
+   "facades_seen": [
+    "S",
+    "W"
+   ],
+   "height_m": 11.5,
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#b39d78"
+    }
+   },
+   "windows": "small white windows",
+   "roof": {
+    "form": "gable",
+    "col": "#5a544c"
+   },
+   "features": [
+    "brown panels up the gable, stone corner, brick-brown foot"
+   ],
+   "source": "KartaView 510471/1021-1024",
+   "imagery_date": "2017-08",
+   "confidence": "high"
+  },
+  {
+   "osm": 575772639,
+   "x": -1814,
+   "z": -768,
+   "storeys": 3,
+   "type": "apartments",
+   "facades_seen": [
+    "S"
+   ],
+   "height_m": 10,
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#b0a78e"
+    }
+   },
+   "windows": "white windows",
+   "roof": {
+    "form": "hip",
+    "col": "#55544f"
+   },
+   "features": [],
+   "source": "KartaView 510471/1021",
+   "imagery_date": "2017-08",
+   "confidence": "medium"
+  },
+  {
+   "osm": 575772640,
+   "x": -1853,
+   "z": -781,
+   "storeys": 1,
+   "type": "store",
+   "facades_seen": [
+    "S",
+    "W"
+   ],
+   "height_m": 5,
+   "cladding": {
+    "main": {
+     "mat": "metal",
+     "col": "#7f868a"
+    }
+   },
+   "windows": "",
+   "roof": {
+    "form": "flat",
+    "col": "#8b8780"
+   },
+   "features": [
+    "car parts store with a blue board"
+   ],
+   "source": "KartaView 510471/1026",
+   "imagery_date": "2017-08",
+   "confidence": "medium"
+  },
+  {
+   "osm": 674020403,
+   "x": -1950,
+   "z": -778,
+   "storeys": 1,
+   "type": "garage",
+   "facades_seen": [
+    "E"
+   ],
+   "height_m": 5.2,
+   "cladding": {
+    "main": {
+     "mat": "metal",
+     "col": "#e4e5e2"
+    }
+   },
+   "windows": "four white panelled doors with small panes",
+   "roof": {
+    "form": "low gable",
+    "col": "#a83a32"
+   },
+   "features": [
+    "red roof edge"
+   ],
+   "source": "KartaView 467140/30,31",
+   "imagery_date": "2017-08",
+   "confidence": "high"
+  },
+  {
+   "osm": 674020603,
+   "x": -1940,
+   "z": -744,
+   "storeys": 1,
+   "type": "workshop",
+   "facades_seen": [
+    "E"
+   ],
+   "height_m": 5.5,
+   "cladding": {
+    "main": {
+     "mat": "metal",
+     "col": "#dfe1df"
+    }
+   },
+   "windows": "",
+   "roof": {
+    "form": "low gable",
+    "col": "#c3c8c9"
+   },
+   "features": [],
+   "source": "KartaView 467140/31,32",
+   "imagery_date": "2017-08",
+   "confidence": "high"
+  },
+  {
+   "osm": 575772481,
+   "x": -1972,
+   "z": -836,
+   "storeys": 1,
+   "type": "office and store",
+   "facades_seen": [
+    "E",
+    "N"
+   ],
+   "height_m": 4.6,
+   "cladding": {
+    "main": {
+     "mat": "metal",
+     "col": "#e6e7e4"
+    }
+   },
+   "windows": "a few dark windows",
+   "roof": {
+    "form": "flat",
+    "col": "#8b8780"
+   },
+   "features": [
+    "round blue awning over the door"
+   ],
+   "source": "KartaView 467140/30",
+   "imagery_date": "2017-08",
+   "confidence": "high"
+  },
+  {
+   "osm": 575772479,
+   "x": -1981,
+   "z": -861,
+   "storeys": 1,
+   "type": "store",
+   "facades_seen": [
+    "N"
+   ],
+   "height_m": 4.6,
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#4a372e"
+    }
+   },
+   "windows": "",
+   "roof": {
+    "form": "low hip",
+    "col": "#3c332c"
+   },
+   "features": [
+    "dark building behind big pines at the corner of Millennium/Edmonton"
+   ],
+   "source": "KartaView 467140/29",
+   "imagery_date": "2017-08",
+   "confidence": "medium"
+  },
+  {
+   "osm": 575772486,
+   "x": -2002,
+   "z": -932,
+   "storeys": 1,
+   "type": "petrol station shop",
+   "facades_seen": [
+    "E"
+   ],
+   "height_m": 4.2,
+   "cladding": {
+    "main": {
+     "mat": "metal",
+     "col": "#8f6a4e"
+    }
+   },
+   "windows": "",
+   "roof": {
+    "form": "flat",
+    "col": "#8b8780"
+   },
+   "features": [],
+   "source": "KartaView 467140/22,23",
+   "imagery_date": "2017-08",
+   "confidence": "medium"
+  },
+  {
+   "osm": 575772484,
+   "x": -1987,
+   "z": -929,
+   "storeys": 1,
+   "type": "petrol station canopy",
+   "facades_seen": [
+    "N",
+    "E"
+   ],
+   "height_m": 5.4,
+   "cladding": {
+    "main": {
+     "mat": "metal",
+     "col": "#ecebe4"
+    }
+   },
+   "windows": "",
+   "roof": {
+    "form": "flat",
+    "col": "#ecebe4"
+   },
+   "features": [
+    "white canopy with a red and yellow edge"
+   ],
+   "source": "KartaView 467140/22-24",
+   "imagery_date": "2017-08",
+   "confidence": "high"
+  },
+  {
+   "osm": 674021232,
+   "x": -2003,
+   "z": -863,
+   "storeys": 1,
+   "type": "strip",
+   "facades_seen": [
+    "E"
+   ],
+   "height_m": 4.6,
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#6e5344"
+    }
+   },
+   "windows": "white-framed shop windows",
+   "roof": {
+    "form": "low gable",
+    "col": "#4d5a68"
+   },
+   "features": [],
+   "source": "KartaView 467140/24,25",
+   "imagery_date": "2017-08",
+   "confidence": "medium"
+  },
+  {
+   "osm": 674020865,
+   "x": -1900,
+   "z": -906,
+   "storeys": 2,
+   "type": "house",
+   "facades_seen": [
+    "S",
+    "W"
+   ],
+   "height_m": 7,
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#e6e6e1"
+    }
+   },
+   "windows": "",
+   "roof": {
+    "form": "hip",
+    "col": "#5a5854"
+   },
+   "features": [
+    "brick-red ground floor"
+   ],
+   "source": "KartaView 510471/1036",
+   "imagery_date": "2017-08",
+   "confidence": "high"
+  },
+  {
+   "osm": 674020566,
+   "x": -2068,
+   "z": -1219,
+   "storeys": 1,
+   "type": "house, bungalow",
+   "facades_seen": [
+    "E",
+    "N"
+   ],
+   "height_m": 4,
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#e8e6dc"
+    }
+   },
+   "windows": "",
+   "roof": {
+    "form": "gable",
+    "col": "#4a4846"
+   },
+   "features": [
+    "wooden deck in front",
+    "dark shutters"
+   ],
+   "source": "KartaView 467140/15",
+   "imagery_date": "2017-08",
+   "confidence": "high"
+  },
+  {
+   "osm": 674021082,
+   "x": -2064,
+   "z": -1203,
+   "storeys": 2,
+   "type": "house, foursquare",
+   "facades_seen": [
+    "E",
+    "N"
+   ],
+   "height_m": 7.5,
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#eeeeea"
+    }
+   },
+   "windows": "",
+   "roof": {
+    "form": "hip",
+    "col": "#4a4846"
+   },
+   "features": [
+    "small roof dormer",
+    "brick chimney"
+   ],
+   "source": "KartaView 467140/15,16",
+   "imagery_date": "2017-08",
+   "confidence": "high"
+  },
+  {
+   "osm": 674019945,
+   "x": -2061,
+   "z": -1194,
+   "storeys": 1,
+   "type": "house, bungalow",
+   "facades_seen": [
+    "E",
+    "N"
+   ],
+   "height_m": 4,
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#eceae4"
+    }
+   },
+   "windows": "",
+   "roof": {
+    "form": "gable",
+    "col": "#4a4846"
+   },
+   "features": [],
+   "source": "KartaView 467140/16",
+   "imagery_date": "2017-08",
+   "confidence": "high"
+  },
+  {
+   "osm": 674020440,
+   "x": -2029,
+   "z": -1069,
+   "storeys": 1,
+   "type": "house, cape",
+   "facades_seen": [
+    "N",
+    "E"
+   ],
+   "height_m": 5.5,
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#a9b4bf"
+    }
+   },
+   "windows": "",
+   "roof": {
+    "form": "gable",
+    "col": "#45464a"
+   },
+   "features": [],
+   "source": "KartaView 467140/17,18",
+   "imagery_date": "2017-08",
+   "confidence": "high"
+  },
+  {
+   "osm": 674020640,
+   "x": -2023,
+   "z": -1057,
+   "storeys": 1,
+   "type": "house, bungalow",
+   "facades_seen": [
+    "N",
+    "E"
+   ],
+   "height_m": 4,
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#c9d0d4"
+    }
+   },
+   "windows": "",
+   "roof": {
+    "form": "gable",
+    "col": "#7b8790"
+   },
+   "features": [
+    "white porch"
+   ],
+   "source": "KartaView 467140/18",
+   "imagery_date": "2017-08",
+   "confidence": "medium"
+  },
+  {
+   "osm": 674020021,
+   "x": -2020,
+   "z": -1038,
+   "storeys": 2,
+   "type": "house, foursquare",
+   "facades_seen": [
+    "N",
+    "E"
+   ],
+   "height_m": 7.8,
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#b9a98e"
+    }
+   },
+   "windows": "",
+   "roof": {
+    "form": "hip",
+    "col": "#4a4644"
+   },
+   "features": [
+    "roof dormer",
+    "chimney"
+   ],
+   "source": "KartaView 467140/17,18",
+   "imagery_date": "2017-08",
+   "confidence": "high"
+  },
+  {
+   "osm": 674021046,
+   "x": -2013,
+   "z": -1024,
+   "storeys": 2,
+   "type": "house, foursquare",
+   "facades_seen": [
+    "N",
+    "E"
+   ],
+   "height_m": 7.4,
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#ecebe6"
+    }
+   },
+   "windows": "",
+   "roof": {
+    "form": "hip",
+    "col": "#4a4644"
+   },
+   "features": [
+    "roof dormer",
+    "black shutters"
+   ],
+   "source": "KartaView 467140/20",
+   "imagery_date": "2017-08",
+   "confidence": "medium"
+  },
+  {
+   "osm": 674019904,
+   "x": -2008,
+   "z": -1012,
+   "storeys": 2,
+   "type": "house, gable",
+   "facades_seen": [
+    "N",
+    "E"
+   ],
+   "height_m": 7,
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#eceae3"
+    }
+   },
+   "windows": "",
+   "roof": {
+    "form": "steep gable",
+    "col": "#55524e"
+   },
+   "features": [
+    "glazed porch"
+   ],
+   "source": "KartaView 467140/21",
+   "imagery_date": "2017-08",
+   "confidence": "medium"
+  },
+  {
+   "osm": 674020637,
+   "x": -2005,
+   "z": -1002,
+   "storeys": 2,
+   "type": "house, foursquare",
+   "facades_seen": [
+    "N",
+    "E"
+   ],
+   "height_m": 8,
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#35383b"
+    }
+   },
+   "windows": "",
+   "roof": {
+    "form": "hip",
+    "col": "#2f3032"
+   },
+   "features": [
+    "white windows"
+   ],
+   "source": "KartaView 467140/20,21",
+   "imagery_date": "2017-08",
+   "confidence": "high"
+  },
+  {
+   "osm": 674020841,
+   "x": -2001,
+   "z": -985,
+   "storeys": 1,
+   "type": "house, bungalow",
+   "facades_seen": [
+    "N",
+    "E"
+   ],
+   "height_m": 4,
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#cfd0cc"
+    }
+   },
+   "windows": "",
+   "roof": {
+    "form": "gable",
+    "col": "#6a6a68"
+   },
+   "features": [
+    "white steps and railing"
+   ],
+   "source": "KartaView 467140/21,22",
+   "imagery_date": "2017-08",
+   "confidence": "high"
+  },
+  {
+   "osm": 674020828,
+   "x": -1996,
+   "z": -969,
+   "storeys": 2,
+   "type": "house, foursquare",
+   "facades_seen": [
+    "N",
+    "E"
+   ],
+   "height_m": 7.4,
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#8d8f8e"
+    }
+   },
+   "windows": "",
+   "roof": {
+    "form": "hip",
+    "col": "#4f4c49"
+   },
+   "features": [],
+   "source": "KartaView 467140/21,22",
+   "imagery_date": "2017-08",
+   "confidence": "medium"
+  },
+  {
+   "osm": 674105512,
+   "x": -1223,
+   "z": 44,
+   "storeys": 1,
+   "type": "industrial",
+   "facades_seen": [
+    "N",
+    "W"
+   ],
+   "height_m": 4.6,
+   "cladding": {
+    "main": {
+     "mat": "metal",
+     "col": "#d9dcdc"
+    }
+   },
+   "windows": "",
+   "roof": {
+    "form": "flat",
+    "col": "#8b8780"
+   },
+   "features": [
+    "dark blue foot, pale upper wall",
+    "taller white block with the name"
+   ],
+   "source": "KartaView 467140/69-72",
+   "imagery_date": "2017-08",
+   "confidence": "high"
+  },
+  {
+   "osm": 674105573,
+   "x": -1260,
+   "z": 50,
+   "storeys": 1,
+   "type": "industrial",
+   "facades_seen": [
+    "N"
+   ],
+   "height_m": 7.5,
+   "cladding": {
+    "main": {
+     "mat": "metal",
+     "col": "#e2e4e2"
+    }
+   },
+   "windows": "",
+   "roof": {
+    "form": "flat",
+    "col": "#8b8780"
+   },
+   "features": [
+    "ribbed white upper wall over a blue foot"
+   ],
+   "source": "KartaView 467140/69,70",
+   "imagery_date": "2017-08",
+   "confidence": "medium"
+  },
+  {
+   "osm": 297122212,
+   "x": -805,
+   "z": 593,
+   "name": "Shoppers Drug Mart",
+   "storeys": 1,
+   "type": "drugstore",
+   "facades_seen": [
+    "W",
+    "S"
+   ],
+   "height_m": 6.5,
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#b8a58c"
+    }
+   },
+   "windows": "shop windows at the west corner",
+   "roof": {
+    "form": "flat",
+    "col": "#8b8780"
+   },
+   "features": [
+    "red band"
+   ],
+   "source": "KartaView 467140/95,99; aerial 2024",
+   "imagery_date": "2017-08",
+   "confidence": "high"
+  },
+  {
+   "osm": 533253725,
+   "x": -929,
+   "z": 692,
+   "name": "GoodLife Fitness",
+   "storeys": 1,
+   "type": "gym",
+   "facades_seen": [
+    "N",
+    "E"
+   ],
+   "height_m": 8,
+   "cladding": {
+    "main": {
+     "mat": "metal",
+     "col": "#dfe0de"
+    }
+   },
+   "windows": "",
+   "roof": {
+    "form": "flat",
+    "col": "#8b8780"
+   },
+   "features": [
+    "dark grey block beside a white one"
+   ],
+   "source": "KartaView 467140/99; aerial 2024",
+   "imagery_date": "2017-08",
+   "confidence": "medium"
+  }
+ ],
+ "street": {
+  "lanes": "two carriageways of two lanes from Mountain Road to the bridge approach, turning lanes at every signal; south of Assomption Boulevard four lanes with a double yellow line, no median",
+  "median": "mown grass with a few young trees between the crossings; brick-coloured concrete with pale kerbs near them and all the way from Main Street to Canada Street; low junipers north and south of the railway bridge; shrubs before Cornhill Street; five white flags north of Main Street",
+  "edge_lines": "white line 1.5 m from the right-hand kerb (bicycle lane); between Main and St. George Street northbound a second line with hatching; no yellow line on the left",
+  "sidewalks": "both sides behind a strip of grass as far as Canada Street, at the kerb northbound between Main and St. George Street; south of Canada Street only on the EAST side",
+  "poles": "sub-transmission line on the WEST side from Mountain Road to Pacific Avenue (every pole is on the map); none on the east side, none south of St. George Street",
+  "lamps": "tall grey masts with one flat head, both sides, from Mountain Road to Main Street; black scrolled posts with a hanging lantern and two banner bars, both sides, from Main Street to the bridge to Riverview",
+  "bridge": "railway bridge at about (-842,730): concrete deck, centre pier, abutment walls with brick panels, two dark boards above",
+  "gantry": "black truss with two green signs at about (-690,1046), facing northbound traffic",
+  "fence": "low dark posts and rail on the WEST side at about x -1185..-1118",
+  "planting": "maples on the east lawns from z -840 to -600, dense hedge of trees z -1230..-930 on the east side, pines at (-930,240) east side, spruces on both banks by the railway"
+ }
+}

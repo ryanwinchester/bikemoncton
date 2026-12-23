@@ -1,0 +1,1491 @@
+{
+ "area": "twinoaks",
+ "coverage": {
+  "seen": 56,
+  "total": 121,
+  "years": "2015 (Mapillary, evening light); 2020 for the YMCA",
+  "gaps": [
+   "x -7601 to -7190 (north of Maplehurst Drive): no imagery; KartaView has the passes of March 2017 but their files are missing",
+   "north-east side Maplehurst to Tanglewood Drive: camera looked the other way",
+   "south of Evergreen Drive: no street imagery",
+   "apartment building 1488730926: no picture found, height guessed"
+  ]
+ },
+ "buildings": [
+  {
+   "osm": 672585755,
+   "x": -7178,
+   "z": -3249,
+   "storeys": 1,
+   "type": "bungalow with garage",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#b4bcc4"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f2f1ec"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#6b4a40"
+   },
+   "note": "garage under a steep front gable with a fan-shaped vent",
+   "source": "Mapillary 2015-06-17, south-eastbound",
+   "imagery_date": "2015-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 672585634,
+   "x": -7166,
+   "z": -3237,
+   "storeys": 1,
+   "type": "bungalow",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#a9b5c1"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f2f1ec"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#474b52"
+   },
+   "note": "white porch at the north end, small front gable",
+   "source": "Mapillary 2015-06-17, south-eastbound",
+   "imagery_date": "2015-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 672585894,
+   "x": -7151,
+   "z": -3225,
+   "storeys": 1,
+   "type": "bungalow",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#c0bbad"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f2f1ec"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#3f3d3e"
+   },
+   "note": "gabled portico on posts, steel chimney pipe",
+   "source": "Mapillary 2015-06-17, south-eastbound",
+   "imagery_date": "2015-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 672584366,
+   "x": -7135,
+   "z": -3215,
+   "storeys": 1,
+   "type": "raised bungalow",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#d9d9d2"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f2f1ec"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#6a5040"
+   },
+   "note": "tall white portico, brown roof",
+   "source": "Mapillary 2015-06-17, south-eastbound",
+   "imagery_date": "2015-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 672584635,
+   "x": -7119,
+   "z": -3206,
+   "storeys": 1,
+   "type": "bungalow",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#eae8dc"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f2f1ec"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#3d4640"
+   },
+   "note": "side wall to the neighbour, dark shutters",
+   "source": "Mapillary 2015-06-17, south-eastbound",
+   "imagery_date": "2015-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 672585880,
+   "x": -7105,
+   "z": -3196,
+   "storeys": 2,
+   "type": "two-storey house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#e6dfc4"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f2f1ec"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#4a4a45"
+   },
+   "note": "two gables over the upper windows, veranda with white rail",
+   "source": "Mapillary 2015-06-17, south-eastbound",
+   "imagery_date": "2015-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 672584491,
+   "x": -7089,
+   "z": -3191,
+   "storeys": 1,
+   "type": "raised bungalow",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#c3c5c3"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f2f1ec"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#5a5047"
+   },
+   "note": "last house before the wood",
+   "source": "Mapillary 2015-06-17, south-eastbound",
+   "imagery_date": "2015-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 672584837,
+   "x": -6964,
+   "z": -3045,
+   "storeys": 1.5,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#b5b1a4"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f2f1ec"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#3a3437"
+   },
+   "note": "very large dark roof with dormers, garden shed towards the wood",
+   "source": "Mapillary 2015-06-17, south-eastbound",
+   "imagery_date": "2015-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 672584560,
+   "x": -6944,
+   "z": -3013,
+   "storeys": 1,
+   "type": "raised bungalow with garage wing",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#cdc9ba"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f2f1ec"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#42434a"
+   },
+   "note": "portico, grid windows, garage at the south end of the picture",
+   "source": "Mapillary 2015-06-17, south-eastbound",
+   "imagery_date": "2015-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 672584905,
+   "x": -6939,
+   "z": -2993,
+   "storeys": 2,
+   "type": "two-storey house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#e6e6e0"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f2f1ec"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#4b4b4e"
+   },
+   "note": "shuttered, veranda",
+   "source": "Mapillary 2015-06-17, south-eastbound",
+   "imagery_date": "2015-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 672585165,
+   "x": -6927,
+   "z": -2974,
+   "storeys": 1.5,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#e6dcbf"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f2f1ec"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#6c4e38"
+   },
+   "note": "steep brown roof",
+   "source": "Mapillary 2015-06-17, south-eastbound",
+   "imagery_date": "2015-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 672585424,
+   "x": -6918,
+   "z": -2957,
+   "storeys": 2,
+   "type": "two-storey house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#a5adae"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f2f1ec"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#484549"
+   },
+   "note": "arched window in the front gable, dark porch",
+   "source": "Mapillary 2015-06-17, south-eastbound",
+   "imagery_date": "2015-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 672585305,
+   "x": -6902,
+   "z": -2940,
+   "storeys": 1,
+   "type": "bungalow",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#c4c4ba"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f2f1ec"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#403f43"
+   },
+   "note": "arched light over a brown door",
+   "source": "Mapillary 2015-06-17, south-eastbound",
+   "imagery_date": "2015-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 672584964,
+   "x": -6889,
+   "z": -2923,
+   "storeys": 1,
+   "type": "bungalow",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#dad9cb"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f2f1ec"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#4b4b4b"
+   },
+   "source": "Mapillary 2015-06-17, south-eastbound",
+   "imagery_date": "2015-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 672585225,
+   "x": -6877,
+   "z": -2906,
+   "storeys": 2,
+   "type": "split-entry house with garage",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#e4d9b8"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f2f1ec"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#5d5144"
+   },
+   "note": "corner of Blackstone Drive, board fence",
+   "source": "Mapillary 2015-06-17, south-eastbound",
+   "imagery_date": "2015-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 672585485,
+   "x": -6844,
+   "z": -2868,
+   "storeys": 1,
+   "type": "raised bungalow",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#e6d8b4"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f2f1ec"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#484a4a"
+   },
+   "note": "corner of Blackstone Drive, dark red maple in front",
+   "source": "Mapillary 2015-06-17, south-eastbound",
+   "imagery_date": "2015-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 672585088,
+   "x": -6829,
+   "z": -2849,
+   "storeys": 2,
+   "type": "two-storey house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#e2dbc2"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f2f1ec"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#58523f"
+   },
+   "note": "steep front gable",
+   "source": "Mapillary 2015-06-17, south-eastbound",
+   "imagery_date": "2015-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 672585348,
+   "x": -6815,
+   "z": -2833,
+   "storeys": 1,
+   "type": "bungalow",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#e0d9c4"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f2f1ec"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#4d5153"
+   },
+   "source": "Mapillary 2015-06-17, south-eastbound",
+   "imagery_date": "2015-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 672585471,
+   "x": -6803,
+   "z": -2813,
+   "storeys": 2,
+   "type": "two-storey house with garage",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#ebeae1"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f2f1ec"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#484643"
+   },
+   "note": "cream side wall",
+   "source": "Mapillary 2015-06-17, south-eastbound",
+   "imagery_date": "2015-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 672584685,
+   "x": -6789,
+   "z": -2797,
+   "storeys": 2,
+   "type": "two-storey house with garage",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#97a2ac"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f2f1ec"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#464a51"
+   },
+   "note": "grey-blue",
+   "source": "Mapillary 2015-06-17, south-eastbound",
+   "imagery_date": "2015-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 672585715,
+   "x": -6777,
+   "z": -2780,
+   "storeys": 2,
+   "type": "two-storey house with garage",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#e2d6b2"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f2f1ec"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#6a4b38"
+   },
+   "note": "brown roof, bay window",
+   "source": "Mapillary 2015-06-17, south-eastbound",
+   "imagery_date": "2015-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 672585976,
+   "x": -6757,
+   "z": -2762,
+   "storeys": 1.5,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#8c9296"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f2f1ec"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#54463f"
+   },
+   "note": "dark veranda",
+   "source": "Mapillary 2015-06-17, south-eastbound",
+   "imagery_date": "2015-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 672584449,
+   "x": -6744,
+   "z": -2748,
+   "storeys": 2,
+   "type": "white house with columns",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#f1f1ec"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f2f1ec"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#35363a"
+   },
+   "note": "portico on four columns two storeys high, the one everybody notices",
+   "source": "Mapillary 2015-06-17, south-eastbound",
+   "imagery_date": "2015-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 672585458,
+   "x": -6723,
+   "z": -2731,
+   "storeys": 2,
+   "type": "two-storey house with double garage",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#b6b5ae"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f2f1ec"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#3d3e42"
+   },
+   "note": "veranda with white rail, gable field over the garage",
+   "source": "Mapillary 2015-06-17, south-eastbound",
+   "imagery_date": "2015-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 672584579,
+   "x": -6708,
+   "z": -2717,
+   "storeys": 1,
+   "type": "bungalow with stone front",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#8d8f8c"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f2f1ec"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#47474b"
+   },
+   "note": "arched window in a stone gable, birches",
+   "source": "Mapillary 2015-06-17, south-eastbound",
+   "imagery_date": "2015-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 672585046,
+   "x": -6677,
+   "z": -2678,
+   "storeys": 1.5,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#99a3aa"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f2f1ec"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#3f4246"
+   },
+   "note": "half hidden by tall trees",
+   "source": "Mapillary 2015-06-17, south-eastbound",
+   "imagery_date": "2015-06",
+   "confidence": "medium"
+  },
+  {
+   "osm": 672585564,
+   "x": -6647,
+   "z": -2647,
+   "storeys": 1,
+   "type": "brick bungalow with garage",
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#7a3b33"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f2f1ec"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#3d3e41"
+   },
+   "note": "dark red brick, grey gables",
+   "source": "Mapillary 2015-06-17, south-eastbound",
+   "imagery_date": "2015-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 672585443,
+   "x": -6633,
+   "z": -2629,
+   "storeys": 2,
+   "type": "two-storey house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#eae9e3"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f2f1ec"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#4a4a4d"
+   },
+   "source": "Mapillary 2015-06-17, south-eastbound",
+   "imagery_date": "2015-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 672585167,
+   "x": -6585,
+   "z": -2635,
+   "storeys": 2,
+   "type": "two-storey house with garage",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#d8cba2"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f2f1ec"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#3f4247"
+   },
+   "note": "corner of Evergreen Drive, high board fence with lattice",
+   "source": "Mapillary 2015-06-17, north-westbound",
+   "imagery_date": "2015-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 672584434,
+   "x": -6600,
+   "z": -2667,
+   "storeys": 2,
+   "type": "two-storey house with garage",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#a7a392"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f2f1ec"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#44464a"
+   },
+   "note": "corner of Slayton Court",
+   "source": "Mapillary 2015-06-17, north-westbound",
+   "imagery_date": "2015-06",
+   "confidence": "medium"
+  },
+  {
+   "osm": 672585699,
+   "x": -6626,
+   "z": -2701,
+   "storeys": 2,
+   "type": "two-storey house with double garage",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#33435a"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f2f1ec"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#4b5054"
+   },
+   "note": "navy blue, oval window between two gables, white veranda",
+   "source": "Mapillary 2015-06-17, north-westbound",
+   "imagery_date": "2015-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 672585308,
+   "x": -6645,
+   "z": -2719,
+   "storeys": 2,
+   "type": "two-storey house with garage",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#efeee8"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f2f1ec"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#3b3c3e"
+   },
+   "note": "white with dark shutters, bay window on the side",
+   "source": "Mapillary 2015-06-17, north-westbound",
+   "imagery_date": "2015-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 672585324,
+   "x": -6663,
+   "z": -2733,
+   "storeys": 2,
+   "type": "two-storey house with garage",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#dfd8c0"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f2f1ec"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#4f4640"
+   },
+   "source": "Mapillary 2015-06-17, north-westbound",
+   "imagery_date": "2015-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 672585061,
+   "x": -6676,
+   "z": -2751,
+   "storeys": 2,
+   "type": "two-storey house with garage",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#cfc7ad"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f2f1ec"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#534b43"
+   },
+   "note": "plain colonial front, a row of shuttered windows",
+   "source": "Mapillary 2015-06-17, north-westbound",
+   "imagery_date": "2015-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 672584308,
+   "x": -6695,
+   "z": -2762,
+   "storeys": 2,
+   "type": "two-storey house with garage",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#b9b198"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f2f1ec"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#4b4946"
+   },
+   "source": "Mapillary 2015-06-17, north-westbound",
+   "imagery_date": "2015-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 672585198,
+   "x": -6711,
+   "z": -2778,
+   "storeys": 2,
+   "type": "two-storey house with garage",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#d8cfb4"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f2f1ec"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#4a4642"
+   },
+   "source": "Mapillary 2015-06-17, north-westbound",
+   "imagery_date": "2015-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 672584594,
+   "x": -6725,
+   "z": -2792,
+   "storeys": 2,
+   "type": "two-storey house with garage",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#c8ba93"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f2f1ec"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#4b4947"
+   },
+   "note": "three shuttered windows over a full veranda",
+   "source": "Mapillary 2015-06-17, north-westbound",
+   "imagery_date": "2015-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 672584790,
+   "x": -6738,
+   "z": -2806,
+   "storeys": 2,
+   "type": "two-storey house with garage",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#ebe8dc"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f2f1ec"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#3f3f42"
+   },
+   "note": "gabled garage with a star, flag on the porch",
+   "source": "Mapillary 2015-06-17, north-westbound",
+   "imagery_date": "2015-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 672584546,
+   "x": -6753,
+   "z": -2833,
+   "storeys": 1,
+   "type": "raised bungalow",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#bdae8c"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f2f1ec"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#3a3a3c"
+   },
+   "note": "corner of Greenhaven Drive, small red balcony",
+   "source": "Mapillary 2015-06-17, north-westbound",
+   "imagery_date": "2015-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 672584277,
+   "x": -6781,
+   "z": -2862,
+   "storeys": 2,
+   "type": "two-storey house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#ece6d0"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f2f1ec"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#4c4947"
+   },
+   "note": "corner of Greenhaven Drive, dark veranda round the corner",
+   "source": "Mapillary 2015-06-17, north-westbound",
+   "imagery_date": "2015-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 672585211,
+   "x": -6802,
+   "z": -2879,
+   "storeys": 1,
+   "type": "bungalow",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#e7e4d8"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f2f1ec"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#5a564f"
+   },
+   "note": "arched window, a tall single pine in front",
+   "source": "Mapillary 2015-06-17, north-westbound",
+   "imagery_date": "2015-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 672584951,
+   "x": -6811,
+   "z": -2898,
+   "storeys": 1,
+   "type": "raised bungalow",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#ecece8"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f2f1ec"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#43383a"
+   },
+   "note": "maroon shutters",
+   "source": "Mapillary 2015-06-17, north-westbound",
+   "imagery_date": "2015-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 672584607,
+   "x": -6825,
+   "z": -2912,
+   "storeys": 1,
+   "type": "bungalow",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#e9e3ce"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f2f1ec"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#5a5048"
+   },
+   "note": "behind birches",
+   "source": "Mapillary 2015-06-17, north-westbound",
+   "imagery_date": "2015-06",
+   "confidence": "medium"
+  },
+  {
+   "osm": 672584336,
+   "x": -6839,
+   "z": -2928,
+   "storeys": 2,
+   "type": "two-storey house with garage",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#d5d3c9"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f2f1ec"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#594a41"
+   },
+   "source": "Mapillary 2015-06-17, north-westbound",
+   "imagery_date": "2015-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 672584730,
+   "x": -6852,
+   "z": -2945,
+   "storeys": 2,
+   "type": "two-storey house with garage",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#ccc5ad"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f2f1ec"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#44464a"
+   },
+   "note": "steep gable beside a gabled garage",
+   "source": "Mapillary 2015-06-17, north-westbound",
+   "imagery_date": "2015-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 672584416,
+   "x": -6861,
+   "z": -2960,
+   "storeys": 2,
+   "type": "two-storey house with garage",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#4d555c"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f2f1ec"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#3b3d42"
+   },
+   "note": "charcoal, white veranda",
+   "source": "Mapillary 2015-06-17, north-westbound",
+   "imagery_date": "2015-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 672585942,
+   "x": -6875,
+   "z": -2974,
+   "storeys": 2,
+   "type": "two-storey house with garage",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#56635f"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f2f1ec"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#403f43"
+   },
+   "note": "green-grey sides, straw-coloured front",
+   "source": "Mapillary 2015-06-17, north-westbound",
+   "imagery_date": "2015-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 672585806,
+   "x": -6884,
+   "z": -2989,
+   "storeys": 2,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#8d9396"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f2f1ec"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#46474b"
+   },
+   "note": "behind trees and a board fence",
+   "source": "Mapillary 2015-06-17, north-westbound",
+   "imagery_date": "2015-06",
+   "confidence": "low"
+  },
+  {
+   "osm": 672585290,
+   "x": -6896,
+   "z": -3022,
+   "storeys": 1.5,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#b7c3cc"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f2f1ec"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#55585c"
+   },
+   "note": "corner of Shannon Drive, board fence, tall trees",
+   "source": "Mapillary 2015-06-17, north-westbound",
+   "imagery_date": "2015-06",
+   "confidence": "medium"
+  },
+  {
+   "osm": 672584347,
+   "x": -6912,
+   "z": -3065,
+   "storeys": 2,
+   "type": "two-storey house with garage",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#e4e4df"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f2f1ec"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#4b4a4a"
+   },
+   "note": "behind big maples",
+   "source": "Mapillary 2015-06-17, north-westbound",
+   "imagery_date": "2015-06",
+   "confidence": "medium"
+  },
+  {
+   "osm": 672586015,
+   "x": -6930,
+   "z": -3097,
+   "storeys": 2,
+   "type": "two-storey house with garage",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#87919a"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f2f1ec"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#43464b"
+   },
+   "note": "arched window in the gable",
+   "source": "Mapillary 2015-06-17, north-westbound",
+   "imagery_date": "2015-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 672585737,
+   "x": -6937,
+   "z": -3116,
+   "storeys": 2,
+   "type": "two-storey house with garage",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#ecece8"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f2f1ec"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#574a42"
+   },
+   "note": "white, steep roof",
+   "source": "Mapillary 2015-06-17, north-westbound",
+   "imagery_date": "2015-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 672585481,
+   "x": -6947,
+   "z": -3143,
+   "storeys": 2,
+   "type": "two-storey house with garage",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#cfc7ae"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f2f1ec"
+    }
+   },
+   "roof": {
+    "form": "hip",
+    "col": "#4c4b4b"
+   },
+   "source": "Mapillary 2015-06-17, north-westbound",
+   "imagery_date": "2015-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 672585876,
+   "x": -6964,
+   "z": -3163,
+   "storeys": 1,
+   "type": "bungalow with garage",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#dddeda"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f2f1ec"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#4a4c50"
+   },
+   "note": "birch clump in front",
+   "source": "Mapillary 2015-06-17, north-westbound",
+   "imagery_date": "2015-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 672585358,
+   "x": -6985,
+   "z": -3175,
+   "storeys": 1,
+   "type": "bungalow",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#8a8c89"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f2f1ec"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#46484c"
+   },
+   "note": "a wall behind three maples, corner of Tanglewood Drive",
+   "source": "Mapillary 2015-06-17, north-westbound",
+   "imagery_date": "2015-06",
+   "confidence": "low"
+  },
+  {
+   "osm": 864292886,
+   "x": -6630,
+   "z": -2348,
+   "storeys": 2,
+   "type": "YMCA (35,000 sq ft, 2020)",
+   "height_m": 10.2,
+   "massing": "single-storey charcoal brick front under a long red eave with timber soffit; two-storey box of pale glass at the east end over a recessed clear ground floor; white metal halls behind",
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#47484a"
+    },
+    "glass": {
+     "mat": "pale glass",
+     "col": "#bfcdd2"
+    },
+    "band": {
+     "mat": "metal",
+     "col": "#b8292c"
+    }
+   },
+   "features": [
+    "front with the car park on the south side",
+    "shrub beds in gravel"
+   ],
+   "note": "seen from the south and south-east",
+   "source": "architecture49.com project page",
+   "imagery_date": "2020",
+   "confidence": "high"
+  }
+ ],
+ "street": {
+  "lanes": "two, no centre line or edge lines seen",
+  "width_m": "9 (by eye, as Maplehurst Drive)",
+  "kerbs": "concrete, both sides",
+  "sidewalks": "ONE, north-east side, behind about 2 m of grass; the south-west side is lawn down to the kerb",
+  "poles": "wooden poles with crossarms, transformers and cobra lamps on the SOUTH-WEST side all the way",
+  "lamps": "black lantern posts stand only in the side streets and front yards",
+  "water_tower": "white bowl over the wood on the south-west side, x -7028",
+  "crossing": "trail crossing with walk and bicycle signs at x -7016",
+  "signs": "4-way stops at Maplehurst Drive and Evergreen Drive",
+  "unseen_houses": [
+   672584298,
+   672584320,
+   672584329,
+   672584351,
+   672584375,
+   672584446,
+   672584490,
+   672584498,
+   672584569,
+   672584591,
+   672584600,
+   672584602,
+   672584652,
+   672584775,
+   672584781,
+   672584841,
+   672584848,
+   672584864,
+   672584882,
+   672584896,
+   672584946,
+   672584987,
+   672585042,
+   672585055,
+   672585058,
+   672585102,
+   672585108,
+   672585135,
+   672585191,
+   672585249,
+   672585282,
+   672585304,
+   672585317,
+   672585321,
+   672585329,
+   672585362,
+   672585368,
+   672585451,
+   672585455,
+   672585490,
+   672585506,
+   672585539,
+   672585575,
+   672585597,
+   672585619,
+   672585626,
+   672585658,
+   672585708,
+   672585712,
+   672585721,
+   672585747,
+   672585762,
+   672585764,
+   672585829,
+   672585859,
+   672585918,
+   672585973,
+   672586056,
+   672586069,
+   673970397,
+   673971468,
+   673971906,
+   673972678,
+   673973655
+  ]
+ }
+}

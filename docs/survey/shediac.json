@@ -1,0 +1,3776 @@
+{
+ "area": "shediac",
+ "coverage": {
+  "seen": 139,
+  "total": 330,
+  "years": "2019 street views (one pass, eastbound), one photograph of 2025",
+  "gaps": "nothing open to view beyond East Street (x 4900) except the store at 1615; KartaView has no pictures of this road; west-facing walls and houses behind trees unseen; road works from x 4140 to 4600 in the pictures"
+ },
+ "buildings": [
+  {
+   "osm": 556816420,
+   "x": 1051,
+   "z": -1634,
+   "storeys": 2,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#ecebe6"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "hip",
+    "col": "#7a3f36"
+   },
+   "features": [
+    "front porch",
+    "half hidden by trees"
+   ],
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "medium"
+  },
+  {
+   "osm": 556816419,
+   "x": 1051,
+   "z": -1659,
+   "storeys": 1,
+   "type": "garage",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#ecebe6"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#5c5a57"
+   },
+   "windows": "two white garage doors",
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "low"
+  },
+  {
+   "osm": 556816424,
+   "x": 1140,
+   "z": -1726,
+   "storeys": 3,
+   "type": "apartments",
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#6b3a2e"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "low hip",
+    "col": "#5a4a42"
+   },
+   "height_m": 8.6,
+   "windows": "white sliders, stacked in tan panels on the street side",
+   "note": "brick block after Maplewood Drive",
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 556816397,
+   "x": 1177,
+   "z": -1757,
+   "storeys": 2,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#6e3a30"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "gable, chimney",
+    "col": "#5c4a42"
+   },
+   "features": [
+    "white front stairs",
+    "round window over the door",
+    "white sashes"
+   ],
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 556816399,
+   "x": 1215,
+   "z": -1792,
+   "storeys": 1,
+   "type": "bungalow",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#eeede8"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#6a5648"
+   },
+   "features": [
+    "double garage wing with a gable to the road"
+   ],
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 557429008,
+   "x": 1246,
+   "z": -1818,
+   "storeys": 1.5,
+   "type": "one and a half storey house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#efeee9"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "steep gable",
+    "col": "#3f5148"
+   },
+   "features": [
+    "small business sign on the lawn",
+    "bay window"
+   ],
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 557429006,
+   "x": 1265,
+   "z": -1833,
+   "storeys": 1,
+   "type": "bungalow",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#3f5661"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#8a8f92"
+   },
+   "features": [
+    "white trim"
+   ],
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 557429003,
+   "x": 1290,
+   "z": -1855,
+   "storeys": 1.5,
+   "type": "one and a half storey house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#f0efea"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "steep gable",
+    "col": "#55585a"
+   },
+   "features": [
+    "porch"
+   ],
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "medium"
+  },
+  {
+   "osm": 557428999,
+   "x": 1336,
+   "z": -1910,
+   "storeys": 2,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#e9e8e2"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "hip",
+    "col": "#77726c"
+   },
+   "features": [
+    "stone lower storey",
+    "garage in the lower storey",
+    "dark shutters"
+   ],
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 559509306,
+   "x": 1364,
+   "z": -1926,
+   "storeys": 1,
+   "type": "bungalow",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#ecebe6"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#6a6764"
+   },
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "medium"
+  },
+  {
+   "osm": 566439749,
+   "x": 1402,
+   "z": -1971,
+   "storeys": 1,
+   "type": "bungalow",
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#7a4538"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "hip",
+    "col": "#6a4a3e"
+   },
+   "features": [
+    "chimney",
+    "white picture window"
+   ],
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 657626714,
+   "x": 1433,
+   "z": -1997,
+   "storeys": 2,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#efeee9"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#4a5a78"
+   },
+   "features": [
+    "brick lower storey",
+    "blue metal roof"
+   ],
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 566439742,
+   "x": 1452,
+   "z": -2025,
+   "storeys": 1,
+   "type": "bungalow",
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#6a4136"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#4a4b4d"
+   },
+   "features": [
+    "dark siding on the right half",
+    "white door"
+   ],
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 566439741,
+   "x": 1474,
+   "z": -2040,
+   "storeys": 1.5,
+   "type": "one and a half storey house",
+   "cladding": {
+    "main": {
+     "mat": "shingle",
+     "col": "#c2ae88"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "steep gable",
+    "col": "#5a5f64"
+   },
+   "features": [
+    "tall red chimney",
+    "gable dormer",
+    "porch"
+   ],
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 566439739,
+   "x": 1522,
+   "z": -2071,
+   "storeys": 1,
+   "type": "bungalow",
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#7d3a30"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#3a4250"
+   },
+   "features": [
+    "long, blue-black metal roof"
+   ],
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 657626710,
+   "x": 1608,
+   "z": -2151,
+   "storeys": 1.5,
+   "type": "one and a half storey house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#efeee8"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "steep gable",
+    "col": "#8a7a68"
+   },
+   "features": [
+    "two gabled dormers"
+   ],
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 657626709,
+   "x": 1635,
+   "z": -2159,
+   "storeys": 1,
+   "type": "bungalow",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#b9bbb8"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#77706a"
+   },
+   "features": [
+    "front steps"
+   ],
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "medium"
+  },
+  {
+   "osm": 657626701,
+   "x": 1678,
+   "z": -2161,
+   "storeys": 2,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#8f988c"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "steep gable",
+    "col": "#5c5e5e"
+   },
+   "features": [
+    "white porch across the front"
+   ],
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 657626699,
+   "x": 1692,
+   "z": -2178,
+   "storeys": 1,
+   "type": "bungalow",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#ecebe5"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#6b4b40"
+   },
+   "features": [
+    "red-brown gable end"
+   ],
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "medium"
+  },
+  {
+   "osm": 657626695,
+   "x": 1760,
+   "z": -2176,
+   "storeys": 2,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#5c6064"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "steep gable",
+    "col": "#4c5a50"
+   },
+   "features": [
+    "barn-shaped gable",
+    "brick chimney at the end"
+   ],
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 657626692,
+   "x": 1798,
+   "z": -2192,
+   "storeys": 1.5,
+   "type": "one and a half storey house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#ecebe6"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "steep gable",
+    "col": "#6a6764"
+   },
+   "features": [
+    "steps with white railing"
+   ],
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "medium"
+  },
+  {
+   "osm": 657626690,
+   "x": 1833,
+   "z": -2203,
+   "storeys": 1.5,
+   "type": "one and a half storey house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#ebeae4"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#6a5a50"
+   },
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "low"
+  },
+  {
+   "osm": 657626687,
+   "x": 1849,
+   "z": -2205,
+   "storeys": 1,
+   "type": "bungalow",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#eeeee9"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#4a6a8a"
+   },
+   "features": [
+    "blue metal roof",
+    "row of windows",
+    "arched door hood"
+   ],
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 657626686,
+   "x": 1872,
+   "z": -2212,
+   "storeys": 1.5,
+   "type": "one and a half storey house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#8c9aa6"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "steep gable",
+    "col": "#4a6a8a"
+   },
+   "features": [
+    "tall brick chimney",
+    "blue metal roof"
+   ],
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 657626684,
+   "x": 1918,
+   "z": -2216,
+   "storeys": 1,
+   "type": "bungalow",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#d9bf6a"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#4c4844"
+   },
+   "features": [
+    "white porch and picket fence"
+   ],
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 657626683,
+   "x": 1941,
+   "z": -2222,
+   "storeys": 1.5,
+   "type": "one and a half storey house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#6f757a"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#4f5254"
+   },
+   "features": [
+    "white front stairs"
+   ],
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "medium"
+  },
+  {
+   "osm": 657626681,
+   "x": 1972,
+   "z": -2237,
+   "storeys": 1,
+   "type": "bungalow",
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#5f4336"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "hip",
+    "col": "#5a4a42"
+   },
+   "note": "behind big maples",
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "low"
+  },
+  {
+   "osm": 657626680,
+   "x": 2036,
+   "z": -2249,
+   "storeys": 1,
+   "type": "split level house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#9a9d9a"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#7a6650"
+   },
+   "features": [
+    "double garage",
+    "gabled entrance with white posts",
+    "tan stone at the foot",
+    "big chimney"
+   ],
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 657626679,
+   "x": 2085,
+   "z": -2252,
+   "storeys": 1,
+   "type": "bungalow",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#eceeee"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#6f7478"
+   },
+   "features": [
+    "grey gable field",
+    "clipped cedar at the corner"
+   ],
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 657626667,
+   "x": 2143,
+   "z": -2271,
+   "storeys": 1,
+   "type": "bungalow",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#e6e6e1"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#77797a"
+   },
+   "features": [
+    "wide brick chimney on the front"
+   ],
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 657626666,
+   "x": 2163,
+   "z": -2275,
+   "storeys": 1.5,
+   "type": "one and a half storey house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#aba390"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "steep gable",
+    "col": "#77706a"
+   },
+   "features": [
+    "porch across the front",
+    "white windows"
+   ],
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 657626662,
+   "x": 2220,
+   "z": -2293,
+   "storeys": 1,
+   "type": "bungalow",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#a9bccb"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "hip",
+    "col": "#6a7076"
+   },
+   "features": [
+    "big white window"
+   ],
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 657626659,
+   "x": 2244,
+   "z": -2303,
+   "storeys": 2,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#a3a79f"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "steep gable",
+    "col": "#6b5a50"
+   },
+   "features": [
+    "white sashes with dark shutters"
+   ],
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 657626656,
+   "x": 2259,
+   "z": -2305,
+   "storeys": 1.5,
+   "type": "one and a half storey house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#f1f0ec"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "steep gable",
+    "col": "#6b5546"
+   },
+   "features": [
+    "gable dormer",
+    "red chimney",
+    "dark shutters"
+   ],
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 657626654,
+   "x": 2308,
+   "z": -2340,
+   "storeys": 2,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#efeee9"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#77797a"
+   },
+   "note": "behind trees",
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "low"
+  },
+  {
+   "osm": 657626645,
+   "x": 2472,
+   "z": -2382,
+   "storeys": 1,
+   "type": "bungalow",
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#8a4a38"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#7a746c"
+   },
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "medium"
+  },
+  {
+   "osm": 657626642,
+   "x": 2516,
+   "z": -2390,
+   "storeys": 1,
+   "type": "bungalow",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#a39a86"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "hip",
+    "col": "#77706a"
+   },
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "low"
+  },
+  {
+   "osm": 657626640,
+   "x": 2563,
+   "z": -2409,
+   "storeys": 1,
+   "type": "bungalow",
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#7d5a42"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "hip",
+    "col": "#4f5052"
+   },
+   "features": [
+    "chimney"
+   ],
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "medium"
+  },
+  {
+   "osm": 657626638,
+   "x": 2599,
+   "z": -2424,
+   "storeys": 1,
+   "type": "bungalow",
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#8a3f30"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "hip",
+    "col": "#4c4e52"
+   },
+   "features": [
+    "white columns at the door",
+    "chimney at the end"
+   ],
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 657626637,
+   "x": 2631,
+   "z": -2429,
+   "storeys": 1,
+   "type": "bungalow",
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#8f5f45"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#6a5648"
+   },
+   "features": [
+    "white gable"
+   ],
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "medium"
+  },
+  {
+   "osm": 657626635,
+   "x": 2674,
+   "z": -2441,
+   "storeys": 1,
+   "type": "bungalow",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#b8ad92"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "hip",
+    "col": "#77706a"
+   },
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "low"
+  },
+  {
+   "osm": 657626627,
+   "x": 2838,
+   "z": -2468,
+   "storeys": 1.5,
+   "type": "one and a half storey house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#c9b48c"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "steep gable",
+    "col": "#6a4a3e"
+   },
+   "features": [
+    "white brick chimney",
+    "porch"
+   ],
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 657626626,
+   "x": 2864,
+   "z": -2478,
+   "storeys": 1,
+   "type": "bungalow",
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#8a3a30"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "hip",
+    "col": "#6a7074"
+   },
+   "features": [
+    "chimney",
+    "white windows in threes"
+   ],
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 657626623,
+   "x": 2904,
+   "z": -2483,
+   "storeys": 1,
+   "type": "bungalow",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#454f5a"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#4a4d52"
+   },
+   "features": [
+    "brick part by the door",
+    "carport"
+   ],
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 657626620,
+   "x": 2936,
+   "z": -2491,
+   "storeys": 1.5,
+   "type": "one and a half storey house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#efeee9"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "steep gable",
+    "col": "#6b6d6c"
+   },
+   "features": [
+    "garage beside it"
+   ],
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "medium"
+  },
+  {
+   "osm": 657626619,
+   "x": 2968,
+   "z": -2497,
+   "storeys": 2,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#d9d9d2"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#4c4e50"
+   },
+   "features": [
+    "dark-roofed porch across the front"
+   ],
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 657355112,
+   "x": 3532,
+   "z": -2750,
+   "storeys": 1,
+   "type": "bungalow",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#8f9290"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#5a5c5e"
+   },
+   "features": [
+    "garage under the same roof"
+   ],
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 657355088,
+   "x": 3569,
+   "z": -2759,
+   "storeys": 2,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#c9cbb4"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "hip",
+    "col": "#77726a"
+   },
+   "features": [
+    "green shutters"
+   ],
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "medium"
+  },
+  {
+   "osm": 657355090,
+   "x": 3585,
+   "z": -2773,
+   "storeys": 1,
+   "type": "bungalow",
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#b07a4a"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#5f6062"
+   },
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "medium"
+  },
+  {
+   "osm": 674098345,
+   "x": 3607,
+   "z": -2785,
+   "storeys": 1,
+   "type": "bungalow",
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#a3764c"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#6a625a"
+   },
+   "features": [
+    "garage at the east end",
+    "chimney"
+   ],
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 674010236,
+   "x": 3672,
+   "z": -2807,
+   "storeys": 1,
+   "type": "bungalow",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#b9bab6"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "hip",
+    "col": "#77797a"
+   },
+   "features": [
+    "garage"
+   ],
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 674010319,
+   "x": 3721,
+   "z": -2829,
+   "storeys": 1,
+   "type": "bungalow",
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#a08f76"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "hip",
+    "col": "#6f665c"
+   },
+   "features": [
+    "long and low",
+    "garage"
+   ],
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 674010219,
+   "x": 3901,
+   "z": -2978,
+   "storeys": 1,
+   "type": "bungalow",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#8c9092"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#5d6062"
+   },
+   "features": [
+    "garage"
+   ],
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "medium"
+  },
+  {
+   "osm": 674010318,
+   "x": 3905,
+   "z": -3006,
+   "storeys": 1,
+   "type": "bungalow",
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#7a5a45"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#5c5650"
+   },
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "medium"
+  },
+  {
+   "osm": 674010218,
+   "x": 4145,
+   "z": -3207,
+   "storeys": 1,
+   "type": "bungalow",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#ecebe6"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#77797a"
+   },
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "medium"
+  },
+  {
+   "osm": 674010227,
+   "x": 4155,
+   "z": -3227,
+   "storeys": 1,
+   "type": "bungalow",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#ecebe6"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#6a6c6d"
+   },
+   "features": [
+    "white posts at the porch"
+   ],
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "low"
+  },
+  {
+   "osm": 674010277,
+   "x": 4167,
+   "z": -3238,
+   "storeys": 1.5,
+   "type": "one and a half storey house",
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#8a4536"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "steep gable",
+    "col": "#2f6a50"
+   },
+   "features": [
+    "green metal roof",
+    "white-posted porch"
+   ],
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 674017446,
+   "x": 4789,
+   "z": -3491,
+   "storeys": 2,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#9fb0ba"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#5a8fb4"
+   },
+   "features": [
+    "light blue metal roof",
+    "brick chimney"
+   ],
+   "note": "tall old house behind bushes",
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "medium"
+  },
+  {
+   "osm": 674017398,
+   "x": 4894,
+   "z": -3511,
+   "storeys": 1,
+   "type": "bungalow",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#dcc36a"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#5f6062"
+   },
+   "features": [
+    "white door and windows"
+   ],
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 674017650,
+   "x": 4920,
+   "z": -3520,
+   "storeys": 1,
+   "type": "bungalow",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#a9a593"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#66665f"
+   },
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "medium"
+  },
+  {
+   "osm": 557428979,
+   "x": 1290,
+   "z": -1775,
+   "storeys": 1,
+   "type": "bungalow",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#cfccc2"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#6a6764"
+   },
+   "note": "under big trees",
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "low"
+  },
+  {
+   "osm": 557428793,
+   "x": 1324,
+   "z": -1818,
+   "storeys": 2,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#6a2f2c"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#77797a"
+   },
+   "features": [
+    "stone lower storey",
+    "white grid windows"
+   ],
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 559509316,
+   "x": 1429,
+   "z": -1915,
+   "storeys": 1,
+   "type": "split level house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#8a8a76"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#4f5254"
+   },
+   "features": [
+    "white garage door in the lower storey",
+    "tan stone"
+   ],
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 566439736,
+   "x": 1463,
+   "z": -1934,
+   "storeys": 1,
+   "type": "bungalow",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#8f9496"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#5f6264"
+   },
+   "features": [
+    "garage"
+   ],
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "medium"
+  },
+  {
+   "osm": 566439735,
+   "x": 1485,
+   "z": -1953,
+   "storeys": 2,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#efefec"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "steep gable",
+    "col": "#77797a"
+   },
+   "features": [
+    "steep gable wing",
+    "dormers",
+    "black shutters"
+   ],
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 566439734,
+   "x": 1508,
+   "z": -1969,
+   "storeys": 1,
+   "type": "bungalow",
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#8a4a3a"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#77706a"
+   },
+   "features": [
+    "white gable",
+    "chimney"
+   ],
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 566439733,
+   "x": 1528,
+   "z": -1992,
+   "storeys": 1,
+   "type": "bungalow",
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#7d3f33"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#77797a"
+   },
+   "features": [
+    "wing with a white gable field",
+    "wide chimney at the end",
+    "low stone wall"
+   ],
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 566439731,
+   "x": 1572,
+   "z": -2019,
+   "storeys": 2,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#a9acac"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "hip",
+    "col": "#5a3f3a"
+   },
+   "features": [
+    "white windows"
+   ],
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 566439725,
+   "x": 1620,
+   "z": -2051,
+   "storeys": 1,
+   "type": "bungalow",
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#8a4a38"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#6a5a50"
+   },
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "medium"
+  },
+  {
+   "osm": 566439723,
+   "x": 1652,
+   "z": -2065,
+   "storeys": 1,
+   "type": "bungalow",
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#6a3a32"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#7a3a38"
+   },
+   "features": [
+    "red roof",
+    "gabled front",
+    "white posts",
+    "low curved brick walls at the drive"
+   ],
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 557428712,
+   "x": 1734,
+   "z": -2113,
+   "storeys": 1,
+   "type": "split level house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#6f747a"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#4f4a48"
+   },
+   "features": [
+    "dark red shutters",
+    "diagonal board fence along the sidewalk"
+   ],
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 557428709,
+   "x": 1785,
+   "z": -2130,
+   "storeys": 1,
+   "type": "bungalow",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#f0f0ec"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#77746e"
+   },
+   "features": [
+    "tall pale chimneys",
+    "long front porch"
+   ],
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 657651728,
+   "x": 1806,
+   "z": -2136,
+   "storeys": 1.5,
+   "type": "one and a half storey house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#8c8d8a"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "steep gable",
+    "col": "#6a6764"
+   },
+   "features": [
+    "white stoop with a gabled hood",
+    "black shutters"
+   ],
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 657651727,
+   "x": 1820,
+   "z": -2140,
+   "storeys": 2,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#f1f1ed"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#77797a"
+   },
+   "features": [
+    "black shutters",
+    "white hood"
+   ],
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 657651726,
+   "x": 1838,
+   "z": -2146,
+   "storeys": 2,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#d9d5c4"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#77726a"
+   },
+   "features": [
+    "bay window with a dark roof",
+    "black shutters",
+    "chimney"
+   ],
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 657651725,
+   "x": 1859,
+   "z": -2150,
+   "storeys": 2,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#f1f1ed"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "steep gable",
+    "col": "#6b4f45"
+   },
+   "features": [
+    "gable to the road",
+    "white stoop"
+   ],
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 657651729,
+   "x": 1875,
+   "z": -2155,
+   "storeys": 2,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#4c5054"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#5a5c5e"
+   },
+   "features": [
+    "white windows",
+    "yellow door",
+    "brick chimney at the end"
+   ],
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 657651733,
+   "x": 1907,
+   "z": -2161,
+   "storeys": 2,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#a39d8c"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "steep gable",
+    "col": "#66665f"
+   },
+   "features": [
+    "big side gable",
+    "long porch with white columns",
+    "dormer"
+   ],
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 657651730,
+   "x": 1933,
+   "z": -2168,
+   "storeys": 2,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#f1f1ee"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#5c5e60"
+   },
+   "features": [
+    "black shutters",
+    "gabled hood over white stairs",
+    "brick chimney"
+   ],
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 657651734,
+   "x": 1958,
+   "z": -2177,
+   "storeys": 1,
+   "type": "bungalow",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#a28c6c"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#5c5650"
+   },
+   "features": [
+    "brick posts at the door",
+    "white windows"
+   ],
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 674104232,
+   "x": 1986,
+   "z": -2183,
+   "storeys": 1,
+   "type": "bungalow",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#f0f0ec"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "hip",
+    "col": "#66686a"
+   },
+   "features": [
+    "gabled porch",
+    "brick chimney on the front"
+   ],
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 657651735,
+   "x": 1998,
+   "z": -2184,
+   "storeys": 1,
+   "type": "bungalow",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#eceae6"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#55524e"
+   },
+   "features": [
+    "flat-roofed white side room",
+    "brown stone"
+   ],
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 657651752,
+   "x": 2080,
+   "z": -2203,
+   "storeys": 1,
+   "type": "bungalow",
+   "cladding": {
+    "main": {
+     "mat": "stone",
+     "col": "#9a8f80"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#77746e"
+   },
+   "note": "behind spruces",
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "medium"
+  },
+  {
+   "osm": 657651753,
+   "x": 2107,
+   "z": -2205,
+   "storeys": 1.5,
+   "type": "one and a half storey house",
+   "cladding": {
+    "main": {
+     "mat": "stone",
+     "col": "#8f8a82"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "steep gable",
+    "col": "#77716a"
+   },
+   "features": [
+    "three white gabled dormers",
+    "white arbour on the lawn"
+   ],
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 657651755,
+   "x": 2185,
+   "z": -2226,
+   "storeys": 1.5,
+   "type": "one and a half storey house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#66788c"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "steep gable",
+    "col": "#4f5254"
+   },
+   "features": [
+    "white trim"
+   ],
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 657651756,
+   "x": 2207,
+   "z": -2232,
+   "storeys": 1,
+   "type": "garage",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#8a939a"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#4f5254"
+   },
+   "windows": "two white doors",
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 657651757,
+   "x": 2237,
+   "z": -2236,
+   "storeys": 2,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#cfd2d2"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#3f4144"
+   },
+   "features": [
+    "black-roofed porch",
+    "dormers"
+   ],
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 657651759,
+   "x": 2264,
+   "z": -2238,
+   "storeys": 1,
+   "type": "bungalow",
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#5a4a38"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "hip",
+    "col": "#66503f"
+   },
+   "features": [
+    "long, ten narrow white windows"
+   ],
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 657651790,
+   "x": 2312,
+   "z": -2254,
+   "storeys": 1.5,
+   "type": "one and a half storey house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#a3a894"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "steep gable",
+    "col": "#77797a"
+   },
+   "features": [
+    "two steep gables to the road"
+   ],
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 657651826,
+   "x": 2336,
+   "z": -2261,
+   "storeys": 1,
+   "type": "bungalow",
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#5f4538"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "steep gable",
+    "col": "#6b5546"
+   },
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "medium"
+  },
+  {
+   "osm": 657651824,
+   "x": 2401,
+   "z": -2278,
+   "storeys": 2,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#7a3a30"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#5f5650"
+   },
+   "features": [
+    "white shutters",
+    "white columned door",
+    "brick piers at the drive"
+   ],
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 657651825,
+   "x": 2425,
+   "z": -2278,
+   "storeys": 1,
+   "type": "garage",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#eeeeea"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "hip",
+    "col": "#5c5e60"
+   },
+   "windows": "two white doors",
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 657651828,
+   "x": 2458,
+   "z": -2293,
+   "storeys": 1,
+   "type": "bungalow",
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#8a4a38"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#77706a"
+   },
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "low"
+  },
+  {
+   "osm": 657651830,
+   "x": 2485,
+   "z": -2292,
+   "storeys": 2,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#8f9594"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#55585a"
+   },
+   "features": [
+    "garage wing",
+    "white windows"
+   ],
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "medium"
+  },
+  {
+   "osm": 657651831,
+   "x": 2523,
+   "z": -2308,
+   "storeys": 1,
+   "type": "bungalow",
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#4f2f2a"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "hip",
+    "col": "#2f3236"
+   },
+   "features": [
+    "white double door",
+    "white bow window"
+   ],
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 657651832,
+   "x": 2589,
+   "z": -2328,
+   "storeys": 2,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#c9beaa"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#6a625a"
+   },
+   "features": [
+    "white columns",
+    "dormers",
+    "circular drive"
+   ],
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 657651835,
+   "x": 2674,
+   "z": -2354,
+   "storeys": 1.5,
+   "type": "one and a half storey house",
+   "cladding": {
+    "main": {
+     "mat": "cedar shingle",
+     "col": "#5a4a3f"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "steep gable",
+    "col": "#7a6c5a"
+   },
+   "features": [
+    "several gables",
+    "hedge in front"
+   ],
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 657651836,
+   "x": 2701,
+   "z": -2369,
+   "storeys": 1,
+   "type": "bungalow",
+   "cladding": {
+    "main": {
+     "mat": "stone",
+     "col": "#6a5a4a"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "hip",
+    "col": "#7a6e5e"
+   },
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 657651842,
+   "x": 2760,
+   "z": -2380,
+   "storeys": 1,
+   "type": "bungalow",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#cfd0cc"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "hip",
+    "col": "#4a4c50"
+   },
+   "features": [
+    "deep porch"
+   ],
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 657651844,
+   "x": 2836,
+   "z": -2373,
+   "storeys": 2,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#8a949c"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#66686a"
+   },
+   "features": [
+    "white balcony"
+   ],
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "medium"
+  },
+  {
+   "osm": 657651848,
+   "x": 2994,
+   "z": -2437,
+   "storeys": 1,
+   "type": "bungalow",
+   "cladding": {
+    "main": {
+     "mat": "stone",
+     "col": "#7a7060"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "hip",
+    "col": "#5a5a58"
+   },
+   "features": [
+    "row of tall windows over a stone base",
+    "stone gate posts at the road"
+   ],
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 657377147,
+   "x": 3490,
+   "z": -2664,
+   "storeys": 1,
+   "type": "bungalow",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#b0ab9c"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#77706a"
+   },
+   "features": [
+    "gabled carport porch with white posts",
+    "hedge"
+   ],
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 657377144,
+   "x": 3506,
+   "z": -2671,
+   "storeys": 1,
+   "type": "bungalow",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#e4dfc8"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#8a3f3a"
+   },
+   "features": [
+    "brown shutters"
+   ],
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 657377139,
+   "x": 3540,
+   "z": -2679,
+   "storeys": 1,
+   "type": "bungalow",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#f2f2ee"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#4f5258"
+   },
+   "features": [
+    "black shutters",
+    "white gable to the west",
+    "clipped cedars"
+   ],
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 657377141,
+   "x": 3558,
+   "z": -2691,
+   "storeys": 1,
+   "type": "bungalow",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#a09a86"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#6f6f6c"
+   },
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 657355110,
+   "x": 3587,
+   "z": -2708,
+   "storeys": 1,
+   "type": "split level house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#8a917a"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#4f5254"
+   },
+   "features": [
+    "white east half"
+   ],
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 657355109,
+   "x": 3611,
+   "z": -2717,
+   "storeys": 1,
+   "type": "bungalow",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#6f7478"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#5f6264"
+   },
+   "features": [
+    "white garage with a gable"
+   ],
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 657355107,
+   "x": 3637,
+   "z": -2730,
+   "storeys": 1,
+   "type": "bungalow",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#ecebe6"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#a03f38"
+   },
+   "features": [
+    "red metal roof"
+   ],
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "medium"
+  },
+  {
+   "osm": 657355106,
+   "x": 3662,
+   "z": -2741,
+   "storeys": 2,
+   "type": "split level house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#ecedec"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "low gable",
+    "col": "#a03f38"
+   },
+   "features": [
+    "red metal roof",
+    "dark brick foot",
+    "brick chimney"
+   ],
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 657355102,
+   "x": 3771,
+   "z": -2789,
+   "storeys": 1,
+   "type": "split level house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#e4e6e6"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#77797a"
+   },
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "medium"
+  },
+  {
+   "osm": 674010450,
+   "x": 3839,
+   "z": -2807,
+   "storeys": 2,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#8a4a3a"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "hip",
+    "col": "#6a625c"
+   },
+   "features": [
+    "pale corner stones",
+    "two brick chimneys"
+   ],
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 674010384,
+   "x": 3862,
+   "z": -2828,
+   "storeys": 2,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#eff0ee"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "hip",
+    "col": "#77797a"
+   },
+   "features": [
+    "black shutters"
+   ],
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 674010467,
+   "x": 3886,
+   "z": -2848,
+   "storeys": 1,
+   "type": "bungalow",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#9a9e9e"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "steep gable",
+    "col": "#66686a"
+   },
+   "features": [
+    "three gables",
+    "double garage",
+    "round-topped window"
+   ],
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 674010433,
+   "x": 3895,
+   "z": -2883,
+   "storeys": 1,
+   "type": "bungalow",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#aeb0ae"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "hip",
+    "col": "#77797a"
+   },
+   "features": [
+    "garage towards the road"
+   ],
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 674010479,
+   "x": 3931,
+   "z": -2923,
+   "storeys": 2,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#b0b0bd"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#6b5a54"
+   },
+   "features": [
+    "brick lower storey",
+    "dark red shutters",
+    "hedge along the road"
+   ],
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 674010483,
+   "x": 3968,
+   "z": -2959,
+   "storeys": 1,
+   "type": "bungalow",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#8fa07c"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#66686a"
+   },
+   "note": "between trees",
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "medium"
+  },
+  {
+   "osm": 657396251,
+   "x": 4102,
+   "z": -3094,
+   "storeys": 2,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#dfe3e6"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "steep gable",
+    "col": "#77797a"
+   },
+   "features": [
+    "porch round two sides"
+   ],
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 657396252,
+   "x": 4099,
+   "z": -3080,
+   "storeys": 1,
+   "type": "garage",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#dfe3e6"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#77797a"
+   },
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 657396253,
+   "x": 4121,
+   "z": -3114,
+   "storeys": 2,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#e4d9a4"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#77797a"
+   },
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "medium"
+  },
+  {
+   "osm": 657396256,
+   "x": 4183,
+   "z": -3171,
+   "storeys": 2,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#efefec"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "steep gable",
+    "col": "#66686a"
+   },
+   "features": [
+    "old farmhouse under big trees",
+    "gabled entrance"
+   ],
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 674010261,
+   "x": 4288,
+   "z": -3245,
+   "storeys": 1,
+   "type": "bungalow",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#dcdcd6"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#77797a"
+   },
+   "features": [
+    "brick chimney at the end"
+   ],
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 674010304,
+   "x": 4305,
+   "z": -3273,
+   "storeys": 2,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#f2f2ee"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#3f4144"
+   },
+   "features": [
+    "white stoop with a gabled hood"
+   ],
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 674010373,
+   "x": 4378,
+   "z": -3313,
+   "storeys": 2,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#f2f2ee"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "steep gable",
+    "col": "#5a5c5e"
+   },
+   "features": [
+    "gable to the road",
+    "three-part window",
+    "hood on posts"
+   ],
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 674010357,
+   "x": 4416,
+   "z": -3313,
+   "storeys": 1.5,
+   "type": "one and a half storey house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#efefec"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "steep gable",
+    "col": "#77797a"
+   },
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "medium"
+  },
+  {
+   "osm": 674010187,
+   "x": 4432,
+   "z": -3329,
+   "storeys": 2,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#efefec"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#77797a"
+   },
+   "features": [
+    "black shutters",
+    "white garage beside it"
+   ],
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "medium"
+  },
+  {
+   "osm": 674010184,
+   "x": 4491,
+   "z": -3340,
+   "storeys": 1.5,
+   "type": "one and a half storey house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#efefec"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "steep gable",
+    "col": "#77797a"
+   },
+   "features": [
+    "porch"
+   ],
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "medium"
+  },
+  {
+   "osm": 674010354,
+   "x": 4557,
+   "z": -3370,
+   "storeys": 1,
+   "type": "bungalow",
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#dcdcd8"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#77797a"
+   },
+   "features": [
+    "white painted brick",
+    "grey gable"
+   ],
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 657737133,
+   "x": 4930,
+   "z": -3463,
+   "storeys": 2,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#f0f0ec"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#4a4c4e"
+   },
+   "features": [
+    "clipped gable ends",
+    "chimney in the middle",
+    "low side room",
+    "upholstery shop"
+   ],
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 556816427,
+   "x": 1121,
+   "z": -1651,
+   "name": "Shell",
+   "storeys": 1,
+   "type": "fuel canopy",
+   "cladding": {
+    "main": {
+     "mat": "metal",
+     "col": "#e9b41d"
+    }
+   },
+   "roof": {
+    "form": "flat",
+    "col": "#e0e0dc"
+   },
+   "note": "petrol station, 100 Shediac Road: yellow edge with thin red lines, white posts",
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 556816426,
+   "x": 1144,
+   "z": -1646,
+   "name": "Needs",
+   "storeys": 1,
+   "type": "store",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#8b8f92"
+    }
+   },
+   "roof": {
+    "form": "hip",
+    "col": "#6b382f"
+   },
+   "note": "Needs: entrance gable, two green signs",
+   "features": [
+    "tall old sign on two timbers at the corner of Kirkwood Drive, panels blank"
+   ],
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 71368967,
+   "x": 1252,
+   "z": -1694,
+   "storeys": 1,
+   "type": "strip plaza",
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#6a4136"
+    }
+   },
+   "roof": {
+    "form": "flat",
+    "col": "#8b8984"
+   },
+   "note": "McBuns Plaza, 116-122 Shediac Road, 14,649 sq ft, four units (Avison Young listing). The bakery left for 1615 Shediac Road in August 2025; names by the map of 2026",
+   "features": [
+    "deep grey-blue band",
+    "round-topped sign wall at the north-east end",
+    "dark blue name boxes"
+   ],
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 657626698,
+   "x": 1717,
+   "z": -2167,
+   "storeys": 1,
+   "type": "convenience store",
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#6a4c3b"
+    }
+   },
+   "roof": {
+    "form": "flat, sloping brown shingled band",
+    "col": "#5a463a"
+   },
+   "note": "Five O's Variety, corner of Scott Street",
+   "features": [
+    "yellow sign and letter board on a post",
+    "ice box"
+   ],
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 657626646,
+   "x": 2429,
+   "z": -2377,
+   "storeys": 1,
+   "type": "office",
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#7c4334"
+    }
+   },
+   "roof": {
+    "form": "flat, parapet",
+    "col": "#8b8984"
+   },
+   "features": [
+    "white-framed narrow windows",
+    "white-posted porch at the east end",
+    "concrete terrace wall towards the road"
+   ],
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 545082056,
+   "x": 3700,
+   "z": -2746,
+   "storeys": 1,
+   "type": "farm market",
+   "cladding": {
+    "main": {
+     "mat": "metal",
+     "col": "#b9ab8d"
+    }
+   },
+   "roof": {
+    "form": "gable to the road",
+    "col": "#a5302b"
+   },
+   "note": "Stirling's Farm Market",
+   "features": [
+    "name in red across the gable",
+    "white sign with letter board on posts in a wooden planter",
+    "plant cages before the door"
+   ],
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 657355104,
+   "x": 3737,
+   "z": -2773,
+   "storeys": 1,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "stucco",
+     "col": "#b5a184"
+    }
+   },
+   "roof": {
+    "form": "hip",
+    "col": "#5d5042"
+   },
+   "features": [
+    "eight-sided turret with a pointed roof at the corner towards the crossing",
+    "garage"
+   ],
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 1296122602,
+   "x": 4503,
+   "z": -3417,
+   "storeys": 2,
+   "type": "office",
+   "cladding": {
+    "main": {
+     "mat": "panel",
+     "col": "#e4e5e3"
+    }
+   },
+   "roof": {
+    "form": "flat",
+    "col": "#8b8984"
+   },
+   "height_m": 8.4,
+   "note": "being finished in June 2019; occupant unknown",
+   "features": [
+    "white frames round two-storey glass",
+    "wood-brown panels",
+    "black panel on the west wall"
+   ],
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 657396223,
+   "x": 4557,
+   "z": -3459,
+   "storeys": 1,
+   "type": "strip plaza",
+   "cladding": {
+    "main": {
+     "mat": "stucco",
+     "col": "#d9cba4"
+    }
+   },
+   "roof": {
+    "form": "gables",
+    "col": "#74483b"
+   },
+   "note": "Harrisville Plaza: pharmacy and dental center by the map",
+   "features": [
+    "red awnings",
+    "small square tower",
+    "tall sign with white name panels at the drive"
+   ],
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 657396233,
+   "x": 4704,
+   "z": -3481,
+   "storeys": 1,
+   "type": "church",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#eeeeea"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#4a4a4b"
+   },
+   "note": "white hall at Harrisville Boulevard; the name Harrisville United Church comes from church directories, their address is on Landry Street next to it",
+   "features": [
+    "brown louvred gable field",
+    "slim white spire",
+    "sign board by the road"
+   ],
+   "source": "Mapillary 2019-06-23 eastbound (from the car, oblique)",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 657742759,
+   "x": 6061,
+   "z": -4461,
+   "name": "Shediac Road Convenience",
+   "storeys": 1,
+   "type": "store",
+   "cladding": {
+    "main": {
+     "mat": "log siding",
+     "col": "#8f4a22"
+    }
+   },
+   "roof": {
+    "form": "hips, dark grey metal",
+    "col": "#5c6468"
+   },
+   "facades_seen": [
+    "S"
+   ],
+   "note": "Fen's Market with McBuns Bakery, 1615 Shediac Road",
+   "features": [
+    "navy eaves",
+    "tall bakery block at the west end",
+    "gabled entrance on stone piers",
+    "small dormer gables",
+    "red-ended fuel canopy"
+   ],
+   "source": "photograph on wallacemccaininstitute.com, 9 August 2025",
+   "imagery_date": "2025-08",
+   "confidence": "high"
+  }
+ ],
+ "street": {
+  "lanes": "Kirkwood Drive to about Meadow Lane: one lane each way, a shared left-turn lane between yellow lines, bicycle lanes with an unbroken white line on both sides, about 14 m. Meadow Lane to Branch Street: two lanes with one yellow line and bicycle lanes. Branch Street to Harrisville Boulevard: two wide lanes, rebuilt from Gagnon Drive on in summer 2019. Beyond Harrisville Boulevard: two lanes, white edge lines, gravel shoulders.",
+  "kerbs_sidewalks": "kerbs and concrete sidewalks tight behind them on BOTH sides to Harrisville Boulevard (map of 2026 for the part rebuilt after the pictures); none beyond",
+  "signals": "traffic lights at Lewisville Road, Scott Street / Vista Drive and Harrisville Boulevard; overhead flashing amber pedestrian signals at Maplewood Drive, Kenmore Drive, McAuley Drive and Branch Street, all with yield triangles",
+  "poles": "main line with lamps on the NORTH side (left going east) to Camelot Drive, on the SOUTH side beyond; bare poles opposite",
+  "signs": "black turn-lane signs over the centre lane rule, white bicycle-lane signs with a round blue route plate, 50 km/h; 60 from Camelot Drive",
+  "planting": "big maples, crimson maples and spruces near the kerb from Rockwood Drive on; closed wood on both sides between Meadow Lane and Georgia Street; hay fields around Harrisville Boulevard and East Street",
+  "fences": "board fence NORTH side t 3062-3168 (before Camelot Drive) with a shed in it; diagonal board fence SOUTH side before Vista Drive; black iron fence SOUTH side at t 1898-1925; white rail fence SOUTH side at t 3300-3345",
+  "frame": "t = metres along the centre line from Lewisville Road, d = metres to the south"
+ }
+}

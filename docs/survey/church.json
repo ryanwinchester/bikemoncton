@@ -1,0 +1,304 @@
+{
+ "area": "church",
+ "coverage": {
+  "seen": 16,
+  "total": 70,
+  "high_confidence": 12,
+  "years": "2014, 2019, 2017-2022",
+  "sources": "Mapillary (walk of 30 May 2014, ride of 13 June 2019), KartaView 121829, 123831, 1324945, 2058866, 121431, 121312, 122613; historicplaces.ca; Wikimedia Commons; an owner's rental page and listing texts",
+  "gaps": [
+   "z -230 to -430: only the heritage houses 88 and 89",
+   "z -470 to -740: 134 and 140 seen, two more by listing text",
+   "north of Mountain Road (z -780 to -1484): only the Hester Street apartments; nothing driven",
+   "the clinic at 1080 Mountain and the high school belong to mountain.md"
+  ],
+  "colour_note": "by eye; the 2014 walk was at dusk under cloud"
+ },
+ "buildings": [
+  {
+   "osm": 360438590,
+   "x": -74,
+   "z": -218,
+   "name": "First United Baptist Church",
+   "storeys": 3,
+   "type": "church",
+   "cladding": {
+    "main": {
+     "mat": "stone",
+     "col": "#6b463a"
+    }
+   },
+   "note": "First Moncton United Baptist: brown sandstone, bell tower in the south-east corner between a gable with one great window (Queen) and one with three tall lights (Church), side door gable on Queen, flat school wing to the west, copper edges, dark red doors",
+   "source": "historicplaces.ca 5494, Wikimedia Commons (2020-2022), Mapillary (May 2014)",
+   "imagery_date": "2014, 2020, 2022",
+   "confidence": "high"
+  },
+  {
+   "osm": 360438591,
+   "x": 8,
+   "z": -235,
+   "name": "St. Georges Anglican Church",
+   "storeys": 1,
+   "type": "church",
+   "cladding": {
+    "main": {
+     "mat": "stone",
+     "col": "#6d5f46"
+    }
+   },
+   "note": "St. George's Anglican: olive-brown stone on a white-painted base, tower at Church and Queen, west gable with traceried window and small porch, white stairs, cross-gabled hall to the east",
+   "source": "historicplaces.ca 5257, Wikimedia Commons (2020-2022), Mapillary (May 2014)",
+   "imagery_date": "2014, 2020, 2022",
+   "confidence": "high"
+  },
+  {
+   "osm": 247729197,
+   "x": -45,
+   "z": -148,
+   "name": "Community Peace Centre",
+   "storeys": 5,
+   "type": "building",
+   "cladding": {
+    "main": {
+     "mat": "metal",
+     "col": "#898378"
+    }
+   },
+   "note": "Community Peace Centre: five storeys, grey block below, ribbed taupe metal and dark window bands above, low concrete wall by the entrance",
+   "source": "Mapillary (May 2014)",
+   "imagery_date": "2014",
+   "confidence": "high"
+  },
+  {
+   "osm": 321473989,
+   "x": 40,
+   "z": -150,
+   "storeys": 3,
+   "type": "parking",
+   "cladding": {
+    "main": {
+     "mat": "concrete",
+     "col": "#9c968a"
+    }
+   },
+   "note": "Parkade: concrete frame, brick aprons, gabled brick stair tower with green metal roof and round parking sign at the south-west corner",
+   "source": "Mapillary (May 2014)",
+   "imagery_date": "2014",
+   "confidence": "high"
+  },
+  {
+   "osm": 561022963,
+   "x": -138,
+   "z": -527,
+   "storeys": 2,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "stone",
+     "col": "#a39a8b"
+    }
+   },
+   "note": "134 Church: Arts and Crafts house of 1911, fieldstone below, red shingles above, clipped gables, veranda on fieldstone pillars",
+   "source": "historicplaces.ca 5523",
+   "imagery_date": "undated",
+   "confidence": "high"
+  },
+  {
+   "osm": 553292010,
+   "x": -94,
+   "z": -364,
+   "storeys": 2,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "siding",
+     "col": "#e9e8e3"
+    }
+   },
+   "note": "88 Church: white Queen Anne house with columned veranda, two-storey bay, pedimented wing; long low annexe behind",
+   "source": "historicplaces.ca 12931",
+   "imagery_date": "undated",
+   "confidence": "high"
+  },
+  {
+   "osm": 553292006,
+   "x": -50,
+   "z": -373,
+   "storeys": 2,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "clapboard",
+     "col": "#71898f"
+    }
+   },
+   "note": "89 Church: blue Second Empire house, curved mansard, bracketed eaves, round-topped dormers, veranda round the corner",
+   "source": "historicplaces.ca 9667",
+   "imagery_date": "undated",
+   "confidence": "high"
+  },
+  {
+   "osm": 561022968,
+   "x": -152,
+   "z": -557,
+   "storeys": 1,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "siding",
+     "col": "#eceae4"
+    }
+   },
+   "note": "140 Church: white cottage, columned portico with curved pediment, cross gable with paired arched windows, two dormers, black shutters",
+   "source": "historicplaces.ca 9642",
+   "imagery_date": "undated",
+   "confidence": "high"
+  },
+  {
+   "osm": 758461996,
+   "x": -17,
+   "z": -104,
+   "name": "St. James' Gate",
+   "storeys": 3,
+   "type": "building",
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#7c3b2c"
+    }
+   },
+   "note": "14 Church (St. James' Gate): three-storey red brick, low gabled parapet with green copper, dark red shopfront, large multi-pane windows, roofed patio on the pavement",
+   "source": "historicplaces.ca 5629, Mapillary (May 2014)",
+   "imagery_date": "2014",
+   "confidence": "high"
+  },
+  {
+   "osm": 758461997,
+   "x": -21,
+   "z": -116,
+   "name": "Tech Knowledge Solutions Inc.",
+   "storeys": 2,
+   "type": "building",
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#713729"
+    }
+   },
+   "note": "16 Church (former Salvation Army Citadel): red brick, stepped parapet with a small centre gable, few windows, brown awnings over three doors, raised steps",
+   "source": "historicplaces.ca 5606, Mapillary (May 2014)",
+   "imagery_date": "2014",
+   "confidence": "high"
+  },
+  {
+   "osm": 560099269,
+   "x": 32,
+   "z": -120,
+   "storeys": 1,
+   "type": "building",
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#85402f"
+    }
+   },
+   "note": "low brick building beside the parkade stair, hipped green metal roof",
+   "source": "Mapillary (May 2014)",
+   "imagery_date": "2014",
+   "confidence": "high"
+  },
+  {
+   "osm": 360438732,
+   "x": 13,
+   "z": -170,
+   "name": "Glenn Abbey Housing Cooperative",
+   "storeys": 3,
+   "type": "building",
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#7f4033"
+    }
+   },
+   "note": "Glenn Abbey, 31 Church: three-storey red brick, white sash windows in pairs, flat roof with raised corners, door up a short stair",
+   "source": "Mapillary (May 2014)",
+   "imagery_date": "2014",
+   "confidence": "high"
+  },
+  {
+   "osm": 553292093,
+   "x": -53,
+   "z": -1162,
+   "storeys": 4,
+   "type": "building",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#bdb8ad"
+    }
+   },
+   "note": "Hester and Church apartments: three and a half storeys, grey siding with burnt orange and charcoal gabled bays, white-railed balconies",
+   "source": "owner's rental page",
+   "imagery_date": "undated",
+   "confidence": "medium"
+  },
+  {
+   "osm": 553292091,
+   "x": -3,
+   "z": -1148,
+   "storeys": 4,
+   "type": "building",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#bdb8ad"
+    }
+   },
+   "note": "Hester and Church apartments: three and a half storeys, grey siding with burnt orange and charcoal gabled bays, white-railed balconies",
+   "source": "owner's rental page",
+   "imagery_date": "undated",
+   "confidence": "medium"
+  },
+  {
+   "osm": 553355488,
+   "x": -195,
+   "z": -710,
+   "storeys": 2,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#dcdad2"
+    }
+   },
+   "note": "186-190 Church: two-storey fourplex, steel roof (listing text only)",
+   "source": "listing text",
+   "imagery_date": "undated",
+   "confidence": "low"
+  },
+  {
+   "osm": 561022977,
+   "x": -137,
+   "z": -653,
+   "storeys": 2,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#d9cfb4"
+    }
+   },
+   "note": "173 Church: tall Victorian house of three floors, garage behind (listing text only)",
+   "source": "listing text",
+   "imagery_date": "undated",
+   "confidence": "low"
+  }
+ ],
+ "street": {
+  "lanes": "residential part (z -68 to -761): 2 lanes, about 8.4 m; no centre line below Queen, yellow line north of it; tertiary north of Mountain Road, not seen",
+  "sidewalks": "both sides, straight behind the kerbs, concrete; clay brick from Main Street to the lane at z -135",
+  "poles": "wooden line on the WEST side from the lane to Queen, on the EAST side above Queen (89 Church, Commons photo); slate lantern posts below the lane",
+  "signals": "yellow flasher and four-way stop at Queen",
+  "bridges": "concrete beam bridge over Wheeler Boulevard, seen from below (KartaView 121431)"
+ }
+}

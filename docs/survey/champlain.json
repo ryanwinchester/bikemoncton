@@ -1,8 +1,8 @@
 {
  "area": "champlain",
  "coverage": {
-  "seen": 199,
-  "total": 197,
+  "seen": 201,
+  "total": 211,
   "years": "2015 (Mapillary, west lot), 2016 (Mapillary, north), 2018-09 (KartaView), 2019-06 (Mapillary, south)",
   "gaps": [
    "Mall west side and the main Sobeys front",
@@ -2923,6 +2923,44 @@
     "col": "#4b4a49"
    },
    "side": "S"
+  },
+  {
+   "osm": 386209186,
+   "x": 4108,
+   "z": -1417,
+   "storeys": 1,
+   "type": "commercial",
+   "source": "KartaView 122613, 166913",
+   "imagery_date": "2017-04/05",
+   "confidence": "low",
+   "cladding": {
+    "main": {
+     "mat": "block",
+     "col": "#8f8f8a"
+    }
+   },
+   "side": "N"
+  },
+  {
+   "osm": 386209167,
+   "x": 4193,
+   "z": -1462,
+   "name": "Spitfire Muay Thai",
+   "storeys": 1,
+   "type": "commercial",
+   "source": "KartaView 122613, 166913",
+   "imagery_date": "2017-04/05",
+   "confidence": "high",
+   "cladding": {
+    "main": {
+     "mat": "metal",
+     "col": "#a8aaa4"
+    }
+   },
+   "side": "N",
+   "signs": [
+    "Spitfire Muay Thai"
+   ]
   },
   {
    "osm": 672756246,
