@@ -64,12 +64,13 @@ export async function loadData(onProgress = () => {}) {
     let best = null, bd = max * max; const ci = Math.floor(x / CELL), cj = Math.floor(z / CELL), R0 = Math.ceil(max / CELL);
     for (let ring = 0; ring <= R0; ring++) { // nearest cells first; stop once nothing farther can win
       if (best && Math.sqrt(bd) < (ring - 1) * CELL + 6) break;
-      for (let a = -ring; a <= ring; a++) for (let b = -ring; b <= ring; b++) if (Math.max(Math.abs(a), Math.abs(b)) === ring) for (const { r, i } of hash.get(key(ci + a, cj + b)) || none) {
-      const R = d.roads[r]; if (filter && !filter(R)) continue;
-      const ax = R.p[i * 2], az = R.p[i * 2 + 1], dx = R.p[i * 2 + 2] - ax, dz = R.p[i * 2 + 3] - az;
-      let t = ((x - ax) * dx + (z - az) * dz) / (dx * dx + dz * dz || 1); t = t < 0 ? 0 : t > 1 ? 1 : t;
-      const px = ax + dx * t, pz = az + dz * t, q = (px - x) ** 2 + (pz - z) ** 2;
-      if (q < bd) { bd = q; best = { road: R, index: r, seg: i, t, d: 0, px, pz }; }
+      for (let a = -ring; a <= ring; a++) for (let b = -ring; b <= ring; b += a === -ring || a === ring ? 1 : 2 * ring) {
+        const c = hash.get(key(ci + a, cj + b)); if (!c) continue; let S = c.S; if (!S) { S = c.S = new Float64Array(c.length * 4); for (let k = 0; k < c.length; k++) { const p = d.roads[c[k].r].p, i = c[k].i * 2; S[k * 4] = p[i]; S[k * 4 + 1] = p[i + 1]; S[k * 4 + 2] = p[i + 2] - p[i]; S[k * 4 + 3] = p[i + 3] - p[i + 1]; } } // the numbers of one cell side by side: this is asked hundreds of thousands of times
+        for (let k = 0, o = 0; k < c.length; k++, o += 4) {
+          const ax = S[o], az = S[o + 1], dx = S[o + 2], dz = S[o + 3]; let t = ((x - ax) * dx + (z - az) * dz) / (dx * dx + dz * dz || 1); t = t < 0 ? 0 : t > 1 ? 1 : t;
+          const px = ax + dx * t, pz = az + dz * t, q = (px - x) * (px - x) + (pz - z) * (pz - z); if (q >= bd) continue;
+          const { r, i } = c[k], R = d.roads[r]; if (filter && !filter(R)) continue; bd = q; if (!best) best = { road: R, index: r, seg: i, t, d: 0, px, pz }; else { best.road = R; best.index = r; best.seg = i; best.t = t; best.px = px; best.pz = pz; }
+        }
       }
     }
     if (best) best.d = Math.sqrt(bd);

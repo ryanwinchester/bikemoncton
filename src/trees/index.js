@@ -41,6 +41,6 @@ export async function create(ctx) {
   return { collide, geo, place, flora, furn, streams, U,
     // a labelled row of every species, for looking at them (tools/trees-shot.mjs)
     specimens(x, z, step = 16, only) { const it = new Items(); let k = 0; for (const s of Object.values(SPECIES)) if (!only || only.includes(s.name)) { const X = x + k++ * step; it.push(X, ctx.terrain.heightAt(X, z), z, 1, .6, s.first, s.tint, 1); } extra = it.done(); state.dirty = true; woods.radius = brush.radius = far.radius = furn.stream.radius = -1e4; for (const s of streams) for (const [k, c] of s.live) s.drop(k, c); },
-    update() { const p = ctx.player.pos; let left = 2.2; for (const s of streams) { const t = performance.now(); s.update(p.x, p.z, Math.max(.2, left)); left -= performance.now() - t; } refresh(); furn.refresh(); grass.refresh(); },
-    settle() { const p = ctx.player.pos; for (const s of streams) s.settle(p.x, p.z); refresh(true); furn.refresh(true); grass.refresh(true); } };
+    update() { const p = ctx.player.pos; let left = ctx.idle ? 8 : 2.2; for (const s of streams) { const t = performance.now(); s.update(p.x, p.z, Math.max(.2, left)); left -= performance.now() - t; } refresh(); furn.refresh(); grass.refresh(); },
+    settle() { const p = ctx.player.pos; for (const s of streams) if (!(ctx.first && s === far)) s.settle(p.x, p.z); refresh(true); furn.refresh(true); grass.refresh(true); } };
 }

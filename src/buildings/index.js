@@ -49,7 +49,7 @@ export async function create(ctx) {
   // names on landmarks are not legible beyond 600 m, and the sign boards of all landmarks together are more than there are layers: letter only those nearby and give the layers back
   const letter = l => { const Q = []; for (const s of l.S) { s.slot = signs.slot(s.text); if (s.slot >= 0) Q.push(s); } const q = signs.mesh(Q); if (q) l.o.add(q); l.q = q; }, unletter = l => { l.q.removeFromParent(); l.q.geometry.dispose(); for (const s of l.q.userData.slots) signs.release(s); l.q = null; };
   const lettering = all => { for (const l of lm) if (l.o && l.S?.length) { const d = (l.m.x - P.x) ** 2 + (l.m.z - P.z) ** 2; if (l.q) { if (d > 490000) unletter(l); else l.q.visible = d < 360000; } } for (const l of lm) if (l.o && l.S?.length && !l.q && (l.m.x - P.x) ** 2 + (l.m.z - P.z) ** 2 < 360000) { letter(l); if (!all) return; } };
-  function landmarks(budget) { const t0 = performance.now(); for (;;) { if (!lj) { let best = null, bd = 1e12; for (const l of lm) if (!l.o && !l.bad) { const d = (l.m.x - ctx.player.pos.x) ** 2 + (l.m.z - ctx.player.pos.z) ** 2; if (d < bd && (l.tall || d < LR * LR)) { bd = d; best = l; } } if (!best) return true; lj = { l: best, g: landmark(best) }; } try { if (lj.g.next().done) lj = null; } catch (e) { console.error('[buildings] landmark', lj.l.m.name, e); lj.l.bad = 1; lj = null; } if (performance.now() - t0 > budget) return false; } }
+  function landmarks(budget, reach = 1e9) { const t0 = performance.now(); for (;;) { if (!lj) { let best = null, bd = 1e12; for (const l of lm) if (!l.o && !l.bad) { const d = (l.m.x - ctx.player.pos.x) ** 2 + (l.m.z - ctx.player.pos.z) ** 2; if (d < bd && d < reach * reach && (l.tall || d < LR * LR)) { bd = d; best = l; } } if (!best) return true; lj = { l: best, g: landmark(best) }; } try { if (lj.g.next().done) lj = null; } catch (e) { console.error('[buildings] landmark', lj.l.m.name, e); lj.l.bad = 1; lj = null; } if (performance.now() - t0 > budget) return false; } }
   signs.ready = true;
   const hit = { nx: 0, nz: 0, depth: 0 };
   function collide(x, z, r, y) { // push a circle out of walls
@@ -64,7 +64,7 @@ export async function create(ctx) {
   let tk = 0;
   return {
     collide, city, group, shops, plan, place: p => place(p, hAt),
-    update() { shops.tick(); lettering(); if (low && ++tk % 90 === 0) thin(); let b = 2.6; const t = performance.now(), left = () => Math.max(0, b - (performance.now() - t)); reveal(false); if (!mid.update(P.x, P.z, left())) return; if (!shops.update(P.x, P.z, left())) return; if (!near.update(P.x, P.z, left())) return; if (!landmarks(left())) return; far.update(P.x, P.z, left()); },
-    settle() { if (low) thin(); mid.settle(P.x, P.z); reveal(true); shops.settle(P.x, P.z); near.settle(P.x, P.z); landmarks(1e9); lettering(true); far.settle(P.x, P.z); reveal(true); },
+    update() { shops.tick(); lettering(); if (low && ++tk % 90 === 0) thin(); let b = ctx.idle ? 10 : 2.6; const t = performance.now(), left = () => Math.max(0, b - (performance.now() - t)); reveal(false); if (!mid.update(P.x, P.z, left())) return; if (!shops.update(P.x, P.z, left())) return; if (!near.update(P.x, P.z, left())) return; if (!landmarks(left())) return; far.update(P.x, P.z, left()); },
+    settle() { if (low) thin(); mid.settle(P.x, P.z); reveal(true); shops.settle(P.x, P.z); near.settle(P.x, P.z); if (ctx.first) { landmarks(1e9, 700); lettering(true); return; } landmarks(1e9); lettering(true); far.settle(P.x, P.z); reveal(true); },
   };
 }

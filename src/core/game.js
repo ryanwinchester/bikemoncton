@@ -8,7 +8,7 @@ import { createBoost } from './boost.js';
 // Riding, cameras and interface.
 const G = 9.81, MASS = 86, clamp = (v, a, b) => v < a ? a : v > b ? b : v, wrap = a => Math.atan2(Math.sin(a), Math.cos(a)), damp = (k, dt) => 1 - Math.exp(-k * dt);
 const ROUGH = { road: 0, sidewalk: .12, path: .1, gravel: .6, grass: .8, dirt: .7, sand: 1, mud: 1.2, water: 1.5 }, ROLL = { road: .006, sidewalk: .007, path: .008, gravel: .016, grass: .032, dirt: .024, sand: .07, mud: .11, water: .3 };
-const PLACES = [
+export const PLACES = [
   ['Main Street', 'From Steadman Street through downtown', 494, -275, 242, 'Main'], ['Riverfront Park', 'Along the chocolate river', 560, -165, 230], ['Victoria Park', 'Old elms and grand houses', -930, -560, 170],
   ['Gunningsville Bridge', 'Across to Riverview', -589, 1245, 153, 'Gunningsville'], ['Université de Moncton', 'Campus loop', -740, -1850, 0], ['Centennial Park', 'Woods, pond and trails', -2700, 160, 0], ['Champlain Place', 'Dieppe', 1330, -560, 0], ['Magnetic Hill', 'Which way is down?', -8650, -5430, 0]];
 
@@ -119,7 +119,7 @@ export function createGame(ctx, q) {
     async start(settle) {
       settleAll = settle; map = createMap(ctx); ctx.say = say; $('#credit').textContent = 'Map data © OpenStreetMap contributors (ODbL). Elevation: Terrain Tiles, Mapzen and NRCan. Tree cover: © ESA WorldCover 2021.'; const p0 = PLACES[0]; placeAt(...p0.slice(2));
       if (shot) { spawn(player.pos.x, player.pos.z, 0); return; }
-      this.progress(.92, 'Opening the streets'); await new Promise(r => setTimeout(r, 20)); await settle(); $('#bar').hidden = true;
+      this.progress(.92, 'Opening the streets'); await new Promise(r => setTimeout(r, 20)); await settle(true); /* the skyline follows while the list of places is up */ $('#bar').hidden = true;
       const L = $('#places'); L.hidden = false; L.innerHTML = PLACES.map((p, i) => `<button data-i="${i}"><b>${p[0]}</b><span>${p[1]}</span>${i ? '' : '<em>Start here</em>'}</button>`).join(''); menu.ready(); L.addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; sound.start(); b.blur(); const p = PLACES[b.dataset.i]; go(...p.slice(2)); }); if (demo || q.has('go')) go(+q.get('x') || PLACES[0][2], +q.get('z') || PLACES[0][3], +q.get('yaw') || PLACES[0][4]);
     },
     update(dt) { if (shot) { if (S.shotRide) { ride(dt); pose(); follow(dt); hudUpdate(dt); } return; } if (mapOpen) return; if (playing) { ride(dt); pose(); follow(dt); hudUpdate(dt); } else if (ctx.terrain) { orbit += dt; pose(); const P = player.pos, f = 4.6, sd = -1.7 + Math.sin(orbit * .12) * .7, X = Math.sin(S.yaw), Z = -Math.cos(S.yaw); camera.position.set(P.x - X * f - Z * sd, P.y + 1.75, P.z - Z * f + X * sd); camera.fov = 55; camera.updateProjectionMatrix(); camera.lookAt(P.x + X * 8 + Z * 3.4, P.y + 1.7, P.z + Z * 8 - X * 3.4); camera.updateMatrixWorld(); } },
@@ -127,6 +127,6 @@ export function createGame(ctx, q) {
     freeCam(c) {
       if (c.ride) { if (!S.shotRide || c.fresh !== 0) { if (!c._p) { placeAt(c.x, c.z, c.yaw); c._p = 1; cam.mode = c.first ? 1 : 0; for (const k in key) key[k] = false; Object.assign(key, c.keys || {}); S.v = c.v || 0; S.shotRide = true; pose(); follow(1); } } bike.root.visible = true; return; }
       S.shotRide = false; bike.root.visible = false; camera.position.set(c.x, (c.y ?? player.pos.y + c.h), c.z); camera.rotation.set(c.pitch * Math.PI / 180, -c.yaw * Math.PI / 180, 0, 'YXZ'); camera.fov = c.fov; camera.updateProjectionMatrix(); camera.updateMatrixWorld();
-    }, state: S, spawn, placeAt, key, menu, boost,
+    }, state: S, spawn, placeAt, key, menu, boost, get riding() { return playing; },
   };
 }

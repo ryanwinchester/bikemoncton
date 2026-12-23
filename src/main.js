@@ -2,10 +2,10 @@ import * as THREE from 'three';
 import { loadData } from './core/data.js';
 import { createSky } from './core/sky.js';
 import { createPost } from './core/post.js';
-import { createGame } from './core/game.js';
+import { createGame, PLACES } from './core/game.js';
 import { LEAN, detect, watch } from './core/lean.js';
 import { ChunkStream } from './core/chunks.js';
-import { openWorkshop } from './core/workshop.js';
+import { openWorkshop, terrainHelper } from './core/workshop.js';
 const q = new URLSearchParams(location.search), shot = q.has('shot'), num = (k, d) => q.has(k) ? +q.get(k) : d;
 const canvas = document.getElementById('view');
 const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, powerPreference: 'high-performance', preserveDrawingBuffer: shot });
@@ -13,7 +13,7 @@ renderer.debug.checkShaderErrors = shot || import.meta.env.DEV; // asking every 
 renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFShadowMap; renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = .76;
 const scene = new THREE.Scene(), camera = new THREE.PerspectiveCamera(62, 1, .15, 9000);
 const ctx = { THREE, scene, camera, renderer, quality: q.get('q') || (matchMedia('(pointer:coarse)').matches ? 'low' : 'high'), time: { value: 0 }, player: { pos: new THREE.Vector3(num('x', 0), 0, num('z', 0)), heading: 0, speed: 0 }, shot, nobake: q.has('nobake') };
-window.__ctx = ctx; detect(ctx.quality === 'low' && !shot);  if (shot && ctx.quality === 'low') LEAN.tier = 1; ctx.errors = []; openWorkshop(ctx.quality);
+window.__ctx = ctx; detect(ctx.quality === 'low' && !shot);  if (shot && ctx.quality === 'low') LEAN.tier = 1; ctx.errors = []; openWorkshop(ctx.quality); ctx.terrainHelper = !shot || q.has('threads') ? terrainHelper(ctx.nobake, q.has('threads')) : null; ctx.start = q.has('go') || q.has('demo') ? [num('x', PLACES[0][2]), num('z', PLACES[0][3])] : shot ? null : PLACES[0].slice(2, 4);
 let sharp = 1; // render resolution, lowered automatically when frames run long
 function size() { const w = innerWidth, h = innerHeight; renderer.setPixelRatio(shot ? 1 : Math.min(devicePixelRatio, ctx.quality === 'low' ? 1 : 1.5) * sharp); renderer.setSize(w, h, false); camera.aspect = w / h; camera.updateProjectionMatrix(); }
 addEventListener('resize', size); size();
@@ -38,7 +38,7 @@ const game = ctx.game = createGame(ctx, q);
   // comes into view doesn't stall a frame. Anything added to the scene later whose materials were never drawn stays off the
   // camera's layer until its shaders have compiled in the background (a few frames), then shows as it was.
   let playing = false; // false while settling: settle compiles everything at the end instead
-  const settle = async () => { const was = playing; playing = false; try { for (const m of mods) { await ctx[m].settle?.(); if (LEAN.tier) await new Promise(r => setTimeout(r, 40)); } if (!shot) await post.compile(scene, camera); } finally { playing = was; } };
+  const settle = async first => { ctx.first = first === true; const was = playing; playing = false; try { for (const m of ctx.terrainHelper?.live ? [...mods.slice(1), 'terrain'] : mods) { await ctx[m].settle?.(); if (LEAN.tier) await new Promise(r => setTimeout(r, 40)); } if (!shot) await post.compile(scene, camera); } finally { playing = was; ctx.first = false; } };
   if (!shot) {
     const add = THREE.Object3D.prototype.add, PENDING = 31, props = renderer.properties;
     const inScene = o => { for (let p = o; p; p = p.parent) if (p === scene) return true; return false; };
@@ -73,7 +73,7 @@ const game = ctx.game = createGame(ctx, q);
   let last = performance.now(), n = 0, sum = 0, good = 0;
   renderer.setAnimationLoop(now => {
     const raw = now - last; last = now; game.menu.poll(); if (game.menu.paused) { if (game.menu.redraw()) post.render(); return; } // paused: the last picture stays up, and these frames don't count below
-    const dt = Math.max(.001, Math.min(.05, raw / 1000)), t0 = performance.now(); ChunkStream.frame(Math.abs(ctx.player.speed) > 8 ? 6 : 4); step(dt);
+    const dt = Math.max(.001, Math.min(.05, raw / 1000)), t0 = performance.now(); const idle = ctx.idle = !game.riding; ChunkStream.frame(idle ? 14 : Math.abs(ctx.player.speed) > 8 ? 6 : 4); /* nobody is steering yet: use the time to finish the distance */ step(dt);
     let q = null; if (timer && queries.length < 4) { q = gl.createQuery(); gl.beginQuery(timer.TIME_ELAPSED_EXT, q); }
     post.render(); if (timer) gpuEnd(q);
     if (raw > 0 && raw < 250) { n++; sum += raw; cpuSum += performance.now() - t0; }

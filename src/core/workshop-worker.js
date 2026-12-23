@@ -1,7 +1,7 @@
 // Runs beside the page while the map downloads: paints the leaf, bark and wall pictures, grows the trees, builds the car models and the
 // people's bodies. None of that needs the map, and it used to hold up everything else. See workshop.js for the other end.
 import { LEAN } from './lean.js';
-const pack = (g, T) => { const o = { a: {} }, one = b => { T.push(b.array.buffer); return [b.array, b.itemSize, b.normalized]; }; for (const n in g.attributes) o.a[n] = one(g.attributes[n]); if (g.index) o.i = one(g.index); return o; };
+import { pack } from './pack.js';
 const JOBS = {
   async leaves(quality, T) { const { paintTextures } = await import('../trees/textures.js'), r = paintTextures(quality); for (const m of r.mips) T.push(m.data.buffer); return r; },
   async walls(quality, T) { const { paintWalls } = await import('../buildings/textures.js'), r = await paintWalls(false); T.push(r.data.buffer); return r; },

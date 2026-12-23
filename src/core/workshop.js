@@ -1,7 +1,8 @@
 // Work that does not need the map is handed to background threads the moment the page opens; made(name) waits for the result.
 // Where that is impossible (old browser, blocked worker) it gives null and the caller does the work itself, as before.
-import { BufferGeometry, BufferAttribute, Texture, SRGBColorSpace } from 'three';
-import { LEAN } from './lean.js';
+import { Texture, SRGBColorSpace } from 'three';
+import { geometry } from './pack.js';
+import { LEAN, sealed } from './lean.js';
 const got = new Map();
 export function openWorkshop(quality) {
   const BENCHES = [['ground', 'leaves', 'cars'], ['plants', 'walls', 'people']];
@@ -12,5 +13,11 @@ export function openWorkshop(quality) {
   }
 }
 export async function made(name) { const p = got.get(name); if (!p) return null; const r = await p; got.delete(name); return r; } // given out once, so nothing is kept twice
-export function geometry(o) { const g = new BufferGeometry(); for (const n in o.a) g.setAttribute(n, new BufferAttribute(...o.a[n])); if (o.i) g.setIndex(new BufferAttribute(...o.i)); return g; }
+export { geometry };
 export function picture(bitmap, aniso, srgb) { const t = new Texture(bitmap); t.flipY = false; if (srgb) t.colorSpace = SRGBColorSpace; t.anisotropy = aniso; t.needsUpdate = true; t.onUpdate = () => { t.onUpdate = null; bitmap.close(); t.image = { width: 1, height: 1 }; }; return t; }
+// The ground is built by a second copy of the terrain code in a thread of its own, on computers with the memory and the processor cores
+// for it. If that thread fails, live turns false and the page builds the ground itself.
+export function terrainHelper(nobake, force) {
+  if (LEAN.tier || typeof Worker === 'undefined' || !force && ((navigator.hardwareConcurrency || 2) < 4 || (navigator.deviceMemory || 8) < 4)) return null; const h = { live: true, take: null, shape: g => sealed(geometry(g)) };
+  try { const w = new Worker(new URL('../terrain/worker.js', import.meta.url), { type: 'module' }), lost = m => { console.warn('[terrain] thread', m); h.live = false; w.terminate(); }; w.onmessage = e => { const d = e.data; if (d.x) lost(d.x); else h.take(d.k, d.a, d.b, d.L); }; w.onerror = e => lost(e.message); w.postMessage({ base: new URL(import.meta.env.BASE_URL, location.href).href, nobake }); h.ask = (k, a, b) => w.postMessage({ p: [k, a, b] }); } catch { return null; } return h;
+}
