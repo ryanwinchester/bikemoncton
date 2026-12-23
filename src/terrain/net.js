@@ -1,4 +1,5 @@
 // Road and rail network prepared for fast ground queries: 10 m pieces with solved heights, rounded corners, driveways, paths.
+import { chpFlags } from '../core/champlain.js';
 import { mtnFlags } from '../core/mountain.js';
 import { milFlags } from '../core/millennium.js';
 import { elmFlags } from '../core/elmwood.js';
@@ -23,13 +24,21 @@ export const PAVED = new Set(['asphalt', 'paved', 'concrete', 'concrete:plates',
 
 // Main Street's kerbs step in and out within a couple of metres, so its pieces are 1.1 m long instead of 10
 function finer(c) { const X = [c.X[0]], Z = [c.Z[0]], S = [c.S[0]], h = [c.h[0]], f = [c.f[0]], v = [0], at = new Set(c.v); for (let i = 1; i < c.X.length; i++) { const n = Math.max(1, Math.ceil((c.S[i] - c.S[i - 1]) / 1.1)); for (let j = 1; j <= n; j++) { const t = j / n, m = (a, b) => a + (b - a) * t; X.push(m(c.X[i - 1], c.X[i])); Z.push(m(c.Z[i - 1], c.Z[i])); S.push(m(c.S[i - 1], c.S[i])); h.push(m(c.h[i - 1], c.h[i])); f.push(t < .5 ? c.f[i - 1] : c.f[i]); } if (at.has(i)) v.push(X.length - 1); } Object.assign(c, { X, Z, S, h, f, v }); }
+// A 10 m piece of road or rail. There are over a hundred thousand, so the numbers sit in one shared array instead of in each object.
+const SN = 7; let SD = new Float64Array(SN * 1024);
+class Seg {
+  constructor(c, i) { this.c = c; this.i = i; this.o = 0; this.ms = null; this.la = this.lb = 0; }
+  put(n, ax, az, dx, dz, l, wa, wb) { const o = this.o = n * SN; if (o + SN > SD.length) { const d = new Float64Array(Math.ceil(SD.length * 1.5 / SN) * SN); d.set(SD); SD = d; } SD[o] = ax; SD[o + 1] = az; SD[o + 2] = dx; SD[o + 3] = dz; SD[o + 4] = l; SD[o + 5] = wa; SD[o + 6] = wb; }
+  get ax() { return SD[this.o]; } get az() { return SD[this.o + 1]; } get dx() { return SD[this.o + 2]; } get dz() { return SD[this.o + 3]; } get l() { return SD[this.o + 4]; } get wa() { return SD[this.o + 5]; } get wb() { return SD[this.o + 6]; }
+  get ha() { return this.c.h[this.i]; } get hb() { return this.c.h[this.i + 1]; } get s0() { return this.c.S[this.i]; } get fa() { return this.c.f[this.i]; } get fb() { return this.c.f[this.i + 1]; } get kind() { return this.c.kind; } get br() { return this.c.br; }
+}
 export function buildNet(data, buf) {
   const nS = buf.byteLength / 5, dh = new Int32Array(buf, 0, nS), fl = new Uint8Array(buf, nS * 4), segs = [], roads = [], hash = new Hash(32), nodes = new Map(); let k = 0;
   // seg: ax,az,dx,dz,l,ha,hb,wa,wb,kind,r,s0,fa,fb,br(bridge)
   const cars = [...data.roads.map((r, i) => ({ r, i, p: r.p, n: r.n, w: r.w, br: !!r.bridge, tun: !!r.tunnel, on: r.car, kind: r.c === 'service' ? SERVICE : STREET })), ...data.rails.map((r, i) => ({ r, i, p: r.p, n: null, w: 3.4, br: !!r.t.bridge, tun: !!r.t.tunnel, on: r.t.railway === 'rail' || r.t.railway === 'disused', kind: RAIL }))];
   for (const c of cars) { if (!c.on) continue; const p = c.p, X = [p[0]], Z = [p[1]], S = [0]; c.v = [0];
     for (let i = 0; i < p.length - 2; i += 2) { const dx = p[i + 2] - p[i], dz = p[i + 3] - p[i + 1], l = Math.hypot(dx, dz), n = Math.max(1, Math.ceil(l / 10 - 1e-9)); for (let j = 1; j <= n; j++) { X.push(p[i] + dx * j / n); Z.push(p[i + 1] + dz * j / n); S.push(S[S.length - 1] + l / n); } c.v.push(X.length - 1); }
-    const h = new Float64Array(X.length), f = new Uint8Array(X.length); let a = 0; if (c.r.id >= 9e6 && c.r.id < 1e7) for (let i = 0; i < X.length; i++) h[i] = data.demAt(X[i], Z[i]); /* surveyed roads added at run time have no solved heights in net.binz */ else for (let i = 0; i < X.length; i++, k++) { a += dh[k]; h[i] = a / 200; f[i] = c.r.elm ? elmFlags(Z[0] > Z[Z.length - 1], Z[i], fl[k]) : c.r.mil ? milFlags(X[0] > X[X.length - 1], X[i], fl[k]) : c.r.mtn ? mtnFlags(X[0] < X[X.length - 1], X[i], fl[k]) : fl[k]; }
+    const h = new Float64Array(X.length), f = new Uint8Array(X.length); let a = 0; if (c.r.id >= 9e6 && c.r.id < 1e7) for (let i = 0; i < X.length; i++) h[i] = data.demAt(X[i], Z[i]); /* surveyed roads added at run time have no solved heights in net.binz */ else for (let i = 0; i < X.length; i++, k++) { a += dh[k]; h[i] = a / 200; f[i] = c.r.elm ? elmFlags(Z[0] > Z[Z.length - 1], Z[i], fl[k]) : c.r.chp ? chpFlags(X[0] > X[X.length - 1], X[i]) : c.r.mil ? milFlags(X[0] > X[X.length - 1], X[i], fl[k]) : c.r.mtn ? mtnFlags(X[0] < X[X.length - 1], X[i], fl[k]) : fl[k]; }
     c.X = X; c.Z = Z; c.S = S; c.h = h; c.f = f; c.len = S[S.length - 1]; roads.push(c); c.k = roads.length - 1; c.skip = c.tun || (c.kind === SERVICE && c.r.layer < 0);
     if (c.r.ms) finer(c);
     if (c.n) for (let i = 0; i < c.n.length; i++) { let a = nodes.get(c.n[i]); if (!a) nodes.set(c.n[i], a = []); a.push({ c, i, v: c.v[i] }); } }
@@ -39,7 +48,7 @@ export function buildNet(data, buf) {
   for (const a of nodes.values()) if (a.length === 2 && a[0].c.kind === STREET && a[1].c.kind === STREET && a[0].c !== a[1].c) { const [p, q] = a, w = Math.min(half(p.c), half(q.c)); for (const t of a) if (t.i === 0) t.c.e[0] = w; else if (t.i === t.c.n.length - 1) t.c.e[1] = w; }
   const hw = (c, s) => { if (c.r.ms) return c.r.ms.mid(s); const h = half(c), a = c.e[0] + (h - c.e[0]) * smooth(0, 22, s), b = c.e[1] + (h - c.e[1]) * smooth(0, 22, c.len - s); return Math.min(a, b); };
   for (const c of roads) { if (c.skip) continue; c.ab = [0, 0]; if (c.br) for (const e of [0, 1]) { const A = c.n && nodes.get(c.n[e ? c.n.length - 1 : 0]); c.ab[e] = c.n ? +A.some(q => !q.c.br && !q.c.skip) : 1; }
-    for (let i = 0; i < c.X.length - 1; i++) { const ax = c.X[i], az = c.Z[i], dx = c.X[i + 1] - ax, dz = c.Z[i + 1] - az, l = Math.hypot(dx, dz); if (l < 1e-3) continue; hash.add(ax, az, ax + dx, az + dz, 0, segs.length); segs.push({ ax, az, dx, dz, l, ha: c.h[i], hb: c.h[i + 1], wa: hw(c, c.S[i]), wb: hw(c, c.S[i + 1]), ...(c.r.ms ? { ms: c.r.ms, wa: c.r.ms.half(c.S[i], 1), wb: c.r.ms.half(c.S[i + 1], 1), la: c.r.ms.half(c.S[i], -1), lb: c.r.ms.half(c.S[i + 1], -1) } : null), kind: c.kind, c, s0: c.S[i], fa: c.f[i], fb: c.f[i + 1], br: c.br }); } }
+    for (let i = 0; i < c.X.length - 1; i++) { const ax = c.X[i], az = c.Z[i], dx = c.X[i + 1] - ax, dz = c.Z[i + 1] - az, l = Math.hypot(dx, dz); if (l < 1e-3) continue; hash.add(ax, az, ax + dx, az + dz, 0, segs.length); const m = c.r.ms, q = new Seg(c, i); q.put(segs.length, ax, az, dx, dz, l, m ? m.half(c.S[i], 1) : hw(c, c.S[i]), m ? m.half(c.S[i + 1], 1) : hw(c, c.S[i + 1])); if (m) { q.ms = m; q.la = m.half(c.S[i], -1); q.lb = m.half(c.S[i + 1], -1); } segs.push(q); } }
   // bridge ends: the ground drops away under the deck
   const ends = []; for (const c of roads) if (c.br && !c.skip) for (const e of [0, 1]) if (c.ab[e]) { const m = c.X.length - 1, i = e ? m : 0, j = e ? m - 1 : 1, l = Math.hypot(c.X[j] - c.X[i], c.Z[j] - c.Z[i]); ends.push({ x: c.X[i], z: c.Z[i], dx: (c.X[j] - c.X[i]) / l, dz: (c.Z[j] - c.Z[i]) / l, w: half(c) + (c.kind === RAIL ? .6 : 0), len: c.len }); }
   // rounded kerb corners

@@ -29,3 +29,21 @@ From `shots/survey-mall-*.jpg` at the same positions.
 
 ## Not seen
 The mall's west side and main supermarket front, the Bass Pro front, and anything built after 2019.
+
+# Part 2: Champlain Street from the mall to the airport (December 2026)
+Seen from KartaView, both directions almost without gaps: April and May 2017 (whole length), June 2019 (x 1230-3710), November 2019 (x 1150-2150 and x 5460-7580). Dieppe City Hall also from Wikimedia Commons, Bass Pro Shops from its engineers' page (mcw.com), three new apartment buildings from listings (architects' pictures).
+
+## What makes it recognisable
+1. City Hall at Acadie Avenue: brick ground floor with a round corner, white upper floors, open white frames, four flags. Opposite, plain low shops.
+2. The town centre at Notre-Dame: red-brown bank block, orange RBC with its stone tower, the white corner slab with black glass, the black EXIT block.
+3. Jean Coutu's glass corner tower, and the six-storey charcoal block next to it.
+4. A long plain four-lane road with one yellow line, wires on the south side, a sidewalk tight against the kerb, small white houses between shops.
+5. The blue half-round glass front at Dieppe Boulevard, then the open airport field on the north side with houses on the south side only, and the white church at the end.
+6. Bass Pro Shops: log posts on fieldstone piers, dark log wall, grey shakes, gabled log porch.
+
+## Corrected
+- 329986711 is a car park, not a building.
+- Poles east of Acadie: north side only between Acadie and Notre-Dame, south side everywhere else.
+
+## Not seen
+Chapters' front; the six-storey building at Gauvin Road (1576464752), left as generated; anything rebuilt after 2019 that no listing shows. Shop names are those of 2017-2019 unless the map has a newer one.

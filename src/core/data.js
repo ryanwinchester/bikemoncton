@@ -10,6 +10,7 @@ import { fixMillennium, fixMillenniumGround } from './millennium.js';
 import { fixNorthwest } from './northwest.js';
 import { fixMainWest } from './mainwest.js';
 import { fixStGeorge } from './stgeorge.js';
+import { fixChamplain } from './champlain.js';
 const base = import.meta.env.BASE_URL + 'data/';
 const json = n => fetch(base + n + '.json').then(r => { if (!r.ok) throw Error(n + ' ' + r.status); return r.json(); });
 async function binz(n) {
@@ -22,7 +23,7 @@ export async function loadData(onProgress = () => {}) {
   let done = 0; const tick = p => p.then(v => (onProgress(++done / 10), v));
   const [js, h, lc] = await Promise.all([Promise.all(names.map(n => tick(json(n)))), tick(binz('height')), tick(binz('landcover'))]);
   const d = Object.fromEntries(names.map((n, i) => [n, js[i]]));
-  fixRoads(d); fixHildegard(d); fixMaplehurst(d); fixMountain(d); fixLewisville(d); fixElmwood(d); fixMclaughlin(d); fixStGeorge(d); fixMillennium(d); fixMainWest(d); // before anything reads widths or paths
+  fixRoads(d); fixHildegard(d); fixMaplehurst(d); fixMountain(d); fixLewisville(d); fixElmwood(d); fixMclaughlin(d); fixStGeorge(d); fixMillennium(d); fixChamplain(d); fixMainWest(d); // before anything reads widths or paths
   const m = d.meta, H = new Int16Array(h), { nx, nz, step } = m.height;
   d.heightGrid = H;
   // raw DEM height, bilinear, metres. Terrain may refine it: gameplay code uses ctx.terrain.heightAt.

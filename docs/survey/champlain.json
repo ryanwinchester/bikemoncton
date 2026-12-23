@@ -1,15 +1,17 @@
 {
  "area": "champlain",
  "coverage": {
-  "seen": 12,
-  "total": 23,
+  "seen": 199,
+  "total": 197,
   "years": "2015 (Mapillary, west lot), 2016 (Mapillary, north), 2018-09 (KartaView), 2019-06 (Mapillary, south)",
   "gaps": [
-   "Mall west side and the main Sobeys front: the only open pass faces away from it",
-   "Bass Pro main front: no usable open image",
-   "changes since 2019, incl. the store that replaced Toys R Us in late 2025 and the buildings put up north of Champlain Street (a fenced site in 2018)"
+   "Mall west side and the main Sobeys front",
+   "Chapters front",
+   "1576464752 (six storeys at Gauvin Road, built after the pictures) and whatever else changed after 2019",
+   "houses further than about 45 m from the road"
   ],
-  "colour_note": "colours estimated by eye"
+  "colour_note": "colours estimated by eye",
+  "street_years": "2017-04/05, 2019-06, 2019-11 (KartaView), 2026 listings"
  },
  "buildings": [
   {
@@ -415,6 +417,3794 @@
    "source": "KartaView 1292915/392",
    "imagery_date": "2018-09",
    "confidence": "medium"
+  },
+  {
+   "osm": 97042285,
+   "x": 2254,
+   "z": -787,
+   "storeys": 1,
+   "type": "city hall and library, ground floor",
+   "massing": "red brick with a round corner, glass towards the square",
+   "note": "modelled by hand in src/buildings/landmarks-champlain.js",
+   "source": "Wikimedia Commons DieppeMairie.JPG (2008); KartaView 1529549/91-99, 1528557/10-14",
+   "imagery_date": "see source",
+   "confidence": "high",
+   "side": "S"
+  },
+  {
+   "osm": 1576177692,
+   "x": 2259,
+   "z": -800,
+   "storeys": 3,
+   "type": "city hall, upper floors",
+   "massing": "white panels with window ribbons, blue-green glass towards the square, plant room and half-round skylight on the roof",
+   "note": "modelled by hand in src/buildings/landmarks-champlain.js",
+   "source": "same",
+   "imagery_date": "see source",
+   "confidence": "high",
+   "side": "S"
+  },
+  {
+   "osm": 295039150,
+   "x": 2387,
+   "z": -844,
+   "storeys": 3,
+   "type": "bank and offices",
+   "massing": "red-brown brick, wide windows in pairs, shops below",
+   "note": "modelled by hand in src/buildings/landmarks-champlain.js",
+   "source": "KartaView 1528557/17-26, 1529549/82-91",
+   "imagery_date": "see source",
+   "confidence": "high",
+   "side": "S"
+  },
+  {
+   "osm": 555584910,
+   "x": 2485,
+   "z": -880,
+   "storeys": 3,
+   "type": "offices",
+   "massing": "white corner slab with names, brown boards, black frame with glass",
+   "note": "modelled by hand in src/buildings/landmarks-champlain.js",
+   "source": "KartaView 1528557/29-32",
+   "imagery_date": "see source",
+   "confidence": "high",
+   "side": "S"
+  },
+  {
+   "osm": 555584909,
+   "x": 2520,
+   "z": -894,
+   "storeys": 3,
+   "type": "offices",
+   "massing": "grey panels, black block with EXIT, orange steel canopy",
+   "note": "modelled by hand in src/buildings/landmarks-champlain.js",
+   "source": "KartaView 1528557/32, 1529549/76",
+   "imagery_date": "see source",
+   "confidence": "high",
+   "side": "S"
+  },
+  {
+   "osm": 556816652,
+   "x": 2428,
+   "z": -911,
+   "storeys": 2,
+   "type": "bank (RBC)",
+   "massing": "orange clapboard, fieldstone and cream tower with pyramid roof",
+   "note": "modelled by hand in src/buildings/landmarks-champlain.js",
+   "source": "KartaView 1528557/23-26, 1529549/82-85",
+   "imagery_date": "see source",
+   "confidence": "high",
+   "side": "N"
+  },
+  {
+   "osm": 295040280,
+   "x": 1963,
+   "z": -808,
+   "name": "Jean Coutu",
+   "storeys": 2,
+   "type": "pharmacy",
+   "massing": "cream walls over red brick, glass corner tower",
+   "note": "modelled by hand in src/buildings/landmarks-champlain.js",
+   "source": "KartaView 166913/249-250, 122613/927",
+   "imagery_date": "see source",
+   "confidence": "high",
+   "side": "N"
+  },
+  {
+   "osm": 1576409943,
+   "x": 1928,
+   "z": -779,
+   "storeys": 6,
+   "type": "apartments, shops below (Lumina Place, no. 105)",
+   "massing": "charcoal panels, pale and timber strips, balconies; opened November 2026",
+   "note": "modelled by hand in src/buildings/landmarks-champlain.js",
+   "source": "realtor.ca listing NB147506 (architect's picture, not a photograph)",
+   "imagery_date": "see source",
+   "confidence": "medium",
+   "side": "N"
+  },
+  {
+   "osm": 889975286,
+   "x": 2636,
+   "z": -914,
+   "storeys": 3,
+   "type": "apartments (no. 296)",
+   "massing": "white and brick-red bays over a dark ground floor",
+   "note": "modelled by hand in src/buildings/landmarks-champlain.js",
+   "source": "rentcafe.com listing (architect's picture of the project)",
+   "imagery_date": "see source",
+   "confidence": "medium",
+   "side": "S"
+  },
+  {
+   "osm": 889975285,
+   "x": 2681,
+   "z": -928,
+   "storeys": 3,
+   "type": "apartments (no. 304)",
+   "massing": "as 296",
+   "note": "modelled by hand in src/buildings/landmarks-champlain.js",
+   "source": "rentcafe.com listing",
+   "imagery_date": "see source",
+   "confidence": "medium",
+   "side": "S"
+  },
+  {
+   "osm": 324367304,
+   "x": 5540,
+   "z": -1750,
+   "storeys": 3,
+   "type": "offices",
+   "massing": "half-round blue mirror glass front, cream wings, terracotta ground floor",
+   "note": "modelled by hand in src/buildings/landmarks-champlain.js",
+   "source": "KartaView 122613/1052-1063",
+   "imagery_date": "see source",
+   "confidence": "high",
+   "side": "S"
+  },
+  {
+   "osm": 1577293892,
+   "x": 7453,
+   "z": -1680,
+   "storeys": 1,
+   "type": "church",
+   "massing": "white wood, corner tower with louvres and dark spire",
+   "note": "modelled by hand in src/buildings/landmarks-champlain.js",
+   "source": "KartaView 122613/1139-1141",
+   "imagery_date": "see source",
+   "confidence": "high",
+   "side": "S"
+  },
+  {
+   "osm": 96674488,
+   "x": 1181,
+   "z": -1213,
+   "name": "Bass Pro Shops",
+   "storeys": 1,
+   "type": "commercial",
+   "source": "KartaView 1528497, 166913",
+   "imagery_date": "2017-05 to 2019-06",
+   "confidence": "high",
+   "cladding": {
+    "main": {
+     "mat": "smooth",
+     "col": "#b5ab9a"
+    }
+   },
+   "side": "N"
+  },
+  {
+   "osm": 555585963,
+   "x": 1551,
+   "z": -622,
+   "name": "Pita Pit",
+   "storeys": 1,
+   "type": "commercial",
+   "source": "KartaView 1528497, 166913",
+   "imagery_date": "2017-05 to 2019-06",
+   "confidence": "high",
+   "cladding": {
+    "main": {
+     "mat": "smooth",
+     "col": "#55585b"
+    }
+   },
+   "side": "S",
+   "signs": [
+    "Pita Pit"
+   ]
+  },
+  {
+   "osm": 1186542553,
+   "x": 1668,
+   "z": -723,
+   "name": "Mr. Lube + Tires",
+   "storeys": 1,
+   "type": "commercial",
+   "source": "KartaView 1528497, 166913",
+   "imagery_date": "2017-05 to 2019-06",
+   "confidence": "high",
+   "cladding": {
+    "main": {
+     "mat": "smooth",
+     "col": "#e2b92e"
+    }
+   },
+   "roof": {
+    "form": "mans",
+    "col": "#1f4fb0"
+   },
+   "side": "N",
+   "signs": [
+    "MR. LUBE"
+   ]
+  },
+  {
+   "osm": 1186542554,
+   "x": 1697,
+   "z": -740,
+   "name": "Esso",
+   "storeys": 1,
+   "type": "commercial",
+   "source": "KartaView 1528497, 166913",
+   "imagery_date": "2017-05 to 2019-06",
+   "confidence": "high",
+   "cladding": {
+    "main": {
+     "mat": "smooth",
+     "col": "#dcdad3"
+    }
+   },
+   "side": "N",
+   "signs": [
+    "Esso"
+   ]
+  },
+  {
+   "osm": 1186542555,
+   "x": 1701,
+   "z": -725,
+   "name": "Esso",
+   "storeys": 1,
+   "type": "fuel canopy",
+   "source": "KartaView 1528497, 166913",
+   "imagery_date": "2017-05 to 2019-06",
+   "confidence": "high",
+   "side": "N"
+  },
+  {
+   "osm": 321619292,
+   "x": 1732,
+   "z": -665,
+   "name": "Irving",
+   "storeys": 1,
+   "type": "fuel canopy",
+   "source": "KartaView 1528497, 166913",
+   "imagery_date": "2017-05 to 2019-06",
+   "confidence": "high",
+   "side": "S"
+  },
+  {
+   "osm": 168521987,
+   "x": 1732,
+   "z": -637,
+   "name": "Circle K",
+   "storeys": 1,
+   "type": "commercial",
+   "source": "KartaView 1528497, 166913",
+   "imagery_date": "2017-05 to 2019-06",
+   "confidence": "low",
+   "cladding": {
+    "main": {
+     "mat": "smooth",
+     "col": "#d9d6cd"
+    }
+   },
+   "side": "S",
+   "signs": [
+    "Circle K"
+   ]
+  },
+  {
+   "osm": 295040019,
+   "x": 1779,
+   "z": -772,
+   "name": "McDonald's",
+   "storeys": 1,
+   "type": "commercial",
+   "source": "KartaView 1528497, 166913",
+   "imagery_date": "2017-05 to 2019-06",
+   "confidence": "high",
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#6e5c4e"
+    }
+   },
+   "side": "N",
+   "signs": [
+    "McDonald's",
+    "McDonald's"
+   ]
+  },
+  {
+   "osm": 556787105,
+   "x": 1796,
+   "z": -751,
+   "storeys": 1,
+   "type": "commercial",
+   "source": "KartaView 2051334, 166913, 122613",
+   "imagery_date": "2017-04 to 2019-11",
+   "confidence": "high",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#9aa3a8"
+    }
+   },
+   "side": "N",
+   "signs": [
+    "Vogue Optical"
+   ]
+  },
+  {
+   "osm": 556787104,
+   "x": 1817,
+   "z": -753,
+   "storeys": 2,
+   "type": "commercial",
+   "source": "KartaView 2051334, 166913, 122613",
+   "imagery_date": "2017-04 to 2019-11",
+   "confidence": "high",
+   "cladding": {
+    "main": {
+     "mat": "rib",
+     "col": "#b9b393"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#c8c9c0"
+   },
+   "side": "N",
+   "signs": [
+    "Pizza Pizza"
+   ]
+  },
+  {
+   "osm": 556787102,
+   "x": 1850,
+   "z": -762,
+   "storeys": 1,
+   "type": "commercial",
+   "source": "KartaView 2051334, 166913, 122613",
+   "imagery_date": "2017-04 to 2019-11",
+   "confidence": "high",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#b5b09c"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#2f5d48"
+   },
+   "side": "N"
+  },
+  {
+   "osm": 555585582,
+   "x": 1851,
+   "z": -687,
+   "storeys": 1,
+   "type": "commercial",
+   "source": "KartaView 2051334, 166913, 122613",
+   "imagery_date": "2017-04 to 2019-11",
+   "confidence": "high",
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#3b3230"
+    }
+   },
+   "side": "S",
+   "signs": [
+    "HARVEY'S",
+    "SWISS CHALET"
+   ]
+  },
+  {
+   "osm": 556786960,
+   "x": 1879,
+   "z": -716,
+   "storeys": 1.5,
+   "type": "house",
+   "source": "KartaView 2051334, 166913, 122613",
+   "imagery_date": "2017-04 to 2019-11",
+   "confidence": "medium",
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#6b352c"
+    }
+   },
+   "roof": {
+    "form": "cape",
+    "col": "#3d3b3a"
+   },
+   "side": "S"
+  },
+  {
+   "osm": 557058904,
+   "x": 1886,
+   "z": -700,
+   "storeys": 1.5,
+   "type": "house",
+   "source": "KartaView 2051334, 166913, 122613",
+   "imagery_date": "2017-04 to 2019-11",
+   "confidence": "medium",
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#6e3a30"
+    }
+   },
+   "roof": {
+    "form": "cape",
+    "col": "#3d3b3a"
+   },
+   "side": "S"
+  },
+  {
+   "osm": 557058905,
+   "x": 1892,
+   "z": -721,
+   "storeys": 1.5,
+   "type": "house",
+   "source": "KartaView 2051334, 166913, 122613",
+   "imagery_date": "2017-04 to 2019-11",
+   "confidence": "medium",
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#5f3831"
+    }
+   },
+   "roof": {
+    "form": "cape",
+    "col": "#38383a"
+   },
+   "side": "S"
+  },
+  {
+   "osm": 557058906,
+   "x": 1909,
+   "z": -716,
+   "storeys": 2,
+   "type": "house",
+   "source": "KartaView 2051334, 166913, 122613",
+   "imagery_date": "2017-04 to 2019-11",
+   "confidence": "low",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#c9ccca"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#4b4a49"
+   },
+   "side": "S"
+  },
+  {
+   "osm": 557058908,
+   "x": 1925,
+   "z": -728,
+   "storeys": 2,
+   "type": "house",
+   "source": "KartaView 2051334, 166913, 122613",
+   "imagery_date": "2017-04 to 2019-11",
+   "confidence": "medium",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#8d9396"
+    }
+   },
+   "roof": {
+    "form": "four",
+    "col": "#4a4b4d"
+   },
+   "side": "S"
+  },
+  {
+   "osm": 557058907,
+   "x": 1930,
+   "z": -704,
+   "storeys": 1,
+   "type": "house",
+   "source": "KartaView 2051334, 166913, 122613",
+   "imagery_date": "2017-04 to 2019-11",
+   "confidence": "low",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#e6e5df"
+    }
+   },
+   "roof": {
+    "form": "bung",
+    "col": "#4b4a49"
+   },
+   "side": "S"
+  },
+  {
+   "osm": 556787022,
+   "x": 1962,
+   "z": -734,
+   "storeys": 1,
+   "type": "building",
+   "source": "KartaView 2051334, 166913, 122613",
+   "imagery_date": "2017-04 to 2019-11",
+   "confidence": "high",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#ecebe5"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#3b3d3f"
+   },
+   "side": "S"
+  },
+  {
+   "osm": 556787018,
+   "x": 1993,
+   "z": -747,
+   "storeys": 2,
+   "type": "house",
+   "source": "KartaView 2051334, 166913, 122613",
+   "imagery_date": "2017-04 to 2019-11",
+   "confidence": "medium",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#9fa7ad"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#4a4b4d"
+   },
+   "side": "S"
+  },
+  {
+   "osm": 556787020,
+   "x": 1999,
+   "z": -727,
+   "storeys": 1,
+   "type": "house",
+   "source": "KartaView 2051334, 166913, 122613",
+   "imagery_date": "2017-04 to 2019-11",
+   "confidence": "low",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#e9e8e2"
+    }
+   },
+   "roof": {
+    "form": "bung",
+    "col": "#4b4a49"
+   },
+   "side": "S"
+  },
+  {
+   "osm": 295040062,
+   "x": 2085,
+   "z": -740,
+   "storeys": 1,
+   "type": "commercial",
+   "source": "KartaView 2051334, 166913, 122613",
+   "imagery_date": "2017-04 to 2019-11",
+   "confidence": "high",
+   "cladding": {
+    "main": {
+     "mat": "smooth",
+     "col": "#8b8e8f"
+    }
+   },
+   "side": "S",
+   "signs": [
+    "CHAMPLAIN",
+    "Scrubs"
+   ]
+  },
+  {
+   "osm": 295040023,
+   "x": 2151,
+   "z": -843,
+   "storeys": 1,
+   "type": "commercial",
+   "source": "KartaView 1528557, 1529549, 166913",
+   "imagery_date": "2017-05 to 2019-06",
+   "confidence": "high",
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#8a6a52"
+    }
+   },
+   "side": "N"
+  },
+  {
+   "osm": 295040022,
+   "x": 2219,
+   "z": -874,
+   "name": "Angie's Show Palace",
+   "storeys": 1,
+   "type": "building",
+   "source": "KartaView 1528557, 1529549, 166913",
+   "imagery_date": "2017-05 to 2019-06",
+   "confidence": "high",
+   "cladding": {
+    "main": {
+     "mat": "board",
+     "col": "#4a3a31"
+    }
+   },
+   "roof": {
+    "form": "hip",
+    "col": "#4f4038"
+   },
+   "side": "N",
+   "signs": [
+    "Angie's"
+   ]
+  },
+  {
+   "osm": 295040021,
+   "x": 2295,
+   "z": -887,
+   "storeys": 1,
+   "type": "commercial",
+   "source": "KartaView 1528557, 1529549, 166913",
+   "imagery_date": "2017-05 to 2019-06",
+   "confidence": "high",
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#8a4232"
+    }
+   },
+   "side": "N",
+   "signs": [
+    "TAPIS",
+    "SALON",
+    "TATTOO"
+   ]
+  },
+  {
+   "osm": 556816651,
+   "x": 2360,
+   "z": -891,
+   "storeys": 2,
+   "type": "commercial",
+   "source": "KartaView 1528557, 1529549, 166913",
+   "imagery_date": "2017-05 to 2019-06",
+   "confidence": "high",
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#b88a52"
+    }
+   },
+   "side": "N",
+   "signs": [
+    "CENTRE DE SANTÉ",
+    "Vidocteurs"
+   ]
+  },
+  {
+   "osm": 332802082,
+   "x": 2470,
+   "z": -935,
+   "name": "UNI Financial Cooperation",
+   "storeys": 2,
+   "type": "commercial",
+   "source": "KartaView 1528557, 1529549, 166913",
+   "imagery_date": "2017-05 to 2019-06",
+   "confidence": "high",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#8f9484"
+    }
+   },
+   "roof": {
+    "form": "hip",
+    "col": "#4b4c4d"
+   },
+   "side": "N",
+   "signs": [
+    "UNI"
+   ]
+  },
+  {
+   "osm": 332802098,
+   "x": 2558,
+   "z": -955,
+   "storeys": 2,
+   "type": "house",
+   "source": "KartaView 1528557, 1529549, 166913",
+   "imagery_date": "2017-05 to 2019-06",
+   "confidence": "medium",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#efeeea"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#3a3b3d"
+   },
+   "side": "N"
+  },
+  {
+   "osm": 332802119,
+   "x": 2615,
+   "z": -969,
+   "storeys": 2,
+   "type": "commercial",
+   "source": "KartaView 1528557, 1529549, 166913",
+   "imagery_date": "2017-05 to 2019-06",
+   "confidence": "high",
+   "cladding": {
+    "main": {
+     "mat": "smooth",
+     "col": "#cfc3a6"
+    }
+   },
+   "roof": {
+    "form": "hip",
+    "col": "#6f6250"
+   },
+   "side": "N",
+   "signs": [
+    "299",
+    "299 CHAMPLAIN"
+   ]
+  },
+  {
+   "osm": 332802113,
+   "x": 2584,
+   "z": -912,
+   "storeys": 1.5,
+   "type": "house",
+   "source": "KartaView 1528557, 1529549, 166913",
+   "imagery_date": "2017-05 to 2019-06",
+   "confidence": "medium",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#8b9080"
+    }
+   },
+   "roof": {
+    "form": "cape",
+    "col": "#4f5a4c"
+   },
+   "side": "S"
+  },
+  {
+   "osm": 332802109,
+   "x": 2604,
+   "z": -894,
+   "storeys": 1,
+   "type": "house",
+   "source": "KartaView 1528557, 1529549, 166913",
+   "imagery_date": "2017-05 to 2019-06",
+   "confidence": "low",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#e2dfd3"
+    }
+   },
+   "roof": {
+    "form": "bung",
+    "col": "#4b4a49"
+   },
+   "side": "S"
+  },
+  {
+   "osm": 556816585,
+   "x": 2665,
+   "z": -979,
+   "storeys": 1,
+   "type": "commercial",
+   "source": "KartaView 1528557, 1529549, 166913",
+   "imagery_date": "2017-05 to 2019-06",
+   "confidence": "high",
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#7a5240"
+    }
+   },
+   "side": "N",
+   "signs": [
+    "Domino's",
+    "Domino's"
+   ]
+  },
+  {
+   "osm": 332798625,
+   "x": 2697,
+   "z": -993,
+   "storeys": 1,
+   "type": "house",
+   "source": "KartaView 1528557, 1529549, 166913",
+   "imagery_date": "2017-05 to 2019-06",
+   "confidence": "medium",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#efeee9"
+    }
+   },
+   "roof": {
+    "form": "bung",
+    "col": "#6f6e6b"
+   },
+   "side": "N"
+  },
+  {
+   "osm": 332795939,
+   "x": 2696,
+   "z": -950,
+   "storeys": 2,
+   "type": "commercial",
+   "source": "KartaView 1528557, 1529549, 166913",
+   "imagery_date": "2017-05 to 2019-06",
+   "confidence": "high",
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#8a4836"
+    }
+   },
+   "side": "S",
+   "signs": [
+    "312"
+   ]
+  },
+  {
+   "osm": 332795936,
+   "x": 2711,
+   "z": -949,
+   "storeys": 1.5,
+   "type": "house",
+   "source": "KartaView 1528557, 1529549, 166913",
+   "imagery_date": "2017-05 to 2019-06",
+   "confidence": "medium",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#ddd3b8"
+    }
+   },
+   "roof": {
+    "form": "cape",
+    "col": "#55524e"
+   },
+   "side": "S"
+  },
+  {
+   "osm": 332795941,
+   "x": 2731,
+   "z": -954,
+   "storeys": 1.5,
+   "type": "house",
+   "source": "KartaView 1528557, 1529549, 166913",
+   "imagery_date": "2017-05 to 2019-06",
+   "confidence": "medium",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#a9b0b0"
+    }
+   },
+   "roof": {
+    "form": "cape",
+    "col": "#5a5c5e"
+   },
+   "side": "S"
+  },
+  {
+   "osm": 332795933,
+   "x": 2744,
+   "z": -959,
+   "storeys": 1,
+   "type": "house",
+   "source": "KartaView 1528557, 1529549, 166913",
+   "imagery_date": "2017-05 to 2019-06",
+   "confidence": "medium",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#ecebe6"
+    }
+   },
+   "roof": {
+    "form": "bung",
+    "col": "#4b4a49"
+   },
+   "side": "S"
+  },
+  {
+   "osm": 332798596,
+   "x": 2733,
+   "z": -1019,
+   "storeys": 1,
+   "type": "commercial",
+   "source": "KartaView 1528557, 1529549, 166913",
+   "imagery_date": "2017-05 to 2019-06",
+   "confidence": "high",
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#6e4f3e"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#5a4a3e"
+   },
+   "side": "N",
+   "signs": [
+    "Acadia Veterinary Hospital"
+   ]
+  },
+  {
+   "osm": 332795946,
+   "x": 2775,
+   "z": -966,
+   "storeys": 2,
+   "type": "commercial",
+   "source": "KartaView 1528557, 1529549, 166913",
+   "imagery_date": "2017-05 to 2019-06",
+   "confidence": "high",
+   "cladding": {
+    "main": {
+     "mat": "board",
+     "col": "#2f2d2c"
+    }
+   },
+   "side": "S",
+   "signs": [
+    "MOM'S RESTAURANT"
+   ]
+  },
+  {
+   "osm": 332795951,
+   "x": 2800,
+   "z": -973,
+   "storeys": 1.5,
+   "type": "house",
+   "source": "KartaView 1528557, 1529549, 166913",
+   "imagery_date": "2017-05 to 2019-06",
+   "confidence": "medium",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#b59a72"
+    }
+   },
+   "roof": {
+    "form": "cape",
+    "col": "#4b4a49"
+   },
+   "side": "S"
+  },
+  {
+   "osm": 332798614,
+   "x": 2880,
+   "z": -1048,
+   "name": "Starbucks",
+   "storeys": 1,
+   "type": "commercial",
+   "source": "KartaView 1528557, 1529549, 166913",
+   "imagery_date": "2017-05 to 2019-06",
+   "confidence": "high",
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#6b3f30"
+    }
+   },
+   "side": "N",
+   "signs": [
+    "STARBUCKS COFFEE",
+    "STARBUCKS COFFEE"
+   ]
+  },
+  {
+   "osm": 332798617,
+   "x": 2898,
+   "z": -1051,
+   "storeys": 1,
+   "type": "house",
+   "source": "KartaView 1528557, 1529549, 166913",
+   "imagery_date": "2017-05 to 2019-06",
+   "confidence": "medium",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#e3e6da"
+    }
+   },
+   "roof": {
+    "form": "cape",
+    "col": "#a3b7a0"
+   },
+   "side": "N"
+  },
+  {
+   "osm": 332794026,
+   "x": 2891,
+   "z": -998,
+   "storeys": 1.5,
+   "type": "house",
+   "source": "KartaView 1528557, 1529549, 166913",
+   "imagery_date": "2017-05 to 2019-06",
+   "confidence": "medium",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#eceae3"
+    }
+   },
+   "roof": {
+    "form": "cape",
+    "col": "#77756f"
+   },
+   "side": "S"
+  },
+  {
+   "osm": 332794010,
+   "x": 2907,
+   "z": -1000,
+   "storeys": 1.5,
+   "type": "house",
+   "source": "KartaView 1528557, 1529549, 166913",
+   "imagery_date": "2017-05 to 2019-06",
+   "confidence": "medium",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#efeee9"
+    }
+   },
+   "roof": {
+    "form": "cape",
+    "col": "#4b4a49"
+   },
+   "side": "S"
+  },
+  {
+   "osm": 332794025,
+   "x": 2921,
+   "z": -1007,
+   "storeys": 1,
+   "type": "house",
+   "source": "KartaView 1528557, 1529549, 166913",
+   "imagery_date": "2017-05 to 2019-06",
+   "confidence": "medium",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#e3ddd2"
+    }
+   },
+   "roof": {
+    "form": "bung",
+    "col": "#8c2f34"
+   },
+   "side": "S"
+  },
+  {
+   "osm": 332794023,
+   "x": 2936,
+   "z": -1007,
+   "storeys": 1.5,
+   "type": "house",
+   "source": "KartaView 1528557, 1529549, 166913",
+   "imagery_date": "2017-05 to 2019-06",
+   "confidence": "medium",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#e8dcd4"
+    }
+   },
+   "roof": {
+    "form": "cape",
+    "col": "#8c2f34"
+   },
+   "side": "S"
+  },
+  {
+   "osm": 332794013,
+   "x": 2907,
+   "z": -986,
+   "storeys": 1,
+   "type": "house",
+   "source": "KartaView 1528557, 1529549, 166913",
+   "imagery_date": "2017-05 to 2019-06",
+   "confidence": "low",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#e3ddd2"
+    }
+   },
+   "roof": {
+    "form": "bung",
+    "col": "#4b4a49"
+   },
+   "side": "S"
+  },
+  {
+   "osm": 332798603,
+   "x": 2916,
+   "z": -1053,
+   "storeys": 1,
+   "type": "house",
+   "source": "KartaView 1528557, 1529549, 166913",
+   "imagery_date": "2017-05 to 2019-06",
+   "confidence": "medium",
+   "cladding": {
+    "main": {
+     "mat": "stone",
+     "col": "#8f938d"
+    }
+   },
+   "roof": {
+    "form": "bung",
+    "col": "#3e4042"
+   },
+   "side": "N"
+  },
+  {
+   "osm": 332798630,
+   "x": 2929,
+   "z": -1059,
+   "storeys": 2,
+   "type": "house",
+   "source": "KartaView 1528557, 1529549, 166913",
+   "imagery_date": "2017-05 to 2019-06",
+   "confidence": "medium",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#d9d8d0"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#4b4a49"
+   },
+   "side": "N"
+  },
+  {
+   "osm": 332798620,
+   "x": 2944,
+   "z": -1063,
+   "storeys": 2,
+   "type": "house",
+   "source": "KartaView 1528557, 1529549, 166913",
+   "imagery_date": "2017-05 to 2019-06",
+   "confidence": "medium",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#e0d3a4"
+    }
+   },
+   "roof": {
+    "form": "four",
+    "col": "#4f4a48"
+   },
+   "side": "N"
+  },
+  {
+   "osm": 332798601,
+   "x": 2957,
+   "z": -1065,
+   "storeys": 2,
+   "type": "house",
+   "source": "KartaView 1528557, 1529549, 166913",
+   "imagery_date": "2017-05 to 2019-06",
+   "confidence": "medium",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#dcd5c2"
+    }
+   },
+   "roof": {
+    "form": "split",
+    "col": "#5e4236"
+   },
+   "side": "N"
+  },
+  {
+   "osm": 332795955,
+   "x": 2958,
+   "z": -987,
+   "storeys": 2,
+   "type": "building",
+   "source": "KartaView 1528557, 1529549, 166913",
+   "imagery_date": "2017-05 to 2019-06",
+   "confidence": "low",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#d6cfbf"
+    }
+   },
+   "roof": {
+    "form": "hip",
+    "col": "#5a4a40"
+   },
+   "side": "S"
+  },
+  {
+   "osm": 556816517,
+   "x": 2978,
+   "z": -1025,
+   "storeys": 2,
+   "type": "house",
+   "source": "KartaView 1528557, 1529549, 166913",
+   "imagery_date": "2017-05 to 2019-06",
+   "confidence": "low",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#c9c2b0"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#55524e"
+   },
+   "side": "S"
+  },
+  {
+   "osm": 332802425,
+   "x": 2969,
+   "z": -1077,
+   "storeys": 1,
+   "type": "commercial",
+   "source": "KartaView 1528557, 1529549, 166913",
+   "imagery_date": "2017-05 to 2019-06",
+   "confidence": "high",
+   "cladding": {
+    "main": {
+     "mat": "metal",
+     "col": "#dfe1df"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#c9cbca"
+   },
+   "side": "N"
+  },
+  {
+   "osm": 332794034,
+   "x": 3015,
+   "z": -1038,
+   "storeys": 4,
+   "type": "commercial",
+   "source": "KartaView 1528557, 1529549, 166913",
+   "imagery_date": "2017-05 to 2019-06",
+   "confidence": "high",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#4a4d53"
+    }
+   },
+   "roof": {
+    "form": "hip",
+    "col": "#3f4144"
+   },
+   "side": "S",
+   "signs": [
+    "400"
+   ]
+  },
+  {
+   "osm": 556816521,
+   "x": 3033,
+   "z": -1041,
+   "storeys": 2,
+   "type": "house",
+   "source": "KartaView 1528557, 1529549, 166913",
+   "imagery_date": "2017-05 to 2019-06",
+   "confidence": "low",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#e9e8e3"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#4b4a49"
+   },
+   "side": "S"
+  },
+  {
+   "osm": 556816522,
+   "x": 3055,
+   "z": -1036,
+   "storeys": 2,
+   "type": "house",
+   "source": "KartaView 1528557, 1529549, 166913",
+   "imagery_date": "2017-05 to 2019-06",
+   "confidence": "low",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#e6e4dc"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#6d3a36"
+   },
+   "side": "S"
+  },
+  {
+   "osm": 556816520,
+   "x": 3082,
+   "z": -1054,
+   "storeys": 1.5,
+   "type": "house",
+   "source": "KartaView 1528557, 1529549, 166913",
+   "imagery_date": "2017-05 to 2019-06",
+   "confidence": "medium",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#d9d5c6"
+    }
+   },
+   "roof": {
+    "form": "cape",
+    "col": "#4b4a49"
+   },
+   "side": "S"
+  },
+  {
+   "osm": 556816518,
+   "x": 3081,
+   "z": -1039,
+   "storeys": 1,
+   "type": "house",
+   "source": "KartaView 1528557, 1529549, 166913",
+   "imagery_date": "2017-05 to 2019-06",
+   "confidence": "low",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#e9e8e3"
+    }
+   },
+   "roof": {
+    "form": "bung",
+    "col": "#4b4a49"
+   },
+   "side": "S"
+  },
+  {
+   "osm": 556816584,
+   "x": 3049,
+   "z": -1095,
+   "storeys": 2,
+   "type": "commercial",
+   "source": "KartaView 1528557, 1529549, 166913",
+   "imagery_date": "2017-05 to 2019-06",
+   "confidence": "high",
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#a08a62"
+    }
+   },
+   "roof": {
+    "form": "hip",
+    "col": "#5b554c"
+   },
+   "side": "N",
+   "signs": [
+    "SFL"
+   ]
+  },
+  {
+   "osm": 556816583,
+   "x": 3102,
+   "z": -1120,
+   "storeys": 1,
+   "type": "commercial",
+   "source": "KartaView 1528557, 1529549, 166913",
+   "imagery_date": "2017-05 to 2019-06",
+   "confidence": "high",
+   "cladding": {
+    "main": {
+     "mat": "smooth",
+     "col": "#d6c6a0"
+    }
+   },
+   "side": "N"
+  },
+  {
+   "osm": 556816536,
+   "x": 3106,
+   "z": -1049,
+   "storeys": 1.5,
+   "type": "house",
+   "source": "KartaView 1528557, 1529549, 166913",
+   "imagery_date": "2017-05 to 2019-06",
+   "confidence": "medium",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#efeee9"
+    }
+   },
+   "roof": {
+    "form": "cape",
+    "col": "#55524e"
+   },
+   "side": "S"
+  },
+  {
+   "osm": 556816535,
+   "x": 3129,
+   "z": -1046,
+   "storeys": 2,
+   "type": "house",
+   "source": "KartaView 1528557, 1529549, 166913",
+   "imagery_date": "2017-05 to 2019-06",
+   "confidence": "medium",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#ecebe6"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#a8343a"
+   },
+   "side": "S"
+  },
+  {
+   "osm": 556816534,
+   "x": 3140,
+   "z": -1070,
+   "storeys": 2,
+   "type": "house",
+   "source": "KartaView 1528557, 1529549, 166913",
+   "imagery_date": "2017-05 to 2019-06",
+   "confidence": "medium",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#6a6c6e"
+   },
+   "side": "S"
+  },
+  {
+   "osm": 556816533,
+   "x": 3156,
+   "z": -1074,
+   "storeys": 1.5,
+   "type": "house",
+   "source": "KartaView 1528557, 1529549, 166913",
+   "imagery_date": "2017-05 to 2019-06",
+   "confidence": "low",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#dfe0dc"
+    }
+   },
+   "roof": {
+    "form": "cape",
+    "col": "#4b4a49"
+   },
+   "side": "S"
+  },
+  {
+   "osm": 556816532,
+   "x": 3183,
+   "z": -1080,
+   "storeys": 1.5,
+   "type": "house",
+   "source": "KartaView 1528557, 1529549, 166913",
+   "imagery_date": "2017-05 to 2019-06",
+   "confidence": "medium",
+   "cladding": {
+    "main": {
+     "mat": "stone",
+     "col": "#4a4846"
+    }
+   },
+   "roof": {
+    "form": "cape",
+    "col": "#3a3b3d"
+   },
+   "side": "S"
+  },
+  {
+   "osm": 556816531,
+   "x": 3196,
+   "z": -1080,
+   "storeys": 2,
+   "type": "house",
+   "source": "KartaView 1528557, 1529549, 166913",
+   "imagery_date": "2017-05 to 2019-06",
+   "confidence": "medium",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#cbd9de"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#5c5f62"
+   },
+   "side": "S"
+  },
+  {
+   "osm": 556816530,
+   "x": 3218,
+   "z": -1092,
+   "storeys": 1,
+   "type": "house",
+   "source": "KartaView 1528557, 1529549, 166913",
+   "imagery_date": "2017-05 to 2019-06",
+   "confidence": "low",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#e6e5df"
+    }
+   },
+   "roof": {
+    "form": "bung",
+    "col": "#4b4a49"
+   },
+   "side": "S"
+  },
+  {
+   "osm": 441817317,
+   "x": 3180,
+   "z": -1140,
+   "storeys": 1,
+   "type": "commercial",
+   "source": "KartaView 1528557, 1529549, 166913",
+   "imagery_date": "2017-05 to 2019-06",
+   "confidence": "high",
+   "cladding": {
+    "main": {
+     "mat": "smooth",
+     "col": "#d3c4a2"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#5a3f34"
+   },
+   "side": "N",
+   "signs": [
+    "enterprise",
+    "enterprise"
+   ]
+  },
+  {
+   "osm": 556816529,
+   "x": 3238,
+   "z": -1096,
+   "storeys": 1,
+   "type": "commercial",
+   "source": "KartaView 1528557, 1529549, 166913",
+   "imagery_date": "2017-05 to 2019-06",
+   "confidence": "high",
+   "cladding": {
+    "main": {
+     "mat": "metal",
+     "col": "#2e3033"
+    }
+   },
+   "side": "S"
+  },
+  {
+   "osm": 556816582,
+   "x": 3255,
+   "z": -1161,
+   "storeys": 1,
+   "type": "commercial",
+   "source": "KartaView 1528557, 1529549, 166913",
+   "imagery_date": "2017-05 to 2019-06",
+   "confidence": "high",
+   "cladding": {
+    "main": {
+     "mat": "metal",
+     "col": "#9aa3a6"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#38475e"
+   },
+   "side": "N",
+   "signs": [
+    "MEUBLES"
+   ]
+  },
+  {
+   "osm": 556816581,
+   "x": 3304,
+   "z": -1173,
+   "storeys": 4,
+   "type": "commercial",
+   "source": "KartaView 1528557, 1529549, 166913",
+   "imagery_date": "2017-05 to 2019-06",
+   "confidence": "high",
+   "cladding": {
+    "main": {
+     "mat": "stone",
+     "col": "#87847d"
+    }
+   },
+   "roof": {
+    "form": "hip",
+    "col": "#4c4e51"
+   },
+   "side": "N"
+  },
+  {
+   "osm": 556816550,
+   "x": 3274,
+   "z": -1111,
+   "storeys": 2,
+   "type": "house",
+   "source": "KartaView 1528557, 1529549, 166913",
+   "imagery_date": "2017-05 to 2019-06",
+   "confidence": "medium",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#8d9194"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#55585a"
+   },
+   "side": "S"
+  },
+  {
+   "osm": 556816551,
+   "x": 3300,
+   "z": -1120,
+   "storeys": 1.5,
+   "type": "house",
+   "source": "KartaView 1528557, 1529549, 166913",
+   "imagery_date": "2017-05 to 2019-06",
+   "confidence": "medium",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#8d9396"
+    }
+   },
+   "roof": {
+    "form": "cape",
+    "col": "#5a5c5e"
+   },
+   "side": "S"
+  },
+  {
+   "osm": 556816552,
+   "x": 3315,
+   "z": -1125,
+   "storeys": 1,
+   "type": "house",
+   "source": "KartaView 1528557, 1529549, 166913",
+   "imagery_date": "2017-05 to 2019-06",
+   "confidence": "medium",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#b0b3ae"
+    }
+   },
+   "roof": {
+    "form": "bung",
+    "col": "#5a5c5e"
+   },
+   "side": "S"
+  },
+  {
+   "osm": 556816558,
+   "x": 3333,
+   "z": -1127,
+   "storeys": 1,
+   "type": "house",
+   "source": "KartaView 1528557, 1529549, 166913",
+   "imagery_date": "2017-05 to 2019-06",
+   "confidence": "medium",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#e6e5df"
+    }
+   },
+   "roof": {
+    "form": "bung",
+    "col": "#a8343a"
+   },
+   "side": "S"
+  },
+  {
+   "osm": 556816564,
+   "x": 3345,
+   "z": -1129,
+   "storeys": 1,
+   "type": "house",
+   "source": "KartaView 1528557, 1529549, 166913",
+   "imagery_date": "2017-05 to 2019-06",
+   "confidence": "medium",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#efeee9"
+    }
+   },
+   "roof": {
+    "form": "cape",
+    "col": "#b0383c"
+   },
+   "side": "S"
+  },
+  {
+   "osm": 332802428,
+   "x": 3358,
+   "z": -1134,
+   "storeys": 1,
+   "type": "house",
+   "source": "KartaView 1528557, 1529549, 166913",
+   "imagery_date": "2017-05 to 2019-06",
+   "confidence": "medium",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#efeeea"
+    }
+   },
+   "roof": {
+    "form": "cape",
+    "col": "#b4393c"
+   },
+   "side": "S"
+  },
+  {
+   "osm": 332802439,
+   "x": 3376,
+   "z": -1138,
+   "storeys": 2,
+   "type": "house",
+   "source": "KartaView 1528557, 1529549, 166913",
+   "imagery_date": "2017-05 to 2019-06",
+   "confidence": "medium",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#d9d2c0"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#6d3a36"
+   },
+   "side": "S"
+  },
+  {
+   "osm": 556816579,
+   "x": 3386,
+   "z": -1145,
+   "storeys": 1,
+   "type": "house",
+   "source": "KartaView 1528557, 1529549, 166913",
+   "imagery_date": "2017-05 to 2019-06",
+   "confidence": "medium",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#d3cdbd"
+    }
+   },
+   "roof": {
+    "form": "bung",
+    "col": "#5a4a40"
+   },
+   "side": "S"
+  },
+  {
+   "osm": 332802434,
+   "x": 3408,
+   "z": -1140,
+   "storeys": 1,
+   "type": "commercial",
+   "source": "KartaView 1528557, 1529549, 166913",
+   "imagery_date": "2017-05 to 2019-06",
+   "confidence": "high",
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#7c5a45"
+    }
+   },
+   "roof": {
+    "form": "mans",
+    "col": "#5e4638"
+   },
+   "side": "S",
+   "signs": [
+    "Mimziz Macaron",
+    "PLACE DIEPPE"
+   ]
+  },
+  {
+   "osm": 295040058,
+   "x": 3460,
+   "z": -1213,
+   "name": "Dairy Queen",
+   "storeys": 1,
+   "type": "commercial",
+   "source": "KartaView 1528557, 1529549, 166913",
+   "imagery_date": "2017-05 to 2019-06",
+   "confidence": "high",
+   "cladding": {
+    "main": {
+     "mat": "smooth",
+     "col": "#d8cbaa"
+    }
+   },
+   "side": "N",
+   "signs": [
+    "DQ Grill & Chill",
+    "DQ Grill & Chill"
+   ]
+  },
+  {
+   "osm": 332802437,
+   "x": 3486,
+   "z": -1152,
+   "storeys": 2,
+   "type": "building",
+   "source": "KartaView 1528557, 1529549, 166913",
+   "imagery_date": "2017-05 to 2019-06",
+   "confidence": "high",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#ded8c8"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#6a6c6e"
+   },
+   "side": "S"
+  },
+  {
+   "osm": 332802438,
+   "x": 3519,
+   "z": -1181,
+   "storeys": 2,
+   "type": "house",
+   "source": "KartaView 1528557, 1529549, 166913",
+   "imagery_date": "2017-05 to 2019-06",
+   "confidence": "medium",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#efeee9"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#5c5f62"
+   },
+   "side": "S"
+  },
+  {
+   "osm": 332802427,
+   "x": 3548,
+   "z": -1189,
+   "storeys": 1.5,
+   "type": "house",
+   "source": "KartaView 1528557, 1529549, 166913",
+   "imagery_date": "2017-05 to 2019-06",
+   "confidence": "medium",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#dfe5e8"
+    }
+   },
+   "roof": {
+    "form": "cape",
+    "col": "#5c6f82"
+   },
+   "side": "S"
+  },
+  {
+   "osm": 332802431,
+   "x": 3569,
+   "z": -1180,
+   "storeys": 1,
+   "type": "house",
+   "source": "KartaView 1528557, 1529549, 166913",
+   "imagery_date": "2017-05 to 2019-06",
+   "confidence": "low",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#c9c8c0"
+    }
+   },
+   "roof": {
+    "form": "bung",
+    "col": "#4b4a49"
+   },
+   "side": "S"
+  },
+  {
+   "osm": 332802430,
+   "x": 3537,
+   "z": -1167,
+   "storeys": 1,
+   "type": "house",
+   "source": "KartaView 1528557, 1529549, 166913",
+   "imagery_date": "2017-05 to 2019-06",
+   "confidence": "low",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#dcdad2"
+    }
+   },
+   "roof": {
+    "form": "bung",
+    "col": "#4b4a49"
+   },
+   "side": "S"
+  },
+  {
+   "osm": 332802436,
+   "x": 3577,
+   "z": -1198,
+   "storeys": 2,
+   "type": "house",
+   "source": "KartaView 1528557, 1529549, 166913",
+   "imagery_date": "2017-05 to 2019-06",
+   "confidence": "medium",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#5f6864"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#3f4246"
+   },
+   "side": "S"
+  },
+  {
+   "osm": 574151855,
+   "x": 3524,
+   "z": -1228,
+   "storeys": 2,
+   "type": "commercial",
+   "source": "KartaView 1528557, 1529549, 166913",
+   "imagery_date": "2017-05 to 2019-06",
+   "confidence": "high",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#c99a52"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#4f4038"
+   },
+   "side": "N"
+  },
+  {
+   "osm": 574151856,
+   "x": 3541,
+   "z": -1237,
+   "storeys": 2,
+   "type": "house",
+   "source": "KartaView 1528557, 1529549, 166913",
+   "imagery_date": "2017-05 to 2019-06",
+   "confidence": "medium",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#d6c9a0"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#4f4a48"
+   },
+   "side": "N"
+  },
+  {
+   "osm": 574151857,
+   "x": 3556,
+   "z": -1243,
+   "storeys": 1,
+   "type": "house",
+   "source": "KartaView 1528557, 1529549, 166913",
+   "imagery_date": "2017-05 to 2019-06",
+   "confidence": "medium",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#e9e6dc"
+    }
+   },
+   "roof": {
+    "form": "bung",
+    "col": "#5a4a40"
+   },
+   "side": "N"
+  },
+  {
+   "osm": 574151858,
+   "x": 3554,
+   "z": -1257,
+   "storeys": 1,
+   "type": "house",
+   "source": "KartaView 1528557, 1529549, 166913",
+   "imagery_date": "2017-05 to 2019-06",
+   "confidence": "medium",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#e6e4dc"
+    }
+   },
+   "roof": {
+    "form": "bung",
+    "col": "#4b4a49"
+   },
+   "side": "N"
+  },
+  {
+   "osm": 574151859,
+   "x": 3569,
+   "z": -1244,
+   "storeys": 1.5,
+   "type": "house",
+   "source": "KartaView 1528557, 1529549, 166913",
+   "imagery_date": "2017-05 to 2019-06",
+   "confidence": "medium",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#b9b3a2"
+    }
+   },
+   "roof": {
+    "form": "cape",
+    "col": "#5a4a40"
+   },
+   "side": "N"
+  },
+  {
+   "osm": 574151862,
+   "x": 3585,
+   "z": -1251,
+   "storeys": 1,
+   "type": "house",
+   "source": "KartaView 1528557, 1529549, 166913",
+   "imagery_date": "2017-05 to 2019-06",
+   "confidence": "medium",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "bung",
+    "col": "#5b382e"
+   },
+   "side": "N"
+  },
+  {
+   "osm": 180004824,
+   "x": 3647,
+   "z": -1214,
+   "name": "Tim Hortons",
+   "storeys": 1,
+   "type": "commercial",
+   "source": "KartaView 122613, 166913",
+   "imagery_date": "2017-04/05",
+   "confidence": "high",
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#6f372c"
+    }
+   },
+   "side": "S",
+   "signs": [
+    "Tim Hortons"
+   ]
+  },
+  {
+   "osm": 386209203,
+   "x": 3739,
+   "z": -1221,
+   "storeys": 1,
+   "type": "commercial",
+   "source": "KartaView 122613, 166913",
+   "imagery_date": "2017-04/05",
+   "confidence": "high",
+   "cladding": {
+    "main": {
+     "mat": "metal",
+     "col": "#7c8a98"
+    }
+   },
+   "side": "S",
+   "signs": [
+    "AUTO"
+   ]
+  },
+  {
+   "osm": 386209196,
+   "x": 3779,
+   "z": -1229,
+   "storeys": 1,
+   "type": "commercial",
+   "source": "KartaView 122613, 166913",
+   "imagery_date": "2017-04/05",
+   "confidence": "high",
+   "cladding": {
+    "main": {
+     "mat": "smooth",
+     "col": "#c9bfa4"
+    }
+   },
+   "side": "S"
+  },
+  {
+   "osm": 386209181,
+   "x": 3823,
+   "z": -1248,
+   "storeys": 1,
+   "type": "commercial",
+   "source": "KartaView 122613, 166913",
+   "imagery_date": "2017-04/05",
+   "confidence": "high",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#8b9094"
+    }
+   },
+   "roof": {
+    "form": "hip",
+    "col": "#45484c"
+   },
+   "side": "S"
+  },
+  {
+   "osm": 672754455,
+   "x": 3843,
+   "z": -1274,
+   "storeys": 1,
+   "type": "house",
+   "source": "KartaView 122613, 166913",
+   "imagery_date": "2017-04/05",
+   "confidence": "medium",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#e9e8e2"
+    }
+   },
+   "roof": {
+    "form": "bung",
+    "col": "#3b3c3e"
+   },
+   "side": "S"
+  },
+  {
+   "osm": 672755416,
+   "x": 3863,
+   "z": -1279,
+   "storeys": 1,
+   "type": "house",
+   "source": "KartaView 122613, 166913",
+   "imagery_date": "2017-04/05",
+   "confidence": "medium",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#e6e3d8"
+    }
+   },
+   "roof": {
+    "form": "bung",
+    "col": "#3b3c3e"
+   },
+   "side": "S"
+  },
+  {
+   "osm": 386209205,
+   "x": 3944,
+   "z": -1304,
+   "storeys": 2,
+   "type": "commercial",
+   "source": "KartaView 122613, 166913",
+   "imagery_date": "2017-04/05",
+   "confidence": "high",
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#6d543a"
+    }
+   },
+   "roof": {
+    "form": "hip",
+    "col": "#343537"
+   },
+   "side": "S"
+  },
+  {
+   "osm": 386209206,
+   "x": 4002,
+   "z": -1311,
+   "storeys": 2,
+   "type": "commercial",
+   "source": "KartaView 122613, 166913",
+   "imagery_date": "2017-04/05",
+   "confidence": "high",
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#9c8262"
+    }
+   },
+   "roof": {
+    "form": "hip",
+    "col": "#37383a"
+   },
+   "side": "S"
+  },
+  {
+   "osm": 386209207,
+   "x": 3951,
+   "z": -1371,
+   "storeys": 1,
+   "type": "commercial",
+   "source": "KartaView 122613, 166913",
+   "imagery_date": "2017-04/05",
+   "confidence": "high",
+   "cladding": {
+    "main": {
+     "mat": "metal",
+     "col": "#6f8388"
+    }
+   },
+   "side": "N"
+  },
+  {
+   "osm": 386209185,
+   "x": 3781,
+   "z": -1361,
+   "storeys": 1,
+   "type": "commercial",
+   "source": "KartaView 122613, 166913",
+   "imagery_date": "2017-04/05",
+   "confidence": "high",
+   "cladding": {
+    "main": {
+     "mat": "metal",
+     "col": "#dedfdc"
+    }
+   },
+   "side": "N",
+   "signs": [
+    "BONTÉ"
+   ]
+  },
+  {
+   "osm": 386209174,
+   "x": 4033,
+   "z": -1423,
+   "name": "Clinique de phlébotomie / Phlebotomy Clinic",
+   "storeys": 1,
+   "type": "commercial",
+   "source": "KartaView 122613, 166913",
+   "imagery_date": "2017-04/05",
+   "confidence": "low",
+   "cladding": {
+    "main": {
+     "mat": "block",
+     "col": "#b5b0a2"
+    }
+   },
+   "side": "N",
+   "signs": [
+    "Clinique · Clinic"
+   ]
+  },
+  {
+   "osm": 672754944,
+   "x": 4036,
+   "z": -1326,
+   "storeys": 1,
+   "type": "house",
+   "source": "KartaView 122613, 166913",
+   "imagery_date": "2017-04/05",
+   "confidence": "medium",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#8a9080"
+    }
+   },
+   "roof": {
+    "form": "bung",
+    "col": "#4a4b4c"
+   },
+   "side": "S"
+  },
+  {
+   "osm": 672754605,
+   "x": 4047,
+   "z": -1329,
+   "storeys": 1,
+   "type": "house",
+   "source": "KartaView 122613, 166913",
+   "imagery_date": "2017-04/05",
+   "confidence": "medium",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#8f9484"
+    }
+   },
+   "roof": {
+    "form": "bung",
+    "col": "#4a4b4c"
+   },
+   "side": "S"
+  },
+  {
+   "osm": 672752707,
+   "x": 4096,
+   "z": -1337,
+   "storeys": 2,
+   "type": "house",
+   "source": "KartaView 122613, 166913",
+   "imagery_date": "2017-04/05",
+   "confidence": "medium",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#e8dfc6"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#6a6c6e"
+   },
+   "side": "S"
+  },
+  {
+   "osm": 672754288,
+   "x": 4104,
+   "z": -1322,
+   "storeys": 3,
+   "type": "building",
+   "source": "KartaView 122613, 166913",
+   "imagery_date": "2017-04/05",
+   "confidence": "high",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#e8dfc6"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#6a6c6e"
+   },
+   "side": "S"
+  },
+  {
+   "osm": 672753730,
+   "x": 4124,
+   "z": -1346,
+   "storeys": 1,
+   "type": "commercial",
+   "source": "KartaView 122613, 166913",
+   "imagery_date": "2017-04/05",
+   "confidence": "high",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#70705f"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#4a4b4c"
+   },
+   "side": "S"
+  },
+  {
+   "osm": 386209183,
+   "x": 4163,
+   "z": -1361,
+   "storeys": 1,
+   "type": "building",
+   "source": "KartaView 122613, 166913",
+   "imagery_date": "2017-04/05",
+   "confidence": "high",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#c9b998"
+    }
+   },
+   "roof": {
+    "form": "hip",
+    "col": "#55524e"
+   },
+   "side": "S"
+  },
+  {
+   "osm": 672754400,
+   "x": 4183,
+   "z": -1365,
+   "storeys": 2,
+   "type": "house",
+   "source": "KartaView 122613, 166913",
+   "imagery_date": "2017-04/05",
+   "confidence": "medium",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#4b4a49"
+   },
+   "side": "S"
+  },
+  {
+   "osm": 672756246,
+   "x": 4241,
+   "z": -1385,
+   "storeys": 1.5,
+   "type": "house",
+   "source": "KartaView 122613, 166913",
+   "imagery_date": "2017-04/05",
+   "confidence": "low",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#e6e1d2"
+    }
+   },
+   "roof": {
+    "form": "cape",
+    "col": "#5a4a40"
+   },
+   "side": "S"
+  },
+  {
+   "osm": 386209193,
+   "x": 4299,
+   "z": -1399,
+   "storeys": 1.5,
+   "type": "house",
+   "source": "KartaView 122613, 166913",
+   "imagery_date": "2017-04/05",
+   "confidence": "medium",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#9fb3c8"
+    }
+   },
+   "roof": {
+    "form": "cape",
+    "col": "#55606c"
+   },
+   "side": "S"
+  },
+  {
+   "osm": 672753113,
+   "x": 4300,
+   "z": -1386,
+   "storeys": 1,
+   "type": "house",
+   "source": "KartaView 122613, 166913",
+   "imagery_date": "2017-04/05",
+   "confidence": "low",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#d9d8d0"
+    }
+   },
+   "roof": {
+    "form": "bung",
+    "col": "#4b4a49"
+   },
+   "side": "S"
+  },
+  {
+   "osm": 386209208,
+   "x": 4265,
+   "z": -1397,
+   "storeys": 2,
+   "type": "building",
+   "source": "KartaView 122613, 166913",
+   "imagery_date": "2017-04/05",
+   "confidence": "high",
+   "cladding": {
+    "main": {
+     "mat": "rib",
+     "col": "#d3ccb4"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#5d5853"
+   },
+   "side": "S"
+  },
+  {
+   "osm": 386209191,
+   "x": 4323,
+   "z": -1414,
+   "storeys": 2,
+   "type": "building",
+   "source": "KartaView 122613, 166913",
+   "imagery_date": "2017-04/05",
+   "confidence": "high",
+   "cladding": {
+    "main": {
+     "mat": "rib",
+     "col": "#d3ccb4"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#5d5853"
+   },
+   "side": "S"
+  },
+  {
+   "osm": 386209202,
+   "x": 4350,
+   "z": -1413,
+   "storeys": 1,
+   "type": "commercial",
+   "source": "KartaView 122613, 166913",
+   "imagery_date": "2017-04/05",
+   "confidence": "high",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#8d8f8c"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#6a6b6c"
+   },
+   "side": "S"
+  },
+  {
+   "osm": 672752253,
+   "x": 4400,
+   "z": -1436,
+   "storeys": 1.5,
+   "type": "house",
+   "source": "KartaView 122613, 166913",
+   "imagery_date": "2017-04/05",
+   "confidence": "medium",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#efeee9"
+    }
+   },
+   "roof": {
+    "form": "cape",
+    "col": "#7a2f2c"
+   },
+   "side": "S"
+  },
+  {
+   "osm": 672752105,
+   "x": 4446,
+   "z": -1447,
+   "storeys": 1,
+   "type": "house",
+   "source": "KartaView 122613, 166913",
+   "imagery_date": "2017-04/05",
+   "confidence": "medium",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#ecebe5"
+    }
+   },
+   "roof": {
+    "form": "bung",
+    "col": "#6b6058"
+   },
+   "side": "S"
+  },
+  {
+   "osm": 672751978,
+   "x": 4539,
+   "z": -1474,
+   "storeys": 1.5,
+   "type": "house",
+   "source": "KartaView 122613, 166913",
+   "imagery_date": "2017-04/05",
+   "confidence": "medium",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#efeeea"
+    }
+   },
+   "roof": {
+    "form": "cape",
+    "col": "#4b4c4e"
+   },
+   "side": "S"
+  },
+  {
+   "osm": 672755226,
+   "x": 4564,
+   "z": -1478,
+   "storeys": 1,
+   "type": "house",
+   "source": "KartaView 122613, 166913",
+   "imagery_date": "2017-04/05",
+   "confidence": "medium",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#c3ced3"
+    }
+   },
+   "roof": {
+    "form": "cape",
+    "col": "#5a5c5e"
+   },
+   "side": "S"
+  },
+  {
+   "osm": 672752442,
+   "x": 4651,
+   "z": -1502,
+   "storeys": 1,
+   "type": "house",
+   "source": "KartaView 122613, 166913",
+   "imagery_date": "2017-04/05",
+   "confidence": "medium",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#dfd8c4"
+    }
+   },
+   "roof": {
+    "form": "bung",
+    "col": "#3f4043"
+   },
+   "side": "S"
+  },
+  {
+   "osm": 672756289,
+   "x": 4688,
+   "z": -1511,
+   "storeys": 1,
+   "type": "house",
+   "source": "KartaView 122613, 166913",
+   "imagery_date": "2017-04/05",
+   "confidence": "medium",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#8a7a6c"
+    }
+   },
+   "roof": {
+    "form": "bung",
+    "col": "#5c463c"
+   },
+   "side": "S"
+  },
+  {
+   "osm": 386209204,
+   "x": 4787,
+   "z": -1539,
+   "storeys": 1,
+   "type": "building",
+   "source": "KartaView 122613, 166913",
+   "imagery_date": "2017-04/05",
+   "confidence": "high",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#a08d7a"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#5c463c"
+   },
+   "side": "S"
+  },
+  {
+   "osm": 386213849,
+   "x": 4566,
+   "z": -1552,
+   "storeys": 1,
+   "type": "commercial",
+   "source": "KartaView 122613, 166913",
+   "imagery_date": "2017-04/05",
+   "confidence": "high",
+   "cladding": {
+    "main": {
+     "mat": "metal",
+     "col": "#3f5566"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#6f7a80"
+   },
+   "side": "N"
+  },
+  {
+   "osm": 386213813,
+   "x": 4620,
+   "z": -1570,
+   "storeys": 1,
+   "type": "commercial",
+   "source": "KartaView 122613, 166913",
+   "imagery_date": "2017-04/05",
+   "confidence": "high",
+   "cladding": {
+    "main": {
+     "mat": "metal",
+     "col": "#d0ba88"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#8a3a30"
+   },
+   "side": "N"
+  },
+  {
+   "osm": 386213807,
+   "x": 4693,
+   "z": -1600,
+   "storeys": 2,
+   "type": "commercial",
+   "source": "KartaView 122613, 166913",
+   "imagery_date": "2017-04/05",
+   "confidence": "high",
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#8a3f34"
+    }
+   },
+   "side": "N"
+  },
+  {
+   "osm": 386213811,
+   "x": 4821,
+   "z": -1634,
+   "storeys": 1,
+   "type": "commercial",
+   "source": "KartaView 122613, 166913",
+   "imagery_date": "2017-04/05",
+   "confidence": "high",
+   "cladding": {
+    "main": {
+     "mat": "metal",
+     "col": "#7d8a8f"
+    }
+   },
+   "side": "N"
+  },
+  {
+   "osm": 386213848,
+   "x": 4875,
+   "z": -1648,
+   "storeys": 2,
+   "type": "commercial",
+   "source": "KartaView 122613, 166913",
+   "imagery_date": "2017-04/05",
+   "confidence": "high",
+   "cladding": {
+    "main": {
+     "mat": "precast",
+     "col": "#8b8478"
+    }
+   },
+   "side": "N"
+  },
+  {
+   "osm": 672752428,
+   "x": 4949,
+   "z": -1574,
+   "storeys": 1,
+   "type": "house",
+   "source": "KartaView 122613, 166913",
+   "imagery_date": "2017-04/05",
+   "confidence": "low",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#d9d4c4"
+    }
+   },
+   "roof": {
+    "form": "bung",
+    "col": "#4b4a49"
+   },
+   "side": "S"
+  },
+  {
+   "osm": 386209171,
+   "x": 4998,
+   "z": -1599,
+   "storeys": 1,
+   "type": "commercial",
+   "source": "KartaView 122613, 166913",
+   "imagery_date": "2017-04/05",
+   "confidence": "high",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#8c9078"
+    }
+   },
+   "roof": {
+    "form": "hip",
+    "col": "#5e5c58"
+   },
+   "side": "S"
+  },
+  {
+   "osm": 672751799,
+   "x": 5061,
+   "z": -1588,
+   "storeys": 1,
+   "type": "building",
+   "source": "KartaView 122613, 166913",
+   "imagery_date": "2017-04/05",
+   "confidence": "high",
+   "cladding": {
+    "main": {
+     "mat": "block",
+     "col": "#8f9496"
+    }
+   },
+   "side": "S",
+   "signs": [
+    "MOTO",
+    "MOTORCYCLES · BOATS"
+   ]
+  },
+  {
+   "osm": 324261363,
+   "x": 4982,
+   "z": -1705,
+   "storeys": 1,
+   "type": "commercial",
+   "source": "KartaView 122613, 166913",
+   "imagery_date": "2017-04/05",
+   "confidence": "low",
+   "cladding": {
+    "main": {
+     "mat": "metal",
+     "col": "#dcdcd6"
+    }
+   },
+   "side": "N"
+  },
+  {
+   "osm": 672753292,
+   "x": 5193,
+   "z": -1664,
+   "storeys": 3,
+   "type": "commercial",
+   "source": "KartaView 122613, 166913",
+   "imagery_date": "2017-04/05",
+   "confidence": "high",
+   "cladding": {
+    "main": {
+     "mat": "board",
+     "col": "#6e5540"
+    }
+   },
+   "roof": {
+    "form": "hip",
+    "col": "#38383a"
+   },
+   "side": "S"
+  },
+  {
+   "osm": 672754175,
+   "x": 5218,
+   "z": -1675,
+   "storeys": 1,
+   "type": "house",
+   "source": "KartaView 122613, 166913",
+   "imagery_date": "2017-04/05",
+   "confidence": "medium",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#5d7080"
+    }
+   },
+   "roof": {
+    "form": "bung",
+    "col": "#4a5054"
+   },
+   "side": "S"
+  },
+  {
+   "osm": 386209178,
+   "x": 5244,
+   "z": -1673,
+   "storeys": 1,
+   "type": "commercial",
+   "source": "KartaView 122613, 166913",
+   "imagery_date": "2017-04/05",
+   "confidence": "high",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#7d929c"
+    }
+   },
+   "roof": {
+    "form": "hip",
+    "col": "#5f8f92"
+   },
+   "side": "S",
+   "signs": [
+    "DermaEnvy Skincare"
+   ]
+  },
+  {
+   "osm": 324250282,
+   "x": 5346,
+   "z": -1859,
+   "name": "Irving Building",
+   "storeys": 3,
+   "type": "commercial",
+   "source": "KartaView 122613, 166913",
+   "imagery_date": "2017-04/05",
+   "confidence": "high",
+   "cladding": {
+    "main": {
+     "mat": "precast",
+     "col": "#b9a685"
+    }
+   },
+   "side": "N"
+  },
+  {
+   "osm": 529284449,
+   "x": 5490,
+   "z": -1842,
+   "name": "Irving",
+   "storeys": 1,
+   "type": "fuel canopy",
+   "source": "KartaView 2058866, 166913, 122613",
+   "imagery_date": "2017-04 to 2019-11",
+   "confidence": "high",
+   "side": "N"
+  },
+  {
+   "osm": 529284225,
+   "x": 5526,
+   "z": -1850,
+   "storeys": 1,
+   "type": "commercial",
+   "source": "KartaView 2058866, 166913, 122613",
+   "imagery_date": "2017-04 to 2019-11",
+   "confidence": "high",
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#8a5a42"
+    }
+   },
+   "side": "N",
+   "signs": [
+    "Irving"
+   ]
+  },
+  {
+   "osm": 386370731,
+   "x": 5659,
+   "z": -1879,
+   "storeys": 2,
+   "type": "commercial",
+   "source": "KartaView 2058866, 166913, 122613",
+   "imagery_date": "2017-04 to 2019-11",
+   "confidence": "high",
+   "cladding": {
+    "main": {
+     "mat": "block",
+     "col": "#cfc48a"
+    }
+   },
+   "side": "N",
+   "signs": [
+    "Money's Worth"
+   ]
+  },
+  {
+   "osm": 386370723,
+   "x": 5716,
+   "z": -1907,
+   "storeys": 2,
+   "type": "commercial",
+   "source": "KartaView 2058866, 166913, 122613",
+   "imagery_date": "2017-04 to 2019-11",
+   "confidence": "high",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#a49a80"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#6b6a67"
+   },
+   "side": "N"
+  },
+  {
+   "osm": 386209179,
+   "x": 5762,
+   "z": -1800,
+   "storeys": 2,
+   "type": "commercial",
+   "source": "KartaView 2058866, 166913, 122613",
+   "imagery_date": "2017-04 to 2019-11",
+   "confidence": "high",
+   "cladding": {
+    "main": {
+     "mat": "smooth",
+     "col": "#d9c79a"
+    }
+   },
+   "side": "S"
+  },
+  {
+   "osm": 674009661,
+   "x": 5792,
+   "z": -1915,
+   "storeys": 1,
+   "type": "commercial",
+   "source": "KartaView 2058866, 166913, 122613",
+   "imagery_date": "2017-04 to 2019-11",
+   "confidence": "high",
+   "cladding": {
+    "main": {
+     "mat": "rib",
+     "col": "#2c5a9c"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#5a5c5e"
+   },
+   "side": "N"
+  },
+  {
+   "osm": 386370730,
+   "x": 5826,
+   "z": -1931,
+   "storeys": 1,
+   "type": "commercial",
+   "source": "KartaView 2058866, 166913, 122613",
+   "imagery_date": "2017-04 to 2019-11",
+   "confidence": "high",
+   "cladding": {
+    "main": {
+     "mat": "metal",
+     "col": "#b3ab90"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#a8a698"
+   },
+   "side": "N"
+  },
+  {
+   "osm": 386370733,
+   "x": 5875,
+   "z": -1935,
+   "storeys": 1,
+   "type": "commercial",
+   "source": "KartaView 2058866, 166913, 122613",
+   "imagery_date": "2017-04 to 2019-11",
+   "confidence": "high",
+   "cladding": {
+    "main": {
+     "mat": "metal",
+     "col": "#d3d6d6"
+    }
+   },
+   "side": "N"
+  },
+  {
+   "osm": 386370739,
+   "x": 5940,
+   "z": -1955,
+   "storeys": 2,
+   "type": "commercial",
+   "source": "KartaView 2058866, 166913, 122613",
+   "imagery_date": "2017-04 to 2019-11",
+   "confidence": "low",
+   "cladding": {
+    "main": {
+     "mat": "metal",
+     "col": "#7b8a92"
+    }
+   },
+   "side": "N"
+  },
+  {
+   "osm": 386209166,
+   "x": 5903,
+   "z": -1865,
+   "storeys": 1,
+   "type": "commercial",
+   "source": "KartaView 2058866, 166913, 122613",
+   "imagery_date": "2017-04 to 2019-11",
+   "confidence": "high",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#bfae8a"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#6b6258"
+   },
+   "side": "S"
+  },
+  {
+   "osm": 386209176,
+   "x": 5991,
+   "z": -1852,
+   "storeys": 1,
+   "type": "commercial",
+   "source": "KartaView 2058866, 166913, 122613",
+   "imagery_date": "2017-04 to 2019-11",
+   "confidence": "high",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#c3b390"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#6b6a67"
+   },
+   "side": "S"
+  },
+  {
+   "osm": 386370724,
+   "x": 6007,
+   "z": -1914,
+   "storeys": 1,
+   "type": "building",
+   "source": "KartaView 2058866, 166913, 122613",
+   "imagery_date": "2017-04 to 2019-11",
+   "confidence": "low",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#9aa39c"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#5a5c5e"
+   },
+   "side": "N"
+  },
+  {
+   "osm": 386370725,
+   "x": 6024,
+   "z": -1914,
+   "storeys": 1,
+   "type": "building",
+   "source": "KartaView 2058866, 166913, 122613",
+   "imagery_date": "2017-04 to 2019-11",
+   "confidence": "low",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#efeee9"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#5a5c5e"
+   },
+   "side": "N"
+  },
+  {
+   "osm": 386370727,
+   "x": 6073,
+   "z": -1911,
+   "storeys": 1,
+   "type": "commercial",
+   "source": "KartaView 2058866, 166913, 122613",
+   "imagery_date": "2017-04 to 2019-11",
+   "confidence": "high",
+   "cladding": {
+    "main": {
+     "mat": "metal",
+     "col": "#e3e5e3"
+    }
+   },
+   "side": "N",
+   "signs": [
+    "CARSTAR",
+    "CARSTAR"
+   ]
+  },
+  {
+   "osm": 386209184,
+   "x": 6069,
+   "z": -1827,
+   "storeys": 1,
+   "type": "commercial",
+   "source": "KartaView 2058866, 166913, 122613",
+   "imagery_date": "2017-04 to 2019-11",
+   "confidence": "high",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#b5aa92"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#5d5a55"
+   },
+   "side": "S",
+   "signs": [
+    "Pharmacie"
+   ]
+  },
+  {
+   "osm": 386209175,
+   "x": 6152,
+   "z": -1836,
+   "storeys": 1,
+   "type": "building",
+   "source": "KartaView 2058866, 166913, 122613",
+   "imagery_date": "2017-04 to 2019-11",
+   "confidence": "low",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#b9ad92"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#5d5a55"
+   },
+   "side": "S"
+  },
+  {
+   "osm": 674009667,
+   "x": 6434,
+   "z": -1785,
+   "storeys": 2,
+   "type": "house",
+   "source": "KartaView 2058866, 166913, 122613",
+   "imagery_date": "2017-04 to 2019-11",
+   "confidence": "medium",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#77756f"
+   },
+   "side": "S"
+  },
+  {
+   "osm": 674009664,
+   "x": 6474,
+   "z": -1786,
+   "storeys": 1.5,
+   "type": "house",
+   "source": "KartaView 2058866, 166913, 122613",
+   "imagery_date": "2017-04 to 2019-11",
+   "confidence": "medium",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#ecebe6"
+    }
+   },
+   "roof": {
+    "form": "cape",
+    "col": "#4a6a9c"
+   },
+   "side": "S"
+  },
+  {
+   "osm": 674009670,
+   "x": 6558,
+   "z": -1770,
+   "storeys": 1,
+   "type": "house",
+   "source": "KartaView 2058866, 166913, 122613",
+   "imagery_date": "2017-04 to 2019-11",
+   "confidence": "medium",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#efeee9"
+    }
+   },
+   "roof": {
+    "form": "bung",
+    "col": "#6d3a36"
+   },
+   "side": "S"
+  },
+  {
+   "osm": 672754495,
+   "x": 6590,
+   "z": -1762,
+   "storeys": 1,
+   "type": "house",
+   "source": "KartaView 2058866, 166913, 122613",
+   "imagery_date": "2017-04 to 2019-11",
+   "confidence": "low",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#d3cfc2"
+    }
+   },
+   "roof": {
+    "form": "bung",
+    "col": "#4b4a49"
+   },
+   "side": "S"
+  },
+  {
+   "osm": 672754602,
+   "x": 6575,
+   "z": -1762,
+   "storeys": 1,
+   "type": "house",
+   "source": "KartaView 2058866, 166913, 122613",
+   "imagery_date": "2017-04 to 2019-11",
+   "confidence": "low",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#c9c8c0"
+    }
+   },
+   "roof": {
+    "form": "bung",
+    "col": "#4b4a49"
+   },
+   "side": "S"
+  },
+  {
+   "osm": 672754399,
+   "x": 6805,
+   "z": -1732,
+   "storeys": 1.5,
+   "type": "house",
+   "source": "KartaView 2058866, 166913, 122613",
+   "imagery_date": "2017-04 to 2019-11",
+   "confidence": "low",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#ecebe6"
+    }
+   },
+   "roof": {
+    "form": "cape",
+    "col": "#4b4a49"
+   },
+   "side": "S"
+  },
+  {
+   "osm": 672754013,
+   "x": 6902,
+   "z": -1711,
+   "storeys": 1.5,
+   "type": "house",
+   "source": "KartaView 2058866, 166913, 122613",
+   "imagery_date": "2017-04 to 2019-11",
+   "confidence": "medium",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#5e4f43"
+    }
+   },
+   "roof": {
+    "form": "cape",
+    "col": "#46403c"
+   },
+   "side": "S"
+  },
+  {
+   "osm": 672754985,
+   "x": 6932,
+   "z": -1705,
+   "storeys": 2,
+   "type": "house",
+   "source": "KartaView 2058866, 166913, 122613",
+   "imagery_date": "2017-04 to 2019-11",
+   "confidence": "medium",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#efeee9"
+    }
+   },
+   "roof": {
+    "form": "split",
+    "col": "#37383a"
+   },
+   "side": "S"
+  },
+  {
+   "osm": 672752195,
+   "x": 6978,
+   "z": -1688,
+   "storeys": 1.5,
+   "type": "house",
+   "source": "KartaView 2058866, 166913, 122613",
+   "imagery_date": "2017-04 to 2019-11",
+   "confidence": "medium",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#7a2c2c"
+    }
+   },
+   "roof": {
+    "form": "cape",
+    "col": "#4b4a49"
+   },
+   "side": "S"
+  },
+  {
+   "osm": 672753054,
+   "x": 7016,
+   "z": -1688,
+   "storeys": 1.5,
+   "type": "house",
+   "source": "KartaView 2058866, 166913, 122613",
+   "imagery_date": "2017-04 to 2019-11",
+   "confidence": "medium",
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#5f2a26"
+    }
+   },
+   "roof": {
+    "form": "cape",
+    "col": "#37383a"
+   },
+   "side": "S"
+  },
+  {
+   "osm": 672779815,
+   "x": 7056,
+   "z": -1683,
+   "storeys": 1.5,
+   "type": "house",
+   "source": "KartaView 2058866, 166913, 122613",
+   "imagery_date": "2017-04 to 2019-11",
+   "confidence": "medium",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#e6dfc2"
+    }
+   },
+   "roof": {
+    "form": "cape",
+    "col": "#5a5c5e"
+   },
+   "side": "S"
+  },
+  {
+   "osm": 672779625,
+   "x": 7078,
+   "z": -1680,
+   "storeys": 1.5,
+   "type": "house",
+   "source": "KartaView 2058866, 166913, 122613",
+   "imagery_date": "2017-04 to 2019-11",
+   "confidence": "medium",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#eceae4"
+    }
+   },
+   "roof": {
+    "form": "cape",
+    "col": "#c9cac8"
+   },
+   "side": "S"
+  },
+  {
+   "osm": 672779911,
+   "x": 7104,
+   "z": -1678,
+   "storeys": 1,
+   "type": "house",
+   "source": "KartaView 2058866, 166913, 122613",
+   "imagery_date": "2017-04 to 2019-11",
+   "confidence": "medium",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "bung",
+    "col": "#37383a"
+   },
+   "side": "S"
+  },
+  {
+   "osm": 672779673,
+   "x": 7151,
+   "z": -1665,
+   "storeys": 1,
+   "type": "house",
+   "source": "KartaView 2058866, 166913, 122613",
+   "imagery_date": "2017-04 to 2019-11",
+   "confidence": "medium",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#efeee9"
+    }
+   },
+   "roof": {
+    "form": "bung",
+    "col": "#37383a"
+   },
+   "side": "S"
+  },
+  {
+   "osm": 672779770,
+   "x": 7198,
+   "z": -1649,
+   "storeys": 1,
+   "type": "commercial",
+   "source": "KartaView 2058866, 166913, 122613",
+   "imagery_date": "2017-04 to 2019-11",
+   "confidence": "low",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#f0f0ec"
+    }
+   },
+   "side": "S"
+  },
+  {
+   "osm": 672779455,
+   "x": 7250,
+   "z": -1655,
+   "storeys": 1.5,
+   "type": "house",
+   "source": "KartaView 2058866, 166913, 122613",
+   "imagery_date": "2017-04 to 2019-11",
+   "confidence": "medium",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#a3adb4"
+    }
+   },
+   "roof": {
+    "form": "cape",
+    "col": "#45525e"
+   },
+   "side": "S"
+  },
+  {
+   "osm": 672779833,
+   "x": 7276,
+   "z": -1656,
+   "storeys": 1.5,
+   "type": "house",
+   "source": "KartaView 2058866, 166913, 122613",
+   "imagery_date": "2017-04 to 2019-11",
+   "confidence": "medium",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#a9b0b3"
+    }
+   },
+   "roof": {
+    "form": "cape",
+    "col": "#4f565c"
+   },
+   "side": "S"
+  },
+  {
+   "osm": 672779739,
+   "x": 7290,
+   "z": -1656,
+   "storeys": 3,
+   "type": "building",
+   "source": "KartaView 2058866, 166913, 122613",
+   "imagery_date": "2017-04 to 2019-11",
+   "confidence": "high",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#8f9598"
+    }
+   },
+   "roof": {
+    "form": "hip",
+    "col": "#4c4e51"
+   },
+   "side": "S"
+  },
+  {
+   "osm": 672779787,
+   "x": 7355,
+   "z": -1644,
+   "storeys": 1,
+   "type": "commercial",
+   "source": "KartaView 2058866, 166913, 122613",
+   "imagery_date": "2017-04 to 2019-11",
+   "confidence": "high",
+   "cladding": {
+    "main": {
+     "mat": "smooth",
+     "col": "#efefeb"
+    }
+   },
+   "side": "S",
+   "signs": [
+    "Irving"
+   ]
+  },
+  {
+   "osm": 1577293893,
+   "x": 7441,
+   "z": -1663,
+   "storeys": 1,
+   "type": "building",
+   "source": "KartaView 2058866, 166913, 122613",
+   "imagery_date": "2017-04 to 2019-11",
+   "confidence": "low",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#efeee9"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#4a4b4d"
+   },
+   "side": "S"
+  },
+  {
+   "osm": 672779378,
+   "x": 7524,
+   "z": -1701,
+   "storeys": 2,
+   "type": "house",
+   "source": "KartaView 2058866, 166913, 122613",
+   "imagery_date": "2017-04 to 2019-11",
+   "confidence": "medium",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "four",
+    "col": "#4b4a49"
+   },
+   "side": "S"
   }
  ],
  "street": {
@@ -442,6 +4232,15 @@
    }
   ],
   "grass": "mown short lawn along the street and ramps. The game shows knee-high meadow with flowers there.",
-  "highway ramp": "chain-link on low concrete barrier, tall mast lights with ring heads, green overhead gantry near (1000,-900)"
+  "highway ramp": "chain-link on low concrete barrier, tall mast lights with ring heads, green overhead gantry near (1000,-900)",
+  "champlain_east": {
+   "lanes": "four lanes with one unbroken yellow line from Acadie Avenue to the airport, 13-14 m; five and six lanes west of x 1797",
+   "sidewalks": "concrete, tight to the kerb: south side all the way, north side only west of Industrial Street (x 4030)",
+   "poles": "tall wooden poles with crossarms, many wires and grey lamps on the SOUTH side; between Acadie and Notre-Dame they stand on the NORTH side and tall black lamps and teal lantern posts on the south",
+   "parking": "marked bays on the south side only, x 2210-2440 (not built)",
+   "signals": "amber heads, five lenses across the road, on grey arms; pedestrian crossing with overhead signs at x 3606",
+   "planting": "few trees; a wood on the north side x 4230-4550 and 4720-4880, pines x 5066-5140, open airport field on the north side from x 6110, a row of maples at x 7430-7580",
+   "signs": "about fifty pylon signs, positions in tools/survey_hand/champlain.py"
+  }
  }
 }
