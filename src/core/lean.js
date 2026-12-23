@@ -2,11 +2,13 @@
 // smaller, and everywhere the browser's own copies of pictures and meshes are given back once the graphics chip has them.
 // tier: 0 = computer, 1 = phone, 2 = phone on which the page was closed by the browser last time.
 export const LEAN = { tier: 0 };
+// a canvas, also where there is no page (workshop-worker.js)
+export const canvas = (w, h) => { if (typeof document === 'undefined') return new OffscreenCanvas(w, h); const c = document.createElement('canvas'); c.width = w; c.height = h; return c; };
 // the pixels of a data texture are only needed until its first upload
 export const once = t => { t.onUpdate = () => { t.onUpdate = null; if (!globalThis.__keepGeometry) t.image.data = null; }; return t; };
 // a canvas texture that is never redrawn: optionally shrunk, and its canvas emptied after the upload
 export function settle(t, k = 1) {
-  const c = t.image; if (k < 1) { const s = document.createElement('canvas'); s.width = Math.round(c.width * k); s.height = Math.round(c.height * k); const g = s.getContext('2d'); g.imageSmoothingQuality = 'high'; g.drawImage(c, 0, 0, s.width, s.height); t.image = s; c.width = c.height = 1; }
+  const c = t.image; if (k < 1) { const s = canvas(Math.round(c.width * k), Math.round(c.height * k)); const g = s.getContext('2d'); g.imageSmoothingQuality = 'high'; g.drawImage(c, 0, 0, s.width, s.height); t.image = s; c.width = c.height = 1; }
   t.onUpdate = () => { t.onUpdate = null; t.image.width = t.image.height = 1; }; return t;
 }
 // vertex arrays of a mesh that never changes

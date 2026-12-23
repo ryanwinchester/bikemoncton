@@ -1,6 +1,7 @@
 // Plant library: grown geometry, one BatchedMesh for everything near, and a billboard atlas rendered from the same trees.
 import * as THREE from 'three';
 import { mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js';
+import { geometry } from '../core/workshop.js';
 import { SPECIES } from './species.js';
 import { U, plantMaterial, plantDepth, captureMaterial, impostorMaterial } from './materials.js';
 import { rng } from '../core/data.js';
@@ -9,9 +10,9 @@ import { drawStands } from './forest.js';
 const COLS = 16, ROWS = 10, VIEWS = 3;
 export const VARIANTS = []; // {s: species, g: [geometry ids], slot}
 export const CLUMP = {}; // far-forest clumps: slot numbers
-export function createFlora(ctx) {
+export function createFlora(ctx, grown) {
   const { renderer, scene } = ctx, low = ctx.quality === 'low'; let slot = 0, tile = 0; const geos = [];
-  for (const s of Object.values(SPECIES)) { s.first = VARIANTS.length; for (let k = 0; k < s.n; k++) { const g = s.grow(s, 1234 + s.id * 31 + k * 977); VARIANTS.push({ s, g, slot: s.low ? -1 : slot++, id: VARIANTS.length }); geos.push(g); } }
+  for (const [name, s] of Object.entries(SPECIES)) { s.first = VARIANTS.length; for (let k = 0; k < s.n; k++) { const g = grown ? grown[name][k].map(geometry) : s.grow(s, 1234 + s.id * 31 + k * 977); VARIANTS.push({ s, g, slot: s.low ? -1 : slot++, id: VARIANTS.length }); geos.push(g); } }
   // near batch
   const maxI = 6144, maxU = 4096; let nv = 0, ni = 0, uv = 0, ui = 0; for (const { g: [a, b], s } of VARIANTS) { const v = a.attributes.position.count + b.attributes.position.count, i = a.index.count + b.index.count; if (s.under) { uv += v; ui += i; } else { nv += v; ni += i; } }
   const batch = new THREE.BatchedMesh(maxI, nv, ni, plantMaterial(false)); batch.customDepthMaterial = plantDepth(false); batch.castShadow = batch.receiveShadow = true; batch.frustumCulled = false; batch.name = 'plants';

@@ -1,6 +1,7 @@
 // Procedural leaf, needle, grass, bark and metal textures: one 2D array texture, with mipmaps that keep alpha coverage.
 import * as THREE from 'three';
-import { rng } from '../core/data.js';
+import { canvas } from '../core/lean.js';
+import { rng } from '../core/rng.js';
 
 export const L = {}; ['maple', 'redmaple', 'elm', 'linden', 'birch', 'ash', 'oak', 'small', 'spruce', 'bluespruce', 'pine', 'tamarack', 'cedar', 'fern', 'grass', 'marsh', 'wild', 'flowers', 'lawn', 'barkRough', 'barkBirch', 'barkConifer', 'barkSmooth', 'pole', 'plain'].forEach((n, i) => L[n] = i);
 export const FIRST_BARK = L.barkRough;
@@ -106,10 +107,10 @@ function noiseFillOver(g, N, r, c, n, s) { g.fillStyle = c; for (let i = 0; i < 
 const S2L = new Float32Array(256); for (let i = 0; i < 256; i++) S2L[i] = Math.pow(i / 255, 2.2);
 const L2S = new Uint8Array(4097); for (let i = 0; i <= 4096; i++) L2S[i] = Math.round(255 * Math.pow(i / 4096, 1 / 2.2));
 
-export function buildTextures(quality) {
+export function paintTextures(quality) { // pixels only, so it can run in the background
   const names = Object.keys(L), N = quality === 'low' ? 256 : 512, D = names.length, levels = Math.log2(N) + 1, mips = [];
   for (let i = 0; i < levels; i++) { const n = N >> i; mips.push({ data: new Uint8Array(n * n * 4 * D), width: n, height: n }); }
-  const cv = document.createElement('canvas'); cv.width = cv.height = N; const g = cv.getContext('2d', { willReadFrequently: true });
+  const cv = canvas(N, N); const g = cv.getContext('2d', { willReadFrequently: true });
   names.forEach((name, li) => {
     g.setTransform(1, 0, 0, 1, 0, 0); g.clearRect(0, 0, N, N); const P = 512; g.scale(N / P, N / P); PAINT[name](g, P, rng(9000 + li * 77));
     const px = g.getImageData(0, 0, N, N).data; let n = N, F = new Float32Array(N * N * 4), mr = 0, mg = 0, mb = 0, ma = 1e-6;
@@ -123,6 +124,10 @@ export function buildTextures(quality) {
       for (let y = n - 1; y >= 0; y--) for (let x = 0, i = y * n * 4; x < n; x++, i += 4, o += 4) { const a = F[i + 3], q = a > .004 ? 1 / a : 0, b = a > .004 ? 0 : 1; out[o] = L2S[Math.min(4096, (F[i] * q + mr * b) * 4096 | 0)]; out[o + 1] = L2S[Math.min(4096, (F[i + 1] * q + mg * b) * 4096 | 0)]; out[o + 2] = L2S[Math.min(4096, (F[i + 2] * q + mb * b) * 4096 | 0)]; out[o + 3] = Math.min(255, a * k * 255); }
     }
   });
+  return { mips, N, D };
+}
+export function buildTextures(quality, ready) {
+  const { mips, N, D } = ready || paintTextures(quality);
   const t = new THREE.CompressedArrayTexture(mips, N, N, D, THREE.RGBAFormat, THREE.UnsignedByteType);
   t.wrapS = t.wrapT = THREE.RepeatWrapping; t.minFilter = THREE.LinearMipmapLinearFilter; t.magFilter = THREE.LinearFilter; t.anisotropy = 4; t.colorSpace = THREE.SRGBColorSpace; t.needsUpdate = true;
   return t;

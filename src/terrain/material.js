@@ -1,25 +1,27 @@
 // One ground material for every surface: detail comes from a layered texture, the surface kind from a per-vertex id.
 import { LEAN, once } from '../core/lean.js';
+import { made } from '../core/workshop.js';
 import * as THREE from 'three';
 const LAYERS = 9;
 export async function loadLayers(renderer) {
   const TS = LEAN.tier ? 512 : 1024;
-  const im = await createImageBitmap(await (await fetch(import.meta.env.BASE_URL + 'terrain/ground.webp')).blob()), cv = document.createElement('canvas'); cv.width = TS; cv.height = TS * LAYERS; const g = cv.getContext('2d', { willReadFrequently: true }); g.drawImage(im, 0, 0, TS, TS * LAYERS); im.close?.();
-  const t = new THREE.DataArrayTexture(new Uint8Array(g.getImageData(0, 0, TS, TS * LAYERS).data.buffer), TS, TS, LAYERS); t.wrapS = t.wrapT = THREE.RepeatWrapping; t.minFilter = THREE.LinearMipmapLinearFilter; t.magFilter = THREE.LinearFilter; t.generateMipmaps = true; t.anisotropy = Math.min(8, renderer.capabilities.getMaxAnisotropy()); t.needsUpdate = true; cv.width = cv.height = 1; return once(t);
+  let px = await made('ground'); if (!px) { const im = await createImageBitmap(await (await fetch(import.meta.env.BASE_URL + 'terrain/ground.webp')).blob()), cv = document.createElement('canvas'); cv.width = TS; cv.height = TS * LAYERS; const g = cv.getContext('2d', { willReadFrequently: true }); g.drawImage(im, 0, 0, TS, TS * LAYERS); im.close?.(); px = g.getImageData(0, 0, TS, TS * LAYERS).data; cv.width = cv.height = 1; }
+  const t = new THREE.DataArrayTexture(new Uint8Array(px.buffer), TS, TS, LAYERS); t.wrapS = t.wrapT = THREE.RepeatWrapping; t.minFilter = THREE.LinearMipmapLinearFilter; t.magFilter = THREE.LinearFilter; t.generateMipmaps = true; t.anisotropy = Math.min(8, renderer.capabilities.getMaxAnisotropy()); t.needsUpdate = true; return once(t);
 }
 // far colours by land cover, linear albedo x 1000: open road building water wood wetland farmland park paved pitch sand residential industrial path rail scrub cemetery
 const PAL = [[88, 124, 38], [84, 83, 81], [120, 112, 102], [92, 66, 46], [30, 44, 17], [106, 118, 44], [116, 128, 44], [80, 122, 34], [82, 81, 79], [62, 104, 30], [190, 150, 100], [82, 120, 36], [112, 108, 80], [116, 108, 92], [104, 94, 80], [66, 78, 32], [70, 98, 32]];
 export function landTexture(data) { const m = data.meta.landcover, L = data.landcoverGrid, enc = v => Math.round(255 * Math.sqrt(v / 1000)), pal = new Uint32Array(PAL.map(c => (255 << 24 | enc(c[2]) << 16 | enc(c[1]) << 8 | enc(c[0])) >>> 0)), q = LEAN.tier ? 2 : 1, nx = Math.floor(m.nx / q), nz = Math.floor(m.nz / q), o = new Uint32Array(nx * nz); for (let j = 0, i = 0; j < nz; j++) for (let k = 0; k < nx; k++) o[i++] = pal[L[j * q * m.nx + k * q]];
   const t = new THREE.DataTexture(new Uint8Array(o.buffer), nx, nz); t.minFilter = THREE.LinearMipmapLinearFilter; t.magFilter = THREE.LinearFilter; t.generateMipmaps = true; t.anisotropy = 4; t.needsUpdate = true; return once(t); }
 
+function noiseTexture() { const N = 256, d = new Uint8Array(N * N); for (let j = 0; j < N; j++) for (let i = 0; i < N; i++) { const v = Math.sin(i * 127.1 + j * 311.7) * 43758.5453; d[j * N + i] = (v - Math.floor(v)) * 255.999; } const t = new THREE.DataTexture(d, N, N, THREE.RedFormat); t.wrapS = t.wrapT = THREE.RepeatWrapping; t.minFilter = t.magFilter = THREE.LinearFilter; t.needsUpdate = true; return t; }
 const HEAD = `
-uniform highp sampler2DArray uTex; uniform sampler2D uLand; uniform vec4 uLB;
+uniform highp sampler2DArray uTex; uniform sampler2D uLand, uN; uniform vec4 uLB;
 flat varying vec4 vM; varying vec4 vW; varying vec2 vQ; varying vec3 vWP; varying float vUp;
 vec3 gCol; float gR, gUp; vec2 gN; vec2 gdx, gdy;
 vec3 tx(float l, float s){ return textureGrad(uTex, vec3(vWP.xz/s,l), gdx/s, gdy/s).rgb; }
 vec3 tr(float l, float s){ const mat2 R=mat2(.8,.6,-.6,.8); return textureGrad(uTex, vec3(R*vWP.xz/s,l), R*gdx/s, R*gdy/s).rgb; }
 vec2 hash2(vec2 p){ return fract(sin(vec2(dot(p,vec2(127.1,311.7)),dot(p,vec2(269.5,183.3))))*43758.5453); }
-float vn(vec2 p){ vec2 i=floor(p),f=fract(p); f=f*f*(3.-2.*f); float a=hash2(i).x,b=hash2(i+vec2(1,0)).x,c=hash2(i+vec2(0,1)).x,d=hash2(i+vec2(1,1)).x; return mix(mix(a,b,f.x),mix(c,d,f.x),f.y); }
+float vn(vec2 p){ vec2 i=floor(p),f=p-i; f=f*f*(3.-2.*f); return textureLod(uN,(i+f+.5)/256.,0.).x; } // smooth noise: the picture holds one random number per whole step, the graphics chip blends the four around p
 vec3 mixd(float l, float s, float k){ vec3 a=tx(l,s), b=tr(l,s*2.73); return mix(a,b,k); } // two scales hide the repeat
 float seal(float x, float w){ float f=max(fwidth(x),.002); return clamp((w-abs(x))/f+.5,0.,1.)*min(1.,2.*w/f); }
 float joint(float x, float n, float w){ float f=max(fwidth(x),.0005), j=abs(fract(x/n+.5)-.5)*n; return clamp((w+f-j)/f*.5+.0,0.,1.)*min(1.,2.*w/f)*step(f,n); }
@@ -70,7 +72,7 @@ void surface(){ int m=int(vM.x+.5); gCol=vec3(0); gR=0.; gN=vec2(0); vec2 p=vWP.
   else { vec2 uv=(p-uLB.xy)/uLB.zw; vec3 c=texture2D(uLand,uv+(vec2(vn(p*.3),vn(p*.3+9.))-.5)*1.6/uLB.zw).rgb; c*=c; float o=max(max(-uv.x,uv.x-1.),max(-uv.y,uv.y-1.)); c=mix(c,vec3(.032,.046,.018),smoothstep(0.,.004,o)); gCol=c*(.88+.24*mid)*(.92+.16*vn(p*.8)*(1.-smoothstep(.3,2.,lod)))*(.88+.24*vn(p*.008+2.)); gR=.96; }
 }`;
 export function groundMaterial(tex, land, meta) {
-  const lm = meta.landcover, U = { uTex: { value: tex }, uLand: { value: land }, uLB: { value: new THREE.Vector4(meta.x0, meta.z0, lm.nx * lm.step, lm.nz * lm.step) } }, mat = new THREE.MeshStandardMaterial({ roughness: 1, metalness: 0 });
+  const lm = meta.landcover, U = { uN: { value: noiseTexture() }, uTex: { value: tex }, uLand: { value: land }, uLB: { value: new THREE.Vector4(meta.x0, meta.z0, lm.nx * lm.step, lm.nz * lm.step) } }, mat = new THREE.MeshStandardMaterial({ roughness: 1, metalness: 0 });
   mat.onBeforeCompile = s => { Object.assign(s.uniforms, U);
     s.vertexShader = s.vertexShader.replace('#include <common>', '#include <common>\nattribute vec4 aM; attribute vec4 aW; attribute vec2 uv; flat varying vec4 vM; varying vec4 vW; varying vec2 vQ; varying vec3 vWP; varying float vUp;'.replace(' attribute vec2 uv;', '')).replace('#include <begin_vertex>', '#include <begin_vertex>\nvM=aM; vW=aW; vUp=normal.y; vQ=uv; vWP=(modelMatrix*vec4(position,1.)).xyz;');
     s.fragmentShader = s.fragmentShader.replace('#include <common>', '#include <common>\n' + HEAD).replace('#include <map_fragment>', 'gdx=dFdx(vWP.xz); gdy=dFdy(vWP.xz); gUp=vUp; surface(); diffuseColor.rgb=gCol;').replace('#include <roughnessmap_fragment>', 'float roughnessFactor=gR;')

@@ -6,16 +6,18 @@ import { createField, MSW, K, FS, FA, FB, P as SP, U, KF, WY, G as GY, W0, KERB,
 import { createMesher, M } from './mesh.js';
 import { loadLayers, landTexture, groundMaterial, paintMaterial, waterMaterial } from './material.js';
 import { SIDE } from '../core/mountain.js';
+import { still } from '../core/still.js';
+import { loadBaked, farGround } from './baked.js';
 import { createMarkings } from './markings.js';
 import { createBridges, createSmall, solidMaterial, meshMaterial, Paint } from './structures.js';
 
 export async function create(ctx) {
-  const { data } = ctx, group = new THREE.Group(); group.name = 'terrain'; ctx.scene.add(group);
-  const [height, water, netb, drive, waters, tex] = await Promise.all([binz('height'), binz('water'), binz('net'), binz('drive'), getJSON('water'), loadLayers(ctx.renderer)]);
+  const { data } = ctx, group = still(new THREE.Group()); group.name = 'terrain'; ctx.scene.add(group);
+  const [height, water, netb, drive, waters, tex, [farb, floorb]] = await Promise.all([binz('height'), binz('water'), binz('net'), binz('drive'), getJSON('water'), loadLayers(ctx.renderer), loadBaked(ctx.nobake)]);
   const main = planMain(data), net = buildNet(data, netb), F = createField(data, net, { height, water, drive, waters }, main);
   const brickAt = (x, z) => x > -722 && x < 622 && z > -345 && z < 262, brickSt = r => /Main Street/.test(r.name || '') && r.car && brickAt((r.p[0] + r.p[r.p.length - 2]) / 2, (r.p[1] + r.p[r.p.length - 1]) / 2), nearMain = (x, z) => { const q = brickAt(x, z) && data.nearestRoad(x, z, 18, r => /Main Street/.test(r.name || '') && r.car); return !!q && q.d < q.road.w / 2 + 13; }; // Main Street's pavements are clay brick across their whole width
   const info = new Map(), DEFR = { mat: 1, fl: 2, shoulder: true }, roadInfo = i => { if (i < 0) return DEFR; let o = info.get(i); if (!o) { const r = data.roads[i], sf = r.surface || ''; info.set(i, o = { mat: sf && !PAVED.has(sf) ? M.gravel : sf.startsWith('concrete') && r.c !== 'residential' ? M.concrete : 1, fl: Math.min(15, r.l || 2) | (r.one ? 16 : 0), shoulder: true, brick: brickSt(r), tight: r.mtn ? SIDE : 0, ms: !!r.ms, ml: !!r.ml, side: !!r.mside, r }); if (r.ms) o.fl |= 64; } return o; };
-  const mesher = createMesher(F, roadInfo, main), mk = createMarkings(data, net, F);
+  const farAt = farGround(farb, F), mesher = createMesher(F, roadInfo, main, farAt), mk = createMarkings(data, net, F);
   const mats = { ground: groundMaterial(tex, landTexture(data), data.meta), paint: paintMaterial(tex), water: waterMaterial(ctx), solid: solidMaterial(tex), fence: meshMaterial() };
   const bridges = createBridges(ctx, data, net, F, mk, mats, group), small = createSmall(data, net, F, mk);
 
@@ -65,7 +67,7 @@ export async function create(ctx) {
     r.type = type; return r; }
   const stallsNear = (x, z, r) => { const o = [], seen = new Set(); for (const i of net.hash.box(x - r, z - r, x + r, z + r)) { const c = net.segs[i].c; if (c.kind !== 1 || seen.has(c)) continue; seen.add(c); for (const s of mk.stalls(c)) if (Math.hypot(s.x - x, s.z - z) < r) o.push(s); } return o; };
   lod(ctx.player.pos.x, ctx.player.pos.z);
-  return { heightAt, groundAt, waterY: 2.6, groundFast: F.terrain, stallsNear, driveways: F.drives, main, isSignal: mk.isSignal, laneFrame: (roadIndex, s, o) => { const c = net.roads.find(q => q.i === roadIndex && q.kind !== RAIL); return c && mk.at(c, s, o); }, _: { F, net, mk, mats, bridges, nodes, group, mesher },
+  return { heightAt, groundAt, waterY: 2.6, floors: floorb && new Uint8Array(floorb), groundFast: F.terrain, stallsNear, driveways: F.drives, main, isSignal: mk.isSignal, laneFrame: (roadIndex, s, o) => { const c = net.roads.find(q => q.i === roadIndex && q.kind !== RAIL); return c && mk.at(c, s, o); }, _: { F, net, mk, mats, bridges, nodes, group, mesher },
     update() { const p = ctx.player.pos; lod(p.x, p.z); work(ctx.player.speed > 8 ? 3.5 : 2.5); bridges.update(p.x, p.z, false); },
     settle() { const p = ctx.player.pos; for (let i = 0; i < 6000; i++) { lod(p.x, p.z); if (work(1e9)) break; } lod(p.x, p.z); bridges.update(p.x, p.z, true); } };
 }

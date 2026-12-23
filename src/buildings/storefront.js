@@ -1,6 +1,7 @@
 // Shopfronts along Main Street as real geometry: recessed doors, stall risers, transoms, furnished rooms behind glass, lettering, blade signs, lamps.
 // Each front found on the finished buildings is divided into shops (businesses from the map where they are mapped, plain trades or empty units
 // elsewhere). Close to the rider the modelled front replaces the shader-drawn panel, which stays as the distant version.
+import { still } from '../core/still.js';
 import { plazaShops } from './emit.js';
 import * as THREE from 'three';
 import { ChunkStream } from '../core/chunks.js';
@@ -73,7 +74,7 @@ export function createStorefronts(ctx, { mat, tex, city, group, landmarks, shell
     KINDS.forEach((kind, i) => { const R = new Room(atlas), seed = 40 + i * 17, h = k => h01(seed, k); room(R, { r: { ax: 0, az: 0, dx: 1, dz: 0, nx: 0, nz: 1, fy: 0 }, u0: 0, u1: W, w: W, h, seed, kind, fl: 0, head: H, top: H + .7, door: 5.6, dw: 1, sill: .4 }); const m = R.build(roomMat); s.add(m); rooms.viewport.set((i % 4) * tw, Math.floor(i / 4) * th, tw, th); rooms.scissor.copy(rooms.viewport); g.setRenderTarget(rooms); g.render(s, c); s.remove(m); m.geometry.dispose(); }); g.setRenderTarget(old); g.autoClear = auto; }
   // distant version of one unit, written into buffer F from the wall state kept in r.st
   function panel(F, U) { const r = U.r, st = r.st; for (const k of ['layer', 'win', 'seed', 'mask', 'H']) F[k] = st[k]; for (const k of ['d', 'e', 'c', 't']) for (let i = 0; i < 4; i++) F[k][i] = st[k][i]; F.W = U.u1 - U.u0; F.seed = st.seed + (U.seed % 50); F.c[3] = KINDS.indexOf(U.kind) + 1; F.wall(r.ax + r.dx * U.u0, r.az + r.dz * U.u0, r.ax + r.dx * U.u1, r.az + r.dz * U.u1, r.y0, r.y1, r.fy); }
-  const boards = [], SZ = 60, root = new THREE.Group(); root.name = 'shops'; root.matrixAutoUpdate = false; group.add(root); let job = null;
+  const boards = [], SZ = 60, root = still(new THREE.Group()); root.name = 'shops'; group.add(root); let job = null;
   // the rest of the city: fronts are met while a 500 m block of buildings is written, and forgotten with it
   let baked = 0; const blocks = new Map(); let shop = null;
   const add = (U, l = units.get(U.key)) => { if (!l) units.set(U.key, l = []); l.push(U); const c = stream.live.get(U.key); if (c) stream.drop(U.key, c); };

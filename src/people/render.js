@@ -3,6 +3,7 @@
 import * as THREE from 'three';
 import { bake, CLIP, FR, NB, J, B } from './rig.js';
 import { build, NAMES, ID, S } from './body.js';
+import { geometry } from '../core/workshop.js';
 export const CAP = 176, ND = 5, NS = 7; // people and things; texels of motion and of looks for each
 
 const PARS = `
@@ -74,12 +75,12 @@ function faceTexture() { // two tiles. Left: shade, brows, lips. Right: eye whit
 }
 
 export class Renderer {
-  constructor(ctx) {
+  constructor(ctx, ready) {
     this.ctx = ctx; const low = ctx.quality === 'low'; this.group = new THREE.Group(); this.group.name = 'people'; this.R0 = low ? [6, 20, 60, 170] : [11, 36, 85, 270]; this.R = this.R0.slice(); this.max = low ? [3, 10] : [7, 22]; this.cnt = [0, 0];
     const T0 = performance.now(), bones = bake(), tex = (w, a) => { const t = new THREE.DataTexture(a, w, CAP, THREE.RGBAFormat, THREE.FloatType); t.needsUpdate = true; return t; };
     this.dyn = new Float32Array(CAP * ND * 4); this.stat = new Float32Array(CAP * NS * 4); this.tDyn = tex(ND, this.dyn); this.tStat = tex(NS, this.stat); this.parts = Array.from({ length: CAP }, () => []); this.far = new Float32Array(CAP); // billboard kind
     const U = this.U = { uBones: { value: bones }, uDyn: { value: this.tDyn }, uStat: { value: this.tStat }, uRows: { value: bones.image.height }, uFace: { value: faceTexture() } };
-    const geos = [], lods = low ? [0, 1, 2] : [0, 1, 2]; let nv = 0, ni = 0; for (const n of NAMES) for (const l of lods) { const g = build(n, l); geos.push(g); nv += g.attributes.position.count; ni += g.index.count; }
+    const geos = [], lods = low ? [0, 1, 2] : [0, 1, 2]; let nv = 0, ni = 0; for (const n of NAMES) for (const l of lods) { const g = ready ? geometry(ready[geos.length]) : build(n, l); geos.push(g); nv += g.attributes.position.count; ni += g.index.count; }
     const hookV = s => { Object.assign(s.uniforms, U); s.vertexShader = s.vertexShader.replace('#include <common>', '#include <common>\n' + PARS).replace('#include <batching_vertex>', VERT).replace('#include <beginnormal_vertex>', 'vec3 objectNormal = mat3(skM) * skN;').replace('#include <begin_vertex>', 'vec3 transformed = (skM * vec4(skP, 1.)).xyz;'); };
     const M = new THREE.MeshStandardMaterial({ roughness: 1, metalness: 0 }); M.onBeforeCompile = s => { hookV(s); s.fragmentShader = s.fragmentShader.replace('#include <common>', '#include <common>\n' + FRAG).replace('#include <map_fragment>', COLOR).replace('#include <roughnessmap_fragment>', 'float roughnessFactor = pRough;').replace('#include <normal_fragment_maps>', NORMAL); }; M.customProgramCacheKey = () => 'people';
     const D = new THREE.MeshDepthMaterial(); D.onBeforeCompile = hookV; D.customProgramCacheKey = () => 'peopleD';

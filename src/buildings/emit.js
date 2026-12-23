@@ -12,7 +12,10 @@ export const pt = (e, u, d = 0) => [e.ax + e.dx * u + e.nx * d, e.az + e.dz * u 
 const h01 = (a, b) => { let h = Math.imul((a | 0) * 374761393 + (b | 0) * 668265263, 1274126177); h ^= h >>> 13; h = Math.imul(h, 1103515245); return ((h ^ (h >>> 16)) >>> 0) / 4294967296; };
 
 export function place(P, hAt) { // floor level from the real ground
-  if (P.fy !== undefined) return; let lo = 1e9, hi = -1e9; for (const q of P.E) { const n = Math.max(1, Math.ceil(q.l / 12)); for (let i = 0; i < n; i++) { const h = hAt(q.ax + q.dx * q.l * i / n + q.nx * .6, q.az + q.dz * q.l * i / n + q.nz * .6); lo = Math.min(lo, h); hi = Math.max(hi, h); } } const F = P.front; let g = (lo + hi) / 2; if (F) { const m = pt(F, F.l / 2, .6); g = hAt(m[0], m[1]); } P.lo = lo - .6; P.hi = hi; P.gf = g; P.fy = Math.max(g + (P.lift ?? .1), P.kind === 'house' && P.lift > 0 ? hi + .12 : g + .02, hi - 2.2);
+  if (P.fy !== undefined) return; let lo = 1e9, hi = -1e9; for (const q of P.E) { const n = Math.max(1, Math.ceil(q.l / 12)); for (let i = 0; i < n; i++) { const h = hAt(q.ax + q.dx * q.l * i / n + q.nx * .6, q.az + q.dz * q.l * i / n + q.nz * .6); lo = Math.min(lo, h); hi = Math.max(hi, h); } } const F = P.front; let g = (lo + hi) / 2; if (F) { const m = pt(F, F.l / 2, .6); g = hAt(m[0], m[1]); } settleAt(P, lo, hi, g);
+}
+export function settleAt(P, lo, hi, g) { // lowest and highest ground along the walls, ground at the front door
+  P.lo = lo - .6; P.hi = hi; P.gf = g; P.fy = Math.max(g + (P.lift ?? .1), P.kind === 'house' && P.lift > 0 ? hi + .12 : g + .02, hi - 2.2);
 }
 // one facade panel on edge e from u0..u1, y0..y1; o are facade options; o.fy floor for v=0
 function sec(B, P, e, u0, u1, y0, y1, o, y1b = y1) { if (u1 - u0 < .03) return; B.facade(o); B.W = u1 - u0; B.H = o.hh ?? (y1 - o.fy); if (o.door !== undefined) B.e[3] = o.door; const a = pt(e, u0), b = pt(e, u1); B.wall(a[0], a[1], b[0], b[1], y0, y1, o.fy, 0, y1b); }

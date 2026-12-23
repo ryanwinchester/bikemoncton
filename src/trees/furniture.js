@@ -1,5 +1,6 @@
 // Street furniture: utility poles and wires, lamps, transmission towers, benches, hydrants, bus stops, bins, racks, planters, baskets, flags.
 // One BatchedMesh for all objects, one thin ribbon mesh of wires per 256 m chunk.
+import { still } from '../core/still.js';
 import * as THREE from 'three';
 import { mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js';
 import { ChunkStream } from '../core/chunks.js';
@@ -192,7 +193,7 @@ export function createFurniture(ctx, geo, place) {
   // ---------- streaming
   // a pole's final spot is settled the first time anything asks for it: slide along the kerb, off driveways and paths
   const yOf = p => { if (p.y === p.y) return p.y; if (p.ux !== undefined) for (let k = 0; k < 24; k++) { const d = [0, 2.5, -2.5, 5, -5, 7.5, -7.5, 10][k & 7], w = (k >> 3) * 1.1 * p.sd, x = p.x + p.ux * d - p.uz * w, z = p.z + p.uz * d + p.ux * w, t = ctx.terrain.groundAt(x, z).type; if (t === 'road' || t === 'gravel' || t === 'path' || t === 'water') continue; if (k && geo.building(x, z, 1.2).d < 1) continue; p.x = x; p.z = z; break; } return p.y = ctx.terrain.heightAt(p.x, p.z); };
-  const wireMat = new THREE.ShaderMaterial({ transparent: true, depthWrite: false, side: THREE.DoubleSide, fog: true, uniforms: THREE.UniformsUtils.merge([THREE.UniformsLib.fog, { uRes: { value: 900 }, uTime: { value: 0 }, uFar: { value: low ? 260 : 460 } }]),
+  const wireMat = new THREE.ShaderMaterial({ forceSinglePass: true, transparent: true, depthWrite: false, side: THREE.DoubleSide, fog: true, uniforms: THREE.UniformsUtils.merge([THREE.UniformsLib.fog, { uRes: { value: 900 }, uTime: { value: 0 }, uFar: { value: low ? 260 : 460 } }]),
     vertexShader: `attribute vec4 dir; uniform float uRes, uTime, uFar; varying float vA; varying float vU;
       #include <fog_pars_vertex>
       void main(){ vec3 p=position; p.x+=sin(uTime*1.1+position.z*.05)*dir.w*.12; vec4 mvPosition=modelViewMatrix*vec4(p,1.); vec3 t=normalize((modelViewMatrix*vec4(dir.xyz,0.)).xyz), s=normalize(cross(t,mvPosition.xyz)); float px=-mvPosition.z*2./(projectionMatrix[1][1]*uRes), r=abs(normal.x), w=max(r,px*.62); vA=clamp(r/w,0.,1.)*(1.-smoothstep(uFar*.7,uFar,-mvPosition.z)); vU=sign(normal.x); if(normal.y>.5) vA=clamp(r/w,0.,1.); mvPosition.xyz+=s*sign(normal.x)*w; gl_Position=projectionMatrix*mvPosition;
@@ -227,7 +228,7 @@ export function createFurniture(ctx, geo, place) {
     const mesh = W.mesh(); if (mesh) root.add(mesh); let gm = null; if (gl.length) { const parts = []; for (const [x, y, z, yaw] of gl) for (const [w, dx, dz, r] of [[3.2, 0, -.7, 0], [.95, -1.6, -.2, 1.5708], [.95, 1.6, -.2, 1.5708]]) parts.push(new THREE.PlaneGeometry(w, 1.8).rotateY(r).translate(dx, 1.27, dz).rotateY(yaw).translate(x, y, z)); gm = new THREE.Mesh(mergeGeometries(parts), glass); root.add(gm); }
     dirty = true; return { it, n: it.length / 9, mesh, gm, solid: new Float32Array(solid), x: (a + .5) * CH, z: (b + .5) * CH, traverse() {} };
   }
-  const root = new THREE.Group(); root.matrixAutoUpdate = false; ctx.scene.add(root); let dirty = true, ex = 1e9, ez = 1e9, used = 0;
+  const root = still(new THREE.Group()); ctx.scene.add(root); let dirty = true, ex = 1e9, ez = 1e9, used = 0;
   const stream = new ChunkStream({ size: CH, radius: low ? 330 : 520, build, dispose: o => { for (const m of [o.mesh, o.gm]) if (m) { m.removeFromParent(); m.geometry.dispose(); } dirty = true; } });
   // towers stand above everything, so they are listed for a wider radius
   const towers = [...struct.values()].filter(s => s.k === 'tower' || s.k === 'hframe'), m4 = new THREE.Matrix4(), v = new THREE.Vector3(), q = new THREE.Quaternion(), sc = new THREE.Vector3(1, 1, 1), Y = new THREE.Vector3(0, 1, 0), col = new THREE.Vector4();

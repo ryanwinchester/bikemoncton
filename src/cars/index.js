@@ -4,12 +4,13 @@
 import { buildGraph, phase, greenLeft } from './graph.js';
 import { Traffic } from './traffic.js';
 import { buildFleet, PAINTS, WORK, RIG } from './models.js';
+import { made, geometry, picture } from '../core/workshop.js';
 import { FleetRenderer } from './render.js';
 import { createSigns } from './signs.js';
 import { createParked, pickPaint } from './parked.js';
 
 export async function create(ctx) {
-  const low = ctx.quality === 'low', G = buildGraph(ctx.data), fleet = []; for (const f of buildFleet(ctx.quality)) { fleet.push(f); if (fleet.length % 3 === 0) await new Promise(r => setTimeout(r)); }
+  const low = ctx.quality === 'low', G = buildGraph(ctx.data), fleet = [], ready = await made('cars'); if (ready) for (const f of ready) fleet.push({ ...f, lod: f.lod.map(geometry), map: picture(f.map, 8, true), mask: picture(f.mask, 4) }); else for (const f of buildFleet(ctx.quality)) { fleet.push(f); if (fleet.length % 3 === 0) await new Promise(r => setTimeout(r)); }
   const by = Object.fromEntries(fleet.map(f => [f.name, f])), R = new FleetRenderer(ctx, fleet), signs = createSigns(ctx, G), parked = createParked(ctx, G, fleet); ctx.scene.add(R.group, signs.group, parked.group);
   const W = { suvA: 26, suvB: 14, sedan: 15, hatch: 11, pickup: 20, minivan: 6, van: 4, boxtruck: 2.2, bus: 1.6, tractor: .5 }, X = { boxtruck: { min: 3 }, bus: { min: 4, max: 6.5, bus: 1 }, tractor: { min: 5, hwy: 9 } }, tr = by.trailer;
   const kinds = Object.keys(W).map(n => { const f = by[n], k = { name: n, f, w: W[n], len: f.len, wid: f.wid, fo: f.fo, wb: f.wb, half: f.len / 2, amax: f.len > 7 ? 1.1 : 1.9, vmax: f.len > 7 ? 27 : 33, ...X[n] }; if (n === 'tractor') { k.hitch = f.hitch; k.trailer = { f: tr, fo: tr.fo, wb: tr.wb, half: tr.len / 2, len: tr.len, wid: tr.wid }; k.len = f.len / 2 - f.hitch + tr.len - tr.fo; } return k; });

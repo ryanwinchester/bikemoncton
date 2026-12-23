@@ -1,12 +1,14 @@
 // Every building in greater Moncton: ~40,000 footprints streamed in three rings (skyline, solid buildings, close-up detail) plus hand-made landmarks.
 import { LEAN } from '../core/lean.js';
 import * as THREE from 'three';
+import { made } from '../core/workshop.js';
+import { still } from '../core/still.js';
 import { ChunkStream } from '../core/chunks.js';
 import { Buf, edges, inside } from './geom.js';
 import { wallTextures } from './textures.js';
 import { makeMaterial, Signs } from './material.js';
 import { City, LAND } from './plan.js';
-import { shell, detail, setSun } from './emit.js';
+import { shell, detail, setSun, place, settleAt } from './emit.js';
 import { OB, objects, graves } from './objects.js';
 import { LANDMARKS } from './landmarks.js';
 import { ROUND } from './landmarks-northwest.js';
@@ -15,15 +17,19 @@ import { loadSigns } from './signs.js';
 
 const TALL = /Tower|Cathedral|Hospital|Place|Château|Chateau|water tower/i; // seen from afar
 export async function create(ctx) {
-  const signsReady = loadSigns(), { data, scene, renderer } = ctx, low = ctx.quality === 'low', group = new THREE.Group(); scene.add(group); group.name = 'buildings';
-  const tex = await wallTextures(Math.min(low ? 4 : 8, renderer.capabilities.getMaxAnisotropy())), mat = makeMaterial(tex, ctx.sunDir), signs = new Signs();
+  const signsReady = loadSigns(), { data, scene, renderer } = ctx, low = ctx.quality === 'low', group = still(new THREE.Group()); scene.add(group); group.name = 'buildings';
+  const tex = await wallTextures(Math.min(low ? 4 : 8, renderer.capabilities.getMaxAnisotropy()), await made('walls')), mat = makeMaterial(tex, ctx.sunDir), signs = new Signs();
   const survey = await fetch(import.meta.env.BASE_URL + 'buildings/survey.json').then(r => r.ok ? r.json() : {}).catch(() => ({}));
   for (const m of LANDMARKS) for (const id of m.ids) LAND.add(id);
   const city = new City(data, survey, ctx.terrain.driveways), n = data.buildings.length, hAt = (x, z) => ctx.terrain.heightAt(x, z);
   const obj = objects(survey.objects), put = (B, o, S) => OB[o.k]?.(B, o, hAt(o.x, o.z), S, hAt);
   const yard = (a, b) => { for (let i = 0; i < 5; i++) for (let j = 0; j < 5; j++) if (city.use((a + (i + .5) / 5) * 125, (b + (j + .5) / 5) * 125) === 'cemetery') return true; return false; };
   const cell = (size) => { const m = new Map(); for (let i = 0; i < n; i++) { const k = Math.floor(city.cx[i] / size) + ',' + Math.floor(city.cz[i] / size); let c = m.get(k); if (!c) m.set(k, c = []); c.push(i); } return m; }, big = cell(500), small = cell(125);
-  const plan = i => { const p = city.plan(i); if (!p.done) { p.done = 1; const h = data.buildings[i].h; if (h && p.E) { p.raw = h; p.holes = h.map(q => edges(q, true)); } } return p; };
+  const plan = i => { const p = city.plan(i); if (!p.done) { p.done = 1; const h = data.buildings[i].h; if (h && p.E) { p.raw = h; p.holes = h.map(q => edges(q, true)); } if (floors && p.fy === undefined && floors[i * 3] > -32768) settleAt(p, floors[i * 3] / 100, floors[i * 3 + 1] / 100, floors[i * 3 + 2] / 100); } return p; };
+  let floors = null; { const u = ctx.terrain.floors; if (u && u.length === n * 6) { // floor levels worked out ahead of time, see terrain/baked.js
+    const o = new Int16Array(n * 3); for (let k = 0; k < 3; k++) for (let i = 0; i < n; i++) { const v = u[k * n * 2 + i] | u[k * n * 2 + n + i] << 8; o[i * 3 + k] = k ? v + o[i * 3] : v + (i ? o[i * 3 - 3] : 0); }
+    let bad = 0; for (let k = 0; k < 24; k++) { const i = (k * .6180339 % 1) * n | 0, p = plan(i); if (p.kind === 'none' || p.kind === 'landmark' || p.fy !== undefined) continue; place(p, hAt); if (Math.abs(p.lo + .6 - o[i * 3] / 100) > .03 || Math.abs(p.gf - o[i * 3 + 2] / 100) > .03) bad++; }
+    if (bad) console.warn(`[buildings] floors.binz is out of date (${bad} of 24): run tools/bake.py`); else floors = o; } }
   await signsReady; setSun(ctx.sunDir, low); const parts = new Map(data.parts.map(p => [p.id, p])), landmarkT = (B, S) => ({ B, S, hAt, city, data, get: id => { const p = parts.get(id) || data.buildings[city.byId.get(id)]; const E = edges(p.p); E.raw = p; return E; } });
   const shops = createStorefronts(ctx, { mat, tex, city, group, landmarks: LANDMARKS, shell, plan, landmarkT });
   const bufP = new Buf(4096), bufF = new Buf(32768), bufM = new Buf(90000), bufN = new Buf(32768), tmp = new Buf(4096); // reused, so streaming never reallocates
@@ -57,7 +63,7 @@ export async function create(ctx) {
   }
   let tk = 0;
   return {
-    collide, city, group, shops,
+    collide, city, group, shops, plan, place: p => place(p, hAt),
     update() { shops.tick(); lettering(); if (low && ++tk % 90 === 0) thin(); let b = 2.6; const t = performance.now(), left = () => Math.max(0, b - (performance.now() - t)); reveal(false); if (!mid.update(P.x, P.z, left())) return; if (!shops.update(P.x, P.z, left())) return; if (!near.update(P.x, P.z, left())) return; if (!landmarks(left())) return; far.update(P.x, P.z, left()); },
     settle() { if (low) thin(); mid.settle(P.x, P.z); reveal(true); shops.settle(P.x, P.z); near.settle(P.x, P.z); landmarks(1e9); lettering(true); far.settle(P.x, P.z); reveal(true); },
   };

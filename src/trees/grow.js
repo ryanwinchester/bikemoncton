@@ -1,7 +1,7 @@
 // Grows trees: space-colonised limbs for broadleaves, whorls for conifers, card shells for shrubs and hedges.
 // Vertex layout (shared with furniture): position, normal, uv, aux = (texture layer + 32 * lod, sway, flutter, ambient occlusion)
 import * as THREE from 'three';
-import { rng } from '../core/data.js';
+import { rng } from '../core/rng.js';
 import { L } from './textures.js';
 
 export class Mesher {

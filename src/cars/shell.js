@@ -1,6 +1,6 @@
 // Geometry kit for vehicle bodies: lofted shells, small parts, creased normals, and the paint canvas ("atlas") they are textured from.
 // Vehicle space: x = right, y = up, forward = -z. Design code uses f = forward (= -z), so f grows toward the nose.
-import { LEAN, settle } from '../core/lean.js';
+import { LEAN, settle, canvas } from '../core/lean.js';
 import * as THREE from 'three';
 
 export const clamp = (v, a, b) => v < a ? a : v > b ? b : v;
@@ -148,7 +148,7 @@ export class Atlas {
     this.ch = { side: { x: pad, y: pad, w: tw - pad * 2, h: fh, s: S }, front: { x: pad, y: row2, w: FW, h: FH, s: sf }, rear: { x: pad * 3 + FW, y: row2, w: FW, h: FH, s: sf }, top: { x: tx0, y: row2, w: Math.ceil(L * st), h: TH, s: st } };
     if (left) this.ch.left = { ...this.ch.side, y: ly };
     this.sw = {}; const sy = row2 + TH + pad * 3; this.wheel = { x: tx0, y: sy, s: wt }; Object.keys(SW).forEach((n, i) => this.sw[n] = [tx0 + wt + 14 + (i % 6) * sw, sy + Math.floor(i / 6) * sw]);
-    const mk = (w, h) => { const c = document.createElement('canvas'); c.width = w; c.height = h; return c.getContext('2d'); };
+    const mk = (w, h) => { const c = canvas(w, h); return c.getContext('2d'); };
     this.c = mk(tw, th); this.m = mk(tw >> 1, th >> 1); this.m.scale(.5, .5);
     this.raw('#ffffff', 1, .3, 0); for (const g of [this.c, this.m]) g.fillRect(0, 0, tw, th);
     for (const n in SW) { this.raw(...SW[n]); const [x, y] = this.sw[n]; for (const g of [this.c, this.m]) g.fillRect(x, y, sw, sw); }

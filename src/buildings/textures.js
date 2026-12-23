@@ -1,9 +1,9 @@
 // Procedural wall and roof textures packed in one array texture. R = brightness (0.5 = unchanged), GB = normal xy, A = mortar/joint mask.
 import { LEAN, once } from '../core/lean.js';
 import * as THREE from 'three';
-import { rng } from '../core/data.js';
+import { rng } from '../core/rng.js';
 export const SIZE = 512, TILE = [2, 1.6, 1.61, 1.6, 1.68, 3.2, 1.6, 3, 1.6, 1.6, 6, 1.6];
-export async function wallTextures(aniso) {
+export async function paintWalls(pause) { // pixels only, so it can run in the background
   const N = LEAN.tier ? SIZE / 2 : SIZE, layers = TILE.length, data = new Uint8Array(N * N * 4 * layers), R = rng(77);
   const noise = (cells, seed) => { // tileable value noise, baked per pixel
     const r = rng(seed), g = new Float32Array(cells * cells), o = new Float32Array(N * N); for (let i = 0; i < g.length; i++) g[i] = r();
@@ -30,8 +30,12 @@ export async function wallTextures(aniso) {
     A.fill(0); const px = TILE[l] / N, f = paint[l], s = .5 / px; for (let j = 0, i = 0; j < N; j++) for (let k = 0; k < N; k++, i++) f((k + .5) * px, (j + .5) * px, i);
     let o = l * N * N * 4;
     for (let j = 0, i = 0; j < N; j++) { const jm = ((j + N - 1) % N) * N, jp = ((j + 1) % N) * N, j0 = j * N; for (let k = 0; k < N; k++, i++, o += 4) { const gx = (H[j0 + (k + 1) % N] - H[j0 + (k + N - 1) % N]) * s, gy = (H[jp + k] - H[jm + k]) * s, q = 1 / Math.sqrt(1 + gx * gx + gy * gy); data[o] = Math.max(0, Math.min(255, M[i] * 255)); data[o + 1] = 127.5 - gx * q * 127; data[o + 2] = 127.5 - gy * q * 127; data[o + 3] = A[i] * 255; } }
-    if (l % 3 === 2) await new Promise(r => setTimeout(r));
+    if (pause && l % 3 === 2) await new Promise(r => setTimeout(r));
   }
+  return { data, N, layers };
+}
+export async function wallTextures(aniso, ready) {
+  const { data, N, layers } = ready || await paintWalls(true);
   const t = new THREE.DataArrayTexture(data, N, N, layers); t.wrapS = t.wrapT = THREE.RepeatWrapping; t.magFilter = THREE.LinearFilter; t.minFilter = THREE.LinearMipmapLinearFilter; t.generateMipmaps = true; t.anisotropy = aniso; t.needsUpdate = true; return once(t);
 }
 const HS = [.4, .3, .5, .25, .35, .45, .3, .4, .25];

@@ -1,5 +1,7 @@
 // Trees, woods, hedges, grass and street furniture.
 import * as THREE from 'three';
+import { made } from '../core/workshop.js';
+import { still } from '../core/still.js';
 import { ChunkStream } from '../core/chunks.js';
 import { buildTextures } from './textures.js';
 import { U } from './materials.js';
@@ -13,9 +15,9 @@ import { createPlacement, CHUNK, Items } from './placement.js';
 
 export async function create(ctx) {
   const T = [performance.now()], lap = () => T.push(performance.now()), low = ctx.quality === 'low';
-  U.uTex.value = buildTextures(ctx.quality); lap(); if (low) { U.uD.value.set(22, 4, 100, 12); U.uRange.value.set(420, 600, .3, 1.5); U.uStand.value.set(16, 25, 70, 84); U.uSink.value.set(34, 52); U.uInner.value.set(22, 27); U.uRoof.value.set(180, 260); }
-  const flora = createFlora(ctx); lap(); const geo = createGeo(ctx.data); lap(); const place = createPlacement(ctx, geo); lap(); const furn = createFurniture(ctx, geo, place), grass = createGrass(ctx, geo, place); lap();
-  const root = new THREE.Group(); root.name = 'trees'; root.matrixAutoUpdate = false; ctx.scene.add(root); const state = { dirty: true, ex: 1e9, ez: 1e9 }, lists = [];
+  U.uTex.value = buildTextures(ctx.quality, await made('leaves')); lap(); if (low) { U.uD.value.set(22, 4, 100, 12); U.uRange.value.set(420, 600, .3, 1.5); U.uStand.value.set(16, 25, 70, 84); U.uSink.value.set(34, 52); U.uInner.value.set(22, 27); U.uRoof.value.set(180, 260); }
+  const flora = createFlora(ctx, await made('plants')); lap(); const geo = createGeo(ctx.data); lap(); const place = createPlacement(ctx, geo); lap(); const furn = createFurniture(ctx, geo, place), grass = createGrass(ctx, geo, place); lap();
+  const root = still(new THREE.Group()); root.name = 'trees'; ctx.scene.add(root); const state = { dirty: true, ex: 1e9, ez: 1e9 }, lists = [];
   const freeMesh = o => { for (const m of [o.mesh, o.roof]) if (m) { m.removeFromParent(); m.geometry.dispose(); } state.dirty = true; };
   const woods = new ChunkStream({ size: CHUNK, radius: low ? 560 : 760, *build(a, b) { const o = yield* place.chunk(a, b); o.mesh = yield* flora.impostors(o.bill, o.n + o.inner); o.bill = null; yield; o.roof = o.canopy && surface(o.canopy); o.canopy = null; for (const m of [o.mesh, o.roof]) if (m) root.add(m); o.x = (a + .5) * CHUNK; o.z = (b + .5) * CHUNK; o.traverse = () => {}; state.dirty = true; return o; }, dispose: freeMesh });
   const brush = new ChunkStream({ size: place.LOW, radius: low ? 70 : 110, *build(a, b) { const o = yield* place.lowChunk(a, b); let ls = 0; for (let i = 9; i < o.items.length; i += STRIDE) ls = Math.max(ls, o.items[i]); o.reach = ls * (U.uD.value.z + U.uD.value.w) + 4; o.x = (a + .5) * place.LOW; o.z = (b + .5) * place.LOW; state.dirty = true; return o; }, dispose: () => { state.dirty = true; } });

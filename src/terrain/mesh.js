@@ -15,7 +15,7 @@ export class Out { constructor() { this.p = []; this.n = []; this.m = []; this.w
   get count() { return this.p.length / 3; }
   geometry() { if (!this.i.length) return null; const g = new THREE.BufferGeometry(), N = this.p.length / 3; g.setAttribute('position', new THREE.BufferAttribute(new Float32Array(this.p), 3)); g.setAttribute('normal', new THREE.BufferAttribute(new Int8Array(this.n), 4, true)); g.setAttribute('aM', new THREE.BufferAttribute(new Uint8Array(this.m), 4)); if (this.w.length) g.setAttribute('aW', new THREE.BufferAttribute(new Uint8Array(this.w), 4, true)); g.setAttribute('uv', new THREE.BufferAttribute(new Float32Array(this.u), 2)); g.setIndex(new THREE.BufferAttribute(N > 65535 ? new Uint32Array(this.i) : new Uint16Array(this.i), 1)); g.computeBoundingSphere(); return sealed(g); } }
 
-export function createMesher(F, roadInfo, main) {
+export function createMesher(F, roadInfo, main, farAt) {
   const lat = { x0: 0, z0: 0, c: 1, n: 64, A: null };
   // sample (n+3)^2 lattice values for a chunk (one ring extra for normals)
   function* sampleG(x0, z0, c, n) { const N = n + 3, A = lat.A && lat.A.length === N * N * VN ? lat.A : (lat.A = new Float64Array(N * N * VN)); Object.assign(lat, { x0, z0, c, n }); const wy = lat.wy = new Float64Array(N * N);
@@ -71,7 +71,7 @@ export function createMesher(F, roadInfo, main) {
   // coarse ground for the middle and far distance
   const tmp = new Float64Array(NF);
   function* far(x0, z0, c, n) { const o = new Out(), w = new Out(), N = n + 3; if (!lat.A || lat.A.length !== N * N * VN) lat.A = new Float64Array(N * N * VN); const A = new Float64Array(N * N * VN), wy = new Float64Array(N * N);
-    for (let j = 0; j < N; j++) { for (let i = 0; i < N; i++) { const x = x0 + (i - 1) * c, z = z0 + (j - 1) * c, k = (j * N + i) * VN; F.evaluate(x, z, tmp, false); A[k] = x; A[k + 1] = z; A[k + Y] = tmp[G]; wy[j * N + i] = tmp[WY]; } if (j % 3 === 2) yield; }
+    for (let j = 0; j < N; j++) { for (let i = 0; i < N; i++) { const x = x0 + (i - 1) * c, z = z0 + (j - 1) * c, k = (j * N + i) * VN; farAt ? farAt(x, z, tmp) : F.evaluate(x, z, tmp, false); A[k] = x; A[k + 1] = z; A[k + Y] = tmp[G]; wy[j * N + i] = tmp[WY]; } if (j % 3 === 2) yield; }
     for (let j = 1; j <= n + 1; j++) for (let i = 1; i <= n + 1; i++) { const k = (j * N + i) * VN, a = (A[k - VN + Y] - A[k + VN + Y]) / (2 * c), b = (A[k - N * VN + Y] - A[k + N * VN + Y]) / (2 * c), l = 127 / Math.hypot(a, 1, b); o.p.push(A[k], A[k + Y], A[k + 1]); o.n.push(a * l, l, b * l, 0); o.m.push(M.far, 0, 0, 0); o.w.push(0, 0, 0, 0); o.u.push(0, 0); }
     const R = n + 1; for (let j = 0; j < n; j++) for (let i = 0; i < n; i++) { const k = j * R + i; o.i.push(k, k + R, k + 1, k + R + 1, k + 1, k + R); }
     const edge = [], dep = 1 + c * .35; for (let i = 0; i < n; i++) edge.push([i, i + 1], [n * R + i, n * R + i + 1], [i * R, (i + 1) * R], [i * R + n, (i + 1) * R + n]);

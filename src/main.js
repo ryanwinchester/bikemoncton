@@ -5,19 +5,22 @@ import { createPost } from './core/post.js';
 import { createGame } from './core/game.js';
 import { LEAN, detect, watch } from './core/lean.js';
 import { ChunkStream } from './core/chunks.js';
+import { openWorkshop } from './core/workshop.js';
 const q = new URLSearchParams(location.search), shot = q.has('shot'), num = (k, d) => q.has(k) ? +q.get(k) : d;
 const canvas = document.getElementById('view');
 const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, powerPreference: 'high-performance', preserveDrawingBuffer: shot });
+renderer.debug.checkShaderErrors = shot || import.meta.env.DEV; // asking every shader for its error log makes the page wait for each one
 renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFShadowMap; renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = .76;
 const scene = new THREE.Scene(), camera = new THREE.PerspectiveCamera(62, 1, .15, 9000);
-const ctx = { THREE, scene, camera, renderer, quality: q.get('q') || (matchMedia('(pointer:coarse)').matches ? 'low' : 'high'), time: { value: 0 }, player: { pos: new THREE.Vector3(num('x', 0), 0, num('z', 0)), heading: 0, speed: 0 }, shot };
-window.__ctx = ctx; detect(ctx.quality === 'low' && !shot);  if (shot && ctx.quality === 'low') LEAN.tier = 1; ctx.errors = [];
+const ctx = { THREE, scene, camera, renderer, quality: q.get('q') || (matchMedia('(pointer:coarse)').matches ? 'low' : 'high'), time: { value: 0 }, player: { pos: new THREE.Vector3(num('x', 0), 0, num('z', 0)), heading: 0, speed: 0 }, shot, nobake: q.has('nobake') };
+window.__ctx = ctx; detect(ctx.quality === 'low' && !shot);  if (shot && ctx.quality === 'low') LEAN.tier = 1; ctx.errors = []; openWorkshop(ctx.quality);
 let sharp = 1; // render resolution, lowered automatically when frames run long
 function size() { const w = innerWidth, h = innerHeight; renderer.setPixelRatio(shot ? 1 : Math.min(devicePixelRatio, ctx.quality === 'low' ? 1 : 1.5) * sharp); renderer.setSize(w, h, false); camera.aspect = w / h; camera.updateProjectionMatrix(); }
 addEventListener('resize', size); size();
 
 const mods = ['terrain', 'buildings', 'trees', 'cars', 'people'], want = q.has('mods') ? q.get('mods').split(',') : mods;
 const loaders = { terrain: () => import('./terrain/index.js'), buildings: () => import('./buildings/index.js'), trees: () => import('./trees/index.js'), cars: () => import('./cars/index.js'), people: () => import('./people/index.js') };
+const code = {}; if (!shot) for (const m of mods) if (m === 'terrain' || want.includes(m)) (code[m] = loaders[m]()).catch(() => {}); // the program parts come down together with the map, not one after the other
 const none = { collide: () => null, update() {}, settle() {} };
 const game = ctx.game = createGame(ctx, q);
 (async () => {
@@ -27,7 +30,7 @@ const game = ctx.game = createGame(ctx, q);
   for (const [i, m] of mods.entries()) {
     game.progress(.5 + i * .1, label[m]); await new Promise(r => setTimeout(r, 10));
     if (m !== 'terrain' && !want.includes(m)) { ctx[m] = none; continue; }
-    try { const t = performance.now(); ctx[m] = await (await loaders[m]()).create(ctx); console.log(`[${m}] ready in ${(performance.now() - t) | 0} ms`); }
+    try { const t = performance.now(); ctx[m] = await (await (code[m] || loaders[m]())).create(ctx); console.log(`[${m}] ready in ${(performance.now() - t) | 0} ms`); }
     catch (e) { console.error(`[${m}]`, e); ctx.errors.push(m + ': ' + e.message); ctx[m] = none; }
   }
   const step = dt => { ctx.time.value += dt; game.update(dt); for (const m of mods) ctx[m].update(dt); ctx.sky.update(); };
