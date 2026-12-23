@@ -1,7 +1,7 @@
 {
  "area": "mapleton",
  "coverage": {
-  "seen": 62,
+  "seen": 63,
   "total": 106,
   "years": "2017-04 and 2017-09, 2018-08, 2019-06, 2019-11 (KartaView); 2020s listings and company pages",
   "gaps": [
@@ -955,6 +955,27 @@
    "confidence": "high"
   },
   {
+   "osm": 121475908,
+   "x": -3740,
+   "z": -2938,
+   "name": "Go! Store",
+   "storeys": 1,
+   "type": "convenience store",
+   "facades_seen": [
+    "E"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "stucco",
+     "col": "#d9d6cd"
+    }
+   },
+   "note": "Low shop with a red band behind the pumps.",
+   "source": "KartaView 1526501/301,307",
+   "imagery_date": "2019-06",
+   "confidence": "medium"
+  },
+  {
    "osm": 121475906,
    "x": -3696,
    "z": -2867,
@@ -1165,6 +1186,62 @@
    "osm": 341430795,
    "x": -3574,
    "z": -3451,
+   "storeys": 1,
+   "type": "store",
+   "facades_seen": [],
+   "cladding": {
+    "main": {
+     "mat": "stucco",
+     "col": "#b9ad94"
+    }
+   },
+   "note": "Not seen. Names from the map, walls and entrances are placeholders. ",
+   "source": "map only",
+   "imagery_date": "-",
+   "confidence": "low"
+  },
+  {
+   "osm": 96778170,
+   "x": -4058,
+   "z": -3442,
+   "name": "Industrial Commercial Supplies",
+   "storeys": 1,
+   "type": "store",
+   "facades_seen": [],
+   "cladding": {
+    "main": {
+     "mat": "stucco",
+     "col": "#b9ad94"
+    }
+   },
+   "note": "Not seen. Names from the map, walls and entrances are placeholders. ",
+   "source": "map only",
+   "imagery_date": "-",
+   "confidence": "low"
+  },
+  {
+   "osm": 96778172,
+   "x": -4038,
+   "z": -3210,
+   "name": "The Brick",
+   "storeys": 1,
+   "type": "store",
+   "facades_seen": [],
+   "cladding": {
+    "main": {
+     "mat": "stucco",
+     "col": "#b9ad94"
+    }
+   },
+   "note": "Not seen. Names from the map, walls and entrances are placeholders. ",
+   "source": "map only",
+   "imagery_date": "-",
+   "confidence": "low"
+  },
+  {
+   "osm": 96778485,
+   "x": -3985,
+   "z": -3495,
    "storeys": 1,
    "type": "store",
    "facades_seen": [],

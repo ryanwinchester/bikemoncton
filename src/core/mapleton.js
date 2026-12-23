@@ -36,17 +36,17 @@ export function fixMapleton(d) {
   for (const l of LOTS) MPL_LOTS.push(strip(...l));
 }
 // asphalt from the sidewalk to the doors, seen by the survey and missing on the map: [z from, z to, d from, d to]
-const LOTS = [[-2098, -2112, 8, 16], [-2128, -2160, 8, 15], [-2172, -2190, 8, 34], [-2182, -2206, -8, -14], [-2384, -2424, -8.4, -40], [-2459, -2467, 8.4, 36], [-2608, -2660, 8.4, 46], [-2676, -2700, 8.4, 60], [-2716, -2812, 26, 60], [-2806, -2872, 9.6, 52], [-2712, -2716, -8, -20]];
+const LOTS = [[-2098, -2112, 8, 16], [-2128, -2160, 8, 15], [-2172, -2190, 8, 34], [-2182, -2206, -8, -14], [-2384, -2424, -8.4, -40], [-2459, -2467, 8.4, 36], [-2608, -2660, 8.4, 46], [-2676, -2700, 8.4, 60], [-2716, -2812, 26, 60], [-2806, -2872, 9.6, 52], [-2712, -2716, -8, -20], [-3002, -3084, 16.4, 27], [-3548, -3590, 34, 66], [-3592, -3700, 16.5, 62], [-3700, -3762, 24, 64], [-4048, -4062, 44, 112], [-4184, -4250, 17, 74], [-4250, -4262, 30, 74], [-4384, -4446, 78, 146], [-4376, -4412, -44, -92], [-4812, -4868, -16, -40]];
 
 // ---------- terraces: the shops were built on levelled ground that the ten-metre height grid smooths away. The old warehouse store stands on a high bank west of the road, Wyse Street's shops lie below it on the east side.
-const UH = [-3946.2, -3418.8, -3933.7, -3379.8, -3944.7, -3376.5, -3928.3, -3324.3, -3908, -3313.6, -3822.5, -3351.9, -3858.7, -3468, -3911.7, -3451.4], M5 = [-3997, -3683, -3978, -3620, -3930, -3634, -3949, -3708, -3990, -3704];
+const UH = [-3946.2, -3418.8, -3933.7, -3379.8, -3944.7, -3376.5, -3928.3, -3324.3, -3908, -3313.6, -3822.5, -3351.9, -3858.7, -3468, -3911.7, -3451.4], M5 = [-3997, -3683, -3978, -3620, -3936, -3633, -3956, -3701, -3990, -3704];
 const st = (a, b, v) => { const t = Math.min(1, Math.max(0, (v - a) / (b - a))); return t * t * (3 - 2 * t); };
 const off = (p, x, z) => { let c = false, d = 1e9; for (let i = 0, j = p.length - 2; i < p.length; j = i, i += 2) { const ax = p[j], az = p[j + 1], ex = p[i] - ax, ez = p[i + 1] - az; if ((p[i + 1] > z) !== (az > z) && x < (ax - p[i]) * (z - p[i + 1]) / (az - p[i + 1]) + p[i]) c = !c; let t = ((x - ax) * ex + (z - az) * ez) / (ex * ex + ez * ez); t = t < 0 ? 0 : t > 1 ? 1 : t; d = Math.min(d, Math.hypot(x - ax - ex * t, z - az - ez * t)); } return c ? 0 : d; };
 export function fixMapletonGround(d) {
   const m = d.meta, H = d.heightGrid, { nx, step } = m.height, I = v => Math.round((v - m.x0) / step), J = v => Math.round((v - m.z0) / step), i0 = I(-4060), i1 = I(-3490), j0 = J(-3820), j1 = J(-3290), W = i1 - i0 + 1, G = new Float32Array(W * (j1 - j0 + 1)), dem = d.demAt;
   for (let j = j0; j <= j1; j++) for (let i = i0; i <= i1; i++) { const x = m.x0 + i * step, z = m.z0 + j * step, f0 = mpl(x, z), f = f0 && { ...f0 }, a = f ? Math.abs(f.d) : 200, s = f ? Math.sign(f.d) : 1, h = dem(x, z); let v = 0;
-    if (s < 0 || !f) { const u = off(UH, x, z); if (u < 58) v += Math.max(0, 38.4 - h) * (1 - st(12, 58, u)) * st(11, 20, a); const w = off(M5, x, z); if (w < 26) v += (26.2 - h) * (1 - st(4, 26, w)) * st(11, 18, a); }
-    if ((s > 0 || !f) && x > -3850) { v += Math.min(0, 28 - h) * st(-3312, -3332, z) * st(-3550, -3500, z) * st(11, 19, a); if (f && z < -3560) v += (dem(...mplAt(f.z, 0)) - .8 - h) * st(11, 15, a) * (1 - st(58, 98, a)) * st(-3562, -3592, z) * st(-3792, -3764, z); }
+    if (s < 0 || !f) { const u = off(UH, x, z); if (u < 58) v += Math.max(0, 38.4 - h) * (1 - st(12, 58, u)) * st(11, 20, a); const w = off(M5, x, z); if (w < 30) v += (26.2 - h) * (1 - st(4, 30, w)) * st(11, 29, a); }
+    if ((s > 0 || !f) && x > -3850) { v += Math.min(0, 28 - h) * st(-3312, -3332, z) * st(-3550, -3500, z) * st(11, 24, a); if (f && z < -3560) v += (dem(...mplAt(f.z, 0)) - .8 - h) * st(11, 15, a) * (1 - st(58, 98, a)) * st(-3562, -3592, z) * st(-3792, -3764, z); }
     else if (s > 0 && f && z < -3560) v += (dem(...mplAt(f.z, 0)) - .8 - h) * st(11, 15, a) * (1 - st(58, 98, a)) * st(-3562, -3592, z) * st(-3792, -3764, z);
     G[(j - j0) * W + i - i0] = v; }
   for (let j = j0; j <= j1; j++) for (let i = i0; i <= i1; i++) H[j * nx + i] += Math.round(G[(j - j0) * W + i - i0] * 100);

@@ -16,7 +16,7 @@ export function fixKillam(d) {
     if (r.one) { r.w = 4.8; continue; }
     if (x > ROUND) { r.dashy = 1; r.w = r.id === 71272158 || r.id === 638616663 ? 10.6 : 10; if (r.id === 71272158) { r.l = 3; r.w = 11.4; } } // a lane and a bicycle lane each way, broken yellow line
     else if (x > WEST) { r.l = 3; r.sh = 1.6; r.w = 13.2; if (x > -4217) r.cycleway = 'lane'; } } // a shared left-turn lane between yellow lines, bicycle lanes at the kerbs
-  const lot = [[-3334, -3254, 7.2, 13.5], [-3440, -3338, 7.2, 58], [-3821, -3712, 7.2, 19.6], [-3712, -3652, 7.2, 39.5], [-3207, -3197, 7.4, 46], // Lawsons, the lorry yard, the blue works and Metalium
+  const lot = [[-3334, -3254, 7.2, 13.5], [-3440, -3338, 7.2, 58], [-3821, -3712, 7.2, 19.6], [-3712, -3652, 7.2, 39.5], [-3272, -3247, 13, 62], [-3207, -3197, 7.4, 46], // Lawsons, the lorry yard, the blue works and Metalium
     [-3022, -2992, 8.8, 15.8], [-3047, -3027, -8.8, -28], [-3352, -3328, -9.6, -30], [-3556, -3531, -9.6, -30], [-3530, -3508, -9.6, -17.6], [-2660, -2645, -8.6, -13.6]]; // Greco, the shops of the north side
   for (const l of lot) KIL_LOTS.push(strip(...l));
   d.lines.push({ id: 9800900, p: strip(-3950, -3836, 9.2, 9.2).slice(0, 12), t: { barrier: 'fence', fence_type: 'chain_link', height: '2' } }); // lorry park

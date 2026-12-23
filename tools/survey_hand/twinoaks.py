@@ -118,3 +118,4 @@ x, z, y, l = frontwall(672584449); a = math.radians(y); nx, nz = math.sin(a), -m
 def bx(u, d, hl, hw, y0, hh, c, m='smooth'): OBJECTS.append(dict(k='box', x=round(x+dx*u+nx*d, 2), z=round(z+dz*u+nz*d, 2), yaw=round(y, 1), hl=hl, hw=hw, y=y0, h=hh, c=c, m=m))
 bx(0, .95, W/2, .95, -.4, .75, 'b5b2aa', 'precast'); bx(0, .95, W/2, .95, 5.6, .5, 'f4f4f0')
 for k in (-1, -.34, .34, 1): bx(k*(W/2-.25), 1.65, .17, .17, .3, 5.35, 'f4f4f0')
+bx(0, .05, .85, .08, .3, 2.6, 'f4f4f0'); bx(0, .1, .5, .08, .3, 2.2, '2c2e31')  # front door in a white frame
