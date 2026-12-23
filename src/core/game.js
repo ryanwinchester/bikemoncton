@@ -30,7 +30,7 @@ export function createGame(ctx, q) {
   // ---------- placing the bike ----------
   function placeAt(x, z, deg, street) { const n = ctx.data.nearestRoad(x, z, 160, r => (!street || r.car && r.name?.includes(street)) && (r.car || ['cycleway', 'path', 'footway'].includes(r.c)) && !r.tunnel && r.service !== 'driveway'); let yaw = (deg || 0) * Math.PI / 180;
     if (n) { const p = n.road.p, i = n.seg * 2, dx = p[i + 2] - p[i], dz = p[i + 3] - p[i + 1]; let a = Math.atan2(dx, -dz); if (!n.road.one && Math.abs(wrap(a - yaw)) > Math.PI / 2) a += Math.PI; yaw = a; const off = n.road.car ? (n.road.one ? n.road.w / 2 - .9 : Math.max(.7, n.road.w / 2 - 1.0)) : 0; x = n.px + Math.cos(yaw) * off; z = n.pz + Math.sin(yaw) * off; } spawn(x, z, yaw); }
-  function spawn(x, z, yaw) { boost.reset(); const y = ctx.terrain.groundAt(x, z).y; player.pos.set(x, y, z); Object.assign(S, { v: 0, yaw, y, vy: 0, steer: 0, lean: 0, pitch: 0, air: false, wet: 0 }); Object.assign(safe, { x, z, yaw, t: 0 }); cam.init = false; cam.yaw = cam.pitch = 0; player.heading = yaw; pose(0); }
+  function spawn(x, z, yaw) { boost.reset(); const y = ctx.terrain.groundAt(x, z).y; player.pos.set(x, y, z); Object.assign(S, { v: 0, rate: 0, tx: 0, yaw, y, vy: 0, steer: 0, lean: 0, pitch: 0, air: false, wet: 0 }); Object.assign(safe, { x, z, yaw, t: 0 }); cam.init = false; cam.yaw = cam.pitch = 0; player.heading = yaw; pose(0); }
 
   // ---------- riding ----------
   const pad = () => { for (const p of navigator.getGamepads?.() || []) if (p) return p; return null; };
@@ -51,8 +51,11 @@ export function createGame(ctx, q) {
     if (axes.brake && !axes.go && v < .05) v += (-1.1 - v) * damp(4, dt); // walk it backwards
     else if (v < 0 && !axes.brake) v = Math.abs(f) < 200 && !axes.go ? 0 : v; v = clamp(v, -1.3, 22);
     // steering: bars at low speed, lean at high speed
-    const max = Math.min(1.05, G * Math.tan(.62) / Math.max(1, Math.abs(v))) * (axes.sprint ? .8 : 1), want = axes.x * max * clamp(Math.abs(v) / 1.6, 0, 1) * Math.sign(v || 1); S.rate = (S.rate || 0) + (want - (S.rate || 0)) * damp(axes.x ? 4.5 : 7, dt); S.yaw = wrap(S.yaw + S.rate * dt);
-    S.steer += (clamp(S.rate * 1.065 / Math.max(1.2, Math.abs(v)), -.6, .6) - S.steer) * damp(10, dt);
+    // The tightest turn is a circle of 1.3 m at walking pace, 3.5 m at 22 km/h, 6 m at 32 km/h (a street corner at cruising speed), 15 m at 54 km/h;
+    // a little wider while sprinting, tighter with the hard brake on. Keys wind the bars on within a fifth of a second, so a tap only corrects.
+    const full = axes.x, held = Math.abs(full) > .99; S.tx = S.tx || 0; if (held && Math.abs(S.tx) < 1 || S.tx * full < 0) S.tx = clamp(S.tx + Math.sign(full) * (S.tx * full < 0 ? 14 : 5) * dt, -1, 1); else S.tx = held ? full : Math.abs(full) < Math.abs(S.tx) ? S.tx + (full - S.tx) * damp(16, dt) : full;
+    const tight = (1.3 + .06 * v * v) * (axes.hard ? .75 : axes.sprint && v > 6 ? 1.15 : 1), want = S.tx * v / tight; S.rate = (S.rate || 0) + (want - (S.rate || 0)) * damp(11, dt); S.yaw = wrap(S.yaw + S.rate * dt);
+    S.steer += (clamp(S.rate * 1.065 / Math.max(1.2, Math.abs(v)), -.72, .72) - S.steer) * damp(10, dt);
     let nx = P.x + Math.sin(S.yaw) * v * dt, nzz = P.z - Math.cos(S.yaw) * v * dt; const m = ctx.data.meta; nx = clamp(nx, m.x0 + 25, m.x1 - 25); nzz = clamp(nzz, m.z0 + 25, m.z1 - 25);
     // steep faces and walls
     const high = (a, d) => ctx.terrain.groundAt(nx + Math.sin(a) * d, nzz - Math.cos(a) * d, S.y).y - S.y > .62, dir = S.yaw + (v < 0 ? Math.PI : 0);
@@ -70,7 +73,7 @@ export function createGame(ctx, q) {
     // legs
     const pedal = axes.go && !S.air, cad = Math.min(11.5, Math.abs(v) / (v < 4 ? 1.0 : v < 7 ? 1.05 + (v - 4) * .1 : 1.35)); S.cad = (S.cad || 0) + ((pedal ? Math.max(2.2, cad) : 0) - (S.cad || 0)) * damp(pedal ? 6 : 9, dt); S.crank += S.cad * dt; S.wheel += v * dt / bike.WR;
     S.effort += (((pedal ? .55 + .45 * axes.sprint + clamp(grade * 4, 0, .5) : 0)) - S.effort) * damp(4, dt); S.stand += ((pedal && (axes.sprint && v < 9 || grade > .07 || boost.left) ? 1 : 0) - S.stand) * damp(3.5, dt); S.foot += ((Math.abs(v) < .35 && !axes.go ? 1 : 0) - S.foot) * damp(7, dt);
-    S.lean += (Math.atan(Math.abs(v) * S.rate / G) * (v < 0 ? 0 : 1) - S.foot * .15 - S.lean) * damp(8, dt); odo += Math.abs(v) * dt; player.speed = v; player.heading = S.yaw; P.y = S.y;
+    S.lean += (.72 * Math.tanh(Math.atan(Math.abs(v) * S.rate / G) / .72) /* never flat on the road */ * (v < 0 ? 0 : 1) - S.foot * .15 - S.lean) * damp(8, dt); odo += Math.abs(v) * dt; player.speed = v; player.heading = S.yaw; P.y = S.y;
     sound.update(dt, { speed: Math.abs(v), rough, coasting: !pedal && !S.air, traffic: Math.min(1, (ctx.cars.nearbyVehicles?.(P.x, P.z, 60)?.length || 0) / 12) });
   }
   function pose() { bike.root.position.set(player.pos.x, S.y + S.jolt * .3, player.pos.z); bike.root.rotation.set(S.pitch, -S.yaw, 0); bike.pose({ crank: S.crank, wheel: S.wheel, steer: S.steer, lean: S.lean, effort: S.effort, stand: S.stand, look: clamp((S.rate || 0) * .5, -.5, .5), foot: S.foot }); }
@@ -79,9 +82,9 @@ export function createGame(ctx, q) {
   const v1 = new THREE.Vector3(), v2 = new THREE.Vector3();
   function follow(dt) {
     const fast = clamp(Math.abs(S.v) / 14, 0, 1); cam.idle += dt; if (cam.idle > 2.2 && Math.abs(S.v) > 1.5) { cam.yaw += -cam.yaw * damp(2, dt); cam.pitch += -cam.pitch * damp(2, dt); } bike.setFirstPerson(cam.mode === 1);
-    if (cam.mode === 1) { bike.root.updateMatrixWorld(); v1.copy(bike.eye); v1.y += S.stand * .06 + Math.sin(S.crank * 2) * .008 * S.effort; bike.lean.localToWorld(v1); camera.position.copy(v1); camera.position.y += S.jolt * .35; camera.rotation.set(S.pitch * .6 - .2 + cam.pitch, -S.yaw - (S.rate || 0) * .22 + cam.yaw, -S.lean * .5, 'YXZ'); }
+    if (cam.mode === 1) { bike.root.updateMatrixWorld(); v1.copy(bike.eye); v1.y += S.stand * .06 + Math.sin(S.crank * 2) * .008 * S.effort; bike.lean.localToWorld(v1); camera.position.copy(v1); camera.position.y += S.jolt * .35; camera.rotation.set(S.pitch * .6 - .2 + cam.pitch, -S.yaw - clamp((S.rate || 0) * .2, -.28, .28) + cam.yaw, -S.lean * .5, 'YXZ'); }
     else {
-      if (!cam.init) cam.h = S.yaw; cam.h = wrap(cam.h + wrap(S.yaw - cam.h) * damp(3.6 + fast * 2, dt)); const a = cam.h - cam.yaw, up = .27 - cam.pitch, D = cam.dist + fast * .7 + boost.level * .35, tx = player.pos.x, tz = player.pos.z, ty = S.y + 1.28; let d = D;
+      if (!cam.init) cam.h = S.yaw; cam.h = wrap(cam.h + wrap(S.yaw - cam.h) * damp(5 + fast * 1.5, dt)); const a = cam.h - cam.yaw, up = .27 - cam.pitch, D = cam.dist + fast * .7 + boost.level * .35, tx = player.pos.x, tz = player.pos.z, ty = S.y + 1.28; let d = D;
       const dx = -Math.sin(a) * Math.cos(up), dz = Math.cos(a) * Math.cos(up), dy = Math.sin(up); for (let k = 1.2; k <= D; k += .35) if (ctx.buildings.collide(tx + dx * k, tz + dz * k, .25, ty + dy * k)) { d = Math.max(1.1, k - .4); break; } cam.d = cam.init ? cam.d + (d - cam.d) * damp(d < cam.d ? 14 : 3, dt) : d;
       v1.set(tx + dx * cam.d, ty + dy * cam.d, tz + dz * cam.d); const g = ctx.terrain.groundAt(v1.x, v1.z, S.y + .3).y + .35; if (v1.y < g) v1.y = g; cam.sy = cam.init ? cam.sy + (v1.y - cam.sy) * damp(14, dt) : v1.y; camera.position.set(v1.x, cam.sy, v1.z); v2.set(tx + Math.sin(a) * 2.2, S.y + 1.22, tz - Math.cos(a) * 2.2); camera.up.set(0, 1, 0); camera.lookAt(v2); camera.rotateZ(-S.lean * .12); cam.init = true;
     }
