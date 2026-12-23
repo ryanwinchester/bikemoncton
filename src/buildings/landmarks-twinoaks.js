@@ -13,9 +13,10 @@ export const TWINOAKS = [
   vol(T, G.box(1, 38, -44, -14.9), fy, y0, 8.4, { layer: L.METAL, col: WH, win: 0 }, { par: .3, cope: 0xd3d6d5, roof: 0xb9b9b4, hvac: 4 });
   vol(T, G.box(37.9, 66, -40, -29.9), fy, y0, 7.6, { layer: L.METAL, col: WH, win: 0 }, { par: .3, roof: 0xb9b9b4 });
   const g = G.box(37, 64, -30, -2.2), t = G.box(34, 66, -30, 0); vol(T, g, fy, y0, 4.3, e => Math.abs(dot(e, U)) > .8 || dot(e, S) > .8 ? { layer: 0, col: 0x33383b, trim: 0x33383b, win: N.CURTAIN, bay: 2.2, fh: 4.3, glass: 170 } : { layer: L.BRICK, col: CH, win: 0 }, { noRoof: 1 });
-  vol(T, t, fy, 4.2, 10.2, e => dot(e, S) > .8 || dot(e, U) > .8 ? { layer: 0, col: GL, trim: 0xd9e0e2, win: N.CURTAIN, bay: 1.35, fh: 3, glass: 90, y: 4.2 } : { layer: L.METAL, col: WH, win: 0, y: 4.2 }, { par: .2, cope: 0xd3d9da, roof: 0xb9b9b4, hvac: 3 }); { B.mat(0, 0xc9ccca); B.cap(t.poly, fy + 4.2, null, true); }
+  vol(T, t, fy, 4.2, 10.2, e => dot(e, S) > .8 || dot(e, U) > .8 ? { layer: 0, col: GL, win: 0, y: 4.2 } : { layer: L.METAL, col: WH, win: 0, y: 4.2 }, { par: .2, cope: 0xd3d9da, roof: 0xb9b9b4, hvac: 3 }); { B.mat(0, 0xc9ccca); B.cap(t.poly, fy + 4.2, null, true); }
   const f = best(t, S), a = dot({ nx: f.dx, nz: f.dz }, U) > 0 ? u => u - 34 : u => f.l - (u - 34); K.put(f, a(50), 29, 6.1, 1.9, .03, 0x6e838c, 0, 0, 190); for (let i = 0; i < 20; i++) K.put(f, a(36.3 + i * 1.45), .07, 6.1, 1.9, .05, 0xd9e0e2); K.put(f, a(36), 4, 4.2, 6.6, .12, WH, L.METAL);
   sign(T, f, a(61.8), fy + 8.8, 5.6, 1.5, 'YMCA', { d: .1, fg: '#b8292c' }); { const e = best(t, U); K.put(e, e.l / 2, e.l - 3, 6.1, 1.9, .03, 0x6e838c, 0, 0, 190); sign(T, e, dot({ nx: e.dx, nz: e.dz }, S) > 0 ? e.l - 4 : 4, fy + 8.8, 5.6, 1.5, 'YMCA', { d: .1, fg: '#b8292c' }); }
+  for (const e of t) if (dot(e, S) > .8 || dot(e, U) > .8) { const n = Math.round(e.l / 1.45); for (let i = 1; i < n; i++) K.put(e, e.l * i / n, .06, 4.2, 6.1, .04, 0x94a4ab); for (const y of [6.05, 8]) K.put(e, e.l / 2, e.l, y, .07, .06, 0x94a4ab); } // frosted panels between thin bars
   // steel posts under the glass box
   for (const u of [39, 47.5, 56, 64.8]) { const p = G.at(u, -.6); B.mat(0, 0x8f9496); B.tube(p[0], p[1], lo - .3, fy + 4.2, .14, .14, 8); }
   // red eave from the west end across the entrance, timber underneath

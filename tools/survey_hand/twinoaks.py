@@ -43,7 +43,7 @@ SEEN = {
 672584685: (h('97a2ac', 'new2', '464a51', 'full', 3.4, xg=1, shut='2f343b'), 2, 'two-storey house with garage', S, 'high', 'grey-blue'),
 672585715: (h('e2d6b2', 'new2', '6a4b38', 'full', 3.4, win=4), 2, 'two-storey house with garage', S, 'high', 'brown roof, bay window'),
 672585976: (h('8c9296', 'cape', '54463f', 'full', dorm='gable', shut='4a5058'), 1.5, 'house', S, 'high', 'dark veranda'),
-672584449: (h('f1f1ec', 'new2', '35363a', 'stoop', 3.4, shut='2c2e31'), 2, 'white house with columns', S, 'high', 'portico on four columns two storeys high, the one everybody notices'),
+672584449: (h('f1f1ec', 'new2', '35363a', 'stoop', shut='2c2e31', grp=0), 2, 'white house with columns', S, 'high', 'portico on four columns two storeys high, the one everybody notices'),
 672585458: (h('b6b5ae', 'new2', '3d3e42', 'full', 5.6, xg=1, shut='33373c', win=4), 2, 'two-storey house with double garage', S, 'high', 'veranda with white rail, gable field over the garage'),
 672584579: (h('8d8f8c', 'bung', '47474b', 'hood', 3.4, xg=2, win=4, stone='7b7872', rs=.75), 1, 'bungalow with stone front', S, 'high', 'arched window in a stone gable, birches'),
 672585046: (h('99a3aa', 'cape', '3f4246', 'part', 5.6), 1.5, 'house', S, 'medium', 'half hidden by tall trees'),
@@ -114,4 +114,7 @@ def frontwall(i): # longest wall that looks at the road
         d0, d1 = side(mx, mz)[0], side(mx+nx*3, mz+nz*3)[0]; s = l+(d0-d1)*3-d0*.4
         if d0-d1 > 2 and (best is None or s > best[0]): best = (s, mx, mz, math.degrees(math.atan2(nx, -nz)) % 360, l)
     return best[1:]
-x, z, y, l = frontwall(672584449); OBJECTS.append(dict(k='porch', x=round(x, 2), z=round(z, 2), yaw=round(y, 1), w=round(min(l, 7.2), 1), d=1.9, y=.35, top=5.95, c='f4f4f0', rc='35363a'))
+x, z, y, l = frontwall(672584449); a = math.radians(y); nx, nz = math.sin(a), -math.cos(a); dx, dz = nz, -nx; W = min(l, 6.6)
+def bx(u, d, hl, hw, y0, hh, c, m='smooth'): OBJECTS.append(dict(k='box', x=round(x+dx*u+nx*d, 2), z=round(z+dz*u+nz*d, 2), yaw=round(y, 1), hl=hl, hw=hw, y=y0, h=hh, c=c, m=m))
+bx(0, .95, W/2, .95, -.4, .75, 'b5b2aa', 'precast'); bx(0, .95, W/2, .95, 5.6, .5, 'f4f4f0')
+for k in (-1, -.34, .34, 1): bx(k*(W/2-.25), 1.65, .17, .17, .3, 5.35, 'f4f4f0')

@@ -20,6 +20,8 @@ export function fixKillam(d) {
     [-3022, -2992, 8.8, 15.8], [-3047, -3027, -8.8, -28], [-3352, -3328, -9.6, -30], [-3556, -3531, -9.6, -30], [-3530, -3508, -9.6, -17.6], [-2660, -2645, -8.6, -13.6]]; // Greco, the shops of the north side
   for (const l of lot) KIL_LOTS.push(strip(...l));
   d.lines.push({ id: 9800900, p: strip(-3950, -3836, 9.2, 9.2).slice(0, 12), t: { barrier: 'fence', fence_type: 'chain_link', height: '2' } }); // lorry park
+  // shops the survey read off their signs and the map lacks, so that the rooms behind the glass are furnished for them
+  [['Indian Restaurant', -2664, -1396, { amenity: 'restaurant' }], ["Chubby's Variety", -3032, -1149, { shop: 'convenience' }], ['AK Convenience', -3527, -917, { shop: 'convenience' }], ['AVER', -3750, -835, { shop: 'variety_store' }], ['The Fireplace Store', -3259, -970, { shop: 'fireplace' }], ['Lawsons Home Center', -3285, -975, { shop: 'appliance' }]].forEach(([name, x, z, t], i) => d.points.push({ id: 9800950 + i, x, z, t: { ...t, name } }));
   // second, lower line of poles with telephone cables on the north side
   const close = (p, x, z, m) => { for (let i = 0; i < p.length - 2; i += 2) { const dx = p[i + 2] - p[i], dz = p[i + 3] - p[i + 1], l2 = dx * dx + dz * dz || 1; let t = ((x - p[i]) * dx + (z - p[i + 1]) * dz) / l2; t = t < 0 ? 0 : t > 1 ? 1 : t; if (Math.hypot(p[i] + dx * t - x, p[i + 1] + dz * t - z) < m) return true; } return false; };
   const side = d.roads.filter(r => r.car && r.name !== 'Promenade Killam Drive' && r.p[0] > -4700 && r.p[0] < -2400 && r.p[1] > -1700 && r.p[1] < -500);
