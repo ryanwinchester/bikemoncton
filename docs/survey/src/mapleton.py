@@ -49,5 +49,5 @@ street = {
  'poles': 'Wooden poles with lamps and heavy wires: EAST side from Mountain Road to Plaza Boulevard, WEST side from Plaza Boulevard to Millennium Boulevard (a second line stands east by the Home Depot), EAST side again from there to the Trans-Canada. Steel lamps stand on the other side north of Trinity Drive.',
  'ground': 'The old warehouse store stands 6-8 m above the road on the west side, 500 Mapleton 4 m; Wyse Street shops lie 4-5 m below it on the east side behind a guardrail.',
  'planting': 'Few street trees. Maples by the white apartments, scrub before Plaza Boulevard on the west side, dense mixed wood on the west side from the creek to Cabela Court.',
- 'signs': 'About 35 pylons and boards, see tools/survey_hand/mapleton.py.'}
+ 'signs': '32 pylons and boards, see tools/survey_hand/mapleton.py.'}
 W.save('mapleton', {'seen': len([q for q in b if q['confidence'] != 'low']), 'total': 106, 'years': '2017-04 and 2017-09, 2018-08, 2019-06, 2019-11 (KartaView); 2020s listings and company pages', 'gaps': ['everything north of the Queensway Drive roundabout but one listing', 'car park side of Home Depot, Value Village and Princess Auto', 'Wyse Street except the road side', 'U-Haul signs of 2023, Kent, Holiday Inn Express from the road'], 'colour_note': 'by eye; April 2017 pictures are overcast'}, b, street)

@@ -17,3 +17,6 @@ Generic green-topped sheds for every big store, a six-storey white office at 585
 
 ## Not seen
 The upper road beyond the roundabout (houses there use ordinary shares), Wyse Street's inner side, Kent, the signs U-Haul put up in 2023. Placeholders say so in their notes.
+
+## Built (December 2026)
+`src/core/mapleton.js` (frame, widths, medians, sidewalks to the kerb, terraces, lots, planting, poles, steel lamps), `src/buildings/landmarks-mapleton.js` (8 landmarks, 0.6-4.5k triangles each), `tools/survey_hand/mapleton.py` (everything else and the signs). The terraces shift three things together: `heightGrid`, the ground module's own grid (`data.liftGround`) and the solved road heights (`data.lift`).
