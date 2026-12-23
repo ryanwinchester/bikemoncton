@@ -75,6 +75,11 @@ export class FleetRenderer {
   begin() {
     const cam = this.ctx.camera; cam.updateMatrixWorld(); this.fr.setFromProjectionMatrix(this.pm.multiplyMatrices(cam.projectionMatrix, cam.matrixWorldInverse)); this.k = (62 / cam.fov); this.cx = cam.position.x; this.cy = cam.position.y; this.cz = cam.position.z; for (let i = 0; i < 2; i++) { const R = this.R; if (this.cnt[i] > this.max[i]) R[i] *= Math.max(.8, Math.sqrt(this.max[i] / this.cnt[i])); else if (this.cnt[i] < this.max[i] * .85) R[i] = Math.min(this.M[i], R[i] * 1.01); this.cnt[i] = 0; } for (const m of this.meshes) m.count = 0; // crowded lots: keep only the closest few in full detail
   }
+  // a whole block of parked cars at once: is any of it near enough, and in view or close by? (the same tests add() makes for each car)
+  lot(o) {
+    const l = o.list; if (!l.length) return false; let b = o.ball; if (!b) { const lo = [1e9, 1e9, 1e9], hi = [-1e9, -1e9, -1e9]; for (const e of l) for (let k = 0; k < 3; k++) { const v = e.m[12 + k]; lo[k] = Math.min(lo[k], v); hi[k] = Math.max(hi[k], v); } b = o.ball = [(lo[0] + hi[0]) / 2, (lo[1] + hi[1]) / 2, (lo[2] + hi[2]) / 2, Math.hypot(hi[0] - lo[0], hi[1] - lo[1], hi[2] - lo[2]) / 2 + 12]; }
+    const dx = b[0] - this.cx, dy = b[1] - this.cy, dz = b[2] - this.cz, d = Math.sqrt(dx * dx + dy * dy + dz * dz) - b[3]; if (d / this.k > this.R[2]) return false; if (d / this.k <= 45) return true; this.sph.center.set(b[0], b[1] + 1, b[2]); this.sph.radius = b[3]; return this.fr.intersectsSphere(this.sph);
+  }
   // e: { f: fleet entry, m: Float32Array(16) world matrix, col: [r,g,b,metal], sig: [brake,left,right,drl], plate, roll, steer, wk }
   add(e) {
     const m = e.m, f = e.f, dx = m[12] - this.cx, dy = m[13] - this.cy, dz = m[14] - this.cz, d = Math.sqrt(dx * dx + dy * dy + dz * dz) / this.k, R = this.R, l = f.len * .5; if (d - l > R[2]) return;

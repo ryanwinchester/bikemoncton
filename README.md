@@ -45,3 +45,9 @@ Tree cover: © ESA WorldCover project 2021 (CC BY 4.0), contains modified Copern
 
 Building appearance surveyed from KartaView contributors' street imagery (CC BY-SA), with Mapillary, Wikimedia Commons, the Canadian Register of
 Historic Places and the other sources listed in `docs/survey`. The images themselves are not included.
+
+## Keeping it fast
+
+- `public/terrain/far.binz` and `floors.binz` hold the distant ground and every building's floor level, worked out ahead of time. Run `python3 tools/bake.py` (dev server running) after changing roads, lots, water or building plans. A forgotten bake is noticed when the game loads (a console warning) and only costs loading time.
+- `src/core/workshop.js` starts background threads as soon as the page opens: textures, trees, cars and people are made there, and on computers the ground is built there too (`src/terrain/worker.js`). Everything still works without them.
+- Press F while riding to see frames per second, draw calls, and processor and graphics time.

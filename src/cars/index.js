@@ -22,7 +22,7 @@ export async function create(ctx) {
   const jumped = () => { const p = ctx.player.pos, j = Math.abs(p.x - lx) + Math.abs(p.z - lz) > 250; lx = p.x; lz = p.z; return j; };
   const draw = () => {
     signs.uT.value = traffic.t % 86400; R.begin(); const L = traffic.cars; for (let i = 0; i < L.length; i++) { const c = L[i]; c.roll = c.odo / c.f.wr % 6.2831853; R.add(c); if (c.tr) { c.tr.roll = c.roll; R.add(c.tr); } }
-    for (const o of parked.live) { const l = o.list; for (let i = 0; i < l.length; i++) R.add(l[i]); } R.end();
+    for (const o of parked.live) { const l = o.list; if (!R.lot(o)) continue; for (let i = 0; i < l.length; i++) R.add(l[i]); } R.end();
   };
   const hit = (v, x, z, r, y, best, th = v.h, vx = v.x, vz = v.z, len = v.len, wid = v.wid) => { if (y !== undefined && Math.abs(v.y - y) > 2.6) return best; const dx = x - vx, dz = z - vz, hl = len / 2, hw = wid / 2; if (dx * dx + dz * dz > (hl + 1.5 + r) ** 2) return best; const s = Math.sin(th), c = Math.cos(th), f = dx * s - dz * c, u = dx * c + dz * s, ef = hl + r - Math.abs(f), eu = hw + r - Math.abs(u); if (ef <= 0 || eu <= 0) return best; const d = Math.min(ef, eu); if (best && best.depth >= d) return best; const o = best || {}; o.depth = d; o.vehicle = v; if (eu < ef) { const g = u < 0 ? -1 : 1; o.nx = c * g; o.nz = s * g; } else { const g = f < 0 ? -1 : 1; o.nx = s * g; o.nz = -c * g; } return o; };
   const api = {

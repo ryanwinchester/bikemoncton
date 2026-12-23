@@ -11,11 +11,11 @@ export const smooth = (a, b, x) => { x = (x - a) / (b - a); x = x < 0 ? 0 : x > 
 
 // ids filed under every cell their box touches
 export class Hash {
-  constructor(cell) { this.c = cell; this.m = new Map(); this.stamp = new Map(); this.n = 0; }
-  add(x0, z0, x1, z1, pad, id) { const c = this.c, a1 = Math.floor((Math.max(x0, x1) + pad) / c), b0 = Math.floor((Math.min(z0, z1) - pad) / c), b1 = Math.floor((Math.max(z0, z1) + pad) / c);
+  constructor(cell) { this.c = cell; this.m = new Map(); this.seen = new Int32Array(64); this.turn = 0; }
+  add(x0, z0, x1, z1, pad, id) { if (id >= this.seen.length) { const s = new Int32Array(id * 2); s.set(this.seen); this.seen = s; } const c = this.c, a1 = Math.floor((Math.max(x0, x1) + pad) / c), b0 = Math.floor((Math.min(z0, z1) - pad) / c), b1 = Math.floor((Math.max(z0, z1) + pad) / c);
     for (let a = Math.floor((Math.min(x0, x1) - pad) / c); a <= a1; a++) for (let b = b0; b <= b1; b++) { const k = a * 65536 + b; let v = this.m.get(k); if (!v) this.m.set(k, v = []); v.push(id); } }
   at(x, z) { return this.m.get(Math.floor(x / this.c) * 65536 + Math.floor(z / this.c)) || NONE; }
-  box(x0, z0, x1, z1) { const c = this.c, s = new Set(); for (let a = Math.floor(x0 / c); a <= Math.floor(x1 / c); a++) for (let b = Math.floor(z0 / c); b <= Math.floor(z1 / c); b++) { const v = this.m.get(a * 65536 + b); if (v) for (const i of v) s.add(i); } return s; }
+  box(x0, z0, x1, z1) { const c = this.c, out = [], S = this.seen, turn = ++this.turn, a1 = Math.floor(x1 / c), b0 = Math.floor(z0 / c), b1 = Math.floor(z1 / c); for (let a = Math.floor(x0 / c); a <= a1; a++) for (let b = b0; b <= b1; b++) { const v = this.m.get(a * 65536 + b); if (v) for (let k = 0; k < v.length; k++) { const i = v[k]; if (S[i] !== turn) { S[i] = turn; out.push(i); } } } return out; } // every id once
 }
 const NONE = [];
 export const STREET = 0, SERVICE = 1, RAIL = 2;
