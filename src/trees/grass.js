@@ -7,7 +7,7 @@ import { grassTuft } from './furniture.js';
 import { L } from './textures.js';
 import { U, plantMaterial } from './materials.js';
 import { fbm, noise, T } from './geo.js';
-import { mown } from './survey.js';
+import { mown, RYAN } from './survey.js';
 
 const S = 9; // floats per tuft: x y z height, r g b range, width
 export function createGrass(ctx, geo, place) {
@@ -16,7 +16,7 @@ export function createGrass(ctx, geo, place) {
   mk('lawn', L.lawn, low ? 6000 : 20000, 2, .25); mk('rough', L.grass, low ? 6000 : 17000, 3, .12); mk('marsh', L.marsh, low ? 5000 : 15000, 3, .1); mk('wild', L.wild, 4000, 3, .1); mk('fern', L.fern, low ? 2600 : 7000, 2, .3);
   const urban = (x, z, c) => c === LC.residential || c === LC.park || c === LC.industrial || c === LC.cemetery || c === LC.pitch || c === LC.paved || c === LC.building || c === LC.road || c === LC.path;
   // 1 mown, 2 rough, 3 salt marsh, 0 none
-  function kind(x, z) { const k = kind0(x, z); return (k === 2 || k === 3 && data.demAt(x, z) > 7.2) && mown(x, z) ? 1 : k; }
+  function kind(x, z) { const k = kind0(x, z); return (k === 2 || k === 3 && data.demAt(x, z) > 7.2) && mown(x, z) ? 1 : k === 1 && (RYAN.scrub(x, z) || RYAN.birch(x, z)) ? 2 : k; }
   function kind0(x, z) { const c = lc(x, z); if (c === LC.water || c === LC.sand || c === LC.rail || c === LC.pitch) return 0; if (c === LC.wetland) return data.demAt(x, z) < 12 ? 3 : 2; if (c === LC.scrub || c === LC.farmland) return 2; if (c === LC.wood) return 4; if (c === LC.park && geo.airport(x, z)) return 2; if (urban(x, z, c)) return 1; const b = geo.near(x, z, 34, T.building).d; if (b < 34 || place.age(x, z, null) > .55 && data.demAt(x, z) > 9) return 1; if (data.demAt(x, z) < 8.6 && geo.near(x, z, 60, T.water).d < 60) return 3; return geo.roads(x, z).road < 2.4 ? 1 : 2; }
   const ok = (x, z, any) => { const g = ctx.terrain.groundAt(x, z), t = g.type; return t === 'grass' || t === 'dirt' && (any || hashy(x, z) < .35) ? g.y : NaN; }, hashy = (x, z) => Math.abs(Math.sin(x * 127.1 + z * 311.7) * 43758.5453) % 1;
   const stream = (size, radius, build) => new ChunkStream({ size, radius, build: (a, b) => { const o = build(a, b); if (o) { o.traverse = null; dirty = true; } return o; }, dispose: () => { dirty = true; } }); let dirty = true;

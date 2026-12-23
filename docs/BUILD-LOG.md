@@ -7,3 +7,18 @@
 2026-12-22 AREA edward done: map facts only (no front garages)
 2026-12-22 AREA rural-estates done: nothing observed, left as generated
 2026-12-22 AREA avenir done: Avenir Centre, plaza, Hyatt Place, Dominion Public Building modelled; five- and four-lens signals, ladder crossings, slate lamps with banners
+2026-12-22 AREA mountain section 1 done
+2026-12-22 AREA mountain section 2 done
+2026-12-22 AREA mountain section 3 done
+2026-12-22 AREA mountain section 4 done
+2026-12-22 AREA mountain section 5 done
+2026-12-22 AREA mountain section 6 done
+2026-12-22 AREA mountain section 7 done
+2026-12-22 AREA mountain section 8 done
+2026-12-22 AREA ryan done: 8 of 8 entries, 10 m carriageway with continuous yellow line, sidewalks tight to the kerbs, school panels, open field, birch wall, semis, amber overhead signals, school sign, Wheeler fence (Horsman roundabout details not built; unseen parts only kept house-like)
+2026-12-22 AREA hildegard done: 45 of 45 entries (church hand-modelled), 63 unseen houses by the survey's shares, thicket and staked trees, pole line east, sidewalk at the kerb, fences, bike-lane signs, fire signals, wooden frames for steel towers by the curve
+2026-12-22 AREA salengro done: 7 of 7 entries (29 with raised stone basement, portico, low garage wing), 34 unseen houses from the street statistics, pole and hydrant placed, 3 driveways; general: wide new two-storey houses split into main block + low garage wing, grouped front windows, shallower roofs
+2026-12-22 AREA maplehurst done: 46 of 46 surveyed houses, 93 unseen ones by the survey's shares, new low-house builder (src/buildings/low.js), 9 m road without centre line, one straight sidewalk, main pole line south-east, trees and davit lamps toward Mountain Road, 41 drives to garage doors
+2026-12-22 AREA people done: src/people (skinned pedestrians, walk graph, signals, joggers, dogs, strollers, cyclists, patio guests); tools/people-{view,shot,soak}.py
+2026-12-22 AREA mountain done: 259 of 259 entries (St. Augustine's, Notre-Dame-de-Grâce and Resurgo hand-modelled), 91 unseen houses by the survey's shares, 4 lanes with one yellow line, sidewalks at the kerb, steel lamps, pole lines, front lots, about 230 framed pylon signs, grass banks at Wheeler
+2026-12-22 AREA amiens done: 17 of 17 entries, 32 unseen houses from the street statistics, 46 driveways to real garage doors (one pale concrete), garage wings, corner porches and placed gables (src/buildings/fronts.js), poles on the SW side in the south, guardrails at Ryan Street, wood on the east side, gravel patch at the end

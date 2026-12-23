@@ -79,7 +79,7 @@ export class FleetRenderer {
   add(e) {
     const m = e.m, f = e.f, dx = m[12] - this.cx, dy = m[13] - this.cy, dz = m[14] - this.cz, d = Math.sqrt(dx * dx + dy * dy + dz * dz) / this.k, R = this.R, l = f.len * .5; if (d - l > R[2]) return;
     this.sph.center.set(m[12], m[13] + 1, m[14]); this.sph.radius = l + 1; const vis = this.fr.intersectsSphere(this.sph); if (!vis && d > 45) return; // behind us, but its shadow may show
-    const L = d - l < R[0] ? 0 : d - l < R[1] ? 1 : 2; if (L < 2) this.cnt[L]++; const M = f.mesh[L], i = M.count; if (i >= M.cap) return; M.count = i + 1;
+    const L = d - l < R[0] * (e.near || 1) ? 0 : d - l < R[1] * (e.near ? .4 : 1) ? 1 : 2; if (L < 2) this.cnt[L]++; const M = f.mesh[L], i = M.count; if (i >= M.cap) return; M.count = i + 1;
     M.instanceMatrix.array.set(m, i * 16); M.iCol.array.set(e.col, i * 4); M.iSig.array.set(e.sig, i * 4);
     if (d < 260) this.blob(e);
     if (L === 0) this.near(e);

@@ -1,0 +1,7630 @@
+{
+ "area": "mountain",
+ "coverage": {
+  "seen": 259,
+  "total": 415,
+  "years": "2017 (Apr, Aug, Sep), 2019 (Nov); 4 post-2019 apartment blocks from undated listing pages",
+  "sources": "KartaView public sequences 121312, 162366, 121310, 510501, 2058930, 2051378, 556911, 162418, 121831, 589227, 121829 (CC BY-SA); building pages on liv.rent, rentcafe.com, apartments.com, rentnorthview.com",
+  "gaps": [
+   "Emma Place, 1321 Mountain Rd (825933194, 6 storeys per OSM): the pages opened show only interiors; built after the 2017 pictures, when a tan gabled motel stood there",
+   "555592834 (Church/Henry corner) seen only under construction, wall finish unknown",
+   "IHOP 758456497, Burger King/KFC 656303674 and other post-2017 buildings at the motorway: not seen",
+   "Most footprints more than 30 m behind the front row, side-street houses in the 45 m band",
+   "South houses x -6800..-7170 stand behind spruces and were not visible",
+   "Northwest Centre front, NBCC and Trinity plaza fronts only partly seen; no clear picture",
+   "Mapillary was opened at Church Street only (June 2015 picture, not used)",
+   "archello.com asked for a human check and was left alone; four listing or landlord pages were gone"
+  ],
+  "colour_note": "colours and heights by eye. Aug 2017 pictures (510501) have a teal cast, corrected by eye; Sep 2017 and Nov 2019 are backlit; tenants are of 2017, OSM names win"
+ },
+ "sections": [
+  {
+   "section": 1,
+   "name": "Downtown end",
+   "x_from": 400,
+   "x_to": -500,
+   "complete": true,
+   "buildings_recorded": 34,
+   "high_confidence": 22,
+   "footprints_within_45m": 68,
+   "of_those_recorded": 34,
+   "of_those_in_other_surveys": 0,
+   "street_look": "2 lanes, single yellow line, houses 3-6 m from the sidewalk, small shops in houses, gaps used as gravel lots",
+   "view": "rail-bridge dip at x -20 beside the long dark church range; open lawn and rows of white boulders in front of Alcorn Manor",
+   "trees": "scattered big old maples in front yards",
+   "parking": "beside houses, one shop lot at x -350",
+   "dates": "Apr 2017"
+  },
+  {
+   "section": 2,
+   "name": "Old houses, shops and St Augustine's",
+   "x_from": -500,
+   "x_to": -1560,
+   "complete": true,
+   "buildings_recorded": 44,
+   "high_confidence": 32,
+   "footprints_within_45m": 84,
+   "of_those_recorded": 43,
+   "of_those_in_other_surveys": 0,
+   "street_look": "4 lanes begin near x -550; mix of 2-3 storey houses, small brick shops at the sidewalk, 3-4 storey brick apartments on banks",
+   "view": "the 7-storey block at -1172 and St Augustine's green copper spire close the view both ways; curved steel lamp posts on the south side from about x -1200",
+   "trees": "few, large; none in a row",
+   "parking": "small lots between buildings",
+   "dates": "Apr 2017"
+  },
+  {
+   "section": 3,
+   "name": "Mid-street strip to Killam",
+   "x_from": -1560,
+   "x_to": -2640,
+   "complete": true,
+   "buildings_recorded": 45,
+   "high_confidence": 39,
+   "footprints_within_45m": 59,
+   "of_those_recorded": 45,
+   "of_those_in_other_surveys": 0,
+   "street_look": "1-storey shops, 3-4 storey flat-roofed brick apartments, banks; lots in front of about half",
+   "view": "second church with a thin green spire at -2499; steel lamp posts on the south side",
+   "trees": "almost none; pollarded tree at (-2330,-1395)",
+   "parking": "lots to the sidewalk",
+   "dates": "Apr 2017"
+  },
+  {
+   "section": 4,
+   "name": "Fast food and motel, Killam to Mapleton",
+   "x_from": -2640,
+   "x_to": -3560,
+   "complete": true,
+   "buildings_recorded": 31,
+   "high_confidence": 24,
+   "footprints_within_45m": 41,
+   "of_those_recorded": 29,
+   "of_those_in_other_surveys": 0,
+   "street_look": "fast food boxes, garages, one motel, a school with a lawn; everything 1 storey, 12-25 m back",
+   "view": "dense pylon signs and wires",
+   "trees": "few; maples at the school",
+   "parking": "asphalt in front everywhere, narrow grass strip or none",
+   "dates": "Apr and Aug 2017"
+  },
+  {
+   "section": 5,
+   "name": "Big boxes, Mapleton to Wheeler",
+   "x_from": -3560,
+   "x_to": -4500,
+   "complete": true,
+   "buildings_recorded": 31,
+   "high_confidence": 20,
+   "footprints_within_45m": 36,
+   "of_those_recorded": 30,
+   "of_those_in_other_surveys": 0,
+   "street_look": "wide: 4 lanes + turn pockets; big lots; bungalows used as shops on the north side x -3720..-3960; car rows with banners x -4180..-4260",
+   "view": "Wheeler overpass ahead",
+   "trees": "spruces at Walker/NBCC corner; NBCC lawn with round maples",
+   "parking": "40-120 m deep lots",
+   "dates": "Apr and Aug 2017, Nov 2019"
+  },
+  {
+   "section": 6,
+   "name": "Trinity, Hildegard, Upland",
+   "x_from": -4500,
+   "x_to": -5300,
+   "complete": true,
+   "buildings_recorded": 29,
+   "high_confidence": 23,
+   "footprints_within_45m": 33,
+   "of_those_recorded": 26,
+   "of_those_in_other_surveys": 0,
+   "street_look": "4 lanes, shop row on the south at road level, plazas on a 1-2 m grass bank on the north; open field with chain-link fence on the north x -5080..-5230",
+   "view": "lattice telephone mast at about (-4900,-3480)",
+   "trees": "round maples along the brick furniture store; spruces near Upland",
+   "parking": "front lots",
+   "dates": "Aug-Sep 2017, Nov 2019"
+  },
+  {
+   "section": 7,
+   "name": "Suburban strip, Gorge/Evergreen, bungalows",
+   "x_from": -5300,
+   "x_to": -6600,
+   "complete": true,
+   "buildings_recorded": 34,
+   "high_confidence": 28,
+   "footprints_within_45m": 47,
+   "of_those_recorded": 32,
+   "of_those_in_other_surveys": 0,
+   "street_look": "low timber-look plazas to x -5700, signals at Evergreen and Gorge, then woods on the south side x -5930..-6060 and bungalows on lawns",
+   "view": "wooded ridge ahead",
+   "trees": "dense mixed wood on the south just west of Evergreen; dark pine row at -6380; poplar at -6480",
+   "parking": "front lots to -6100, then drives",
+   "dates": "Aug-Sep 2017"
+  },
+  {
+   "section": 8,
+   "name": "Woods, new apartments, hotels, casino",
+   "x_from": -6600,
+   "x_to": -9172,
+   "complete": true,
+   "buildings_recorded": 11,
+   "high_confidence": 4,
+   "footprints_within_45m": 45,
+   "of_those_recorded": 7,
+   "of_those_in_other_surveys": 8,
+   "street_look": "curving 4 lanes through hayfield (north) and spruce groups; new 5-6 storey apartments; hotels on lawns; casino on a terraced wall with black iron fence and grasses on the south",
+   "view": "tall yellow summer grass on the north x -6950..-7250; casino's long red roof",
+   "trees": "spruce clumps both sides x -6750..-7000, mixed wood on the south x -7450..-7600; spruces at the casino lights",
+   "parking": "behind banks",
+   "dates": "Aug 2017; Nov 2019 pictures mostly missing on the server",
+   "changes_2019": "by Nov 2019 double yellow centre lines, a white edge line and a painted BIKE LANE on the south side near the building supply store, about x -7330 (KartaView 2051378); extent not seen"
+  }
+ ],
+ "buildings": [
+  {
+   "osm": 297192297,
+   "x": 270,
+   "z": -692,
+   "name": "Resurgo Place",
+   "storeys": 3,
+   "type": "museum / transport centre",
+   "section": 1,
+   "cladding": {
+    "main": {
+     "mat": "stone panel",
+     "col": "#b5ab98"
+    },
+    "folded panels": {
+     "mat": "metal, copper-orange",
+     "col": "#b9773a"
+    },
+    "glass": {
+     "mat": "glass",
+     "col": "#59646b"
+    }
+   },
+   "roof": {
+    "form": "flat"
+   },
+   "facades_seen": [
+    "W",
+    "S",
+    "N"
+   ],
+   "height_m": 13,
+   "massing": "pale limestone base, orange-copper box above; west front has 5-6 tall narrow triangular folded copper panels leaning over triangular dark glass; a dark blue glass 3-storey entrance block framed in copper on the south side",
+   "ground_floor": "blank pale stone base, concrete stairs with grey steel rails on the north-west side",
+   "features": [
+    "name in small pale letters high on a grey panel and in dark letters on the stone wall by the stairs",
+    "two flagpoles",
+    "open paved lot west and south"
+   ],
+   "source": "KartaView 121312/408; KartaView 121312/410; KartaView 121312/407",
+   "imagery_date": "2017-04-13",
+   "confidence": "high"
+  },
+  {
+   "osm": 553292509,
+   "x": 320,
+   "z": -688,
+   "storeys": 1,
+   "type": "old meeting house / cottage",
+   "section": 1,
+   "cladding": {
+    "main": {
+     "mat": "clapboard",
+     "col": "#d9b04a"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#4a4541"
+   },
+   "facades_seen": [
+    "W",
+    "N"
+   ],
+   "windows": "tall white multi-pane sashes",
+   "features": [
+    "bare lawn with old trees in front",
+    "stone marker by the pavement"
+   ],
+   "note": "bright yellow; the only yellow building here",
+   "source": "KartaView 121312/411",
+   "imagery_date": "2017-04-13",
+   "confidence": "medium"
+  },
+  {
+   "osm": 553292359,
+   "x": 368,
+   "z": -717,
+   "storeys": 2,
+   "type": "house (flats)",
+   "section": 1,
+   "cladding": {
+    "main": {
+     "mat": "brick/clapboard, tan",
+     "col": "#a8784a"
+    }
+   },
+   "roof": {
+    "form": "hip",
+    "col": "#4b4440"
+   },
+   "windows": "two-storey bay windows with cream frames",
+   "features": [
+    "row of 3-4 big dark pines in the gap east of it"
+   ],
+   "source": "KartaView 121312/413",
+   "imagery_date": "2017-04-13",
+   "confidence": "medium"
+  },
+  {
+   "osm": 553292365,
+   "x": 328,
+   "z": -746,
+   "storeys": 2,
+   "type": "house",
+   "section": 1,
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#b3aea3"
+    }
+   },
+   "roof": {
+    "form": "hip",
+    "col": "#4c4a48"
+   },
+   "features": [
+    "small porch"
+   ],
+   "source": "KartaView 121312/410; KartaView 121312/408",
+   "imagery_date": "2017-04-13",
+   "confidence": "medium"
+  },
+  {
+   "osm": 553292287,
+   "x": 253,
+   "z": -747,
+   "storeys": 1,
+   "type": "house/shop",
+   "section": 1,
+   "cladding": {
+    "main": {
+     "mat": "shingle",
+     "col": "#7a4a38"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#eceae4"
+    }
+   },
+   "roof": {
+    "form": "front gable",
+    "col": "#4b4745"
+   },
+   "source": "KartaView 121312/408",
+   "imagery_date": "2017-04-13",
+   "confidence": "low"
+  },
+  {
+   "osm": 559786253,
+   "x": 236,
+   "z": -751,
+   "storeys": 2,
+   "type": "restaurant + flat",
+   "section": 1,
+   "cladding": {
+    "main": {
+     "mat": "clapboard",
+     "col": "#e6e4dd"
+    }
+   },
+   "roof": {
+    "form": "steep gable, two white gabled dormers to the street",
+    "col": "#2b2b2d"
+   },
+   "facades_seen": [
+    "S",
+    "W"
+   ],
+   "height_m": 8.5,
+   "ground_floor": "red sign boards on the east and south sides",
+   "source": "KartaView 121312/407; KartaView 121312/408; KartaView 121312/406",
+   "imagery_date": "2017-04-13",
+   "confidence": "high"
+  },
+  {
+   "osm": 553292269,
+   "x": 200,
+   "z": -761,
+   "storeys": 2,
+   "type": "house (flats)",
+   "section": 1,
+   "cladding": {
+    "main": {
+     "mat": "clapboard",
+     "col": "#e9e7e1"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#3a393a"
+   },
+   "massing": "long low white block, single-storey glazed porch on the west end",
+   "ground_floor": "small shop front with a blue fascia",
+   "source": "KartaView 121312/404; KartaView 121312/406",
+   "imagery_date": "2017-04-13",
+   "confidence": "medium"
+  },
+  {
+   "osm": 553292311,
+   "x": 153,
+   "z": -718,
+   "storeys": 3,
+   "type": "house (2.5 storeys)",
+   "section": 1,
+   "cladding": {
+    "main": {
+     "mat": "clapboard",
+     "col": "#52637a"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#e8e8e6"
+    }
+   },
+   "roof": {
+    "form": "front gable",
+    "col": "#3b3d42"
+   },
+   "facades_seen": [
+    "N",
+    "W"
+   ],
+   "massing": "gable to the street with TWO stacked full-width front porches: lower open with square white posts, upper glazed",
+   "features": [
+    "bare tree 8 m high beside it",
+    "low shed on the west side"
+   ],
+   "source": "KartaView 121312/404; KartaView 121312/405",
+   "imagery_date": "2017-04-13",
+   "confidence": "high"
+  },
+  {
+   "osm": 553292312,
+   "x": 109,
+   "z": -730,
+   "storeys": 2,
+   "type": "house",
+   "section": 1,
+   "cladding": {
+    "main": {
+     "mat": "clapboard",
+     "col": "#5e6266"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#eceae4"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#3e3f42"
+   },
+   "windows": "dark shutters on white sashes",
+   "ground_floor": "small glazed porch with a red-and-white striped sloping awning",
+   "facades_seen": [
+    "N",
+    "W"
+   ],
+   "source": "KartaView 121312/403; KartaView 121312/404",
+   "imagery_date": "2017-04-13",
+   "confidence": "high"
+  },
+  {
+   "osm": 553292264,
+   "x": 120,
+   "z": -764,
+   "storeys": 3,
+   "type": "house (2.5 storeys, flats)",
+   "section": 1,
+   "cladding": {
+    "main": {
+     "mat": "brick/clapboard, dark red",
+     "col": "#6d3029"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#e3e0d8"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#39363a"
+   },
+   "features": [
+    "tall red chimney",
+    "gabled door hood"
+   ],
+   "facades_seen": [
+    "S",
+    "W"
+   ],
+   "source": "KartaView 121312/402; KartaView 121312/403",
+   "imagery_date": "2017-04-13",
+   "confidence": "high"
+  },
+  {
+   "osm": 553292248,
+   "x": 102,
+   "z": -763,
+   "storeys": 2,
+   "type": "house",
+   "section": 1,
+   "cladding": {
+    "main": {
+     "mat": "clapboard",
+     "col": "#dfdccf"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#55504c"
+   },
+   "ground_floor": "front porch with a dark green roof",
+   "facades_seen": [
+    "S",
+    "W"
+   ],
+   "source": "KartaView 121312/402; KartaView 121312/401",
+   "imagery_date": "2017-04-13",
+   "confidence": "high"
+  },
+  {
+   "osm": 553292193,
+   "x": 77,
+   "z": -730,
+   "storeys": 3,
+   "type": "house (2.5 storeys, flats)",
+   "section": 1,
+   "cladding": {
+    "main": {
+     "mat": "clapboard",
+     "col": "#4a4843"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#ece9e2"
+    },
+    "rear wing": {
+     "mat": "clapboard",
+     "col": "#9a5a2c"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#36363a"
+   },
+   "facades_seen": [
+    "W",
+    "N"
+   ],
+   "features": [
+    "orange-brown rear wing with a wooden outside stair",
+    "wide white corner boards"
+   ],
+   "source": "KartaView 121312/402; KartaView 121312/400; KartaView 121312/401",
+   "imagery_date": "2017-04-13",
+   "confidence": "high"
+  },
+  {
+   "osm": 553292195,
+   "x": 82,
+   "z": -717,
+   "storeys": 2,
+   "type": "house",
+   "section": 1,
+   "cladding": {
+    "main": {
+     "mat": "clapboard",
+     "col": "#4d5f68"
+    }
+   },
+   "roof": {
+    "form": "hip",
+    "col": "#3f4144"
+   },
+   "source": "KartaView 121312/401",
+   "imagery_date": "2017-04-13",
+   "confidence": "medium"
+  },
+  {
+   "osm": 553292202,
+   "x": 28,
+   "z": -722,
+   "storeys": 3,
+   "type": "house (flats), corner of Botsford",
+   "section": 1,
+   "cladding": {
+    "main": {
+     "mat": "clapboard",
+     "col": "#1f4a3a"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "hip",
+    "col": "#4c5450"
+   },
+   "facades_seen": [
+    "W",
+    "N"
+   ],
+   "height_m": 10,
+   "massing": "square block, wide dormer with a white balcony over the west front",
+   "windows": "wide white-framed windows in a regular grid; basement windows at ground level",
+   "note": "strongest colour on this stretch: deep bottle green with white",
+   "source": "KartaView 121312/400; KartaView 121312/398",
+   "imagery_date": "2017-04-13",
+   "confidence": "high"
+  },
+  {
+   "osm": 553292214,
+   "x": 55,
+   "z": -769,
+   "storeys": 2,
+   "type": "house",
+   "section": 1,
+   "cladding": {
+    "main": {
+     "mat": "clapboard",
+     "col": "#e3d7a6"
+    }
+   },
+   "roof": {
+    "form": "front gable",
+    "col": "#38373b"
+   },
+   "ground_floor": "wrap-around porch, dark roof, blue-grey skirt",
+   "facades_seen": [
+    "S",
+    "W"
+   ],
+   "source": "KartaView 121312/400; KartaView 121312/398",
+   "imagery_date": "2017-04-13",
+   "confidence": "high"
+  },
+  {
+   "osm": 553292216,
+   "x": 68,
+   "z": -768,
+   "storeys": 2,
+   "type": "house",
+   "section": 1,
+   "cladding": {
+    "main": {
+     "mat": "clapboard",
+     "col": "#e8e6e0"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#3b3a3d"
+   },
+   "ground_floor": "open white porch",
+   "facades_seen": [
+    "S",
+    "W"
+   ],
+   "source": "KartaView 121312/400; KartaView 121312/401",
+   "imagery_date": "2017-04-13",
+   "confidence": "high"
+  },
+  {
+   "osm": 124144470,
+   "x": -101,
+   "z": -809,
+   "storeys": 3,
+   "type": "old church / institution",
+   "section": 1,
+   "cladding": {
+    "main": {
+     "mat": "stone and brick, dark brown",
+     "col": "#4d4038"
+    },
+    "east box": {
+     "mat": "brick",
+     "col": "#7b6046"
+    }
+   },
+   "roof": {
+    "form": "steep gables, several in a row",
+    "col": "#39363a"
+   },
+   "facades_seen": [
+    "S",
+    "W"
+   ],
+   "height_m": 13,
+   "massing": "long dark block 8-10 m from the road: steep gabled front to Church Street, a long 2-storey middle range with tall narrow windows between buttresses, a second gable, then a plain windowless flat-roofed box of light brown brick at the east end by the bridge",
+   "windows": "tall narrow, dark",
+   "source": "KartaView 121312/387; KartaView 121312/388; KartaView 121312/386; KartaView 121312/384",
+   "imagery_date": "2017-04-13",
+   "confidence": "high"
+  },
+  {
+   "osm": 553355490,
+   "x": -156,
+   "z": -738,
+   "storeys": 2,
+   "type": "house (flats)",
+   "section": 1,
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#ddd6c2"
+    }
+   },
+   "roof": {
+    "form": "gable, eaves to Mountain Road",
+    "col": "#6b665f"
+   },
+   "facades_seen": [
+    "W",
+    "N"
+   ],
+   "height_m": 9,
+   "features": [
+    "white front porch with four posts on the west side"
+   ],
+   "windows": "wide double windows with dark glass",
+   "source": "KartaView 121312/387; KartaView 121312/388; KartaView 121312/386",
+   "imagery_date": "2017-04-13",
+   "confidence": "high"
+  },
+  {
+   "osm": 561022998,
+   "x": -132,
+   "z": -740,
+   "storeys": 3,
+   "type": "house (2.5 storeys)",
+   "section": 1,
+   "cladding": {
+    "main": {
+     "mat": "shingle",
+     "col": "#3c4250"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#35343a"
+   },
+   "ground_floor": "white porch",
+   "source": "KartaView 121312/388",
+   "imagery_date": "2017-04-13",
+   "confidence": "medium"
+  },
+  {
+   "osm": 553355489,
+   "x": -196,
+   "z": -729,
+   "storeys": 3,
+   "type": "house, now a small institution",
+   "section": 1,
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#7a3a2c"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#e2dccd"
+    }
+   },
+   "roof": {
+    "form": "hip",
+    "col": "#3f3c3d"
+   },
+   "facades_seen": [
+    "N",
+    "E"
+   ],
+   "massing": "square 2.5 storeys with two-storey cream wooden verandahs across the front",
+   "features": [
+    "white sign board high on the east wall",
+    "large gravel lot in front"
+   ],
+   "source": "KartaView 121312/384; KartaView 121312/382",
+   "imagery_date": "2017-04-13",
+   "confidence": "high"
+  },
+  {
+   "osm": 555592834,
+   "x": -204,
+   "z": -790,
+   "storeys": 2,
+   "type": "new building (under construction in 2017)",
+   "section": 1,
+   "cladding": {
+    "main": {
+     "mat": "unfinished",
+     "col": "#3b62a8"
+    }
+   },
+   "roof": {
+    "form": "gabled, copper-brown metal, small cupola",
+    "col": "#96603f"
+   },
+   "massing": "long low block along the road, several steep cross gables",
+   "note": "In April 2017 it was wrapped in blue sheeting. Only the roof shape and colour can be used; wall finish not seen",
+   "source": "KartaView 121312/382; KartaView 121312/380; KartaView 121312/378",
+   "imagery_date": "2017-04-13",
+   "confidence": "low"
+  },
+  {
+   "osm": 168586261,
+   "x": -256,
+   "z": -731,
+   "storeys": 4,
+   "type": "apartments",
+   "section": 1,
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#70352a"
+    }
+   },
+   "roof": {
+    "form": "flat"
+   },
+   "facades_seen": [
+    "N",
+    "W"
+   ],
+   "height_m": 11,
+   "massing": "3 storeys on a raised blue-grey painted concrete basement",
+   "windows": "pairs of dark sliders stacked in WHITE vertical panel strips",
+   "source": "KartaView 121312/380; KartaView 121312/378",
+   "imagery_date": "2017-04-13",
+   "confidence": "high"
+  },
+  {
+   "osm": 553355473,
+   "x": -300,
+   "z": -756,
+   "storeys": 2,
+   "type": "house/office",
+   "section": 1,
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#b8b0a2"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#ebe8e1"
+    }
+   },
+   "roof": {
+    "form": "gable with two small wall dormers",
+    "col": "#5a463c"
+   },
+   "facades_seen": [
+    "N",
+    "W"
+   ],
+   "features": [
+    "blank white sign board with dark ends on the wall",
+    "brown stone-look foundation",
+    "white porch at the west end"
+   ],
+   "source": "KartaView 121312/378; KartaView 121312/376",
+   "imagery_date": "2017-04-13",
+   "confidence": "high"
+  },
+  {
+   "osm": 553355549,
+   "x": -282,
+   "z": -786,
+   "storeys": 3,
+   "type": "house/office (2.5 storeys)",
+   "section": 1,
+   "cladding": {
+    "main": {
+     "mat": "clapboard",
+     "col": "#6e2430"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#e6e2d9"
+    }
+   },
+   "roof": {
+    "form": "mansard-like steep hip",
+    "col": "#35333a"
+   },
+   "facades_seen": [
+    "S",
+    "W"
+   ],
+   "ground_floor": "white-framed shop window and a white fascia sign on the road side",
+   "source": "KartaView 121312/378; KartaView 121312/376",
+   "imagery_date": "2017-04-13",
+   "confidence": "high"
+  },
+  {
+   "osm": 553355547,
+   "x": -312,
+   "z": -784,
+   "storeys": 2,
+   "type": "house/shop",
+   "section": 1,
+   "cladding": {
+    "main": {
+     "mat": "clapboard",
+     "col": "#ddd2a0"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#eeeae0"
+    }
+   },
+   "roof": {
+    "form": "two parts: steep black gable + lower wing",
+    "col": "#2f2f33"
+   },
+   "facades_seen": [
+    "S",
+    "W"
+   ],
+   "height_m": 8,
+   "source": "KartaView 121312/376; KartaView 121312/374; KartaView 121312/372",
+   "imagery_date": "2017-04-13",
+   "confidence": "high"
+  },
+  {
+   "osm": 553355460,
+   "x": -349,
+   "z": -748,
+   "storeys": 1,
+   "type": "strip: sandwich shop + convenience store",
+   "section": 1,
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#6c5647"
+    }
+   },
+   "roof": {
+    "form": "low hip, with a small square cupola",
+    "col": "#45433f"
+   },
+   "facades_seen": [
+    "W",
+    "N"
+   ],
+   "height_m": 6,
+   "ground_floor": "continuous DARK RED fascia with white and yellow lettering above full-height glass",
+   "massing": "set back 20 m behind a paved lot; two-storey grey part at the south end",
+   "features": [
+    "asphalt lot to the pavement, no planting"
+   ],
+   "source": "KartaView 121312/376; KartaView 121312/374; KartaView 121312/372",
+   "imagery_date": "2017-04-13",
+   "confidence": "high"
+  },
+  {
+   "osm": 561022918,
+   "x": -404,
+   "z": -754,
+   "storeys": 2,
+   "type": "restaurant",
+   "section": 1,
+   "cladding": {
+    "main": {
+     "mat": "stucco",
+     "col": "#c58a35"
+    }
+   },
+   "roof": {
+    "form": "flat, dark ribbed-metal upper storey set back",
+    "col": "#3f4042"
+   },
+   "facades_seen": [
+    "N",
+    "W"
+   ],
+   "height_m": 8.5,
+   "massing": "ochre stucco boxes of two heights; brown stone-faced entrance with a small dark-red gabled canopy",
+   "windows": "narrow vertical slots upstairs; black-framed glass below",
+   "ground_floor": "wooden terrace fence on the road side",
+   "features": [
+    "red hexagonal sign on a black post in 2017"
+   ],
+   "note": "a pizza restaurant in 2017; no name in OSM, so keep signs neutral",
+   "source": "KartaView 121312/372; KartaView 121312/370; KartaView 121312/368; KartaView 121312/366",
+   "imagery_date": "2017-04-13",
+   "confidence": "high"
+  },
+  {
+   "osm": 562241602,
+   "x": -407,
+   "z": -790,
+   "storeys": 2,
+   "type": "house/commercial",
+   "section": 1,
+   "cladding": {
+    "main": {
+     "mat": "shingle",
+     "col": "#43454b"
+    }
+   },
+   "roof": {
+    "form": "low pitch",
+    "col": "#3a3a3c"
+   },
+   "facades_seen": [
+    "S",
+    "W"
+   ],
+   "source": "KartaView 121312/368; KartaView 121312/366",
+   "imagery_date": "2017-04-13",
+   "confidence": "medium"
+  },
+  {
+   "osm": 562241603,
+   "x": -428,
+   "z": -794,
+   "storeys": 2,
+   "type": "house",
+   "section": 1,
+   "cladding": {
+    "main": {
+     "mat": "shingle",
+     "col": "#6b6a67"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#3b3a3c"
+   },
+   "source": "KartaView 121312/366",
+   "imagery_date": "2017-04-13",
+   "confidence": "medium"
+  },
+  {
+   "osm": 562241604,
+   "x": -442,
+   "z": -796,
+   "storeys": 3,
+   "type": "flats",
+   "section": 1,
+   "cladding": {
+    "main": {
+     "mat": "stucco",
+     "col": "#a2977f"
+    }
+   },
+   "roof": {
+    "form": "flat"
+   },
+   "facades_seen": [
+    "S",
+    "W"
+   ],
+   "windows": "stacked bay windows with cream frames",
+   "source": "KartaView 121312/366; KartaView 121312/365",
+   "imagery_date": "2017-04-13",
+   "confidence": "high"
+  },
+  {
+   "osm": 562241605,
+   "x": -461,
+   "z": -797,
+   "storeys": 1,
+   "type": "restaurant",
+   "section": 1,
+   "cladding": {
+    "main": {
+     "mat": "wood",
+     "col": "#5e231f"
+    }
+   },
+   "roof": {
+    "form": "flat"
+   },
+   "ground_floor": "dark red timber front with cream trim, and a glazed terrace",
+   "source": "KartaView 121312/366; KartaView 121312/365",
+   "imagery_date": "2017-04-13",
+   "confidence": "high"
+  },
+  {
+   "osm": 562241606,
+   "x": -481,
+   "z": -793,
+   "storeys": 2,
+   "type": "cafe + restaurant, corner of Archibald",
+   "section": 1,
+   "cladding": {
+    "main": {
+     "mat": "stucco",
+     "col": "#b9c39b"
+    },
+    "west part": {
+     "mat": "brick",
+     "col": "#6f4632"
+    }
+   },
+   "roof": {
+    "form": "flat"
+   },
+   "facades_seen": [
+    "S",
+    "E"
+   ],
+   "height_m": 7.5,
+   "ground_floor": "glazed shopfronts, small WHITE dome awnings, dark-green sign panels",
+   "source": "KartaView 121312/364; KartaView 121312/363; KartaView 121312/362",
+   "imagery_date": "2017-04-13",
+   "confidence": "high"
+  },
+  {
+   "osm": 562241607,
+   "x": -489,
+   "z": -820,
+   "storeys": 2,
+   "type": "commercial",
+   "section": 1,
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#6b4535"
+    }
+   },
+   "roof": {
+    "form": "low hip, brown",
+    "col": "#5e4538"
+   },
+   "note": "in the pictures one continuous group with 562241606",
+   "source": "KartaView 121312/362; KartaView 121312/360; KartaView 121312/358",
+   "imagery_date": "2017-04-13",
+   "confidence": "medium"
+  },
+  {
+   "osm": 561022917,
+   "x": -453,
+   "z": -743,
+   "storeys": 1,
+   "type": "convenience store",
+   "section": 1,
+   "cladding": {
+    "main": {
+     "mat": "brick/panel",
+     "col": "#5b4a40"
+    }
+   },
+   "roof": {
+    "form": "flat"
+   },
+   "ground_floor": "bright GREEN fascia, white letters",
+   "features": [
+    "green pylon sign at the corner"
+   ],
+   "note": "green chain colours of 2017; no name in OSM",
+   "source": "KartaView 121312/365; KartaView 121312/364",
+   "imagery_date": "2017-04-13",
+   "confidence": "medium"
+  },
+  {
+   "osm": 553355319,
+   "x": -506,
+   "z": -760,
+   "storeys": 2,
+   "type": "house (1.5 storeys)",
+   "section": 2,
+   "cladding": {
+    "main": {
+     "mat": "shingle",
+     "col": "#5a5752"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#e9e6df"
+    }
+   },
+   "roof": {
+    "form": "front gable",
+    "col": "#4e4540"
+   },
+   "facades_seen": [
+    "N",
+    "W"
+   ],
+   "windows": "triple window in the gable",
+   "features": [
+    "tall red chimney",
+    "gabled front porch",
+    "one huge old maple, trunk 1 m, between it and the pavement"
+   ],
+   "source": "KartaView 121312/364; KartaView 121312/363; KartaView 162366/264",
+   "imagery_date": "2017-04-25",
+   "confidence": "high"
+  },
+  {
+   "osm": 553355320,
+   "x": -520,
+   "z": -761,
+   "storeys": 3,
+   "type": "house (2.5 storeys)",
+   "section": 2,
+   "cladding": {
+    "main": {
+     "mat": "clapboard",
+     "col": "#b8bdc2"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#ecebe6"
+    }
+   },
+   "roof": {
+    "form": "hip with wide front dormer gable",
+    "col": "#35353a"
+   },
+   "facades_seen": [
+    "N",
+    "W"
+   ],
+   "ground_floor": "full-width covered verandah with white lattice skirt",
+   "height_m": 10.5,
+   "source": "KartaView 121312/362; KartaView 121312/363; KartaView 162366/264",
+   "imagery_date": "2017-04-25",
+   "confidence": "high"
+  },
+  {
+   "osm": 553355321,
+   "x": -553,
+   "z": -756,
+   "storeys": 2,
+   "type": "house",
+   "section": 2,
+   "cladding": {
+    "main": {
+     "mat": "clapboard",
+     "col": "#c9ccd0"
+    }
+   },
+   "roof": {
+    "form": "low hip",
+    "col": "#45454a"
+   },
+   "source": "KartaView 121312/360; KartaView 121312/358; KartaView 162366/266",
+   "imagery_date": "2017-04-25",
+   "confidence": "medium"
+  },
+  {
+   "osm": 553355315,
+   "x": -610,
+   "z": -778,
+   "storeys": 2,
+   "type": "house/offices",
+   "section": 2,
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#8b7758"
+    }
+   },
+   "roof": {
+    "form": "hip, red-brown",
+    "col": "#7c3a2c"
+   },
+   "windows": "white sashes with dark-red shutters",
+   "source": "KartaView 162366/268",
+   "imagery_date": "2017-04-25",
+   "confidence": "medium"
+  },
+  {
+   "osm": 564821972,
+   "x": -624,
+   "z": -788,
+   "storeys": 1,
+   "type": "garage",
+   "section": 2,
+   "cladding": {
+    "main": {
+     "mat": "wood",
+     "col": "#54585c"
+    }
+   },
+   "roof": {
+    "form": "low gable",
+    "col": "#4a4848"
+   },
+   "source": "KartaView 121312/356",
+   "imagery_date": "2017-04-13",
+   "confidence": "medium"
+  },
+  {
+   "osm": 564822026,
+   "x": -638,
+   "z": -876,
+   "name": "Mary's Home",
+   "storeys": 4,
+   "type": "historic convent home (1908), neo-gothic; Alcorn Manor",
+   "section": 2,
+   "cladding": {
+    "main": {
+     "mat": "stone and brick, dark brown",
+     "col": "#4b4038"
+    }
+   },
+   "roof": {
+    "form": "steep",
+    "col": "#39363a"
+   },
+   "facades_seen": [
+    "E",
+    "S"
+   ],
+   "note": "Stands about 90 m north of the road behind a wide open lawn with big old trees and a row of low white boulders along the pavement; the lawn, not the building, is what you pass. Only its corner was in the picture",
+   "features": [
+    "regular rows of narrow windows"
+   ],
+   "source": "KartaView 162366/268",
+   "imagery_date": "2017-04-25",
+   "confidence": "medium"
+  },
+  {
+   "osm": 553355331,
+   "x": -682,
+   "z": -801,
+   "storeys": 4,
+   "type": "apartments",
+   "section": 2,
+   "cladding": {
+    "main": {
+     "mat": "brick, red-brown with darker flecks",
+     "col": "#6c3428"
+    }
+   },
+   "roof": {
+    "form": "very low hip, wide dark eaves",
+    "col": "#37332f"
+   },
+   "facades_seen": [
+    "N",
+    "W",
+    "E"
+   ],
+   "height_m": 12.5,
+   "windows": "white vertical panel strip with stacked windows on the end wall",
+   "features": [
+    "stacked balconies with white panels and black rails",
+    "raised on a grass bank held by a low dark timber and stone wall"
+   ],
+   "source": "KartaView 121312/354; KartaView 121312/353; KartaView 162366/272",
+   "imagery_date": "2017-04-25",
+   "confidence": "high"
+  },
+  {
+   "osm": 553355330,
+   "x": -707,
+   "z": -812,
+   "storeys": 3,
+   "type": "apartments",
+   "section": 2,
+   "cladding": {
+    "main": {
+     "mat": "brick, red-brown with darker flecks",
+     "col": "#6c3428"
+    }
+   },
+   "roof": {
+    "form": "very low hip, wide dark eaves",
+    "col": "#4a3a30"
+   },
+   "facades_seen": [
+    "N",
+    "W",
+    "E"
+   ],
+   "height_m": 10,
+   "features": [
+    "white railed balconies in stacked pairs",
+    "grass bank with low retaining wall along the pavement"
+   ],
+   "source": "KartaView 121312/352; KartaView 121312/353; KartaView 162366/272",
+   "imagery_date": "2017-04-25",
+   "confidence": "high"
+  },
+  {
+   "osm": 553355329,
+   "x": -706,
+   "z": -786,
+   "storeys": 3,
+   "type": "apartments",
+   "section": 2,
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#6c3428"
+    }
+   },
+   "roof": {
+    "form": "very low hip",
+    "col": "#3f3a37"
+   },
+   "source": "KartaView 121312/352",
+   "imagery_date": "2017-04-13",
+   "confidence": "medium"
+  },
+  {
+   "osm": 575772421,
+   "x": -753,
+   "z": -822,
+   "storeys": 2,
+   "type": "house (1.5-storey Craftsman)",
+   "section": 2,
+   "cladding": {
+    "main": {
+     "mat": "shingle",
+     "col": "#692f27"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#ded4bf"
+    }
+   },
+   "roof": {
+    "form": "gable, wide eaves with brackets",
+    "col": "#4b4643"
+   },
+   "facades_seen": [
+    "N",
+    "W"
+   ],
+   "features": [
+    "tall brick chimney",
+    "grey stone foundation",
+    "sloping lawn"
+   ],
+   "source": "KartaView 121312/351; KartaView 121312/350; KartaView 162366/272",
+   "imagery_date": "2017-04-25",
+   "confidence": "high"
+  },
+  {
+   "osm": 575772423,
+   "x": -784,
+   "z": -834,
+   "storeys": 2,
+   "type": "house (1.5 storeys)",
+   "section": 2,
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#aeb5ab"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#ecebe6"
+    }
+   },
+   "roof": {
+    "form": "gable with a wide front dormer",
+    "col": "#3c4744"
+   },
+   "facades_seen": [
+    "N",
+    "W"
+   ],
+   "ground_floor": "full-width porch, white posts and lattice",
+   "features": [
+    "brick chimney on the west end"
+   ],
+   "source": "KartaView 121312/350; KartaView 121312/349",
+   "imagery_date": "2017-04-13",
+   "confidence": "high"
+  },
+  {
+   "osm": 575772424,
+   "x": -803,
+   "z": -841,
+   "storeys": 2,
+   "type": "house/office, corner",
+   "section": 2,
+   "cladding": {
+    "main": {
+     "mat": "shingle",
+     "col": "#6d2a2b"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#ece8df"
+    }
+   },
+   "roof": {
+    "form": "hip",
+    "col": "#35353a"
+   },
+   "facades_seen": [
+    "W",
+    "N"
+   ],
+   "ground_floor": "dark BROWN boarded shopfront band across the road side with cream panels",
+   "features": [
+    "small white sign on a post"
+   ],
+   "source": "KartaView 121312/349; KartaView 121312/348",
+   "imagery_date": "2017-04-13",
+   "confidence": "high"
+  },
+  {
+   "osm": 575995126,
+   "x": -844,
+   "z": -846,
+   "storeys": 3,
+   "type": "restaurant in an old house (2.5 storeys)",
+   "section": 2,
+   "cladding": {
+    "main": {
+     "mat": "clapboard",
+     "col": "#6b6257"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#e9e3d5"
+    },
+    "front": {
+     "mat": "fieldstone",
+     "col": "#6f6a62"
+    }
+   },
+   "roof": {
+    "form": "hip with dormers",
+    "col": "#453f3c"
+   },
+   "facades_seen": [
+    "W",
+    "N"
+   ],
+   "ground_floor": "concrete steps, dark-red round awning over the door, dark-red banner on the wall",
+   "features": [
+    "open gravel lot west of it"
+   ],
+   "source": "KartaView 121312/348; KartaView 162366/276",
+   "imagery_date": "2017-04-25",
+   "confidence": "high"
+  },
+  {
+   "osm": 575995113,
+   "x": -917,
+   "z": -875,
+   "storeys": 2,
+   "type": "house",
+   "section": 2,
+   "cladding": {
+    "main": {
+     "mat": "clapboard, upper slate blue",
+     "col": "#47535f"
+    },
+    "ground floor": {
+     "mat": "clapboard",
+     "col": "#d9d9d4"
+    }
+   },
+   "roof": {
+    "form": "hip",
+    "col": "#35373b"
+   },
+   "facades_seen": [
+    "W",
+    "N"
+   ],
+   "features": [
+    "low flat garage on the east side"
+   ],
+   "source": "KartaView 121312/344; KartaView 162366/278",
+   "imagery_date": "2017-04-25",
+   "confidence": "high"
+  },
+  {
+   "osm": 575995114,
+   "x": -916,
+   "z": -860,
+   "storeys": 2,
+   "type": "house",
+   "section": 2,
+   "cladding": {
+    "main": {
+     "mat": "clapboard",
+     "col": "#6f7e8c"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#3d3f43"
+   },
+   "source": "KartaView 121312/344",
+   "imagery_date": "2017-04-13",
+   "confidence": "medium"
+  },
+  {
+   "osm": 674018247,
+   "x": -927,
+   "z": -932,
+   "storeys": 2,
+   "type": "house (1.5 storeys)",
+   "section": 2,
+   "cladding": {
+    "main": {
+     "mat": "clapboard",
+     "col": "#e6e3da"
+    }
+   },
+   "roof": {
+    "form": "gable with shed dormer",
+    "col": "#3b3a3c"
+   },
+   "ground_floor": "white porch",
+   "source": "KartaView 162366/278; KartaView 121312/344",
+   "imagery_date": "2017-04-25",
+   "confidence": "medium"
+  },
+  {
+   "osm": 674018860,
+   "x": -958,
+   "z": -927,
+   "storeys": 3,
+   "type": "house (2.5 storeys)",
+   "section": 2,
+   "cladding": {
+    "main": {
+     "mat": "shingle",
+     "col": "#2f3a45"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#dedcd4"
+    }
+   },
+   "roof": {
+    "form": "front gable",
+    "col": "#3a3436"
+   },
+   "facades_seen": [
+    "S",
+    "E"
+   ],
+   "massing": "two-storey polygonal corner bay",
+   "source": "KartaView 162366/280",
+   "imagery_date": "2017-04-25",
+   "confidence": "high"
+  },
+  {
+   "osm": 674018806,
+   "x": -978,
+   "z": -934,
+   "storeys": 2,
+   "type": "house",
+   "section": 2,
+   "cladding": {
+    "main": {
+     "mat": "clapboard",
+     "col": "#d8c478"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#ece8dc"
+    }
+   },
+   "roof": {
+    "form": "hip",
+    "col": "#4b4440"
+   },
+   "ground_floor": "white polygonal glazed porch",
+   "source": "KartaView 162366/280; KartaView 121312/342",
+   "imagery_date": "2017-04-25",
+   "confidence": "high"
+  },
+  {
+   "osm": 575995111,
+   "x": -969,
+   "z": -891,
+   "name": "FYidoctors",
+   "storeys": 2,
+   "type": "eye clinic",
+   "section": 2,
+   "cladding": {
+    "main": {
+     "mat": "brick, beige",
+     "col": "#b9a583"
+    }
+   },
+   "roof": {
+    "form": "two tiers of GREEN standing-seam mansard",
+    "col": "#3f8f7d"
+   },
+   "facades_seen": [
+    "N",
+    "W",
+    "E"
+   ],
+   "height_m": 8,
+   "windows": "large shop windows under the lower eave; small windows in the upper mansard",
+   "features": [
+    "white framed sign on the lawn",
+    "a green gable marks the entrance"
+   ],
+   "note": "landmark roof colour on this stretch",
+   "source": "KartaView 121312/342; KartaView 162366/280",
+   "imagery_date": "2017-04-25",
+   "confidence": "high"
+  },
+  {
+   "osm": 575994994,
+   "x": -1014,
+   "z": -906,
+   "storeys": 2,
+   "type": "house",
+   "section": 2,
+   "cladding": {
+    "main": {
+     "mat": "clapboard",
+     "col": "#e6e5df"
+    }
+   },
+   "roof": {
+    "form": "hip",
+    "col": "#2f2e33"
+   },
+   "features": [
+    "tall red chimney on the west side"
+   ],
+   "facades_seen": [
+    "E",
+    "N"
+   ],
+   "source": "KartaView 162366/280; KartaView 121312/340",
+   "imagery_date": "2017-04-25",
+   "confidence": "high"
+  },
+  {
+   "osm": 168521100,
+   "x": -1023,
+   "z": -944,
+   "storeys": 3,
+   "type": "shops + flats (long block)",
+   "section": 2,
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#532d27"
+    }
+   },
+   "roof": {
+    "form": "flat"
+   },
+   "facades_seen": [
+    "S",
+    "E",
+    "W"
+   ],
+   "height_m": 12,
+   "windows": "white sashes in pairs and singles, about 10 bays x 2 upper floors",
+   "ground_floor": "brown timber fascia with small shop signs; TEAL sign band and a yellow sign on the natural-food shop; dark recessed doors",
+   "features": [
+    "black vertical blade sign in the middle",
+    "painted portrait mural panel high on the east wall"
+   ],
+   "source": "KartaView 162366/282; KartaView 162366/280; KartaView 121312/340",
+   "imagery_date": "2017-04-25",
+   "confidence": "high"
+  },
+  {
+   "osm": 168521099,
+   "x": -1067,
+   "z": -958,
+   "storeys": 2,
+   "type": "bookshop + offices, corner of High",
+   "section": 2,
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#653126"
+    }
+   },
+   "roof": {
+    "form": "flat, stepped parapet at the corner; roof plant boxes"
+   },
+   "facades_seen": [
+    "S",
+    "W"
+   ],
+   "height_m": 8,
+   "ground_floor": "dark windows; small white signs",
+   "features": [
+    "large white-framed picture sign on the upper corner"
+   ],
+   "source": "KartaView 121312/338; KartaView 121312/340; KartaView 162366/282",
+   "imagery_date": "2017-04-25",
+   "confidence": "high"
+  },
+  {
+   "osm": 575994993,
+   "x": -1039,
+   "z": -907,
+   "storeys": 2,
+   "type": "flower shop (2017)",
+   "section": 2,
+   "cladding": {
+    "main": {
+     "mat": "stucco/clapboard, coral",
+     "col": "#b14a3c"
+    }
+   },
+   "roof": {
+    "form": "front gable",
+    "col": "#6b5a4c"
+   },
+   "facades_seen": [
+    "W"
+   ],
+   "ground_floor": "olive-green awning full width over shop glass",
+   "features": [
+    "white pylon with a flower cut-out"
+   ],
+   "note": "no name in OSM now: keep the form, use neutral signs",
+   "source": "KartaView 121312/340",
+   "imagery_date": "2017-04-13",
+   "confidence": "high"
+  },
+  {
+   "osm": 575995011,
+   "x": -1106,
+   "z": -934,
+   "storeys": 2,
+   "type": "offices in a converted house",
+   "section": 2,
+   "cladding": {
+    "main": {
+     "mat": "brick, orange-brown",
+     "col": "#8a4a35"
+    }
+   },
+   "roof": {
+    "form": "RED metal, front one-storey hip and a steep white-gabled main roof behind",
+    "col": "#a2382f"
+   },
+   "facades_seen": [
+    "N",
+    "W",
+    "E"
+   ],
+   "windows": "row of 6 square white windows along the one-storey front",
+   "source": "KartaView 121312/338; KartaView 121312/336; KartaView 162366/282",
+   "imagery_date": "2017-04-25",
+   "confidence": "high"
+  },
+  {
+   "osm": 575995012,
+   "x": -1094,
+   "z": -922,
+   "storeys": 2,
+   "type": "house",
+   "section": 2,
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#92543f"
+    }
+   },
+   "roof": {
+    "form": "hip",
+    "col": "#55392f"
+   },
+   "source": "KartaView 162366/282",
+   "imagery_date": "2017-04-25",
+   "confidence": "medium"
+  },
+  {
+   "osm": 168520768,
+   "x": -1172,
+   "z": -952,
+   "storeys": 7,
+   "type": "apartments over shops and spa",
+   "section": 2,
+   "cladding": {
+    "main": {
+     "mat": "brick, grey-brown",
+     "col": "#8a7a68"
+    }
+   },
+   "roof": {
+    "form": "flat"
+   },
+   "facades_seen": [
+    "N",
+    "W",
+    "E"
+   ],
+   "height_m": 22,
+   "windows": "single white windows with air-conditioner grilles; recessed balconies in three vertical stacks with cream slatted railings",
+   "ground_floor": "set-back black-framed shop glass under a dark canopy",
+   "features": [
+    "pale concrete band at every second or third course line",
+    "blank brick west wall with a tall narrow green banner",
+    "narrow lawn with small shrubs"
+   ],
+   "note": "tallest building on this half of the street; visible for 600 m both ways",
+   "source": "KartaView 121312/336; KartaView 121312/335; KartaView 121312/334; KartaView 162366/282",
+   "imagery_date": "2017-04-25",
+   "confidence": "high"
+  },
+  {
+   "osm": 575995009,
+   "x": -1120,
+   "z": -980,
+   "storeys": 2,
+   "type": "shop in front of an old house",
+   "section": 2,
+   "cladding": {
+    "main": {
+     "mat": "panel, white",
+     "col": "#e2e2dc"
+    }
+   },
+   "roof": {
+    "form": "flat front, black hip house behind",
+    "col": "#38353a"
+   },
+   "facades_seen": [
+    "S",
+    "E"
+   ],
+   "ground_floor": "one-storey flat white shop with long windows",
+   "features": [
+    "house number panel on the roof"
+   ],
+   "source": "KartaView 121312/335; KartaView 121312/336",
+   "imagery_date": "2017-04-13",
+   "confidence": "high"
+  },
+  {
+   "osm": 575995010,
+   "x": -1096,
+   "z": -968,
+   "storeys": 2,
+   "type": "house",
+   "section": 2,
+   "cladding": {
+    "main": {
+     "mat": "shingle",
+     "col": "#6f655a"
+    }
+   },
+   "roof": {
+    "form": "hip",
+    "col": "#50463f"
+   },
+   "facades_seen": [
+    "S",
+    "W"
+   ],
+   "source": "KartaView 121312/336; KartaView 121312/335",
+   "imagery_date": "2017-04-13",
+   "confidence": "high"
+  },
+  {
+   "osm": 168586258,
+   "x": -1162,
+   "z": -996,
+   "storeys": 1,
+   "type": "fuel canopy",
+   "section": 2,
+   "cladding": {
+    "main": {
+     "mat": "metal, white with red band",
+     "col": "#d9dad8"
+    }
+   },
+   "roof": {
+    "form": "flat"
+   },
+   "height_m": 5.5,
+   "features": [
+    "blue pump columns"
+   ],
+   "source": "KartaView 121312/334",
+   "imagery_date": "2017-04-13",
+   "confidence": "high"
+  },
+  {
+   "osm": 168586259,
+   "x": -1175,
+   "z": -1012,
+   "storeys": 1,
+   "type": "garage + fuel shop",
+   "section": 2,
+   "cladding": {
+    "main": {
+     "mat": "panel, white",
+     "col": "#dcdcd8"
+    }
+   },
+   "roof": {
+    "form": "flat with a gabled front, grey",
+    "col": "#6b6f73"
+   },
+   "ground_floor": "blue and white fascia",
+   "source": "KartaView 121312/334; KartaView 121312/332",
+   "imagery_date": "2017-04-13",
+   "confidence": "medium"
+  },
+  {
+   "osm": 674018851,
+   "x": -1207,
+   "z": -1020,
+   "storeys": 1,
+   "type": "shop/auto service, corner",
+   "section": 2,
+   "cladding": {
+    "main": {
+     "mat": "clapboard, grey",
+     "col": "#6b7378"
+    }
+   },
+   "roof": {
+    "form": "low gable, RED metal",
+    "col": "#9c332e"
+   },
+   "facades_seen": [
+    "S",
+    "W"
+   ],
+   "ground_floor": "blue sign panel with white letters",
+   "source": "KartaView 121312/332; KartaView 121312/331",
+   "imagery_date": "2017-04-13",
+   "confidence": "high"
+  },
+  {
+   "osm": 674018611,
+   "x": -1246,
+   "z": -981,
+   "storeys": 1,
+   "type": "car rental office",
+   "section": 2,
+   "cladding": {
+    "main": {
+     "mat": "metal and glass, black",
+     "col": "#26282b"
+    }
+   },
+   "roof": {
+    "form": "flat"
+   },
+   "facades_seen": [
+    "W",
+    "N"
+   ],
+   "height_m": 4.5,
+   "ground_floor": "grid of dark glass, green and blue fascia",
+   "features": [
+    "paved lot of vans in front"
+   ],
+   "source": "KartaView 121312/332",
+   "imagery_date": "2017-04-13",
+   "confidence": "high"
+  },
+  {
+   "osm": 674018439,
+   "x": -1279,
+   "z": -988,
+   "storeys": 2,
+   "type": "house (flats)",
+   "section": 2,
+   "cladding": {
+    "main": {
+     "mat": "brick, dark red",
+     "col": "#5d2f2a"
+    }
+   },
+   "roof": {
+    "form": "flat/low",
+    "col": "#37343a"
+   },
+   "windows": "white frames",
+   "source": "KartaView 121312/329; KartaView 162366/290",
+   "imagery_date": "2017-04-25",
+   "confidence": "medium"
+  },
+  {
+   "osm": 674018321,
+   "x": -1266,
+   "z": -1057,
+   "storeys": 1,
+   "type": "used-car office",
+   "section": 2,
+   "cladding": {
+    "main": {
+     "mat": "brick, brown",
+     "col": "#6b5243"
+    }
+   },
+   "roof": {
+    "form": "flat"
+   },
+   "features": [
+    "tall white sign on two posts",
+    "row of cars to the pavement"
+   ],
+   "source": "KartaView 162366/292",
+   "imagery_date": "2017-04-25",
+   "confidence": "medium"
+  },
+  {
+   "osm": 674018587,
+   "x": -1277,
+   "z": -1055,
+   "storeys": 2,
+   "type": "shop + flat",
+   "section": 2,
+   "cladding": {
+    "main": {
+     "mat": "clapboard, white",
+     "col": "#e6e6e2"
+    }
+   },
+   "roof": {
+    "form": "flat, small raised corner parapet; dark hip behind",
+    "col": "#35343a"
+   },
+   "facades_seen": [
+    "S",
+    "E",
+    "W"
+   ],
+   "ground_floor": "BURGUNDY boarded shopfront with white window frames",
+   "height_m": 8,
+   "source": "KartaView 121312/330; KartaView 162366/292; KartaView 162366/294",
+   "imagery_date": "2017-04-25",
+   "confidence": "high"
+  },
+  {
+   "osm": 674018385,
+   "x": -1295,
+   "z": -1068,
+   "storeys": 3,
+   "type": "house (flats, 2.5 storeys)",
+   "section": 2,
+   "cladding": {
+    "main": {
+     "mat": "clapboard, warm grey",
+     "col": "#a59c8a"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#eceae4"
+    }
+   },
+   "roof": {
+    "form": "hip with hipped dormer",
+    "col": "#38353a"
+   },
+   "facades_seen": [
+    "S",
+    "W",
+    "E"
+   ],
+   "ground_floor": "full-width glazed white porch with a row of four white doors",
+   "source": "KartaView 162366/294; KartaView 121312/328",
+   "imagery_date": "2017-04-25",
+   "confidence": "high"
+  },
+  {
+   "osm": 674018597,
+   "x": -1335,
+   "z": -1086,
+   "storeys": 1,
+   "type": "bakery outlet",
+   "section": 2,
+   "cladding": {
+    "main": {
+     "mat": "clapboard",
+     "col": "#8d8d86"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#4a4a4b"
+   },
+   "features": [
+    "large white sign hung between two dark timber posts at the kerb"
+   ],
+   "source": "KartaView 162366/294; KartaView 121312/326",
+   "imagery_date": "2017-04-25",
+   "confidence": "medium"
+  },
+  {
+   "osm": 674018408,
+   "x": -1384,
+   "z": -1116,
+   "storeys": 2,
+   "type": "restaurant",
+   "section": 2,
+   "cladding": {
+    "main": {
+     "mat": "clapboard, white",
+     "col": "#e8e6df"
+    }
+   },
+   "roof": {
+    "form": "two parts: 2-storey block with RED-brown trimmed roof, one-storey wing in front",
+    "col": "#7a3430"
+   },
+   "facades_seen": [
+    "S",
+    "E"
+   ],
+   "windows": "one-storey wing: row of about ten tall narrow white windows; upper block: white multi-pane windows with red shutters",
+   "features": [
+    "red vertical sign, stacked yellow/green sign boards on the corner",
+    "paved lot east side"
+   ],
+   "source": "KartaView 162366/296; KartaView 121312/324",
+   "imagery_date": "2017-04-25",
+   "confidence": "high"
+  },
+  {
+   "osm": 71368974,
+   "x": -1363,
+   "z": -1040,
+   "name": "Saint Augustine's Catholic Church",
+   "storeys": 3,
+   "type": "Catholic church",
+   "section": 2,
+   "cladding": {
+    "main": {
+     "mat": "stone, olive-brown rubble",
+     "col": "#6f6450"
+    }
+   },
+   "roof": {
+    "form": "very steep gable, slate",
+    "col": "#3f3a3b"
+   },
+   "facades_seen": [
+    "N",
+    "E",
+    "W"
+   ],
+   "height_m": 15,
+   "massing": "stone nave parallel to the road, big gabled front to the EAST with one very wide round-arched recess holding a dark window, large pale crucifix in front of it; lower transept gable, a one-storey flat stone hall at the west end; square TOWER at the north-east corner",
+   "features": [
+    "tower: stone to about 14 m, then green copper belfry with louvred round arches, then a slim green copper spire with a cross, about 32 m in all",
+    "stone chimney at the west gable",
+    "grass strip with a few bare trees along the pavement",
+    "wide concrete steps"
+   ],
+   "windows": "pairs and triples of small round-headed windows; basement windows",
+   "note": "main landmark of the street; the spire is visible for more than 1 km from both directions",
+   "source": "KartaView 162366/290; KartaView 162366/292; KartaView 162366/294; KartaView 121312/328; KartaView 121312/326",
+   "imagery_date": "2017-04-25",
+   "confidence": "high"
+  },
+  {
+   "osm": 674018609,
+   "x": -1426,
+   "z": -1070,
+   "storeys": 2,
+   "type": "house (1.5 storeys)",
+   "section": 2,
+   "cladding": {
+    "main": {
+     "mat": "clapboard, white",
+     "col": "#dcdad2"
+    }
+   },
+   "roof": {
+    "form": "gable, brown",
+    "col": "#5d4438"
+   },
+   "features": [
+    "small window pair in the gable"
+   ],
+   "facades_seen": [
+    "N",
+    "W"
+   ],
+   "source": "KartaView 162366/296; KartaView 121312/324",
+   "imagery_date": "2017-04-25",
+   "confidence": "high"
+  },
+  {
+   "osm": 674018558,
+   "x": -1474,
+   "z": -1098,
+   "storeys": 1,
+   "type": "commercial (clinic or veterans type hall)",
+   "section": 2,
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#7a3e31"
+    }
+   },
+   "roof": {
+    "form": "flat"
+   },
+   "facades_seen": [
+    "N",
+    "E",
+    "W"
+   ],
+   "height_m": 5,
+   "windows": "about seven tall narrow openings, each a small window over a WHITE panel",
+   "features": [
+    "Canadian flag on a tall white pole",
+    "dark-blue sloping entrance panel at the west end"
+   ],
+   "source": "KartaView 162366/298; KartaView 121312/324; KartaView 121312/322",
+   "imagery_date": "2017-04-25",
+   "confidence": "high"
+  },
+  {
+   "osm": 674018329,
+   "x": -1427,
+   "z": -1145,
+   "name": "GameZilla",
+   "storeys": 1,
+   "type": "shop (GameZilla)",
+   "section": 2,
+   "cladding": {
+    "main": {
+     "mat": "brick/panel, dark brown",
+     "col": "#4f4741"
+    }
+   },
+   "roof": {
+    "form": "flat, deep fascia"
+   },
+   "ground_floor": "glass front, purple and lime sign lettering on a dark fascia",
+   "features": [
+    "multi-colour striped tenant sign (red, yellow, green, purple) on a stone-faced base by the road"
+   ],
+   "source": "KartaView 162366/298; KartaView 162366/296",
+   "imagery_date": "2017-04-25",
+   "confidence": "high"
+  },
+  {
+   "osm": 674018264,
+   "x": -1479,
+   "z": -1151,
+   "storeys": 2,
+   "type": "shop / warehouse",
+   "section": 2,
+   "cladding": {
+    "main": {
+     "mat": "metal, vertical ribbed, charcoal",
+     "col": "#3a3f45"
+    },
+    "east base": {
+     "mat": "metal, yellow",
+     "col": "#d9b32d"
+    }
+   },
+   "roof": {
+    "form": "flat"
+   },
+   "facades_seen": [
+    "S",
+    "E",
+    "W"
+   ],
+   "height_m": 8.5,
+   "massing": "plain box right by the pavement",
+   "ground_floor": "one tall black sign panel with green lettering over a small door",
+   "source": "KartaView 162366/298; KartaView 121312/322; KartaView 121312/320",
+   "imagery_date": "2017-04-25",
+   "confidence": "high"
+  },
+  {
+   "osm": 674020482,
+   "x": -1509,
+   "z": -1164,
+   "storeys": 1,
+   "type": "shop",
+   "section": 2,
+   "cladding": {
+    "main": {
+     "mat": "stucco, beige",
+     "col": "#a7957a"
+    }
+   },
+   "roof": {
+    "form": "low gable, green hipped canopy at the west end",
+    "col": "#4e4f4c"
+   },
+   "ground_floor": "small green entrance canopy, yellow sign on the wall",
+   "source": "KartaView 121312/320",
+   "imagery_date": "2017-04-13",
+   "confidence": "high"
+  },
+  {
+   "osm": 674020470,
+   "x": -1566,
+   "z": -1125,
+   "storeys": 1,
+   "type": "shops",
+   "section": 3,
+   "cladding": {
+    "main": {
+     "mat": "clapboard, white",
+     "col": "#e4e0d3"
+    }
+   },
+   "roof": {
+    "form": "flat, STEPPED false front"
+   },
+   "facades_seen": [
+    "W",
+    "N"
+   ],
+   "height_m": 6,
+   "ground_floor": "burgundy window frames and doors, small red sign panels",
+   "features": [
+    "large paved lot on the west side"
+   ],
+   "source": "KartaView 121312/320; KartaView 121312/318",
+   "imagery_date": "2017-04-13",
+   "confidence": "high"
+  },
+  {
+   "osm": 674020575,
+   "x": -1612,
+   "z": -1125,
+   "storeys": 1,
+   "type": "offices (estate agency)",
+   "section": 3,
+   "cladding": {
+    "main": {
+     "mat": "brick/panel, grey-brown",
+     "col": "#857a68"
+    }
+   },
+   "roof": {
+    "form": "low hip, dark red-brown, white fascia band under it",
+    "col": "#6b3a32"
+   },
+   "facades_seen": [
+    "W",
+    "N"
+   ],
+   "height_m": 5.5,
+   "windows": "continuous strip of tall windows with yellow-brown panels below",
+   "features": [
+    "balloon-shaped red, white and blue sign on a pole",
+    "lot on the west side"
+   ],
+   "source": "KartaView 121312/318",
+   "imagery_date": "2017-04-13",
+   "confidence": "high"
+  },
+  {
+   "osm": 674021217,
+   "x": -1654,
+   "z": -1142,
+   "storeys": 1,
+   "type": "fuel canopy",
+   "section": 3,
+   "cladding": {
+    "main": {
+     "mat": "metal, white with red edge",
+     "col": "#dedfdd"
+    }
+   },
+   "roof": {
+    "form": "flat"
+   },
+   "height_m": 5.5,
+   "features": [
+    "small red triangle emblem on the edge",
+    "grey kiosk behind",
+    "red-and-white price pylon at the pavement"
+   ],
+   "source": "KartaView 121312/316; KartaView 162366/304",
+   "imagery_date": "2017-04-25",
+   "confidence": "high"
+  },
+  {
+   "osm": 674021008,
+   "x": -1659,
+   "z": -1208,
+   "storeys": 2,
+   "type": "shop",
+   "section": 3,
+   "cladding": {
+    "main": {
+     "mat": "stucco, cream",
+     "col": "#ddd7bd"
+    }
+   },
+   "roof": {
+    "form": "flat, brown cornice band",
+    "col": "#5b4a3d"
+   },
+   "facades_seen": [
+    "S",
+    "E",
+    "W"
+   ],
+   "height_m": 7.5,
+   "windows": "few small windows; orange-framed shop window at the corner",
+   "source": "KartaView 121312/316; KartaView 162366/304; KartaView 121312/314",
+   "imagery_date": "2017-04-25",
+   "confidence": "high"
+  },
+  {
+   "osm": 674020803,
+   "x": -1609,
+   "z": -1193,
+   "storeys": 2,
+   "type": "shops in converted houses",
+   "section": 3,
+   "cladding": {
+    "main": {
+     "mat": "clapboard, grey-white",
+     "col": "#c9c8c2"
+    }
+   },
+   "roof": {
+    "form": "front gable and flat, dark",
+    "col": "#36343a"
+   },
+   "source": "KartaView 121312/318; KartaView 121312/316",
+   "imagery_date": "2017-04-13",
+   "confidence": "medium"
+  },
+  {
+   "osm": 674020734,
+   "x": -1695,
+   "z": -1214,
+   "storeys": 1,
+   "type": "bank-like office",
+   "section": 3,
+   "cladding": {
+    "main": {
+     "mat": "stucco, tan",
+     "col": "#bda688"
+    }
+   },
+   "roof": {
+    "form": "flat, thick cornice"
+   },
+   "facades_seen": [
+    "S",
+    "E"
+   ],
+   "height_m": 5.5,
+   "features": [
+    "low shrub bed in front"
+   ],
+   "source": "KartaView 121312/314; KartaView 162366/306",
+   "imagery_date": "2017-04-25",
+   "confidence": "high"
+  },
+  {
+   "osm": 674020005,
+   "x": -1752,
+   "z": -1184,
+   "storeys": 2,
+   "type": "fieldstone cottage",
+   "section": 3,
+   "cladding": {
+    "main": {
+     "mat": "fieldstone, grey-brown",
+     "col": "#6d6558"
+    }
+   },
+   "roof": {
+    "form": "very steep gables, dark GREEN",
+    "col": "#2f4a3c"
+   },
+   "facades_seen": [
+    "N",
+    "W"
+   ],
+   "height_m": 9,
+   "windows": "tall narrow, pointed-arch door in the front gable",
+   "features": [
+    "one very tall narrow spruce (16 m) beside it",
+    "an open flat-topped pine east of it"
+   ],
+   "note": "small landmark: looks like a storybook church",
+   "source": "KartaView 121312/314; KartaView 162366/306; KartaView 121312/312",
+   "imagery_date": "2017-04-25",
+   "confidence": "high"
+  },
+  {
+   "osm": 674020519,
+   "x": -1706,
+   "z": -1162,
+   "storeys": 1,
+   "type": "shop",
+   "section": 3,
+   "cladding": {
+    "main": {
+     "mat": "wood, dark brown",
+     "col": "#4b4037"
+    }
+   },
+   "roof": {
+    "form": "low hip, green",
+    "col": "#3f5a47"
+   },
+   "source": "KartaView 121312/314",
+   "imagery_date": "2017-04-13",
+   "confidence": "high"
+  },
+  {
+   "osm": 674020936,
+   "x": -1744,
+   "z": -1167,
+   "storeys": 1,
+   "type": "house/shop",
+   "section": 3,
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#7a3a33"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#ececea"
+    }
+   },
+   "roof": {
+    "form": "hip",
+    "col": "#4a4042"
+   },
+   "source": "KartaView 121312/312",
+   "imagery_date": "2017-04-13",
+   "confidence": "medium"
+  },
+  {
+   "osm": 674020948,
+   "x": -1805,
+   "z": -1184,
+   "name": "Coast Tire & Auto Service",
+   "storeys": 1,
+   "type": "tyre shop",
+   "section": 3,
+   "cladding": {
+    "main": {
+     "mat": "panel, grey-beige",
+     "col": "#a39c88"
+    }
+   },
+   "roof": {
+    "form": "flat"
+   },
+   "facades_seen": [
+    "N",
+    "E",
+    "W"
+   ],
+   "height_m": 6,
+   "ground_floor": "row of glazed roller doors facing the road; fascia half bright GREEN, half dark BLUE",
+   "features": [
+    "tall green, blue and white pylon at the kerb"
+   ],
+   "source": "KartaView 121312/312; KartaView 121312/310; KartaView 162366/309",
+   "imagery_date": "2017-04-25",
+   "confidence": "high"
+  },
+  {
+   "osm": 674019903,
+   "x": -1766,
+   "z": -1240,
+   "storeys": 2,
+   "type": "pizza takeaway (Papa John's in OSM)",
+   "section": 3,
+   "cladding": {
+    "main": {
+     "mat": "metal, ribbed cream",
+     "col": "#ddd6b8"
+    }
+   },
+   "roof": {
+    "form": "very low gable, BURGUNDY metal",
+    "col": "#7c2632"
+   },
+   "facades_seen": [
+    "S",
+    "W"
+   ],
+   "height_m": 7,
+   "ground_floor": "burgundy sloping awning across the shopfront",
+   "note": "another shop in 2017; form unchanged as far as known",
+   "source": "KartaView 162366/307; KartaView 162366/306",
+   "imagery_date": "2017-04-25",
+   "confidence": "high"
+  },
+  {
+   "osm": 674020337,
+   "x": -1776,
+   "z": -1242,
+   "storeys": 2,
+   "type": "shop + flat",
+   "section": 3,
+   "cladding": {
+    "main": {
+     "mat": "clapboard, white",
+     "col": "#d8d9d6"
+    }
+   },
+   "roof": {
+    "form": "gable, eaves to the road",
+    "col": "#3a393d"
+   },
+   "ground_floor": "dark-grey shopfront with a small deck and white rail",
+   "facades_seen": [
+    "S",
+    "W"
+   ],
+   "source": "KartaView 162366/309; KartaView 121312/310",
+   "imagery_date": "2017-04-25",
+   "confidence": "high"
+  },
+  {
+   "osm": 674020214,
+   "x": -1796,
+   "z": -1239,
+   "storeys": 1,
+   "type": "shop",
+   "section": 3,
+   "cladding": {
+    "main": {
+     "mat": "stucco/brick, yellow-beige",
+     "col": "#cdb67f"
+    }
+   },
+   "roof": {
+    "form": "low gable",
+    "col": "#3a383a"
+   },
+   "ground_floor": "orange-red sign panels",
+   "source": "KartaView 162366/309; KartaView 121312/310",
+   "imagery_date": "2017-04-25",
+   "confidence": "high"
+  },
+  {
+   "osm": 674020850,
+   "x": -1837,
+   "z": -1260,
+   "name": "CIBC",
+   "storeys": 1,
+   "type": "bank (CIBC)",
+   "section": 3,
+   "cladding": {
+    "main": {
+     "mat": "brick, yellow-brown",
+     "col": "#9a8259"
+    }
+   },
+   "roof": {
+    "form": "low gable, dark brown",
+    "col": "#4b4038"
+   },
+   "facades_seen": [
+    "S",
+    "E"
+   ],
+   "height_m": 5.5,
+   "ground_floor": "dark red sign panel beside the entrance",
+   "source": "KartaView 121312/308; KartaView 121312/306; KartaView 162366/309",
+   "imagery_date": "2017-04-25",
+   "confidence": "high"
+  },
+  {
+   "osm": 674021065,
+   "x": -1854,
+   "z": -1264,
+   "storeys": 2,
+   "type": "offices",
+   "section": 3,
+   "cladding": {
+    "main": {
+     "mat": "brick/stucco, tan",
+     "col": "#a08c68"
+    }
+   },
+   "roof": {
+    "form": "low hip, dark brown",
+    "col": "#453b36"
+   },
+   "facades_seen": [
+    "S",
+    "W"
+   ],
+   "height_m": 7.5,
+   "source": "KartaView 121312/306; KartaView 121312/308",
+   "imagery_date": "2017-04-13",
+   "confidence": "high"
+  },
+  {
+   "osm": 674021168,
+   "x": -1857,
+   "z": -1200,
+   "storeys": 4,
+   "type": "apartments",
+   "section": 3,
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#6a342c"
+    }
+   },
+   "roof": {
+    "form": "flat"
+   },
+   "facades_seen": [
+    "N",
+    "W",
+    "E"
+   ],
+   "height_m": 12.5,
+   "windows": "white multi-pane double windows, about 10 bays along the road; lowest row half below ground",
+   "massing": "long plain block 8 m from the pavement",
+   "source": "KartaView 121312/308; KartaView 121312/310; KartaView 162366/309",
+   "imagery_date": "2017-04-25",
+   "confidence": "high"
+  },
+  {
+   "osm": 674020557,
+   "x": -1907,
+   "z": -1230,
+   "storeys": 4,
+   "type": "apartments",
+   "section": 3,
+   "cladding": {
+    "main": {
+     "mat": "stucco, cream",
+     "col": "#ddd3b4"
+    }
+   },
+   "roof": {
+    "form": "flat"
+   },
+   "facades_seen": [
+    "N",
+    "W",
+    "E"
+   ],
+   "height_m": 12.5,
+   "massing": "tall narrow block with a ROUNDED north-west corner under a round overhanging roof; second part a step lower",
+   "ground_floor": "dark-red base",
+   "features": [
+    "black steel fire escape zigzagging down the west side",
+    "bus shelter in front"
+   ],
+   "source": "KartaView 162366/311; KartaView 121312/308; KartaView 121312/306",
+   "imagery_date": "2017-04-25",
+   "confidence": "high"
+  },
+  {
+   "osm": 674020353,
+   "x": -1928,
+   "z": -1234,
+   "storeys": 2,
+   "type": "house/office",
+   "section": 3,
+   "cladding": {
+    "main": {
+     "mat": "clapboard, white",
+     "col": "#e3e3df"
+    }
+   },
+   "roof": {
+    "form": "hip",
+    "col": "#38383b"
+   },
+   "ground_floor": "white porch, dark-green sign board across the wall",
+   "facades_seen": [
+    "N",
+    "W"
+   ],
+   "source": "KartaView 121312/306; KartaView 121312/304",
+   "imagery_date": "2017-04-13",
+   "confidence": "high"
+  },
+  {
+   "osm": 388719803,
+   "x": -2003,
+   "z": -1301,
+   "name": "RBC Royal Bank",
+   "storeys": 3,
+   "type": "bank + offices (RBC)",
+   "section": 3,
+   "cladding": {
+    "main": {
+     "mat": "brick/precast, taupe",
+     "col": "#857462"
+    }
+   },
+   "roof": {
+    "form": "flat with a TEAL-BLUE glazed barrel vault along the top",
+    "col": "#4f8fa3"
+   },
+   "facades_seen": [
+    "S",
+    "E",
+    "W"
+   ],
+   "height_m": 13,
+   "windows": "continuous strips of blue glass between solid taupe bands",
+   "massing": "upper floors overhang; sloping sloped glass along the ground floor; solid projecting corner at the junction with the bank sign",
+   "features": [
+    "lawn and small trees",
+    "bus stop"
+   ],
+   "source": "KartaView 162366/315; KartaView 121312/302; KartaView 121312/299; KartaView 162366/313",
+   "imagery_date": "2017-04-25",
+   "confidence": "high"
+  },
+  {
+   "osm": 674020661,
+   "x": -2010,
+   "z": -1250,
+   "name": "Vito’s",
+   "storeys": 1,
+   "type": "restaurant (Vito's)",
+   "section": 3,
+   "cladding": {
+    "main": {
+     "mat": "fieldstone and white stucco",
+     "col": "#cfc8b8"
+    }
+   },
+   "roof": {
+    "form": "flat, dark brown band",
+    "col": "#4b3a30"
+   },
+   "facades_seen": [
+    "N",
+    "W",
+    "E"
+   ],
+   "height_m": 5,
+   "windows": "row of wide ROUND-ARCHED dark windows in white-and-stone piers",
+   "features": [
+    "white pylon with a yellow panel at the kerb",
+    "dark sign letters on the roof edge",
+    "low red-brick upper storey set back"
+   ],
+   "source": "KartaView 121312/302; KartaView 162366/315; KartaView 121312/304",
+   "imagery_date": "2017-04-25",
+   "confidence": "high"
+  },
+  {
+   "osm": 121509283,
+   "x": -2087,
+   "z": -1267,
+   "storeys": 1,
+   "type": "offices/shop",
+   "section": 3,
+   "cladding": {
+    "main": {
+     "mat": "panel, light grey",
+     "col": "#a9abaa"
+    }
+   },
+   "roof": {
+    "form": "flat, dark grey fascia with blue signs"
+   },
+   "facades_seen": [
+    "N",
+    "E"
+   ],
+   "height_m": 5,
+   "windows": "wide low white-framed windows",
+   "source": "KartaView 121312/296; KartaView 121312/293; KartaView 162366/317",
+   "imagery_date": "2017-04-25",
+   "confidence": "high"
+  },
+  {
+   "osm": 121509316,
+   "x": -2113,
+   "z": -1267,
+   "storeys": 1,
+   "type": "shops",
+   "section": 3,
+   "cladding": {
+    "main": {
+     "mat": "panel, ribbed taupe over fieldstone",
+     "col": "#7c7365"
+    }
+   },
+   "roof": {
+    "form": "flat"
+   },
+   "facades_seen": [
+    "W",
+    "N"
+   ],
+   "height_m": 5.5,
+   "ground_floor": "black signs with thin lettering; dark-blue painted part on the west side",
+   "features": [
+    "big white and navy sign on two white posts",
+    "row of flagpoles with provincial flags along the roof"
+   ],
+   "source": "KartaView 121312/293; KartaView 121312/291; KartaView 162366/319",
+   "imagery_date": "2017-04-25",
+   "confidence": "high"
+  },
+  {
+   "osm": 121509300,
+   "x": -2056,
+   "z": -1310,
+   "storeys": 1,
+   "type": "shop in a house",
+   "section": 3,
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#8a4a3a"
+    }
+   },
+   "roof": {
+    "form": "front gable, white gable panel",
+    "col": "#4a4443"
+   },
+   "facades_seen": [
+    "S",
+    "W"
+   ],
+   "source": "KartaView 162366/317; KartaView 121312/293",
+   "imagery_date": "2017-04-25",
+   "confidence": "high"
+  },
+  {
+   "osm": 121509313,
+   "x": -2075,
+   "z": -1314,
+   "storeys": 2,
+   "type": "house",
+   "section": 3,
+   "cladding": {
+    "main": {
+     "mat": "brick, dark red",
+     "col": "#4d2b2a"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#35333a"
+   },
+   "features": [
+    "orange-red chimney"
+   ],
+   "source": "KartaView 162366/319; KartaView 121312/293",
+   "imagery_date": "2017-04-25",
+   "confidence": "high"
+  },
+  {
+   "osm": 121509297,
+   "x": -2095,
+   "z": -1319,
+   "storeys": 2,
+   "type": "shop in a house (1.5 storeys)",
+   "section": 3,
+   "cladding": {
+    "main": {
+     "mat": "clapboard, pale yellow-beige",
+     "col": "#cdc09a"
+    }
+   },
+   "roof": {
+    "form": "gable with double dormer, brown",
+    "col": "#594338"
+   },
+   "facades_seen": [
+    "S",
+    "W",
+    "E"
+   ],
+   "ground_floor": "white-framed windows, flower tubs",
+   "features": [
+    "blue and white sign on a post in the lot"
+   ],
+   "source": "KartaView 162366/319; KartaView 121312/291",
+   "imagery_date": "2017-04-25",
+   "confidence": "high"
+  },
+  {
+   "osm": 121509315,
+   "x": -2174,
+   "z": -1348,
+   "storeys": 2,
+   "type": "restaurant (Korean BBQ)",
+   "section": 3,
+   "cladding": {
+    "main": {
+     "mat": "clapboard, pale yellow",
+     "col": "#d2c37f"
+    }
+   },
+   "roof": {
+    "form": "flat, falls to the back"
+   },
+   "facades_seen": [
+    "S",
+    "W",
+    "E"
+   ],
+   "height_m": 7.5,
+   "massing": "narrow front to the road with a shaped stepped top, long yellow side walls",
+   "ground_floor": "dark shopfront",
+   "features": [
+    "red vertical sign by the kerb"
+   ],
+   "source": "KartaView 162366/321; KartaView 121312/287",
+   "imagery_date": "2017-04-25",
+   "confidence": "high"
+  },
+  {
+   "osm": 674020657,
+   "x": -2154,
+   "z": -1361,
+   "storeys": 2,
+   "type": "house (flats)",
+   "section": 3,
+   "cladding": {
+    "main": {
+     "mat": "brick/clapboard, dark red",
+     "col": "#6a2f2c"
+    }
+   },
+   "roof": {
+    "form": "flat"
+   },
+   "source": "KartaView 121312/287",
+   "imagery_date": "2017-04-13",
+   "confidence": "medium"
+  },
+  {
+   "osm": 121509307,
+   "x": -2187,
+   "z": -1266,
+   "storeys": 1,
+   "type": "plaza: bank + medical supplies",
+   "section": 3,
+   "cladding": {
+    "main": {
+     "mat": "brick/panel, tan",
+     "col": "#b9a68a"
+    }
+   },
+   "roof": {
+    "form": "flat"
+   },
+   "facades_seen": [
+    "N",
+    "W"
+   ],
+   "height_m": 6,
+   "massing": "set back 35 m behind a paved lot; big plain white side wall to the west",
+   "ground_floor": "red bank fascia at the east end",
+   "features": [
+    "red square bank sign on a black pole",
+    "blue-and-cream pylon with a stone-coloured base"
+   ],
+   "source": "KartaView 121312/287; KartaView 121312/289; KartaView 162366/321",
+   "imagery_date": "2017-04-25",
+   "confidence": "high"
+  },
+  {
+   "osm": 121509286,
+   "x": -2223,
+   "z": -1372,
+   "storeys": 1,
+   "type": "shop",
+   "section": 3,
+   "cladding": {
+    "main": {
+     "mat": "panel, blue",
+     "col": "#2c4a86"
+    }
+   },
+   "roof": {
+    "form": "low hip, teal-grey",
+    "col": "#4d5a60"
+   },
+   "windows": "white round-framed windows (porthole look)",
+   "note": "building by building match from two directions",
+   "source": "KartaView 162366/321; KartaView 121312/285",
+   "imagery_date": "2017-04-25",
+   "confidence": "medium"
+  },
+  {
+   "osm": 121509309,
+   "x": -2246,
+   "z": -1377,
+   "storeys": 2,
+   "type": "restaurant",
+   "section": 3,
+   "cladding": {
+    "main": {
+     "mat": "stucco/clapboard, cream",
+     "col": "#d5cdb8"
+    }
+   },
+   "roof": {
+    "form": "steep hip with a dormer",
+    "col": "#3b3a3d"
+   },
+   "facades_seen": [
+    "S",
+    "E",
+    "W"
+   ],
+   "ground_floor": "low wooden ramp with yellow rails",
+   "features": [
+    "white square sign on two dark posts at the kerb"
+   ],
+   "source": "KartaView 162366/323; KartaView 121312/285",
+   "imagery_date": "2017-04-25",
+   "confidence": "high"
+  },
+  {
+   "osm": 121509284,
+   "x": -2270,
+   "z": -1382,
+   "storeys": 2,
+   "type": "offices + flat, corner",
+   "section": 3,
+   "cladding": {
+    "main": {
+     "mat": "clapboard, slate grey-blue",
+     "col": "#3f4a58"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#e4e4e0"
+    }
+   },
+   "roof": {
+    "form": "steep hip",
+    "col": "#36353a"
+   },
+   "facades_seen": [
+    "S",
+    "E",
+    "W"
+   ],
+   "massing": "upper floor with a deep covered gallery and white railings on two sides, tapered concrete base",
+   "source": "KartaView 121310/97; KartaView 162366/323; KartaView 121312/283",
+   "imagery_date": "2017-04-25",
+   "confidence": "medium"
+  },
+  {
+   "osm": 121509302,
+   "x": -2271,
+   "z": -1317,
+   "storeys": 1,
+   "type": "food shop / warehouse",
+   "section": 3,
+   "cladding": {
+    "main": {
+     "mat": "metal, ribbed white",
+     "col": "#d9dad8"
+    }
+   },
+   "roof": {
+    "form": "flat, thin RED edge"
+   },
+   "facades_seen": [
+    "N",
+    "W",
+    "E"
+   ],
+   "height_m": 6.5,
+   "massing": "long low box with a taller part at the back; corner cut away under a red-posted canopy",
+   "ground_floor": "blue script letters on the white wall in 2017",
+   "features": [
+    "parking on the west side"
+   ],
+   "source": "KartaView 162366/323; KartaView 121312/285; KartaView 121312/283",
+   "imagery_date": "2017-04-25",
+   "confidence": "high"
+  },
+  {
+   "osm": 121509311,
+   "x": -2315,
+   "z": -1397,
+   "storeys": 1,
+   "type": "restaurant (Chinese takeaway)",
+   "section": 3,
+   "cladding": {
+    "main": {
+     "mat": "vinyl, beige",
+     "col": "#cfc7ae"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#46433f"
+   },
+   "facades_seen": [
+    "S",
+    "E"
+   ],
+   "source": "KartaView 162366/325; KartaView 121310/97",
+   "imagery_date": "2017-04-25",
+   "confidence": "high"
+  },
+  {
+   "osm": 121509306,
+   "x": -2332,
+   "z": -1397,
+   "storeys": 1,
+   "type": "takeaway",
+   "section": 3,
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#8a4034"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#efeeea"
+    }
+   },
+   "roof": {
+    "form": "front gable, low",
+    "col": "#55504c"
+   },
+   "ground_floor": "white porch with thin posts",
+   "features": [
+    "big yellow-orange sign with red lettering on dark posts",
+    "one pollarded tree about 12 m high with knobbly ends by the crossing"
+   ],
+   "source": "KartaView 121310/100; KartaView 162366/325",
+   "imagery_date": "2017-04-25",
+   "confidence": "high"
+  },
+  {
+   "osm": 121509295,
+   "x": -2366,
+   "z": -1352,
+   "storeys": 1,
+   "type": "shops",
+   "section": 3,
+   "cladding": {
+    "main": {
+     "mat": "panel, grey",
+     "col": "#9a9b98"
+    }
+   },
+   "roof": {
+    "form": "flat"
+   },
+   "facades_seen": [
+    "N",
+    "W"
+   ],
+   "height_m": 6,
+   "ground_floor": "wide glass, pale stone-tile piers, white fascias",
+   "features": [
+    "tall tenant pylon, green banner sign and blank billboard at the kerb"
+   ],
+   "source": "KartaView 162366/325; KartaView 121312/279",
+   "imagery_date": "2017-04-25",
+   "confidence": "high"
+  },
+  {
+   "osm": 121509310,
+   "x": -2393,
+   "z": -1433,
+   "name": "Domino's",
+   "storeys": 1,
+   "type": "pizza takeaway (Domino's)",
+   "section": 3,
+   "cladding": {
+    "main": {
+     "mat": "brick, brown",
+     "col": "#5d4a3e"
+    }
+   },
+   "roof": {
+    "form": "flat, with a deep BLUE mansard fascia all round",
+    "col": "#1f5aa5"
+   },
+   "facades_seen": [
+    "S",
+    "E"
+   ],
+   "height_m": 4.5,
+   "features": [
+    "white round-topped pole sign with a blue panel",
+    "yellow-painted kerbs"
+   ],
+   "source": "KartaView 121310/103",
+   "imagery_date": "2017-04-13",
+   "confidence": "high"
+  },
+  {
+   "osm": 121509296,
+   "x": -2404,
+   "z": -1364,
+   "storeys": 1,
+   "type": "takeaway",
+   "section": 3,
+   "cladding": {
+    "main": {
+     "mat": "brick/clapboard, brown",
+     "col": "#6b5a46"
+    }
+   },
+   "roof": {
+    "form": "low hip, green",
+    "col": "#3f5547"
+   },
+   "features": [
+    "low wood fence along the pavement"
+   ],
+   "source": "KartaView 121312/279",
+   "imagery_date": "2017-04-13",
+   "confidence": "high"
+  },
+  {
+   "osm": 121509289,
+   "x": -2468,
+   "z": -1392,
+   "storeys": 2,
+   "type": "house (flats) beside the church",
+   "section": 3,
+   "cladding": {
+    "main": {
+     "mat": "brick, dark red",
+     "col": "#5b2b27"
+    }
+   },
+   "roof": {
+    "form": "hip",
+    "col": "#38363a"
+   },
+   "facades_seen": [
+    "N",
+    "E",
+    "W"
+   ],
+   "height_m": 8.5,
+   "windows": "white sashes",
+   "features": [
+    "raised on a grass bank with a low wall and steps to the pavement",
+    "white picket fence"
+   ],
+   "source": "KartaView 121312/277; KartaView 121310/103",
+   "imagery_date": "2017-04-13",
+   "confidence": "high"
+  },
+  {
+   "osm": 121509304,
+   "x": -2499,
+   "z": -1386,
+   "storeys": 3,
+   "type": "church",
+   "section": 3,
+   "cladding": {
+    "main": {
+     "mat": "stone, brown rubble",
+     "col": "#6b5f4c"
+    }
+   },
+   "roof": {
+    "form": "steep gable, brown-grey metal",
+    "col": "#6b625c"
+   },
+   "facades_seen": [
+    "N",
+    "E",
+    "W"
+   ],
+   "height_m": 14,
+   "massing": "long nave parallel to the road, big roof starting low; pointed gable front to the EAST covered in creeper; slim square TOWER set in the front, with open arched belfry of thin stone piers",
+   "features": [
+    "green copper spire above the belfry with a cross, about 30 m",
+    "low stone wall with narrow windows along the road",
+    "clinic pylon in green, red and white at the Killam corner west of it"
+   ],
+   "note": "second big landmark; do not confuse with St Augustine's: here the spire is thinner and the belfry open",
+   "source": "KartaView 162366/327; KartaView 121312/275; KartaView 121312/273; KartaView 121310/103; KartaView 121310/106",
+   "imagery_date": "2017-04-25",
+   "confidence": "high"
+  },
+  {
+   "osm": 121509293,
+   "x": -2424,
+   "z": -1434,
+   "storeys": 1,
+   "type": "shop in a house",
+   "section": 3,
+   "cladding": {
+    "main": {
+     "mat": "clapboard, dark red and white",
+     "col": "#5f3632"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#3c3a3c"
+   },
+   "features": [
+    "wooden ramp"
+   ],
+   "source": "KartaView 162366/327; KartaView 121310/103",
+   "imagery_date": "2017-04-25",
+   "confidence": "medium"
+  },
+  {
+   "osm": 121509291,
+   "x": -2465,
+   "z": -1461,
+   "name": "Deluxe Fish and Chips",
+   "storeys": 1,
+   "type": "fish-and-chips restaurant",
+   "section": 3,
+   "cladding": {
+    "main": {
+     "mat": "brick, brown",
+     "col": "#5b4036"
+    }
+   },
+   "roof": {
+    "form": "flat, with a deep BLUE sloping awning/mansard on all sides",
+    "col": "#1f6fb0"
+   },
+   "facades_seen": [
+    "S",
+    "E",
+    "W"
+   ],
+   "height_m": 5,
+   "ground_floor": "yellow capitals along the blue awning, dark windows below",
+   "features": [
+    "tall blue pylon, two curved legs, white picture panel and blue text panels, at the kerb east of it"
+   ],
+   "source": "KartaView 162366/327; KartaView 121310/106; KartaView 121312/273",
+   "imagery_date": "2017-04-25",
+   "confidence": "high"
+  },
+  {
+   "osm": 43048489,
+   "x": -2564,
+   "z": -1401,
+   "name": "Shoppers Drug Mart",
+   "storeys": 5,
+   "type": "drug store with medical offices above",
+   "section": 3,
+   "cladding": {
+    "main": {
+     "mat": "brick, red-brown",
+     "col": "#6e3329"
+    }
+   },
+   "roof": {
+    "form": "flat"
+   },
+   "facades_seen": [
+    "W",
+    "N",
+    "E"
+   ],
+   "height_m": 18,
+   "windows": "strips of dark windows, 4 upper floors",
+   "ground_floor": "white capital letters on a red band; glass front to the lot",
+   "massing": "plain cube 40 m back",
+   "features": [
+    "paved lot to the kerb"
+   ],
+   "source": "KartaView 121312/270; KartaView 162366/331; KartaView 121310/106; KartaView 162366/327",
+   "imagery_date": "2017-04-25",
+   "confidence": "high"
+  },
+  {
+   "osm": 121350578,
+   "x": -2592,
+   "z": -1448,
+   "name": "Irving",
+   "storeys": 1,
+   "type": "fuel canopy (Irving)",
+   "section": 3,
+   "cladding": {
+    "main": {
+     "mat": "metal, blue",
+     "col": "#22488f"
+    }
+   },
+   "roof": {
+    "form": "flat"
+   },
+   "height_m": 5.5,
+   "features": [
+    "four pump islands"
+   ],
+   "note": "another brand in 2017, also blue",
+   "source": "KartaView 162366/331; KartaView 121312/270",
+   "imagery_date": "2017-04-25",
+   "confidence": "high"
+  },
+  {
+   "osm": 121350579,
+   "x": -2619,
+   "z": -1431,
+   "name": "Irving",
+   "storeys": 1,
+   "type": "fuel shop (Irving)",
+   "section": 3,
+   "cladding": {
+    "main": {
+     "mat": "stucco, beige",
+     "col": "#b3a78f"
+    }
+   },
+   "roof": {
+    "form": "flat, blue band"
+   },
+   "height_m": 5,
+   "source": "KartaView 162366/331",
+   "imagery_date": "2017-04-25",
+   "confidence": "high"
+  },
+  {
+   "osm": 121350580,
+   "x": -2548,
+   "z": -1487,
+   "name": "Parkside Baptist Church",
+   "storeys": 2,
+   "type": "Baptist church",
+   "section": 3,
+   "cladding": {
+    "main": {
+     "mat": "brick, tan-brown",
+     "col": "#8a5a40"
+    }
+   },
+   "roof": {
+    "form": "steep gable, dark",
+    "col": "#2f2f33"
+   },
+   "facades_seen": [
+    "S",
+    "E"
+   ],
+   "height_m": 10,
+   "massing": "plain 1960s gable to the EAST with a full-height flat WHITE panel in the middle; long low flat-roofed brick hall along the road to the west",
+   "windows": "small windows in pairs at basement level and one narrow tall window",
+   "features": [
+    "no steeple",
+    "one round tree, lawn 5 m deep"
+   ],
+   "source": "KartaView 162366/329; KartaView 121312/270; KartaView 121310/112",
+   "imagery_date": "2017-04-25",
+   "confidence": "high"
+  },
+  {
+   "osm": 120912615,
+   "x": -2658,
+   "z": -1479,
+   "name": "McDonald's",
+   "storeys": 1,
+   "type": "fast food (McDonald's)",
+   "section": 4,
+   "cladding": {
+    "main": {
+     "mat": "panel, charcoal",
+     "col": "#35363a"
+    }
+   },
+   "roof": {
+    "form": "flat"
+   },
+   "facades_seen": [
+    "W",
+    "N"
+   ],
+   "height_m": 6,
+   "massing": "low dark box with a tall narrow RED vertical wall slab (about 7 m) at the road side, white-grey stone panels beside it, a glass play area at the west end",
+   "features": [
+    "yellow double-arch sign on a dark red board, on a pole at the kerb east of it",
+    "asphalt lot all round"
+   ],
+   "source": "KartaView 121310/99; KartaView 121312/267",
+   "imagery_date": "2017-04-13",
+   "confidence": "high"
+  },
+  {
+   "osm": 120912616,
+   "x": -2692,
+   "z": -1493,
+   "name": "Burger King",
+   "storeys": 1,
+   "type": "fast food (Burger King)",
+   "section": 4,
+   "cladding": {
+    "main": {
+     "mat": "stucco, white",
+     "col": "#d9d6cf"
+    }
+   },
+   "roof": {
+    "form": "flat, RED edge stripe",
+    "col": "#b3202a"
+   },
+   "height_m": 5,
+   "ground_floor": "sloping red-and-white striped awning on the west end",
+   "features": [
+    "round sign on a tall white pole at the kerb"
+   ],
+   "source": "KartaView 121310/101; KartaView 121312/267",
+   "imagery_date": "2017-04-13",
+   "confidence": "medium"
+  },
+  {
+   "osm": 121349283,
+   "x": -2618,
+   "z": -1522,
+   "name": "BJ's Subs",
+   "storeys": 1,
+   "type": "sandwich shop",
+   "section": 4,
+   "cladding": {
+    "main": {
+     "mat": "board, plum red",
+     "col": "#5a2430"
+    }
+   },
+   "roof": {
+    "form": "flat"
+   },
+   "facades_seen": [
+    "S",
+    "E"
+   ],
+   "height_m": 4,
+   "ground_floor": "bright YELLOW fascia with small lettering, small windows",
+   "features": [
+    "two-panel yellow and white sign on a post by the kerb"
+   ],
+   "source": "KartaView 121310/99",
+   "imagery_date": "2017-04-13",
+   "confidence": "high"
+  },
+  {
+   "osm": 121349281,
+   "x": -2632,
+   "z": -1523,
+   "storeys": 1,
+   "type": "cottage",
+   "section": 4,
+   "cladding": {
+    "main": {
+     "mat": "clapboard, white",
+     "col": "#ebeae5"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#34363a"
+   },
+   "facades_seen": [
+    "E",
+    "S",
+    "W"
+   ],
+   "source": "KartaView 121310/99; KartaView 121310/101; KartaView 121312/267",
+   "imagery_date": "2017-04-13",
+   "confidence": "high"
+  },
+  {
+   "osm": 121349262,
+   "x": -2656,
+   "z": -1546,
+   "name": "Speedy Auto Service",
+   "storeys": 1,
+   "type": "muffler and brake garage",
+   "section": 4,
+   "cladding": {
+    "main": {
+     "mat": "panel, bright blue",
+     "col": "#2456a6"
+    },
+    "lower": {
+     "mat": "brick, white",
+     "col": "#dcdad4"
+    }
+   },
+   "roof": {
+    "form": "flat, raised blue square block at the front corner"
+   },
+   "facades_seen": [
+    "S",
+    "W"
+   ],
+   "height_m": 5.5,
+   "ground_floor": "roller doors on the lot side",
+   "features": [
+    "blue and red sign board on two posts further west"
+   ],
+   "source": "KartaView 121310/101",
+   "imagery_date": "2017-04-13",
+   "confidence": "high"
+  },
+  {
+   "osm": 121349267,
+   "x": -2705,
+   "z": -1556,
+   "storeys": 2,
+   "type": "shop in an old house (1.5 storeys)",
+   "section": 4,
+   "cladding": {
+    "main": {
+     "mat": "brick, dark red",
+     "col": "#5b2526"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#e8e6df"
+    }
+   },
+   "roof": {
+    "form": "gable, eaves to the side street",
+    "col": "#303135"
+   },
+   "facades_seen": [
+    "S",
+    "E",
+    "W"
+   ],
+   "height_m": 7.5,
+   "ground_floor": "YELLOW sign band with red letters across the front and side",
+   "features": [
+    "tall metal flue on the roof",
+    "standing right at the pavement corner"
+   ],
+   "source": "KartaView 121310/103; KartaView 121312/264",
+   "imagery_date": "2017-04-13",
+   "confidence": "high"
+  },
+  {
+   "osm": 674020328,
+   "x": -2705,
+   "z": -1568,
+   "storeys": 2,
+   "type": "house (1.5 storeys)",
+   "section": 4,
+   "cladding": {
+    "main": {
+     "mat": "shingle, grey-brown",
+     "col": "#7a7468"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#3f3f42"
+   },
+   "source": "KartaView 121310/103; KartaView 121312/264",
+   "imagery_date": "2017-04-13",
+   "confidence": "high"
+  },
+  {
+   "osm": 121349268,
+   "x": -2765,
+   "z": -1606,
+   "name": "OK Tire",
+   "storeys": 1,
+   "type": "tyre shop (OK Tire)",
+   "section": 4,
+   "cladding": {
+    "main": {
+     "mat": "metal, white-grey",
+     "col": "#d5d6d2"
+    },
+    "fascia": {
+     "mat": "metal, yellow",
+     "col": "#f0c419"
+    }
+   },
+   "roof": {
+    "form": "flat"
+   },
+   "facades_seen": [
+    "S",
+    "E"
+   ],
+   "height_m": 6.5,
+   "windows": "row of 4-5 white roller doors facing the road",
+   "ground_floor": "deep YELLOW fascia the full length",
+   "features": [
+    "grey and white pylon with two lamps on top",
+    "cars parked on the grass edge"
+   ],
+   "source": "KartaView 121310/105; KartaView 121310/106",
+   "imagery_date": "2017-04-13",
+   "confidence": "high"
+  },
+  {
+   "osm": 120912339,
+   "x": -2820,
+   "z": -1547,
+   "storeys": 2,
+   "type": "bowling hall / large shed",
+   "section": 4,
+   "cladding": {
+    "main": {
+     "mat": "metal, vertical ribbed, tan",
+     "col": "#b09a6c"
+    },
+    "lower": {
+     "mat": "brick, brown",
+     "col": "#6a5240"
+    }
+   },
+   "roof": {
+    "form": "flat"
+   },
+   "facades_seen": [
+    "N",
+    "E"
+   ],
+   "height_m": 8,
+   "windows": "none on the road side",
+   "features": [
+    "long blank wall 20 m from the road, grass strip and shrubs",
+    "tall pylon east of it: red top panel, dark tenant panels, white panel, brick planter base",
+    "side lot runs far back to a second long low building"
+   ],
+   "source": "KartaView 121310/105; KartaView 121310/106; KartaView 510501/13",
+   "imagery_date": "2017-08-02",
+   "confidence": "high"
+  },
+  {
+   "osm": 121349272,
+   "x": -2815,
+   "z": -1624,
+   "name": "KFC",
+   "storeys": 1,
+   "type": "fast food (KFC)",
+   "section": 4,
+   "cladding": {
+    "main": {
+     "mat": "stucco, white",
+     "col": "#dcdad5"
+    },
+    "base": {
+     "mat": "panel, grey",
+     "col": "#6d7073"
+    }
+   },
+   "roof": {
+    "form": "flat, slight step"
+   },
+   "facades_seen": [
+    "S",
+    "E"
+   ],
+   "height_m": 5,
+   "windows": "dark strip window along the front corner",
+   "ground_floor": "red letters high on the white wall",
+   "features": [
+    "red and black sign on a post"
+   ],
+   "source": "KartaView 121310/108",
+   "imagery_date": "2017-04-13",
+   "confidence": "high"
+  },
+  {
+   "osm": 120912340,
+   "x": -2888,
+   "z": -1596,
+   "name": "Midas",
+   "storeys": 1,
+   "type": "garage (Midas)",
+   "section": 4,
+   "cladding": {
+    "main": {
+     "mat": "brick, brown",
+     "col": "#5c4338"
+    }
+   },
+   "roof": {
+    "form": "flat, RED fascia with yellow letters",
+    "col": "#b52a26"
+   },
+   "facades_seen": [
+    "N",
+    "E"
+   ],
+   "height_m": 5,
+   "features": [
+    "dark sign on a post: yellow oval over a black board"
+   ],
+   "source": "KartaView 121310/108; KartaView 121310/111",
+   "imagery_date": "2017-04-13",
+   "confidence": "medium"
+  },
+  {
+   "osm": 121349286,
+   "x": -2866,
+   "z": -1657,
+   "storeys": 2,
+   "type": "house",
+   "section": 4,
+   "cladding": {
+    "main": {
+     "mat": "clapboard, white",
+     "col": "#e9e8e3"
+    }
+   },
+   "roof": {
+    "form": "gable, front to the road",
+    "col": "#38393c"
+   },
+   "facades_seen": [
+    "E",
+    "S"
+   ],
+   "height_m": 8,
+   "note": "the lamb restaurant behind it (121349277) shows only as its pylon: orange sunset panel over a purple panel with a yellow message board",
+   "source": "KartaView 121310/111; KartaView 510501/20",
+   "imagery_date": "2017-08-02",
+   "confidence": "high"
+  },
+  {
+   "osm": 121349288,
+   "x": -2900,
+   "z": -1675,
+   "storeys": 2,
+   "type": "house (1.5 storeys)",
+   "section": 4,
+   "cladding": {
+    "main": {
+     "mat": "clapboard, white",
+     "col": "#eceae5"
+    }
+   },
+   "roof": {
+    "form": "steep gable with a long shed dormer",
+    "col": "#2e2f33"
+   },
+   "facades_seen": [
+    "S",
+    "E"
+   ],
+   "height_m": 8,
+   "ground_floor": "wrap-round porch under a low dark roof",
+   "features": [
+    "one open dark pine beside it",
+    "red hydrant"
+   ],
+   "source": "KartaView 121310/115; KartaView 121310/113; KartaView 510501/20",
+   "imagery_date": "2017-08-02",
+   "confidence": "high"
+  },
+  {
+   "osm": 674020759,
+   "x": -2936,
+   "z": -1647,
+   "name": "Take 5 Oil Change",
+   "storeys": 1,
+   "type": "quick service garage (cafe in 2017)",
+   "section": 4,
+   "cladding": {
+    "main": {
+     "mat": "panel, white",
+     "col": "#dfe0de"
+    }
+   },
+   "roof": {
+    "form": "flat",
+    "col": "#2f6fb5"
+   },
+   "facades_seen": [
+    "N",
+    "E"
+   ],
+   "height_m": 5,
+   "massing": "row of white glazed roller doors, bright BLUE round tower at the west corner",
+   "note": "seen under an earlier tenant; colours may have changed",
+   "source": "KartaView 121310/113; KartaView 510501/20",
+   "imagery_date": "2017-08-02",
+   "confidence": "medium"
+  },
+  {
+   "osm": 121347060,
+   "x": -2933,
+   "z": -1701,
+   "storeys": 1,
+   "type": "restaurant (Chinese)",
+   "section": 4,
+   "cladding": {
+    "main": {
+     "mat": "metal, white",
+     "col": "#deddd8"
+    }
+   },
+   "roof": {
+    "form": "flat"
+   },
+   "facades_seen": [
+    "S",
+    "E"
+   ],
+   "height_m": 4.5,
+   "massing": "long low diner box set end-on to the road, dark base strip",
+   "ground_floor": "string of small red, blue and yellow panels along the roof edge",
+   "features": [
+    "pylon with a half-round green-and-gold sunburst top and white name panel"
+   ],
+   "source": "KartaView 121310/116; KartaView 121310/115; KartaView 510501/23",
+   "imagery_date": "2017-08-02",
+   "confidence": "high"
+  },
+  {
+   "osm": 121347059,
+   "x": -3040,
+   "z": -1708,
+   "name": "Petro-Canada",
+   "storeys": 1,
+   "type": "fuel station canopy (Petro-Canada)",
+   "section": 4,
+   "cladding": {
+    "main": {
+     "mat": "metal, red band",
+     "col": "#c23a2e"
+    }
+   },
+   "roof": {
+    "form": "flat"
+   },
+   "height_m": 5.5,
+   "massing": "four white square columns, red-orange edge; low white shop behind",
+   "features": [
+    "tall red and white price pylon at the kerb"
+   ],
+   "source": "KartaView 121310/119; KartaView 510501/26",
+   "imagery_date": "2017-08-02",
+   "confidence": "high"
+  },
+  {
+   "osm": 121347066,
+   "x": -3067,
+   "z": -1812,
+   "name": "Arby's",
+   "storeys": 1,
+   "type": "fast food (Arby's)",
+   "section": 4,
+   "cladding": {
+    "main": {
+     "mat": "brick, tan-brown",
+     "col": "#8a6a48"
+    }
+   },
+   "roof": {
+    "form": "steep RED standing-seam metal mansard",
+    "col": "#a32c30"
+   },
+   "facades_seen": [
+    "S",
+    "E"
+   ],
+   "height_m": 5.5,
+   "windows": "arched-top dark windows, small striped awnings",
+   "features": [
+    "big hat-shaped red outline sign on a pole at the kerb",
+    "low red and white entry marker",
+    "red lamp heads"
+   ],
+   "source": "KartaView 121310/122; KartaView 121310/123",
+   "imagery_date": "2017-04-13",
+   "confidence": "high"
+  },
+  {
+   "osm": 121344004,
+   "x": -3127,
+   "z": -1848,
+   "storeys": 1,
+   "type": "shops",
+   "section": 4,
+   "cladding": {
+    "main": {
+     "mat": "stucco, black",
+     "col": "#3a3b3f"
+    },
+    "west part": {
+     "mat": "panel, cream",
+     "col": "#cfc6ae"
+    }
+   },
+   "roof": {
+    "form": "flat"
+   },
+   "facades_seen": [
+    "S",
+    "E"
+   ],
+   "height_m": 6,
+   "massing": "tall black box at the corner of the lot, lower cream-panelled part to the west behind a black fin",
+   "ground_floor": "black-framed glass; plain white letters, small red sign on the west part",
+   "source": "KartaView 121310/125; KartaView 510501/33",
+   "imagery_date": "2017-08-02",
+   "confidence": "high"
+  },
+  {
+   "osm": 121344005,
+   "x": -3130,
+   "z": -1786,
+   "name": "Shell",
+   "storeys": 1,
+   "type": "fuel canopy (Shell)",
+   "section": 4,
+   "cladding": {
+    "main": {
+     "mat": "metal, white with yellow and red edge",
+     "col": "#e6c53c"
+    }
+   },
+   "roof": {
+    "form": "flat"
+   },
+   "height_m": 5.5,
+   "features": [
+    "white pylon with the yellow emblem"
+   ],
+   "source": "KartaView 121310/119; KartaView 121310/122; KartaView 121310/123",
+   "imagery_date": "2017-04-13",
+   "confidence": "high"
+  },
+  {
+   "osm": 34262914,
+   "x": -3139,
+   "z": -1771,
+   "name": "Needs",
+   "storeys": 1,
+   "type": "convenience store",
+   "section": 4,
+   "cladding": {
+    "main": {
+     "mat": "panel, white",
+     "col": "#d8d9d4"
+    }
+   },
+   "roof": {
+    "form": "flat, GREEN fascia",
+    "col": "#3f9a46"
+   },
+   "height_m": 4.5,
+   "source": "KartaView 121310/122",
+   "imagery_date": "2017-04-13",
+   "confidence": "medium"
+  },
+  {
+   "osm": 121343999,
+   "x": -3174,
+   "z": -1881,
+   "storeys": 1,
+   "type": "shops",
+   "section": 4,
+   "cladding": {
+    "main": {
+     "mat": "metal, ribbed grey",
+     "col": "#a9a8a2"
+    }
+   },
+   "roof": {
+    "form": "flat, thin dark-red edge"
+   },
+   "facades_seen": [
+    "S",
+    "E"
+   ],
+   "height_m": 5.5,
+   "ground_floor": "glass corner facing east, otherwise blank ribbed wall to the road",
+   "features": [
+    "white oval sign on two thin black posts",
+    "lot east side"
+   ],
+   "source": "KartaView 121310/127; KartaView 510501/35",
+   "imagery_date": "2017-08-02",
+   "confidence": "high"
+  },
+  {
+   "osm": 121343998,
+   "x": -3217,
+   "z": -1912,
+   "storeys": 1,
+   "type": "shop / showroom",
+   "section": 4,
+   "cladding": {
+    "main": {
+     "mat": "stucco, sand",
+     "col": "#b7a88a"
+    }
+   },
+   "roof": {
+    "form": "flat, brown cornice band",
+    "col": "#5a4b40"
+   },
+   "facades_seen": [
+    "S",
+    "E"
+   ],
+   "height_m": 6.5,
+   "windows": "full-height glazing round the west and south sides under a deep blank band",
+   "ground_floor": "fenced dirt lot in front in 2017",
+   "source": "KartaView 121310/129; KartaView 510501/37",
+   "imagery_date": "2017-08-02",
+   "confidence": "high"
+  },
+  {
+   "osm": 1693393,
+   "x": -3213,
+   "z": -1834,
+   "name": "Howard Johnson Inn",
+   "storeys": 2,
+   "type": "motel (Howard Johnson)",
+   "section": 4,
+   "cladding": {
+    "main": {
+     "mat": "brick, yellow-tan",
+     "col": "#a88c5e"
+    }
+   },
+   "roof": {
+    "form": "flat behind a strip of RED-ORANGE tile mansard",
+    "col": "#a8483a"
+   },
+   "facades_seen": [
+    "N",
+    "E"
+   ],
+   "height_m": 7.5,
+   "massing": "long two-storey bars round a parking court; the east wing shows its end to the road",
+   "windows": "tall white bay windows with pointed heads on the road end; open walkways with doors and railings on the court side",
+   "features": [
+    "dark blue and red sign on two posts"
+   ],
+   "note": "OSM id covers two footprints, both the same style",
+   "source": "KartaView 121310/123; KartaView 121310/127; KartaView 510501/33; KartaView 510501/35; KartaView 510501/37",
+   "imagery_date": "2017-08-02",
+   "confidence": "high"
+  },
+  {
+   "osm": 96747001,
+   "x": -3266,
+   "z": -1971,
+   "name": "Beaverbrook School",
+   "storeys": 2,
+   "type": "school (Beaverbrook)",
+   "section": 4,
+   "cladding": {
+    "main": {
+     "mat": "brick, dark red",
+     "col": "#6e2f2b"
+    }
+   },
+   "roof": {
+    "form": "flat"
+   },
+   "facades_seen": [
+    "S",
+    "E"
+   ],
+   "height_m": 8.5,
+   "massing": "long low 1-storey wing to the west, 2-storey block to the east, a sharp WEDGE-shaped dark glass entrance roof between them",
+   "windows": "large dark bands; bright blue door",
+   "features": [
+    "wide lawn, a few big round maples",
+    "school name board, blue with yellow, near the pavement"
+   ],
+   "source": "KartaView 121310/131; KartaView 510501/39",
+   "imagery_date": "2017-08-02",
+   "confidence": "high"
+  },
+  {
+   "osm": 34262913,
+   "x": -3327,
+   "z": -1918,
+   "name": "Wendy's",
+   "storeys": 1,
+   "type": "fast food (Wendy's)",
+   "section": 4,
+   "cladding": {
+    "main": {
+     "mat": "stucco, pink-tan",
+     "col": "#b79a80"
+    }
+   },
+   "roof": {
+    "form": "flat, red awnings",
+    "col": "#a8443c"
+   },
+   "height_m": 5,
+   "features": [
+    "wide yellow sign on a pole"
+   ],
+   "source": "KartaView 121310/131; KartaView 121310/134",
+   "imagery_date": "2017-04-13",
+   "confidence": "medium"
+  },
+  {
+   "osm": 121344009,
+   "x": -3342,
+   "z": -2011,
+   "storeys": 2,
+   "type": "community hall / offices",
+   "section": 4,
+   "cladding": {
+    "main": {
+     "mat": "clapboard, pale grey",
+     "col": "#b9bcb8"
+    }
+   },
+   "roof": {
+    "form": "hip, dark",
+    "col": "#33353a"
+   },
+   "facades_seen": [
+    "S",
+    "W",
+    "E"
+   ],
+   "height_m": 8,
+   "massing": "long 1-storey front with a hip roof, 2-storey part behind",
+   "windows": "few plain white sliders",
+   "features": [
+    "wooden ramp with rails on the west end",
+    "small shed with a round roof at the corner",
+    "large shrubs and maple to the east"
+   ],
+   "source": "KartaView 121310/134; KartaView 121310/140; KartaView 510501/45; KartaView 510501/42",
+   "imagery_date": "2017-08-02",
+   "confidence": "high"
+  },
+  {
+   "osm": 121344007,
+   "x": -3429,
+   "z": -2065,
+   "name": "Zio's Pizza",
+   "storeys": 1,
+   "type": "restaurant (pizza)",
+   "section": 4,
+   "cladding": {
+    "main": {
+     "mat": "brick, orange-tan",
+     "col": "#a5784f"
+    }
+   },
+   "roof": {
+    "form": "brown-taupe standing-seam metal, eaves to the road with THREE front gables",
+    "col": "#7c6a5a"
+   },
+   "facades_seen": [
+    "S",
+    "E"
+   ],
+   "height_m": 6,
+   "ground_floor": "wide shop windows under the gables",
+   "features": [
+    "lot in front",
+    "two lamps on the roof ridge"
+   ],
+   "source": "KartaView 510501/48; KartaView 162418/265; KartaView 121310/140",
+   "imagery_date": "2017-08-02",
+   "confidence": "high"
+  },
+  {
+   "osm": 121344001,
+   "x": -3452,
+   "z": -2077,
+   "name": "Ed's Submarine",
+   "storeys": 1,
+   "type": "sandwich shop",
+   "section": 4,
+   "cladding": {
+    "main": {
+     "mat": "stucco, pale yellow",
+     "col": "#cfc98a"
+    }
+   },
+   "roof": {
+    "form": "flat"
+   },
+   "facades_seen": [
+    "S",
+    "E",
+    "W"
+   ],
+   "height_m": 5.5,
+   "windows": "tall black-framed multi-pane windows at the corner",
+   "ground_floor": "GREEN curved awnings, red door, yellow capital letters on the black band",
+   "features": [
+    "round white and blue sign on the roof corner"
+   ],
+   "source": "KartaView 510501/50; KartaView 162418/265",
+   "imagery_date": "2017-08-02",
+   "confidence": "high"
+  },
+  {
+   "osm": 96669120,
+   "x": -3461,
+   "z": -1981,
+   "name": "Jean Coutu",
+   "storeys": 1,
+   "type": "clinic (drug store in 2017)",
+   "section": 4,
+   "cladding": {
+    "main": {
+     "mat": "precast, pale grey",
+     "col": "#c2c3bd"
+    }
+   },
+   "roof": {
+    "form": "flat"
+   },
+   "facades_seen": [
+    "N",
+    "E"
+   ],
+   "height_m": 6.5,
+   "windows": "large glazed front to the lot",
+   "features": [
+    "deep lot in front",
+    "large black and white storage-company pylon stands beside it on the road"
+   ],
+   "source": "KartaView 510501/45",
+   "imagery_date": "2017-08-02",
+   "confidence": "medium"
+  },
+  {
+   "osm": 96669122,
+   "x": -3492,
+   "z": -2021,
+   "storeys": 1,
+   "type": "strip plaza",
+   "section": 4,
+   "cladding": {
+    "main": {
+     "mat": "brick/panel, brown-grey",
+     "col": "#5f5a52"
+    }
+   },
+   "roof": {
+    "form": "flat"
+   },
+   "height_m": 5.5,
+   "ground_floor": "continuous shopfronts across a 40 m lot",
+   "features": [
+    "pylon on two legs: wide RED top panel, yellow panel, white message board"
+   ],
+   "source": "KartaView 510501/48; KartaView 162418/265",
+   "imagery_date": "2017-08-02",
+   "confidence": "medium"
+  },
+  {
+   "osm": 96668400,
+   "x": -3547,
+   "z": -2078,
+   "storeys": 1,
+   "type": "furniture shop (2017)",
+   "section": 4,
+   "cladding": {
+    "main": {
+     "mat": "panel, near-black",
+     "col": "#33343a"
+    }
+   },
+   "roof": {
+    "form": "flat, deep YELLOW fascia all round",
+    "col": "#e8b91c"
+   },
+   "facades_seen": [
+    "N",
+    "E"
+   ],
+   "height_m": 5,
+   "features": [
+    "blue-legged billboard with a white and yellow panel"
+   ],
+   "note": "no name in OSM: keep form, keep the colour muted if the tenant has gone",
+   "source": "KartaView 510501/51; KartaView 510501/50; KartaView 162418/268",
+   "imagery_date": "2017-08-02",
+   "confidence": "high"
+  },
+  {
+   "osm": 71270406,
+   "x": -3591,
+   "z": -2331,
+   "storeys": 1,
+   "type": "big strip (thrift store, gym, dollar and discount stores)",
+   "section": 5,
+   "cladding": {
+    "main": {
+     "mat": "metal/brick, tan",
+     "col": "#b49a72"
+    }
+   },
+   "roof": {
+    "form": "flat"
+   },
+   "facades_seen": [
+    "S"
+   ],
+   "height_m": 7,
+   "massing": "very long low strip 100-130 m back across an open asphalt lot",
+   "ground_floor": "continuous bright BLUE sloping awning on the west half; yellow and green fascia; dark sign panels on the tan wall further east",
+   "features": [
+    "east pylon: tan stucco posts with a curved tan-orange cap and stacked panels",
+    "west pylon at Fairlane/the lights: blue top panel, black panels, yellow panel",
+    "one small tree and a row of lamp standards"
+   ],
+   "source": "KartaView 162418/268; KartaView 162418/271; KartaView 510501/51; KartaView 510501/53; KartaView 510501/55",
+   "imagery_date": "2017-08-02",
+   "confidence": "high"
+  },
+  {
+   "osm": 96668402,
+   "x": -3590,
+   "z": -2104,
+   "name": "Tim Hortons",
+   "storeys": 1,
+   "type": "coffee shop (Tim Hortons)",
+   "section": 5,
+   "cladding": {
+    "main": {
+     "mat": "brick, brown",
+     "col": "#5b4a40"
+    }
+   },
+   "roof": {
+    "form": "flat"
+   },
+   "source": "KartaView 510501/53",
+   "imagery_date": "2017-08-02",
+   "confidence": "low"
+  },
+  {
+   "osm": 96668403,
+   "x": -3641,
+   "z": -2146,
+   "name": "Dixie Lee",
+   "storeys": 1,
+   "type": "fast food",
+   "section": 5,
+   "cladding": {
+    "main": {
+     "mat": "stucco, blue-grey",
+     "col": "#6a7078"
+    }
+   },
+   "roof": {
+    "form": "low hip with a square hipped corner tower",
+    "col": "#3a3d42"
+   },
+   "features": [
+    "pylon east of it: white oval with green over a yellow oval over a red panel"
+   ],
+   "source": "KartaView 510501/59; KartaView 510501/55",
+   "imagery_date": "2017-08-02",
+   "confidence": "medium"
+  },
+  {
+   "osm": 96527727,
+   "x": -3695,
+   "z": -2151,
+   "storeys": 1,
+   "type": "credit union and shops",
+   "section": 5,
+   "cladding": {
+    "main": {
+     "mat": "panel, dark navy",
+     "col": "#2c3550"
+    }
+   },
+   "roof": {
+    "form": "flat"
+   },
+   "height_m": 5,
+   "features": [
+    "navy blue and orange sign on a white base"
+   ],
+   "source": "KartaView 162418/277; KartaView 162418/276; KartaView 510501/61",
+   "imagery_date": "2017-08-02",
+   "confidence": "medium"
+  },
+  {
+   "osm": 96527658,
+   "x": -3752,
+   "z": -2202,
+   "storeys": 4,
+   "type": "apartments",
+   "section": 5,
+   "cladding": {
+    "main": {
+     "mat": "vinyl, tan",
+     "col": "#b59e78"
+    },
+    "gable bays": {
+     "mat": "vinyl, brown",
+     "col": "#7a5a44"
+    },
+    "base": {
+     "mat": "stone, brown-grey",
+     "col": "#7b6a58"
+    }
+   },
+   "roof": {
+    "form": "low hip with wide front gables, brown",
+    "col": "#5f554b"
+   },
+   "facades_seen": [
+    "N",
+    "W",
+    "E"
+   ],
+   "height_m": 14,
+   "windows": "white sliders in singles and pairs; stacked balconies with white posts and rails",
+   "massing": "long block close to the pavement, alternating tan walls and brown gabled bays, stone-faced ground floor",
+   "note": "also seen on the landlord page rentnorthview.com (undated)",
+   "source": "KartaView 162418/280; KartaView 162418/277; KartaView 510501/64; KartaView 510501/67",
+   "imagery_date": "2017-08-02",
+   "confidence": "high"
+  },
+  {
+   "osm": 96668404,
+   "x": -3658,
+   "z": -2244,
+   "storeys": 2,
+   "type": "furniture store",
+   "section": 5,
+   "cladding": {
+    "main": {
+     "mat": "metal, vertical ribbed, bright blue",
+     "col": "#3f7fae"
+    }
+   },
+   "roof": {
+    "form": "very low pitch, white edge",
+    "col": "#dfe3e4"
+   },
+   "facades_seen": [
+    "S",
+    "E",
+    "W"
+   ],
+   "height_m": 8.5,
+   "massing": "large blue shed end-on to the road with a WHITE two-storey columned classical portico on the west half, and a low white glazed pavilion with thin white posts wrapped round the road side",
+   "windows": "pavilion fully glazed; blank blue walls above with long banner signs",
+   "features": [
+    "row of cars nose-in along the pavement",
+    "glass bus shelter west of it",
+    "row of tall narrow spruces behind the lot to the west"
+   ],
+   "source": "KartaView 162418/276; KartaView 162418/277; KartaView 510501/59; KartaView 510501/61; KartaView 510501/64",
+   "imagery_date": "2017-08-02",
+   "confidence": "high"
+  },
+  {
+   "osm": 124473305,
+   "x": -3788,
+   "z": -2218,
+   "storeys": 1,
+   "type": "strip plaza",
+   "section": 5,
+   "cladding": {
+    "main": {
+     "mat": "vinyl/brick, taupe",
+     "col": "#9a8a76"
+    }
+   },
+   "roof": {
+    "form": "low hip, brown",
+    "col": "#5b5048"
+   },
+   "facades_seen": [
+    "N",
+    "W"
+   ],
+   "height_m": 5,
+   "features": [
+    "tall tenant pylon at its west end: navy frame, white and blue panels"
+   ],
+   "source": "KartaView 162418/282; KartaView 162418/280; KartaView 510501/67; KartaView 510501/69",
+   "imagery_date": "2017-08-02",
+   "confidence": "high"
+  },
+  {
+   "osm": 121309545,
+   "x": -3724,
+   "z": -2271,
+   "storeys": 1,
+   "type": "shop in a bungalow",
+   "section": 5,
+   "cladding": {
+    "main": {
+     "mat": "brick, brown-red",
+     "col": "#6f463b"
+    }
+   },
+   "roof": {
+    "form": "hip",
+    "col": "#4a4745"
+   },
+   "features": [
+    "wide brick chimney at the front",
+    "dark-red wooden ramp",
+    "round emblem painted on the wall"
+   ],
+   "source": "KartaView 162418/282; KartaView 510501/67",
+   "imagery_date": "2017-08-02",
+   "confidence": "medium"
+  },
+  {
+   "osm": 121309536,
+   "x": -3753,
+   "z": -2289,
+   "storeys": 1,
+   "type": "shop",
+   "section": 5,
+   "cladding": {
+    "main": {
+     "mat": "stucco, grey-tan",
+     "col": "#a59c8e"
+    }
+   },
+   "roof": {
+    "form": "flat with one rounded raised gable carrying a pink sign",
+    "col": "#8f8a80"
+   },
+   "height_m": 6,
+   "windows": "dark-green framed grid windows",
+   "features": [
+    "black pylon with a magenta panel and a small screen at the kerb"
+   ],
+   "source": "KartaView 510501/70; KartaView 162418/284",
+   "imagery_date": "2017-08-02",
+   "confidence": "medium"
+  },
+  {
+   "osm": 121309542,
+   "x": -3779,
+   "z": -2313,
+   "storeys": 1,
+   "type": "bungalow",
+   "section": 5,
+   "cladding": {
+    "main": {
+     "mat": "brick/clapboard, grey",
+     "col": "#7d8287"
+    }
+   },
+   "roof": {
+    "form": "low hip",
+    "col": "#45484c"
+   },
+   "facades_seen": [
+    "E",
+    "S"
+   ],
+   "features": [
+    "tall square brick chimney",
+    "rounded shrub at the corner"
+   ],
+   "source": "KartaView 162418/284; KartaView 510501/70",
+   "imagery_date": "2017-08-02",
+   "confidence": "high"
+  },
+  {
+   "osm": 121309530,
+   "x": -3821,
+   "z": -2341,
+   "storeys": 3,
+   "type": "apartments",
+   "section": 5,
+   "cladding": {
+    "main": {
+     "mat": "vinyl, white",
+     "col": "#e6e8df"
+    }
+   },
+   "roof": {
+    "form": "low hip, brown-grey",
+    "col": "#5c5049"
+   },
+   "facades_seen": [
+    "S",
+    "E",
+    "W"
+   ],
+   "height_m": 10,
+   "windows": "wide sliders in rows; PALE GREEN panels between the storeys in two of the bays",
+   "massing": "half-basement plus two and a half storeys, plain box",
+   "features": [
+    "open lawn to the pavement, a few small round trees",
+    "big spruce (14 m) at its west side"
+   ],
+   "source": "KartaView 162418/285; KartaView 162418/286; KartaView 162418/288; KartaView 510501/72",
+   "imagery_date": "2017-08-02",
+   "confidence": "high"
+  },
+  {
+   "osm": 121309531,
+   "x": -3849,
+   "z": -2355,
+   "storeys": 1,
+   "type": "bungalow",
+   "section": 5,
+   "cladding": {
+    "main": {
+     "mat": "brick, brown",
+     "col": "#6a5040"
+    }
+   },
+   "roof": {
+    "form": "low hip",
+    "col": "#4d4642"
+   },
+   "features": [
+    "orange brick chimney",
+    "weathered board fence at the road"
+   ],
+   "source": "KartaView 162418/290",
+   "imagery_date": "2017-04-25",
+   "confidence": "medium"
+  },
+  {
+   "osm": 121309532,
+   "x": -3864,
+   "z": -2366,
+   "storeys": 1,
+   "type": "bungalow",
+   "section": 5,
+   "cladding": {
+    "main": {
+     "mat": "clapboard, grey",
+     "col": "#85898a"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#4c4f52"
+   },
+   "features": [
+    "big round maple and a spruce hide it in summer"
+   ],
+   "source": "KartaView 162418/290",
+   "imagery_date": "2017-04-25",
+   "confidence": "medium"
+  },
+  {
+   "osm": 121309543,
+   "x": -3879,
+   "z": -2377,
+   "storeys": 2,
+   "type": "house/office",
+   "section": 5,
+   "cladding": {
+    "main": {
+     "mat": "clapboard, white",
+     "col": "#e8e8e3"
+    },
+    "ground floor": {
+     "mat": "stone and dark board",
+     "col": "#6b6358"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#45464a"
+   },
+   "facades_seen": [
+    "S",
+    "E"
+   ],
+   "height_m": 7,
+   "ground_floor": "flat canopy over the ground floor; turquoise sign panels on the upper wall",
+   "windows": "upper sashes with green shutters",
+   "source": "KartaView 162418/291; KartaView 510501/75; KartaView 162418/290",
+   "imagery_date": "2017-08-02",
+   "confidence": "high"
+  },
+  {
+   "osm": 121309527,
+   "x": -3894,
+   "z": -2388,
+   "storeys": 1,
+   "type": "shop in a bungalow",
+   "section": 5,
+   "cladding": {
+    "main": {
+     "mat": "clapboard, cream-grey",
+     "col": "#b8ae9d"
+    }
+   },
+   "roof": {
+    "form": "low gable, DARK RED",
+    "col": "#6e2f2e"
+   },
+   "ground_floor": "red awnings",
+   "features": [
+    "orange-brown chimney",
+    "changeable-letter sign board on legs at the kerb"
+   ],
+   "source": "KartaView 162418/291; KartaView 510501/75",
+   "imagery_date": "2017-08-02",
+   "confidence": "high"
+  },
+  {
+   "osm": 121309528,
+   "x": -3909,
+   "z": -2398,
+   "storeys": 1,
+   "type": "clinic in a bungalow",
+   "section": 5,
+   "cladding": {
+    "main": {
+     "mat": "clapboard, white",
+     "col": "#eceded"
+    }
+   },
+   "roof": {
+    "form": "low gable, PALE BLUE metal",
+    "col": "#7fb0c4"
+   },
+   "facades_seen": [
+    "S",
+    "E"
+   ],
+   "features": [
+    "white rail steps",
+    "brown boarded arch with a white and blue sign panel spanning the drive"
+   ],
+   "source": "KartaView 162418/292; KartaView 510501/76; KartaView 162418/291",
+   "imagery_date": "2017-08-02",
+   "confidence": "high"
+  },
+  {
+   "osm": 121309529,
+   "x": -3922,
+   "z": -2406,
+   "name": "Decorative Treasures",
+   "storeys": 2,
+   "type": "gift shop (1.5 storeys)",
+   "section": 5,
+   "cladding": {
+    "main": {
+     "mat": "clapboard, tan",
+     "col": "#b59a72"
+    }
+   },
+   "roof": {
+    "form": "steep gable, BRICK RED metal",
+    "col": "#7c3a34"
+   },
+   "facades_seen": [
+    "S",
+    "E"
+   ],
+   "height_m": 6.5,
+   "source": "KartaView 162418/292; KartaView 510501/76",
+   "imagery_date": "2017-08-02",
+   "confidence": "high"
+  },
+  {
+   "osm": 121309534,
+   "x": -3942,
+   "z": -2421,
+   "storeys": 1,
+   "type": "bungalow",
+   "section": 5,
+   "cladding": {
+    "main": {
+     "mat": "clapboard, sky blue",
+     "col": "#6fa5cd"
+    }
+   },
+   "roof": {
+    "form": "low hip",
+    "col": "#34383e"
+   },
+   "facades_seen": [
+    "S",
+    "E"
+   ],
+   "windows": "white-framed sliders",
+   "source": "KartaView 162418/293; KartaView 510501/77; KartaView 162418/292",
+   "imagery_date": "2017-08-02",
+   "confidence": "high"
+  },
+  {
+   "osm": 121309539,
+   "x": -3967,
+   "z": -2443,
+   "storeys": 2,
+   "type": "apartments",
+   "section": 5,
+   "cladding": {
+    "main": {
+     "mat": "brick, dark brown-grey",
+     "col": "#4a3f3a"
+    }
+   },
+   "roof": {
+    "form": "flat, white edge",
+    "col": "#e2e2de"
+   },
+   "facades_seen": [
+    "S",
+    "E"
+   ],
+   "height_m": 7.5,
+   "windows": "white sliders stacked, white door",
+   "features": [
+    "low white picket fence along the pavement",
+    "billboard on two posts at its west side"
+   ],
+   "source": "KartaView 162418/295; KartaView 162418/294; KartaView 162418/293; KartaView 510501/77",
+   "imagery_date": "2017-08-02",
+   "confidence": "high"
+  },
+  {
+   "osm": 673971034,
+   "x": -3974,
+   "z": -2364,
+   "storeys": 1,
+   "type": "strip plaza",
+   "section": 5,
+   "cladding": {
+    "main": {
+     "mat": "panel, white-grey",
+     "col": "#c9ccca"
+    }
+   },
+   "roof": {
+    "form": "flat"
+   },
+   "facades_seen": [
+    "N",
+    "E"
+   ],
+   "height_m": 6.5,
+   "massing": "long strip with a few raised blocks",
+   "ground_floor": "bright BLUE signs and blue-grey panels, one orange-roofed part at the west end",
+   "features": [
+    "pylon near the lights: white and navy with a red line",
+    "lawn strip and wide lot"
+   ],
+   "source": "KartaView 162418/290; KartaView 162418/291; KartaView 162418/292; KartaView 510501/74; KartaView 510501/76",
+   "imagery_date": "2017-08-02",
+   "confidence": "high"
+  },
+  {
+   "osm": 96666515,
+   "x": -4057,
+   "z": -2422,
+   "name": "DQ Grill & Chill",
+   "storeys": 1,
+   "type": "fast food (DQ)",
+   "section": 5,
+   "cladding": {
+    "main": {
+     "mat": "stone and stucco, brown",
+     "col": "#5d463b"
+    }
+   },
+   "roof": {
+    "form": "flat, ORANGE-RED band",
+    "col": "#c2542f"
+   },
+   "facades_seen": [
+    "N",
+    "E"
+   ],
+   "height_m": 5.5,
+   "features": [
+    "pylon: red lens-shaped emblem over a black lower panel"
+   ],
+   "source": "KartaView 162418/295; KartaView 162418/293; KartaView 510501/79; KartaView 510501/78",
+   "imagery_date": "2017-08-02",
+   "confidence": "high"
+  },
+  {
+   "osm": 96744650,
+   "x": -3993,
+   "z": -2488,
+   "name": "Pizza Delight",
+   "storeys": 1,
+   "type": "restaurant (pizza)",
+   "section": 5,
+   "cladding": {
+    "main": {
+     "mat": "stucco, ochre",
+     "col": "#d19a4a"
+    }
+   },
+   "roof": {
+    "form": "flat with stepped parapets, red and green trim",
+    "col": "#8c3a2c"
+   },
+   "height_m": 6.5,
+   "features": [
+    "two pylons beside the pedestrian signal: a rust-orange pointed oval on two black posts, and a red-and-white board"
+   ],
+   "note": "an entertainment venue shares the lot",
+   "source": "KartaView 510501/79; KartaView 162418/298",
+   "imagery_date": "2017-08-02",
+   "confidence": "medium"
+  },
+  {
+   "osm": 121343172,
+   "x": -4110,
+   "z": -2541,
+   "storeys": 3,
+   "type": "apartments",
+   "section": 5,
+   "cladding": {
+    "main": {
+     "mat": "brick, dark red",
+     "col": "#6e3329"
+    }
+   },
+   "roof": {
+    "form": "flat, white edge",
+    "col": "#dcdbd6"
+   },
+   "facades_seen": [
+    "S",
+    "E"
+   ],
+   "height_m": 9,
+   "windows": "white sliders; one bay in tan panels over the door",
+   "massing": "plain cube",
+   "source": "KartaView 162418/300; KartaView 510501/82; KartaView 510501/84",
+   "imagery_date": "2017-08-02",
+   "confidence": "high"
+  },
+  {
+   "osm": 121343169,
+   "x": -4129,
+   "z": -2555,
+   "storeys": 1,
+   "type": "house/office",
+   "section": 5,
+   "cladding": {
+    "main": {
+     "mat": "clapboard, blue-grey",
+     "col": "#7b8791"
+    }
+   },
+   "roof": {
+    "form": "low hip",
+    "col": "#454a50"
+   },
+   "features": [
+    "low white sign board on the lawn"
+   ],
+   "source": "KartaView 162418/302; KartaView 510501/84",
+   "imagery_date": "2017-08-02",
+   "confidence": "medium"
+  },
+  {
+   "osm": 121343171,
+   "x": -4145,
+   "z": -2569,
+   "storeys": 2,
+   "type": "restaurant",
+   "section": 5,
+   "cladding": {
+    "main": {
+     "mat": "stucco, cream",
+     "col": "#d9d0b9"
+    }
+   },
+   "roof": {
+    "form": "hip in two tiers, ORANGE-RED metal",
+    "col": "#b8402f"
+   },
+   "facades_seen": [
+    "S",
+    "E",
+    "W"
+   ],
+   "height_m": 8,
+   "windows": "white-framed squares",
+   "features": [
+    "round yews in front",
+    "blue and white sign on a post"
+   ],
+   "source": "KartaView 162418/302; KartaView 510501/84; KartaView 121831/91",
+   "imagery_date": "2017-08-02",
+   "confidence": "high"
+  },
+  {
+   "osm": 96666512,
+   "x": -4179,
+   "z": -2527,
+   "name": "Boston Pizza",
+   "storeys": 1,
+   "type": "restaurant (Boston Pizza)",
+   "section": 5,
+   "cladding": {
+    "main": {
+     "mat": "panel and stone, taupe",
+     "col": "#6f665a"
+    }
+   },
+   "roof": {
+    "form": "flat, one square raised tower with a thin overhanging pale roof"
+   },
+   "facades_seen": [
+    "N",
+    "E",
+    "W"
+   ],
+   "height_m": 6,
+   "windows": "small high windows between stone piers, uplighters along the wall",
+   "features": [
+    "red round emblem on the tower",
+    "timber-post terrace on the road side",
+    "lot on the east and north"
+   ],
+   "source": "KartaView 162418/302; KartaView 162418/300; KartaView 121831/91; KartaView 510501/82; KartaView 510501/84",
+   "imagery_date": "2017-08-02",
+   "confidence": "high"
+  },
+  {
+   "osm": 243285595,
+   "x": -4184,
+   "z": -2632,
+   "name": "Moncton Chrysler Dealership",
+   "storeys": 1,
+   "type": "car showroom",
+   "section": 5,
+   "cladding": {
+    "main": {
+     "mat": "panel, charcoal",
+     "col": "#3b3c3f"
+    }
+   },
+   "roof": {
+    "form": "flat"
+   },
+   "facades_seen": [
+    "S"
+   ],
+   "height_m": 6,
+   "ground_floor": "glass front with a white fascia strip",
+   "features": [
+    "cars nose-out right up to the pavement",
+    "lamp standards with black and red vertical banners every 25 m",
+    "grey-white slab pylon with four brand panels"
+   ],
+   "source": "KartaView 162418/304; KartaView 510501/87; KartaView 510501/92",
+   "imagery_date": "2017-08-02",
+   "confidence": "high"
+  },
+  {
+   "osm": 96744648,
+   "x": -4245,
+   "z": -2665,
+   "storeys": 1,
+   "type": "commercial",
+   "section": 5,
+   "cladding": {
+    "main": {
+     "mat": "stucco, cream",
+     "col": "#cdc2a6"
+    }
+   },
+   "roof": {
+    "form": "large low hip, brown shingle with a RED edge",
+    "col": "#6a5e53"
+   },
+   "facades_seen": [
+    "S",
+    "E",
+    "W"
+   ],
+   "height_m": 6,
+   "source": "KartaView 162418/306; KartaView 162418/304; KartaView 510501/93; KartaView 510501/92",
+   "imagery_date": "2017-08-02",
+   "confidence": "high"
+  },
+  {
+   "osm": 96744649,
+   "x": -4277,
+   "z": -2733,
+   "storeys": 1,
+   "type": "restaurant and takeaway",
+   "section": 5,
+   "cladding": {
+    "main": {
+     "mat": "stucco, cream",
+     "col": "#cfc5ab"
+    }
+   },
+   "roof": {
+    "form": "large low hip, dark shingle with RED-BROWN edge and gabled entries",
+    "col": "#4d4540"
+   },
+   "facades_seen": [
+    "S",
+    "W"
+   ],
+   "height_m": 6,
+   "ground_floor": "red-brown square posts under the deep eave",
+   "features": [
+    "white tenant pylon with a pointed top beside the big green highway board"
+   ],
+   "source": "KartaView 2058930/148; KartaView 121831/84",
+   "imagery_date": "2019-11-29",
+   "confidence": "medium"
+  },
+  {
+   "osm": 121343168,
+   "x": -4337,
+   "z": -2646,
+   "storeys": 1,
+   "type": "shops",
+   "section": 5,
+   "cladding": {
+    "main": {
+     "mat": "metal, white-grey",
+     "col": "#cfd0cc"
+    },
+    "west wall": {
+     "mat": "siding, beige horizontal",
+     "col": "#b5a78a"
+    }
+   },
+   "roof": {
+    "form": "flat"
+   },
+   "facades_seen": [
+    "N",
+    "E",
+    "W"
+   ],
+   "height_m": 5.5,
+   "windows": "small glazed corner to the east; mostly blank",
+   "ground_floor": "wide white sign band with dark letters and an orange dot; yellow sign band on the west end",
+   "features": [
+    "sign on two black posts: blue over yellow"
+   ],
+   "source": "KartaView 510501/96; KartaView 162418/306; KartaView 121831/84; KartaView 510501/93",
+   "imagery_date": "2017-08-02",
+   "confidence": "high"
+  },
+  {
+   "osm": 71270396,
+   "x": -4280,
+   "z": -2461,
+   "name": "Northwest Centre",
+   "storeys": 1,
+   "type": "shopping plaza (Northwest Centre)",
+   "section": 5,
+   "cladding": {
+    "main": {
+     "mat": "stucco and brick, beige",
+     "col": "#a89a80"
+    }
+   },
+   "roof": {
+    "form": "flat"
+   },
+   "height_m": 8,
+   "massing": "long big-box row 90 m or more back across the lot; only the west part was seen",
+   "ground_floor": "wide RED fascia with a white emblem at the big hardware store",
+   "features": [
+    "main pylon at the lights: two tan concrete piers under a dark-blue gabled cap, white and dark tenant panels, about 12 m"
+   ],
+   "source": "KartaView 121831/88; KartaView 121831/86; KartaView 162418/308",
+   "imagery_date": "2017-04-25",
+   "confidence": "low"
+  },
+  {
+   "osm": 121475448,
+   "x": -4589,
+   "z": -2933,
+   "name": "Wonder Auto & Tire",
+   "storeys": 1,
+   "type": "tyre and garage shop",
+   "section": 6,
+   "cladding": {
+    "main": {
+     "mat": "metal, ribbed dark green",
+     "col": "#23473c"
+    }
+   },
+   "roof": {
+    "form": "flat"
+   },
+   "facades_seen": [
+    "N",
+    "W"
+   ],
+   "height_m": 6,
+   "windows": "tall roller doors in two bays, glass office part",
+   "features": [
+    "white and green round-corner sign on the wall"
+   ],
+   "source": "KartaView 589227/4508; KartaView 510501/120",
+   "imagery_date": "2017-09-14",
+   "confidence": "high"
+  },
+  {
+   "osm": 121475446,
+   "x": -4553,
+   "z": -2988,
+   "name": "Irving",
+   "storeys": 1,
+   "type": "fuel canopy (Irving)",
+   "section": 6,
+   "cladding": {
+    "main": {
+     "mat": "metal, dark blue",
+     "col": "#27406e"
+    }
+   },
+   "roof": {
+    "form": "flat"
+   },
+   "height_m": 5.5,
+   "features": [
+    "navy price pylon with red and blue figures",
+    "two big round maples on the grass at the corner",
+    "small blue-white gabled shelter at the Trinity corner"
+   ],
+   "source": "KartaView 510501/120; KartaView 589227/4506",
+   "imagery_date": "2017-09-14",
+   "confidence": "high"
+  },
+  {
+   "osm": 672357873,
+   "x": -4642,
+   "z": -2976,
+   "name": "Benjamin Moore Paint Shop",
+   "storeys": 1,
+   "type": "paint shop",
+   "section": 6,
+   "cladding": {
+    "main": {
+     "mat": "clapboard, white",
+     "col": "#dedfda"
+    }
+   },
+   "roof": {
+    "form": "low gable, long side to the road, grey",
+    "col": "#6a6d6c"
+   },
+   "facades_seen": [
+    "N",
+    "W"
+   ],
+   "height_m": 5,
+   "windows": "few, dark",
+   "features": [
+    "blank lot east and west"
+   ],
+   "source": "KartaView 589227/4504; KartaView 589227/4506; KartaView 510501/123",
+   "imagery_date": "2017-09-14",
+   "confidence": "high"
+  },
+  {
+   "osm": 325066659,
+   "x": -4606,
+   "z": -3088,
+   "name": "Moncton Auto Center",
+   "storeys": 1,
+   "type": "car sales",
+   "section": 6,
+   "cladding": {
+    "main": {
+     "mat": "panel, white",
+     "col": "#dcdedb"
+    }
+   },
+   "roof": {
+    "form": "flat, thin red stripe",
+    "col": "#b03a35"
+   },
+   "height_m": 5.5,
+   "features": [
+    "tall white slab pylon",
+    "another pylon with a half-round dark-red top on two white posts",
+    "60 cars in open rows"
+   ],
+   "source": "KartaView 510501/123",
+   "imagery_date": "2017-08-02",
+   "confidence": "medium"
+  },
+  {
+   "osm": 673971533,
+   "x": -4699,
+   "z": -3036,
+   "name": "National Bank",
+   "storeys": 1,
+   "type": "bank",
+   "section": 6,
+   "cladding": {
+    "main": {
+     "mat": "brick and dark panel",
+     "col": "#4f4640"
+    }
+   },
+   "roof": {
+    "form": "flat"
+   },
+   "height_m": 5,
+   "features": [
+    "black and red sign"
+   ],
+   "source": "KartaView 510501/126; KartaView 589227/4502",
+   "imagery_date": "2017-09-14",
+   "confidence": "medium"
+  },
+  {
+   "osm": 673971022,
+   "x": -4728,
+   "z": -3106,
+   "storeys": 1,
+   "type": "fuel canopy",
+   "section": 6,
+   "cladding": {
+    "main": {
+     "mat": "metal, white with red fascia",
+     "col": "#c03030"
+    }
+   },
+   "roof": {
+    "form": "flat"
+   },
+   "height_m": 5,
+   "features": [
+    "tall white and red pylon, black panel, green digits, at the kerb"
+   ],
+   "source": "KartaView 510501/130; KartaView 2058930/113; KartaView 589227/4500",
+   "imagery_date": "2019-11-29",
+   "confidence": "high"
+  },
+  {
+   "osm": 673971440,
+   "x": -4742,
+   "z": -3105,
+   "storeys": 1,
+   "type": "convenience shop",
+   "section": 6,
+   "cladding": {
+    "main": {
+     "mat": "panel, brown-grey",
+     "col": "#5f564e"
+    }
+   },
+   "roof": {
+    "form": "flat, red fascia"
+   },
+   "height_m": 4.5,
+   "source": "KartaView 510501/130; KartaView 589227/4502",
+   "imagery_date": "2017-09-14",
+   "confidence": "medium"
+  },
+  {
+   "osm": 673972122,
+   "x": -4757,
+   "z": -3134,
+   "storeys": 2,
+   "type": "takeaway and flat",
+   "section": 6,
+   "cladding": {
+    "main": {
+     "mat": "clapboard, grey-green",
+     "col": "#5a665c"
+    }
+   },
+   "roof": {
+    "form": "flat",
+    "col": "#3c3d3d"
+   },
+   "facades_seen": [
+    "N",
+    "W"
+   ],
+   "height_m": 6.5,
+   "ground_floor": "two bright RED sign boards with white letters",
+   "source": "KartaView 2058930/113; KartaView 510501/130; KartaView 589227/4500",
+   "imagery_date": "2019-11-29",
+   "confidence": "high"
+  },
+  {
+   "osm": 673973625,
+   "x": -4775,
+   "z": -3167,
+   "name": "ORIENS ASIAN FUSION RESTAURANT",
+   "storeys": 1,
+   "type": "restaurant",
+   "section": 6,
+   "cladding": {
+    "main": {
+     "mat": "timber and brick, dark",
+     "col": "#4c4440"
+    }
+   },
+   "roof": {
+    "form": "large low hip, dark shingle",
+    "col": "#3d3c3d"
+   },
+   "facades_seen": [
+    "N",
+    "W"
+   ],
+   "height_m": 5,
+   "windows": "blue-tinted panels between dark posts",
+   "features": [
+    "white sign board in a frame at the kerb"
+   ],
+   "source": "KartaView 510501/133; KartaView 589227/4498; KartaView 2058930/109",
+   "imagery_date": "2019-11-29",
+   "confidence": "high"
+  },
+  {
+   "osm": 673973505,
+   "x": -4804,
+   "z": -3212,
+   "storeys": 1,
+   "type": "shops",
+   "section": 6,
+   "cladding": {
+    "main": {
+     "mat": "brick, red-brown",
+     "col": "#6a4232"
+    }
+   },
+   "roof": {
+    "form": "steep gables with TWO small square louvred cupolas, brown shingle",
+    "col": "#5a4a40"
+   },
+   "facades_seen": [
+    "N",
+    "E",
+    "W"
+   ],
+   "height_m": 8,
+   "ground_floor": "dark sign panels under deep eaves",
+   "source": "KartaView 510501/133; KartaView 510501/135; KartaView 2058930/109",
+   "imagery_date": "2019-11-29",
+   "confidence": "high"
+  },
+  {
+   "osm": 279927434,
+   "x": -4858,
+   "z": -3264,
+   "name": "Vogue Optical",
+   "storeys": 2,
+   "type": "optician and restaurant",
+   "section": 6,
+   "cladding": {
+    "main": {
+     "mat": "panel, grey",
+     "col": "#8b9094"
+    }
+   },
+   "roof": {
+    "form": "flat"
+   },
+   "facades_seen": [
+    "N",
+    "E",
+    "W"
+   ],
+   "height_m": 8,
+   "windows": "tall dark glass corner; blank panels beside",
+   "ground_floor": "white letters on a black band",
+   "features": [
+    "blue and white sign"
+   ],
+   "source": "KartaView 510501/137; KartaView 510501/138; KartaView 2058930/106; KartaView 589227/4493",
+   "imagery_date": "2019-11-29",
+   "confidence": "high"
+  },
+  {
+   "osm": 673973459,
+   "x": -4887,
+   "z": -3305,
+   "storeys": 1,
+   "type": "pet shop",
+   "section": 6,
+   "cladding": {
+    "main": {
+     "mat": "panel, pale grey",
+     "col": "#bfc4c4"
+    }
+   },
+   "roof": {
+    "form": "flat"
+   },
+   "height_m": 6,
+   "windows": "large glass front with a dark sign box, small oval emblem",
+   "source": "KartaView 589227/4493; KartaView 510501/140",
+   "imagery_date": "2017-09-14",
+   "confidence": "medium"
+  },
+  {
+   "osm": 175822667,
+   "x": -4743,
+   "z": -3332,
+   "storeys": 1,
+   "type": "plaza (drug store, food shops)",
+   "section": 6,
+   "cladding": {
+    "main": {
+     "mat": "brick, dark red-brown",
+     "col": "#5f3a33"
+    }
+   },
+   "roof": {
+    "form": "flat, mixed low gables",
+    "col": "#4a4644"
+   },
+   "facades_seen": [
+    "S",
+    "W"
+   ],
+   "height_m": 7,
+   "ground_floor": "green, white and RED striped awnings on one shop; the drug store is a tall red box front with white letters",
+   "massing": "row 60 m back on a grass bank about 2 m above the road",
+   "features": [
+    "black gabled tenant pylon, about 11 panels, at the Hildegard corner",
+    "big round maple at the pavement"
+   ],
+   "source": "KartaView 510501/138; KartaView 510501/140; KartaView 2058930/109",
+   "imagery_date": "2019-11-29",
+   "confidence": "high"
+  },
+  {
+   "osm": 654333674,
+   "x": -4767,
+   "z": -3289,
+   "name": "Starbucks",
+   "storeys": 1,
+   "type": "coffee shop (Starbucks)",
+   "section": 6,
+   "cladding": {
+    "main": {
+     "mat": "panel, dark",
+     "col": "#45413d"
+    }
+   },
+   "roof": {
+    "form": "flat"
+   },
+   "source": "KartaView 510501/137; KartaView 510501/138",
+   "imagery_date": "2017-08-02",
+   "confidence": "low"
+  },
+  {
+   "osm": 673973109,
+   "x": -4836,
+   "z": -3368,
+   "storeys": 2,
+   "type": "furniture and appliance store (Lounsbury)",
+   "section": 6,
+   "cladding": {
+    "main": {
+     "mat": "brick, orange-red",
+     "col": "#9a4a35"
+    }
+   },
+   "roof": {
+    "form": "flat, thin TEAL edge",
+    "col": "#3f7a86"
+   },
+   "facades_seen": [
+    "S",
+    "W",
+    "E"
+   ],
+   "height_m": 9,
+   "massing": "very long low box parallel to the road; notched, STEPPED dark glass corner at the west end; one tan half-round hood over the middle door",
+   "windows": "small square windows low on the road side",
+   "ground_floor": "white script letters high on the west end",
+   "features": [
+    "dense row of 8 m round maples along the front",
+    "grass bank",
+    "white and blue sign on a post",
+    "lattice telephone mast 28 m high behind it"
+   ],
+   "source": "KartaView 510501/142; KartaView 510501/144; KartaView 510501/140; KartaView 2058930/105; KartaView 2058930/99; KartaView 589227/4493",
+   "imagery_date": "2019-11-29",
+   "confidence": "high"
+  },
+  {
+   "osm": 673970031,
+   "x": -4920,
+   "z": -3338,
+   "storeys": 2,
+   "type": "apartments",
+   "section": 6,
+   "cladding": {
+    "main": {
+     "mat": "vinyl, pale grey-green",
+     "col": "#b3b7a9"
+    }
+   },
+   "roof": {
+    "form": "low gable, grey",
+    "col": "#6b6d68"
+   },
+   "facades_seen": [
+    "N",
+    "E"
+   ],
+   "height_m": 6.5,
+   "massing": "stands about 1 m below the road; blank end wall to the pavement",
+   "windows": "white sliders",
+   "source": "KartaView 510501/142; KartaView 2058930/105; KartaView 589227/4491",
+   "imagery_date": "2019-11-29",
+   "confidence": "high"
+  },
+  {
+   "osm": 673970701,
+   "x": -4945,
+   "z": -3363,
+   "storeys": 2,
+   "type": "apartments",
+   "section": 6,
+   "cladding": {
+    "main": {
+     "mat": "vinyl, pale grey-green",
+     "col": "#b3b7a9"
+    }
+   },
+   "roof": {
+    "form": "low gable, grey",
+    "col": "#6b6d68"
+   },
+   "height_m": 6.5,
+   "features": [
+    "two blue-green spruces 8 m high on the lawn"
+   ],
+   "note": "same as its neighbour 673970031",
+   "source": "KartaView 510501/143; KartaView 510501/142; KartaView 2058930/99; KartaView 589227/4491",
+   "imagery_date": "2019-11-29",
+   "confidence": "high"
+  },
+  {
+   "osm": 673971705,
+   "x": -4884,
+   "z": -3411,
+   "storeys": 1,
+   "type": "funeral home or office with a porch",
+   "section": 6,
+   "cladding": {
+    "main": {
+     "mat": "brick, dark brown",
+     "col": "#5a463c"
+    }
+   },
+   "roof": {
+    "form": "large hip and gable, dark shingle",
+    "col": "#3c3b3c"
+   },
+   "facades_seen": [
+    "S",
+    "W"
+   ],
+   "height_m": 7,
+   "ground_floor": "WHITE columned porch along the front with a white gable end",
+   "features": [
+    "huge spreading maple (15 m) at the road beside it",
+    "round stone gate posts with white caps",
+    "low timber rail"
+   ],
+   "note": "use not confirmed; no name in OSM",
+   "source": "KartaView 510501/143; KartaView 2058930/99; KartaView 589227/4491",
+   "imagery_date": "2019-11-29",
+   "confidence": "high"
+  },
+  {
+   "osm": 673973156,
+   "x": -4956,
+   "z": -3462,
+   "storeys": 1,
+   "type": "supplier / shop",
+   "section": 6,
+   "cladding": {
+    "main": {
+     "mat": "brick, dark brown",
+     "col": "#49382f"
+    }
+   },
+   "roof": {
+    "form": "flat, black band"
+   },
+   "facades_seen": [
+    "S",
+    "W",
+    "E"
+   ],
+   "height_m": 5,
+   "features": [
+    "billboard on a post in front",
+    "white and blue sign panel at the west corner",
+    "row of tall spruces and maples west of it"
+   ],
+   "source": "KartaView 510501/145; KartaView 510501/144; KartaView 589227/4489",
+   "imagery_date": "2017-09-14",
+   "confidence": "high"
+  },
+  {
+   "osm": 673972355,
+   "x": -4972,
+   "z": -3396,
+   "name": "Mr. Lube",
+   "storeys": 1,
+   "type": "oil change garage (Mr. Lube)",
+   "section": 6,
+   "cladding": {
+    "main": {
+     "mat": "block, tan-brown",
+     "col": "#7d6648"
+    }
+   },
+   "roof": {
+    "form": "flat, stepped"
+   },
+   "facades_seen": [
+    "N",
+    "E"
+   ],
+   "height_m": 6,
+   "windows": "blue panels and small blue awnings; roller doors on the side",
+   "features": [
+    "white sign on an A-frame"
+   ],
+   "source": "KartaView 510501/144; KartaView 589227/4489",
+   "imagery_date": "2017-09-14",
+   "confidence": "high"
+  },
+  {
+   "osm": 490182636,
+   "x": -5041,
+   "z": -3447,
+   "storeys": 1,
+   "type": "shops and cafe",
+   "section": 6,
+   "cladding": {
+    "main": {
+     "mat": "stucco, tan-grey",
+     "col": "#a39478"
+    }
+   },
+   "roof": {
+    "form": "steep brown shingle roof with many small gables",
+    "col": "#594a42"
+   },
+   "facades_seen": [
+    "N",
+    "E",
+    "W"
+   ],
+   "height_m": 8,
+   "massing": "long L-shaped row; at the road end one tall narrow pointed gable (about 10 m) like a tower, half-timbered",
+   "features": [
+    "dark brown tenant pylon with a gabled top",
+    "lot with small round trees to the east"
+   ],
+   "source": "KartaView 510501/145; KartaView 510501/147; KartaView 589227/4486; KartaView 2058930/79",
+   "imagery_date": "2019-11-29",
+   "confidence": "high"
+  },
+  {
+   "osm": 673972392,
+   "x": -5070,
+   "z": -3473,
+   "storeys": 3,
+   "type": "apartments",
+   "section": 6,
+   "cladding": {
+    "main": {
+     "mat": "brick, dark brown",
+     "col": "#54392f"
+    }
+   },
+   "roof": {
+    "form": "BROWN shingled MANSARD top storey",
+    "col": "#473a34"
+   },
+   "facades_seen": [
+    "N",
+    "E",
+    "W"
+   ],
+   "height_m": 9,
+   "windows": "white panels round stacked sliders",
+   "features": [
+    "small dark sign on a brick base",
+    "maples in front hide half of it"
+   ],
+   "source": "KartaView 2058930/79; KartaView 510501/149; KartaView 589227/4483; KartaView 589227/4485",
+   "imagery_date": "2019-11-29",
+   "confidence": "high"
+  },
+  {
+   "osm": 673971736,
+   "x": -5001,
+   "z": -3501,
+   "storeys": 1,
+   "type": "cottage",
+   "section": 6,
+   "cladding": {
+    "main": {
+     "mat": "clapboard, white",
+     "col": "#ecece6"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#8b8d8b"
+   },
+   "facades_seen": [
+    "S",
+    "E"
+   ],
+   "windows": "dark shutters",
+   "ground_floor": "small porch at the east end",
+   "features": [
+    "shrubs, short lawn"
+   ],
+   "source": "KartaView 510501/147; KartaView 589227/4486",
+   "imagery_date": "2017-09-14",
+   "confidence": "high"
+  },
+  {
+   "osm": 673973360,
+   "x": -5025,
+   "z": -3522,
+   "storeys": 1,
+   "type": "cottage (1.5 storeys)",
+   "section": 6,
+   "cladding": {
+    "main": {
+     "mat": "clapboard, cream",
+     "col": "#d6ceb8"
+    }
+   },
+   "roof": {
+    "form": "steep gable",
+    "col": "#5a5552"
+   },
+   "features": [
+    "almost hidden by a maple and lilacs"
+   ],
+   "source": "KartaView 510501/149",
+   "imagery_date": "2017-08-02",
+   "confidence": "medium"
+  },
+  {
+   "osm": 673972266,
+   "x": -5129,
+   "z": -3550,
+   "storeys": 1,
+   "type": "bungalow",
+   "section": 6,
+   "cladding": {
+    "main": {
+     "mat": "clapboard, white",
+     "col": "#d9dcd8"
+    }
+   },
+   "roof": {
+    "form": "low hip",
+    "col": "#6f6f6b"
+   },
+   "facades_seen": [
+    "N",
+    "E"
+   ],
+   "massing": "long and low, porch with thin posts",
+   "features": [
+    "chain-link fence at the pavement"
+   ],
+   "source": "KartaView 510501/152; KartaView 589227/4483",
+   "imagery_date": "2017-09-14",
+   "confidence": "high"
+  },
+  {
+   "osm": 599461715,
+   "x": -5276,
+   "z": -3679,
+   "name": "NB Liquor",
+   "storeys": 1,
+   "type": "liquor store (NB Liquor)",
+   "section": 6,
+   "cladding": {
+    "main": {
+     "mat": "metal, pale grey ribbed",
+     "col": "#c3c6c2"
+    }
+   },
+   "roof": {
+    "form": "low gable hidden behind a stepped front, dark centre panel",
+    "col": "#4d5054"
+   },
+   "facades_seen": [
+    "N",
+    "E",
+    "W"
+   ],
+   "height_m": 7.5,
+   "windows": "tall slim windows on the west wall, blank elsewhere",
+   "massing": "large plain shed, long side close to the road",
+   "source": "KartaView 510501/162; KartaView 510501/166; KartaView 589227/4479; KartaView 589227/4481",
+   "imagery_date": "2017-09-14",
+   "confidence": "high"
+  },
+  {
+   "osm": 599461716,
+   "x": -5246,
+   "z": -3759,
+   "name": "Jean Coutu",
+   "storeys": 2,
+   "type": "drug store and offices (Jean Coutu)",
+   "section": 6,
+   "cladding": {
+    "main": {
+     "mat": "brick, orange-red",
+     "col": "#934231"
+    }
+   },
+   "roof": {
+    "form": "flat, cream cornice line"
+   },
+   "facades_seen": [
+    "S",
+    "E",
+    "W"
+   ],
+   "height_m": 9,
+   "windows": "upper row of wide windows with cream panels between, dark glass at the entrance corner",
+   "ground_floor": "YELLOW and blue fascia strips; dark canopy",
+   "features": [
+    "round clock-like emblem on the chamfered corner",
+    "blue-topped pylon with a yellow message screen at the signals",
+    "lot on the east side, chain-link fence and open field further east"
+   ],
+   "source": "KartaView 510501/162; KartaView 510501/166; KartaView 510501/158; KartaView 589227/4478",
+   "imagery_date": "2017-09-14",
+   "confidence": "high"
+  },
+  {
+   "osm": 599461714,
+   "x": -5327,
+   "z": -3712,
+   "name": "Tim Hortons",
+   "storeys": 1,
+   "type": "coffee shop (Tim Hortons)",
+   "section": 6,
+   "cladding": {
+    "main": {
+     "mat": "brick, brown",
+     "col": "#4f3e36"
+    }
+   },
+   "roof": {
+    "form": "flat, brown-red band",
+    "col": "#6b3a30"
+   },
+   "facades_seen": [
+    "N",
+    "E"
+   ],
+   "height_m": 5,
+   "source": "KartaView 510501/169; KartaView 589227/4476",
+   "imagery_date": "2017-09-14",
+   "confidence": "high"
+  },
+  {
+   "osm": 673973677,
+   "x": -5299,
+   "z": -3761,
+   "storeys": 1,
+   "type": "mobile office",
+   "section": 6,
+   "cladding": {
+    "main": {
+     "mat": "metal, white",
+     "col": "#e6e7e3"
+    }
+   },
+   "roof": {
+    "form": "flat"
+   },
+   "height_m": 3.5,
+   "massing": "long white trailer-like box behind rows of parked cars",
+   "source": "KartaView 510501/169; KartaView 510501/166",
+   "imagery_date": "2017-08-02",
+   "confidence": "high"
+  },
+  {
+   "osm": 711503583,
+   "x": -5322,
+   "z": -3765,
+   "name": "Kings Ice Cream",
+   "storeys": 1,
+   "type": "ice cream stand",
+   "section": 7,
+   "cladding": {
+    "main": {
+     "mat": "clapboard, butter yellow",
+     "col": "#e3c97f"
+    }
+   },
+   "roof": {
+    "form": "gable, low, cream edge",
+    "col": "#b9b0a0"
+   },
+   "facades_seen": [
+    "S",
+    "W"
+   ],
+   "height_m": 4,
+   "windows": "white framed serving windows, porch",
+   "features": [
+    "flower tubs and hanging baskets",
+    "small pink and blue painted signs shaped like cones",
+    "gravel lot"
+   ],
+   "note": "cheerful and small: a good marker",
+   "source": "KartaView 510501/173; KartaView 510501/169",
+   "imagery_date": "2017-08-02",
+   "confidence": "high"
+  },
+  {
+   "osm": 673972143,
+   "x": -5358,
+   "z": -3792,
+   "storeys": 1,
+   "type": "shop",
+   "section": 7,
+   "cladding": {
+    "main": {
+     "mat": "clapboard, white",
+     "col": "#d8d8d0"
+    }
+   },
+   "roof": {
+    "form": "low gable, end to the road, near-black",
+    "col": "#2d3030"
+   },
+   "facades_seen": [
+    "S",
+    "E"
+   ],
+   "height_m": 5,
+   "features": [
+    "pale blue-pink board on posts at the kerb",
+    "large open maple to the west"
+   ],
+   "source": "KartaView 510501/173; KartaView 589227/4473",
+   "imagery_date": "2017-09-14",
+   "confidence": "high"
+  },
+  {
+   "osm": 598996170,
+   "x": -5449,
+   "z": -3809,
+   "name": "Subway",
+   "storeys": 1,
+   "type": "sandwich shop (Subway)",
+   "section": 7,
+   "cladding": {
+    "main": {
+     "mat": "brick, beige",
+     "col": "#b3a589"
+    }
+   },
+   "roof": {
+    "form": "flat, small steep GREEN gable at the corner",
+    "col": "#4d7f6a"
+   },
+   "facades_seen": [
+    "S",
+    "E",
+    "W"
+   ],
+   "height_m": 5,
+   "ground_floor": "green-and-white striped awnings; black fascia with a yellow sign",
+   "features": [
+    "two 16 m poplars or maples east of it"
+   ],
+   "source": "KartaView 510501/178; KartaView 589227/4468",
+   "imagery_date": "2017-09-14",
+   "confidence": "high"
+  },
+  {
+   "osm": 598996167,
+   "x": -5499,
+   "z": -3858,
+   "storeys": 1,
+   "type": "plaza (restaurants, butcher, bakery)",
+   "section": 7,
+   "cladding": {
+    "main": {
+     "mat": "brick, brown",
+     "col": "#5d4a42"
+    }
+   },
+   "roof": {
+    "form": "flat"
+   },
+   "facades_seen": [
+    "S",
+    "E"
+   ],
+   "height_m": 5.5,
+   "massing": "L-shaped low row 30-40 m back, one raised black front near the middle",
+   "ground_floor": "red, black and white fascias",
+   "features": [
+    "tenant pylon of black, yellow, white and red strips beside the pedestrian signal",
+    "feather flags on the grass strip"
+   ],
+   "source": "KartaView 510501/181; KartaView 510501/182; KartaView 589227/4464; KartaView 589227/4466",
+   "imagery_date": "2017-09-14",
+   "confidence": "high"
+  },
+  {
+   "osm": 270468314,
+   "x": -5563,
+   "z": -3767,
+   "name": "Wheaton's",
+   "storeys": 1,
+   "type": "store (Wheaton's)",
+   "section": 7,
+   "cladding": {
+    "main": {
+     "mat": "wood, grey-brown board",
+     "col": "#5f564c"
+    }
+   },
+   "roof": {
+    "form": "long low dark shingle roof with small square cupolas",
+    "col": "#45403c"
+   },
+   "facades_seen": [
+    "N",
+    "E"
+   ],
+   "height_m": 6.5,
+   "massing": "farm-building look, long side to the road, set back on a lawn",
+   "features": [
+    "white lattice sign at the road"
+   ],
+   "source": "KartaView 510501/181; KartaView 510501/182; KartaView 589227/4462",
+   "imagery_date": "2017-09-14",
+   "confidence": "high"
+  },
+  {
+   "osm": 673972906,
+   "x": -5642,
+   "z": -3778,
+   "storeys": 1,
+   "type": "shops (long timber row)",
+   "section": 7,
+   "cladding": {
+    "main": {
+     "mat": "board, grey-brown",
+     "col": "#6d6458"
+    }
+   },
+   "roof": {
+    "form": "dark shingle; square TOWER with a WHITE pyramid roof",
+    "col": "#48423e"
+   },
+   "facades_seen": [
+    "N",
+    "E",
+    "W"
+   ],
+   "height_m": 7,
+   "massing": "low row with gables, tower about 9 m near the road, white pointed tent roofs beside it",
+   "features": [
+    "two tenant boards",
+    "one big dark spruce (14 m) west of the tower, maple beside it"
+   ],
+   "source": "KartaView 510501/184; KartaView 510501/182; KartaView 589227/4458; KartaView 589227/4460",
+   "imagery_date": "2017-09-14",
+   "confidence": "high"
+  },
+  {
+   "osm": 599169851,
+   "x": -5583,
+   "z": -3847,
+   "name": "Perry's Furniture",
+   "storeys": 1,
+   "type": "furniture store (Perry's)",
+   "section": 7,
+   "cladding": {
+    "main": {
+     "mat": "stucco, white",
+     "col": "#dcdcd4"
+    },
+    "east part": {
+     "mat": "brick, beige",
+     "col": "#b8a98d"
+    }
+   },
+   "roof": {
+    "form": "low hip, brown shingle",
+    "col": "#5b5046"
+   },
+   "facades_seen": [
+    "S",
+    "E",
+    "W"
+   ],
+   "height_m": 6.5,
+   "massing": "white gabled shopfront section with blue letters at the west, beige hipped block at the east with a big dark sign panel",
+   "features": [
+    "round maple by the lot",
+    "lined lot to the pavement"
+   ],
+   "source": "KartaView 510501/184; KartaView 510501/182; KartaView 589227/4460; KartaView 589227/4462",
+   "imagery_date": "2017-09-14",
+   "confidence": "high"
+  },
+  {
+   "osm": 673973469,
+   "x": -5695,
+   "z": -3813,
+   "name": "Feeds'n Needs",
+   "storeys": 1,
+   "type": "feed and pet shop",
+   "section": 7,
+   "cladding": {
+    "main": {
+     "mat": "metal, grey-green",
+     "col": "#7f8b85"
+    }
+   },
+   "roof": {
+    "form": "low gable",
+    "col": "#5a5e5c"
+   },
+   "features": [
+    "white and black sign on a post",
+    "spruce behind"
+   ],
+   "source": "KartaView 510501/188; KartaView 589227/4455; KartaView 589227/4458",
+   "imagery_date": "2017-09-14",
+   "confidence": "medium"
+  },
+  {
+   "osm": 598996146,
+   "x": -5669,
+   "z": -3909,
+   "storeys": 1,
+   "type": "strip mall",
+   "section": 7,
+   "cladding": {
+    "main": {
+     "mat": "vinyl and brick, white",
+     "col": "#d5d6d0"
+    }
+   },
+   "roof": {
+    "form": "dark shingle with a repeated row of WHITE steep gables",
+    "col": "#4a4a48"
+   },
+   "facades_seen": [
+    "S",
+    "W"
+   ],
+   "height_m": 7,
+   "massing": "60 m back behind parked cars",
+   "source": "KartaView 510501/186; KartaView 589227/4458; KartaView 589227/4455",
+   "imagery_date": "2017-09-14",
+   "confidence": "medium"
+  },
+  {
+   "osm": 673970734,
+   "x": -5759,
+   "z": -3843,
+   "storeys": 1,
+   "type": "fuel station (Irving)",
+   "section": 7,
+   "cladding": {
+    "main": {
+     "mat": "metal, white and navy",
+     "col": "#2b4a80"
+    }
+   },
+   "roof": {
+    "form": "flat canopy"
+   },
+   "height_m": 5.5,
+   "features": [
+    "tall red-topped convenience-store pylon with an electronic price panel"
+   ],
+   "source": "KartaView 589227/4452; KartaView 2051378/408; KartaView 510501/190",
+   "imagery_date": "2019-11-02",
+   "confidence": "high"
+  },
+  {
+   "osm": 598996142,
+   "x": -5754,
+   "z": -3914,
+   "name": "Swiss Chalet",
+   "storeys": 1,
+   "type": "restaurant (Swiss Chalet)",
+   "section": 7,
+   "cladding": {
+    "main": {
+     "mat": "stucco, tan",
+     "col": "#a98864"
+    }
+   },
+   "roof": {
+    "form": "flat, one small tower with a red-brown pyramid roof",
+    "col": "#8c4a38"
+   },
+   "facades_seen": [
+    "S",
+    "E",
+    "W"
+   ],
+   "height_m": 5.5,
+   "ground_floor": "salmon-pink awnings, stone base",
+   "features": [
+    "dark red pylon sign on a black frame at the kerb"
+   ],
+   "source": "KartaView 510501/190; KartaView 589227/4450; KartaView 2051378/403",
+   "imagery_date": "2019-11-02",
+   "confidence": "high"
+  },
+  {
+   "osm": 673972804,
+   "x": -5826,
+   "z": -3857,
+   "name": "Wee College",
+   "storeys": 1,
+   "type": "day care",
+   "section": 7,
+   "cladding": {
+    "main": {
+     "mat": "brick, tan-brown",
+     "col": "#8b735c"
+    }
+   },
+   "roof": {
+    "form": "large low hip with cross gables, dark shingle",
+    "col": "#433f3d"
+   },
+   "features": [
+    "shrubs and young maples hide it from the road"
+   ],
+   "source": "KartaView 510501/192; KartaView 556911/859",
+   "imagery_date": "2017-08-28",
+   "confidence": "medium"
+  },
+  {
+   "osm": 598996138,
+   "x": -5828,
+   "z": -3932,
+   "name": "RBC Royal Bank",
+   "storeys": 1,
+   "type": "bank (RBC)",
+   "section": 7,
+   "cladding": {
+    "main": {
+     "mat": "panel, blue-grey",
+     "col": "#5b7088"
+    },
+    "east part": {
+     "mat": "brick, tan",
+     "col": "#a58d6c"
+    }
+   },
+   "roof": {
+    "form": "flat, one ROUNDED raised glass bay",
+    "col": "#3d5a7c"
+   },
+   "facades_seen": [
+    "S",
+    "E",
+    "W"
+   ],
+   "height_m": 6.5,
+   "windows": "two-storey-high glass under the curve",
+   "features": [
+    "tall navy slab pylon",
+    "lawn strip, lot east"
+   ],
+   "source": "KartaView 510501/194; KartaView 556911/859; KartaView 556911/855",
+   "imagery_date": "2017-08-28",
+   "confidence": "high"
+  },
+  {
+   "osm": 598996134,
+   "x": -5867,
+   "z": -3956,
+   "name": "Second Cup",
+   "storeys": 1,
+   "type": "cafe (Second Cup)",
+   "section": 7,
+   "cladding": {
+    "main": {
+     "mat": "panel, navy",
+     "col": "#33507a"
+    }
+   },
+   "roof": {
+    "form": "flat"
+   },
+   "height_m": 5,
+   "features": [
+    "stands at the Gorge Road corner"
+   ],
+   "source": "KartaView 556911/855; KartaView 589227/4446",
+   "imagery_date": "2017-09-14",
+   "confidence": "medium"
+  },
+  {
+   "osm": 673972637,
+   "x": -5873,
+   "z": -3878,
+   "storeys": 1,
+   "type": "drug store and offices",
+   "section": 7,
+   "cladding": {
+    "main": {
+     "mat": "brick, taupe",
+     "col": "#8d7f70"
+    }
+   },
+   "roof": {
+    "form": "steep brown shingle, FOUR even gables along the front",
+    "col": "#5c4f48"
+   },
+   "facades_seen": [
+    "N",
+    "W",
+    "E"
+   ],
+   "height_m": 8,
+   "features": [
+    "white and blue pylon",
+    "lot in front"
+   ],
+   "source": "KartaView 556911/855; KartaView 589227/4446; KartaView 589227/4448; KartaView 510501/194",
+   "imagery_date": "2017-09-14",
+   "confidence": "high"
+  },
+  {
+   "osm": 615698451,
+   "x": -5917,
+   "z": -3901,
+   "name": "Kim Long Restaurant",
+   "storeys": 1,
+   "type": "restaurant (Kim Long)",
+   "section": 7,
+   "cladding": {
+    "main": {
+     "mat": "clapboard, cream",
+     "col": "#cdbfa8"
+    }
+   },
+   "roof": {
+    "form": "low gable, PINK-RED metal",
+    "col": "#b7686a"
+   },
+   "facades_seen": [
+    "N",
+    "W"
+   ],
+   "height_m": 4.5,
+   "source": "KartaView 510501/194; KartaView 556911/855; KartaView 589227/4446",
+   "imagery_date": "2017-09-14",
+   "confidence": "high"
+  },
+  {
+   "osm": 598996148,
+   "x": -5941,
+   "z": -3978,
+   "name": "Needs",
+   "storeys": 1,
+   "type": "convenience store (Needs)",
+   "section": 7,
+   "cladding": {
+    "main": {
+     "mat": "brick, grey-brown",
+     "col": "#85786c"
+    }
+   },
+   "roof": {
+    "form": "dark shingle gables, white triangular gable faces",
+    "col": "#3b3f40"
+   },
+   "facades_seen": [
+    "S",
+    "E",
+    "W"
+   ],
+   "height_m": 6,
+   "ground_floor": "green sign band",
+   "features": [
+    "green and white pylon with a red digit panel at the Gorge corner"
+   ],
+   "source": "KartaView 510501/197; KartaView 556911/853; KartaView 556911/852",
+   "imagery_date": "2017-08-28",
+   "confidence": "high"
+  },
+  {
+   "osm": 673971016,
+   "x": -5949,
+   "z": -3969,
+   "storeys": 1,
+   "type": "fuel canopy",
+   "section": 7,
+   "cladding": {
+    "main": {
+     "mat": "metal, GREEN band",
+     "col": "#3f9160"
+    }
+   },
+   "roof": {
+    "form": "flat"
+   },
+   "height_m": 5,
+   "source": "KartaView 556911/855; KartaView 556911/852",
+   "imagery_date": "2017-08-28",
+   "confidence": "high"
+  },
+  {
+   "osm": 598996160,
+   "x": -5988,
+   "z": -4010,
+   "name": "Jean's",
+   "storeys": 1,
+   "type": "diner (Jean's)",
+   "section": 7,
+   "cladding": {
+    "main": {
+     "mat": "clapboard, beige",
+     "col": "#c0b193"
+    }
+   },
+   "roof": {
+    "form": "hip, dark shingle, white-edged gable porch",
+    "col": "#44403e"
+   },
+   "facades_seen": [
+    "S",
+    "E"
+   ],
+   "height_m": 5.5,
+   "ground_floor": "small red neon-like signs over the windows",
+   "features": [
+    "white and green pylon",
+    "large lined lot to the east"
+   ],
+   "source": "KartaView 510501/199; KartaView 556911/852",
+   "imagery_date": "2017-08-28",
+   "confidence": "high"
+  },
+  {
+   "osm": 598996156,
+   "x": -6077,
+   "z": -4035,
+   "name": "Autumn Lee Retirement Home",
+   "storeys": 1,
+   "type": "retirement home (Autumn Lee)",
+   "section": 7,
+   "cladding": {
+    "main": {
+     "mat": "vinyl, olive-tan",
+     "col": "#a59b7c"
+    }
+   },
+   "roof": {
+    "form": "dark shingle, two big front gables on long low wings",
+    "col": "#494540"
+   },
+   "facades_seen": [
+    "S",
+    "E"
+   ],
+   "height_m": 6.5,
+   "features": [
+    "lawn with lot between it and the road"
+   ],
+   "source": "KartaView 510501/201; KartaView 556911/848; KartaView 556911/850",
+   "imagery_date": "2017-08-28",
+   "confidence": "high"
+  },
+  {
+   "osm": 673971645,
+   "x": -6117,
+   "z": -4047,
+   "storeys": 1,
+   "type": "bungalow",
+   "section": 7,
+   "cladding": {
+    "main": {
+     "mat": "clapboard, white",
+     "col": "#e8e8e2"
+    }
+   },
+   "roof": {
+    "form": "low gable, grey",
+    "col": "#75777a"
+   },
+   "facades_seen": [
+    "S",
+    "E"
+   ],
+   "ground_floor": "white porch at the corner",
+   "features": [
+    "timber deck fence, wide paved lot"
+   ],
+   "source": "KartaView 510501/203; KartaView 556911/848",
+   "imagery_date": "2017-08-28",
+   "confidence": "high"
+  },
+  {
+   "osm": 673970644,
+   "x": -6146,
+   "z": -4057,
+   "name": "Home with a Heart Day Care",
+   "storeys": 1,
+   "type": "day care in a bungalow",
+   "section": 7,
+   "cladding": {
+    "main": {
+     "mat": "brick, dark brown",
+     "col": "#4e3f38"
+    }
+   },
+   "roof": {
+    "form": "low gable, black",
+    "col": "#2f2e30"
+   },
+   "features": [
+    "very large dark brick chimney",
+    "colourful painted board on posts at the kerb",
+    "big maple and spruce west of it"
+   ],
+   "source": "KartaView 510501/204",
+   "imagery_date": "2017-08-02",
+   "confidence": "high"
+  },
+  {
+   "osm": 673972309,
+   "x": -6195,
+   "z": -4083,
+   "name": "Pro Term Health Care",
+   "storeys": 1,
+   "type": "offices in a bungalow",
+   "section": 7,
+   "cladding": {
+    "main": {
+     "mat": "brick, red",
+     "col": "#8a3f38"
+    }
+   },
+   "roof": {
+    "form": "low hip, black",
+    "col": "#333033"
+   },
+   "facades_seen": [
+    "S"
+   ],
+   "windows": "white-framed",
+   "features": [
+    "row of young maples on the lawn",
+    "wide drive"
+   ],
+   "source": "KartaView 510501/206",
+   "imagery_date": "2017-08-02",
+   "confidence": "high"
+  },
+  {
+   "osm": 673972469,
+   "x": -6264,
+   "z": -4111,
+   "storeys": 1,
+   "type": "bungalow",
+   "section": 7,
+   "cladding": {
+    "main": {
+     "mat": "clapboard, blue-grey",
+     "col": "#7a8c96"
+    }
+   },
+   "roof": {
+    "form": "low hip",
+    "col": "#5c6064"
+   },
+   "facades_seen": [
+    "S",
+    "E"
+   ],
+   "windows": "white framed, dark shutters",
+   "features": [
+    "white rail steps",
+    "flower bed"
+   ],
+   "source": "KartaView 510501/208; KartaView 510501/210",
+   "imagery_date": "2017-08-02",
+   "confidence": "high"
+  },
+  {
+   "osm": 673970178,
+   "x": -6295,
+   "z": -4125,
+   "storeys": 1,
+   "type": "bungalow with garage",
+   "section": 7,
+   "cladding": {
+    "main": {
+     "mat": "brick/clapboard, grey",
+     "col": "#868d90"
+    }
+   },
+   "roof": {
+    "form": "low hip, long",
+    "col": "#66686a"
+   },
+   "facades_seen": [
+    "S",
+    "E"
+   ],
+   "features": [
+    "white garage door",
+    "flag pole",
+    "copper-leaved maple"
+   ],
+   "source": "KartaView 510501/208; KartaView 556911/845",
+   "imagery_date": "2017-08-28",
+   "confidence": "high"
+  },
+  {
+   "osm": 673971221,
+   "x": -6245,
+   "z": -4029,
+   "name": "The Church of Jesus Christ of Latter-day Saints",
+   "storeys": 1,
+   "type": "church (Latter-day Saints)",
+   "section": 7,
+   "cladding": {
+    "main": {
+     "mat": "brick, brown",
+     "col": "#6a4a3c"
+    }
+   },
+   "roof": {
+    "form": "big low gable roofs in steps, brown shingle",
+    "col": "#584a40"
+   },
+   "facades_seen": [
+    "N",
+    "W",
+    "E"
+   ],
+   "height_m": 8,
+   "massing": "long low brick building with blank walls, lawn 15 m deep all round",
+   "features": [
+    "free-standing slim WHITE steeple of three open blades, about 15 m, on the west side",
+    "maples and round shrubs"
+   ],
+   "source": "KartaView 556911/842; KartaView 510501/204; KartaView 556911/839",
+   "imagery_date": "2017-08-28",
+   "confidence": "high"
+  },
+  {
+   "osm": 673973238,
+   "x": -6314,
+   "z": -4069,
+   "storeys": 2,
+   "type": "split-level house (flats)",
+   "section": 7,
+   "cladding": {
+    "main": {
+     "mat": "clapboard, slate blue",
+     "col": "#6c8194"
+    }
+   },
+   "roof": {
+    "form": "low gable",
+    "col": "#4d5257"
+   },
+   "facades_seen": [
+    "W",
+    "N"
+   ],
+   "windows": "white sliders",
+   "ground_floor": "white garage doors at the low level",
+   "source": "KartaView 556911/839; KartaView 510501/208",
+   "imagery_date": "2017-08-28",
+   "confidence": "high"
+  },
+  {
+   "osm": 673970314,
+   "x": -6429,
+   "z": -4119,
+   "storeys": 2,
+   "type": "farmhouse",
+   "section": 7,
+   "cladding": {
+    "main": {
+     "mat": "clapboard, white",
+     "col": "#ebebe6"
+    }
+   },
+   "roof": {
+    "form": "STEEP cross gables, black",
+    "col": "#2c2d31"
+   },
+   "facades_seen": [
+    "W",
+    "N",
+    "E"
+   ],
+   "height_m": 9.5,
+   "windows": "tall sashes, small round-headed attic light",
+   "features": [
+    "red-brown chimney",
+    "raised lawn at the corner of the side street",
+    "row of dense dark pines to the east",
+    "large clump of broadleaved trees west"
+   ],
+   "note": "oldest-looking house west of Wheeler: worth modelling",
+   "source": "KartaView 556911/836; KartaView 510501/210; KartaView 510501/212",
+   "imagery_date": "2017-08-28",
+   "confidence": "high"
+  },
+  {
+   "osm": 673972217,
+   "x": -6505,
+   "z": -4157,
+   "storeys": 1,
+   "type": "cottage",
+   "section": 7,
+   "cladding": {
+    "main": {
+     "mat": "clapboard, grey-blue",
+     "col": "#8d98a0"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#55585c"
+   },
+   "features": [
+    "two parked-car bays on a sloping lawn"
+   ],
+   "source": "KartaView 510501/214",
+   "imagery_date": "2017-08-02",
+   "confidence": "medium"
+  },
+  {
+   "osm": 673971985,
+   "x": -6467,
+   "z": -4203,
+   "storeys": 1,
+   "type": "bungalow",
+   "section": 7,
+   "cladding": {
+    "main": {
+     "mat": "clapboard, white",
+     "col": "#e6e7e2"
+    }
+   },
+   "roof": {
+    "form": "low gable, long side to the road, dark",
+    "col": "#3c3f41"
+   },
+   "windows": "black shutters",
+   "features": [
+    "tall columnar poplar (13 m) at the west end"
+   ],
+   "source": "KartaView 510501/215",
+   "imagery_date": "2017-08-02",
+   "confidence": "high"
+  },
+  {
+   "osm": 673970996,
+   "x": -6533,
+   "z": -4226,
+   "storeys": 1,
+   "type": "cottage",
+   "section": 7,
+   "cladding": {
+    "main": {
+     "mat": "clapboard, white",
+     "col": "#e4e5e2"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#6c6e6e"
+   },
+   "source": "KartaView 556911/831; KartaView 510501/216",
+   "imagery_date": "2017-08-28",
+   "confidence": "medium"
+  },
+  {
+   "osm": 673971415,
+   "x": -6553,
+   "z": -4234,
+   "storeys": 1,
+   "type": "cottage",
+   "section": 7,
+   "cladding": {
+    "main": {
+     "mat": "clapboard, white",
+     "col": "#ecece8"
+    }
+   },
+   "roof": {
+    "form": "low gable",
+    "col": "#75777a"
+   },
+   "ground_floor": "small porch with white columns",
+   "facades_seen": [
+    "E",
+    "S"
+   ],
+   "source": "KartaView 510501/216; KartaView 556911/831; KartaView 556911/828",
+   "imagery_date": "2017-08-28",
+   "confidence": "high"
+  },
+  {
+   "osm": 673973046,
+   "x": -6576,
+   "z": -4248,
+   "storeys": 1,
+   "type": "house with workshop",
+   "section": 7,
+   "cladding": {
+    "main": {
+     "mat": "clapboard, white",
+     "col": "#dcdedb"
+    }
+   },
+   "roof": {
+    "form": "low gable, long side to the road",
+    "col": "#6a6c6c"
+   },
+   "features": [
+    "white motorhome and flag beside it"
+   ],
+   "source": "KartaView 556911/827; KartaView 556911/828; KartaView 510501/216",
+   "imagery_date": "2017-08-28",
+   "confidence": "high"
+  },
+  {
+   "osm": 672584611,
+   "x": -6587,
+   "z": -4188,
+   "storeys": 2,
+   "type": "house",
+   "section": 7,
+   "cladding": {
+    "main": {
+     "mat": "brick, dark brown lower, siding above",
+     "col": "#5f5a55"
+    }
+   },
+   "roof": {
+    "form": "low gable",
+    "col": "#55524f"
+   },
+   "facades_seen": [
+    "N",
+    "W"
+   ],
+   "massing": "upper floor overhangs, balcony across the front",
+   "features": [
+    "on a bank 3 m above the road, concrete retaining wall about 1.2 m high along the pavement east of it"
+   ],
+   "source": "KartaView 556911/828; KartaView 556911/827",
+   "imagery_date": "2017-08-28",
+   "confidence": "high"
+  },
+  {
+   "osm": 672585787,
+   "x": -6729,
+   "z": -4422,
+   "storeys": 5,
+   "type": "apartments (North Point Estates, phase 1)",
+   "section": 8,
+   "cladding": {
+    "main": {
+     "mat": "metal siding, white-grey",
+     "col": "#c9ccca"
+    },
+    "accent": {
+     "mat": "wood-look panel, ORANGE-TAN",
+     "col": "#c9804a"
+    },
+    "second": {
+     "mat": "metal siding, charcoal",
+     "col": "#4a5058"
+    },
+    "base": {
+     "mat": "stone-look, beige",
+     "col": "#c4b59b"
+    }
+   },
+   "roof": {
+    "form": "flat, dark thin edge"
+   },
+   "height_m": 17,
+   "windows": "tall black-framed sliders, black-railed balconies stacked at the corners",
+   "massing": "long bar; bays alternate white, charcoal and orange-tan; the corner tower rises half a storey",
+   "features": [
+    "asphalt lot along the long side, mown lawns, red hydrant"
+   ],
+   "note": "one photo from the web page, at the listed address",
+   "source": "liv.rent building 63724; apartments.com zhrec0x",
+   "imagery_date": "undated web page, read 2026-12-22",
+   "confidence": "high"
+  },
+  {
+   "osm": 1107654810,
+   "x": -6764,
+   "z": -4451,
+   "storeys": 5,
+   "type": "apartments (North Point Estates, phase 2)",
+   "section": 8,
+   "cladding": {
+    "main": {
+     "mat": "metal siding, white-grey",
+     "col": "#c9ccca"
+    },
+    "accent": {
+     "mat": "wood-look panel, ORANGE-TAN",
+     "col": "#c9804a"
+    }
+   },
+   "roof": {
+    "form": "flat"
+   },
+   "note": "only its end is in the photo: same colours as phase 1; which of the two footprints is which rests on the address",
+   "source": "liv.rent building 63724 (edge of the same photo)",
+   "imagery_date": "undated web page, read 2026-12-22",
+   "confidence": "low"
+  },
+  {
+   "osm": 1107651575,
+   "x": -7344,
+   "z": -4596,
+   "storeys": 6,
+   "type": "apartments",
+   "section": 8,
+   "cladding": {
+    "main": {
+     "mat": "siding, grey",
+     "col": "#6d7278"
+    },
+    "accent": {
+     "mat": "wood-look panel, OCHRE",
+     "col": "#b88f55"
+    },
+    "base": {
+     "mat": "stone-look, charcoal",
+     "col": "#3f4246"
+    }
+   },
+   "roof": {
+    "form": "flat"
+   },
+   "height_m": 19,
+   "windows": "white-framed, in regular pairs; stacked balconies with black rails",
+   "massing": "long slab end-on to the road, ochre panels on the top corners and balcony bays, garage ramp at the end",
+   "features": [
+    "lined lot down the whole east or west side, trees behind"
+   ],
+   "source": "rentcafe.com 2430-mountain (aerial photo, small)",
+   "imagery_date": "undated web page, read 2026-12-22",
+   "confidence": "medium"
+  },
+  {
+   "osm": 546662601,
+   "x": -7136,
+   "z": -4568,
+   "storeys": 4,
+   "type": "apartments (Eagle View Estates)",
+   "section": 8,
+   "cladding": {
+    "main": {
+     "mat": "siding, brown",
+     "col": "#6a5a4a"
+    },
+    "entrance bay": {
+     "mat": "stone, brown-grey",
+     "col": "#8b7b68"
+    },
+    "second": {
+     "mat": "siding, tan",
+     "col": "#a08c6c"
+    }
+   },
+   "roof": {
+    "form": "low hip with front gables, dark brown",
+    "col": "#453d38"
+   },
+   "height_m": 14,
+   "windows": "white sliders; white-railed balcony stacks",
+   "massing": "long bar with a full-height stone entrance bay in the middle under a gable, timber canopy",
+   "features": [
+    "bank of rough stones and a lot in front"
+   ],
+   "note": "OSM says 5 levels; the photo shows 4 above ground on the lot side",
+   "source": "liv.rent building 63730",
+   "imagery_date": "undated web page, read 2026-12-22",
+   "confidence": "high"
+  },
+  {
+   "osm": 672585272,
+   "x": -6803,
+   "z": -4453,
+   "storeys": 2,
+   "type": "workshop",
+   "section": 8,
+   "cladding": {
+    "main": {
+     "mat": "metal, TEAL-GREEN",
+     "col": "#4f8078"
+    }
+   },
+   "roof": {
+    "form": "barn shape (gambrel), dark",
+    "col": "#3f4a4a"
+   },
+   "facades_seen": [
+    "S",
+    "E"
+   ],
+   "height_m": 7,
+   "windows": "small tilted attic lights, one white roller door",
+   "features": [
+    "white sign board on posts",
+    "gravel lot with vans"
+   ],
+   "note": "match by position between three close footprints",
+   "source": "KartaView 510501/225",
+   "imagery_date": "2017-08-02",
+   "confidence": "medium"
+  },
+  {
+   "osm": 672584886,
+   "x": -6855,
+   "z": -4526,
+   "storeys": 2,
+   "type": "house",
+   "section": 8,
+   "cladding": {
+    "main": {
+     "mat": "clapboard, yellow",
+     "col": "#c9a94e"
+    }
+   },
+   "roof": {
+    "form": "steep gable",
+    "col": "#5d5148"
+   },
+   "windows": "dark green shutters",
+   "features": [
+    "deep inside a stand of spruces"
+   ],
+   "source": "KartaView 510501/227",
+   "imagery_date": "2017-08-02",
+   "confidence": "medium"
+  },
+  {
+   "osm": 175683787,
+   "x": -7683,
+   "z": -4644,
+   "name": "Amsterdam Inn & Suites Moncton",
+   "storeys": 2,
+   "type": "hotel (Amsterdam Inn)",
+   "section": 8,
+   "cladding": {
+    "main": {
+     "mat": "stucco, cream-grey",
+     "col": "#b9b2a2"
+    }
+   },
+   "roof": {
+    "form": "low hip with small gables, brown",
+    "col": "#635b54"
+   },
+   "facades_seen": [
+    "N",
+    "W"
+   ],
+   "height_m": 8,
+   "features": [
+    "on a raised lawn",
+    "RED sign on two dark posts with a white message board under it, close to the pavement"
+   ],
+   "source": "KartaView 556911/778; KartaView 556911/781",
+   "imagery_date": "2017-08-28",
+   "confidence": "medium"
+  },
+  {
+   "osm": 672584640,
+   "x": -7715,
+   "z": -4779,
+   "name": "Days Inn & Suites",
+   "storeys": 3,
+   "type": "hotel (Days Inn)",
+   "section": 8,
+   "cladding": {
+    "main": {
+     "mat": "brick, ochre-tan",
+     "col": "#a58a57"
+    }
+   },
+   "roof": {
+    "form": "BLUE metal mansard with separate gabled bays",
+    "col": "#35608f"
+   },
+   "facades_seen": [
+    "S",
+    "E"
+   ],
+   "height_m": 10,
+   "windows": "one wide window per room",
+   "massing": "long bars round a sloping lawn, about 60 m back",
+   "features": [
+    "four tall dark spruces on the lawn",
+    "small blue sign near the pavement"
+   ],
+   "source": "KartaView 510501/251; KartaView 510501/254",
+   "imagery_date": "2017-08-02",
+   "confidence": "high"
+  },
+  {
+   "osm": 672584860,
+   "x": -7678,
+   "z": -4740,
+   "name": "Days Inn & Suites",
+   "storeys": 3,
+   "type": "hotel wing (Days Inn)",
+   "section": 8,
+   "cladding": {
+    "main": {
+     "mat": "brick, ochre-tan",
+     "col": "#a58a57"
+    }
+   },
+   "roof": {
+    "form": "BLUE metal mansard with separate gabled bays",
+    "col": "#35608f"
+   },
+   "height_m": 10,
+   "source": "KartaView 510501/251",
+   "imagery_date": "2017-08-02",
+   "confidence": "high"
+  },
+  {
+   "osm": 672584982,
+   "x": -7665,
+   "z": -4837,
+   "name": "Days Inn & Suites",
+   "storeys": 3,
+   "type": "hotel wing (Days Inn)",
+   "section": 8,
+   "cladding": {
+    "main": {
+     "mat": "brick, ochre-tan",
+     "col": "#a58a57"
+    }
+   },
+   "roof": {
+    "form": "BLUE metal mansard with separate gabled bays",
+    "col": "#35608f"
+   },
+   "height_m": 10,
+   "source": "KartaView 510501/251",
+   "imagery_date": "2017-08-02",
+   "confidence": "medium"
+  },
+  {
+   "osm": 672585381,
+   "x": -7647,
+   "z": -4794,
+   "name": "Days Inn & Suites",
+   "storeys": 3,
+   "type": "hotel wing (Days Inn)",
+   "section": 8,
+   "cladding": {
+    "main": {
+     "mat": "brick, ochre-tan",
+     "col": "#a58a57"
+    }
+   },
+   "roof": {
+    "form": "BLUE metal mansard with separate gabled bays",
+    "col": "#35608f"
+   },
+   "height_m": 10,
+   "source": "KartaView 510501/251",
+   "imagery_date": "2017-08-02",
+   "confidence": "medium"
+  }
+ ],
+ "street": {
+  "road": "x 400..-550: 2 wide lanes, one solid yellow line, patched pinkish asphalt. x -550..-7300 and on to the motorway: 4 lanes (2+2), one thick SOLID YELLOW centre line and short white lane dashes, no raised median anywhere. Extra left-turn pocket at most signals (white arrows, solid white line; hatched yellow run-in at Northwest Centre, Birchmount and the casino). No white edge lines. Asphalt: dark new surface x -4300..-5900 in 2017 (temporary dashes then; solid lines by Sep 2017), mid-grey and cracked elsewhere, pinkish at Botsford, Magnetic Hill.",
+  "kerbs_sidewalks": "Concrete kerbs and pale concrete sidewalks, 1.5 m, tight to the kerb on BOTH sides from downtown to about x -7000. No tree strip. From about x -7000 to -7350 the north side has kerb and mown grass only. Weeds in the joints west of -6000. Many wide dropped kerbs for lots.",
+  "poles": "Main line: tall wooden poles with crossarms, grey transformer cans, 6-9 wires and grey cobra-head lamps on the SOUTH side for most of the way from x -2600 to -9000, 45-50 m apart. Shorter bare poles with 2-4 sagging wires on the NORTH side. Exception: x -1200..-2560 has tall curved grey STEEL lamp posts on the south side (one every 40-50 m) and no main pole line there; a few wooden poles and wires stay on the north side.",
+  "signals": "Horizontal yellow-edged signal heads on curved grey mast arms, vertical yellow heads on the pole, green street-name blades on the arm. Pedestrian-crossing arms with a square walking-man panel and amber lamps at about x -2300, -2690, -2850, -3240, -3990, -5530.",
+  "bridge_wheeler": "At about (-4430,-2800): Wheeler Boulevard crosses OVER on two parallel slim, flat brown-grey concrete spans with grey steel rails; bare grass embankments, sloping concrete aprons, signals and green boards on both sides.",
+  "bridge_route2": "About x -8100 to -8200: the motorway crosses OVER on two dark concrete beam bridges on vertical concrete walls, lozenge pattern cast into the wall; green and blue boards fixed on the parapet; dry grass banks.",
+  "signs": "A pylon sign every 25-50 m on both sides from x -1300 to -5900: stacked rectangular panels on one or two posts, 5-9 m high, close to the sidewalk. Billboards on posts at about x -4000, -4640, -4960, -5150, -7050.",
+  "terrain": "Climbs gently west of downtown, almost level x -1200..-5000, dips at about -6650 and -6900, long view to a dark wooded ridge ahead in the west along the entire road.",
+  "house_statistics_old (x 400..-1560)": {
+   "basis": "about 55 houses seen April 2017",
+   "storeys": {
+    "1": 0.05,
+    "1.5-2": 0.6,
+    "2.5-3": 0.35
+   },
+   "cladding": "clapboard or vinyl .7, brick .15, shingle .15",
+   "colours": {
+    "white/cream #e6e4dc": 0.35,
+    "yellow/tan #d8c78f": 0.12,
+    "grey, dark grey #6b6d70": 0.2,
+    "blue-grey/slate #50606f": 0.1,
+    "dark red/burgundy #6a2c2a": 0.13,
+    "brown #6a5a4a": 0.07,
+    "green #1f4a3a": 0.03
+   },
+   "trim": "white or cream, wide boards",
+   "roof": {
+    "front gable": 0.35,
+    "side gable": 0.25,
+    "hip": 0.4
+   },
+   "roof_colour": "near-black #35353a, some brown",
+   "porches": "two in three, glazed or with white posts",
+   "setback": "3-8 m from the sidewalk",
+   "front_garage": 0.0
+  },
+  "bungalow_statistics (x -5900..-7300)": {
+   "basis": "about 20 houses seen Aug-Sep 2017",
+   "storeys": {
+    "1": 0.75,
+    "1.5-2": 0.25
+   },
+   "cladding": "vinyl .7, brick .3",
+   "colours": {
+    "white #e6e7e2": 0.45,
+    "grey/blue-grey #84909a": 0.3,
+    "brown or red brick #6a4238": 0.2,
+    "yellow/other": 0.05
+   },
+   "roof": {
+    "low hip": 0.4,
+    "low gable": 0.6
+   },
+   "roof_colour": "grey #66686a to black",
+   "setback": "12-20 m, lawn and paved drive",
+   "garage": 0.3
+  }
+ }
+}

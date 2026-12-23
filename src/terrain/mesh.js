@@ -1,6 +1,6 @@
 // Turns lattice values into triangles: each lattice triangle is cut along kerbs, sidewalks and asphalt edges, so borders are crisp geometry.
 import * as THREE from 'three';
-import { G, K, FS, FA, FB, P, U, KF, S, W0, WY, RI, HW, NF, SW0, SW1, PATH_LIFT, NOWATER, KERB } from './field.js';
+import { G, K, FS, FA, FB, P, U, KF, S, W0, WY, RI, HW, NF, SW0, SW1, MSW, PATH_LIFT, NOWATER, KERB } from './field.js';
 export const M = { ground: 0, street: 1, lot: 2, kerb: 3, walk: 4, paver: 5, gravel: 6, ballast: 7, pathA: 8, turf: 9, clay: 10, courtG: 11, courtB: 12, sand: 13, wood: 14, concrete: 15, plaza: 16, dirt: 17, far: 18, chips: 19 };
 // record: x z y k fs fa fb p u kf s w0 w1 w2 w3 nx nz hw ri tmp
 const VN = 20, X = 0, Z = 1, Y = 2, KK = 3, VS = 4, VA = 5, VB = 6, VP = 7, VU = 8, VK = 9, VL = 10, VW = 11, NX = 15, NZ = 16, VH = 17, VR = 18, TM = 19;
@@ -14,7 +14,7 @@ export class Out { constructor() { this.p = []; this.n = []; this.m = []; this.w
   get count() { return this.p.length / 3; }
   geometry() { if (!this.i.length) return null; const g = new THREE.BufferGeometry(), N = this.p.length / 3; g.setAttribute('position', new THREE.BufferAttribute(new Float32Array(this.p), 3)); g.setAttribute('normal', new THREE.BufferAttribute(new Int8Array(this.n), 4, true)); g.setAttribute('aM', new THREE.BufferAttribute(new Uint8Array(this.m), 4)); if (this.w.length) g.setAttribute('aW', new THREE.BufferAttribute(new Uint8Array(this.w), 4, true)); g.setAttribute('uv', new THREE.BufferAttribute(new Float32Array(this.u), 2)); g.setIndex(new THREE.BufferAttribute(N > 65535 ? new Uint32Array(this.i) : new Uint16Array(this.i), 1)); g.computeBoundingSphere(); return g; } }
 
-export function createMesher(F, roadInfo) {
+export function createMesher(F, roadInfo, main) {
   const lat = { x0: 0, z0: 0, c: 1, n: 64, A: null };
   // sample (n+3)^2 lattice values for a chunk (one ring extra for normals)
   function* sampleG(x0, z0, c, n) { const N = n + 3, A = lat.A && lat.A.length === N * N * VN ? lat.A : (lat.A = new Float64Array(N * N * VN)); Object.assign(lat, { x0, z0, c, n }); const wy = lat.wy = new Float64Array(N * N);
@@ -33,12 +33,13 @@ export function createMesher(F, roadInfo) {
   function triangle(o, a, b, c, cell) {
     const A = lat.A, mn = Math.min(A[a + VS], A[b + VS], A[c + VS]), mx = Math.max(A[a + VS], A[b + VS], A[c + VS]), fa = Math.min(A[a + VA], A[b + VA], A[c + VA]), fb = Math.min(A[a + VB], A[b + VB], A[c + VB]), sm = Math.min(A[a + VL], A[b + VL], A[c + VL]), sx = Math.max(A[a + VL], A[b + VL], A[c + VL]), ri = A[a + VR], R = roadInfo(ri), fl = R.fl | (sx - sm > cell * 3 || A[a + VR] !== A[b + VR] || A[a + VR] !== A[c + VR] ? 32 : 0);
     if (mx < 0) { if (R.mat === 1 && !(fl & 32) && ri === A[b + VR]) return poly3(o, a, b, c, 1, fl); const p = pool[0]; tri(p, a, b, c); return emit(o, p, R.mat, 0, fl); }
-    const farS = mn > 5.2; if (farS && fa > 0 && fb > 0) return whole(o, 0, 1, 0, a, b, c); if (farS && Math.max(A[a + VA], A[b + VA], A[c + VA]) < 0 && fb > 0) return whole(o, 2, 1, 0, a, b, c);
+    const up3 = A[a + VU] > 0 && A[b + VU] > 0 && A[c + VU] > 0, wide = R.ms || up3 && mx > 0 && mn < MSW && (R.ml || R.side) && main.wide(R.r, (A[a] + A[b] + A[c]) / 3, (A[a + 1] + A[b + 1] + A[c + 1]) / 3, A[a + VL], R.ml ? R.r.ml.proj(A[a], A[a + 1]).off > 0 ? 1 : -1 : 1), lim = wide ? MSW : 5.2, farS = mn > lim; if (farS && fa > 0 && fb > 0) return whole(o, 0, 1, 0, a, b, c); if (farS && Math.max(A[a + VA], A[b + VA], A[c + VA]) < 0 && fb > 0) return whole(o, 2, 1, 0, a, b, c);
     let p = pool[0], q = pool[1], r = pool[2]; tri(p, a, b, c);
     if (mn < 0) { split(p, VS, 0, q, r); emit(o, q, R.mat, 0, fl); face(o, r, q); p = r; }
-    if (mn < 5.2) { const kerbed = A[a + VK] + A[b + VK] + A[c + VK] > 0; let i = 3; // bands parallel to the street
+    if (mn < lim) { const kerbed = A[a + VK] + A[b + VK] + A[c + VK] > 0; let i = 3; // bands parallel to the street
       const band = (t, mat, on) => { const l = pool[i++], h = pool[i++]; split(p, VS, t, l, h); p = h; if (l.n < 3) return; if (on == null) emit(o, l, mat, 1, fl); else { const no = pool[i++], ys = pool[i++]; split(l, on, 0, no, ys); emit(o, ys, mat, 1, fl); if (no.n >= 3) rest(o, no, 24); } };
-      if (kerbed) { if (mn < KERB) band(KERB, M.kerb); if (mn < 5.2 && (A[a + VU] > 0 || A[b + VU] > 0 || A[c + VU] > 0)) { if (mn < 1.25) band(1.25, M.paver, VU); band(5.2, R.brick ? M.paver : M.walk, VU); } else if (mn < SW1 && (A[a + VP] > 0 || A[b + VP] > 0 || A[c + VP] > 0)) { if (mn < SW0 && R.brick) band(SW0, M.paver, VP); else if (mn < SW0) { const l = pool[i++], h = pool[i++]; split(p, VS, SW0, l, h); p = h; rest(o, l, 24); } band(SW1, R.brick ? M.paver : M.walk, VP); } }
+      if (kerbed && wide) { if (mn < KERB) band(KERB, M.kerb); if (mn < 5.2) band(5.2, M.paver, VU); if (p.n >= 3 && mx > 5.2) { const l = pool[i++], h = pool[i++], no = pool[i++], ys = pool[i++], lot = pool[i++], ok = pool[i++]; split(p, VS, lim, l, h); p = h; if (l.n >= 3) { split(l, VU, 0, no, ys); if (no.n >= 3) rest(o, no, 24); if (ys.n >= 3) { split(ys, VA, 0, lot, ok); emit(o, lot, M.lot, 1, 0); emit(o, ok, M.paver, 1, fl); } } } }
+      else if (kerbed) { if (mn < KERB) band(KERB, M.kerb); if (mn < 5.2 && (A[a + VU] > 0 || A[b + VU] > 0 || A[c + VU] > 0)) { if (mn < 1.25) band(1.25, M.paver, VU); band(5.2, R.brick ? M.paver : M.walk, VU); } else if (R.tight) { if (mn < R.tight && (A[a + VP] > 0 || A[b + VP] > 0 || A[c + VP] > 0)) band(R.tight, M.walk, VP); } else if (mn < SW1 && (A[a + VP] > 0 || A[b + VP] > 0 || A[c + VP] > 0)) { if (mn < SW0 && R.brick) band(SW0, M.paver, VP); else if (mn < SW0) { const l = pool[i++], h = pool[i++]; split(p, VS, SW0, l, h); p = h; rest(o, l, 24); } band(SW1, R.brick ? M.paver : M.walk, VP); } }
       else if (mn < 1.1 && R.shoulder) band(1.1, M.gravel); }
     rest(o, p, 30);
   }
@@ -53,9 +54,9 @@ export function createMesher(F, roadInfo) {
       const k = ((j + 1) * N + i + 1) * VN; for (let t = 0; t < 2; t++) { let p = D1, q = D2; if (t) tri(p, k + VN + N * VN, k + VN, k + N * VN); else tri(p, k, k + N * VN, k + VN); if (!all) for (let e = 0; e < E.length && p.n >= 3; e += 4) { for (let v = 0; v < p.n; v++) p.d[v * VN + TM] = (p.d[v * VN] - E[e + 2]) * E[e] + (p.d[v * VN + 1] - E[e + 3]) * E[e + 1]; split(p, TM, 0, D3, q); const s = p; p = q; q = s; } if (p.n >= 3) cb(p); } } }
   const T1 = pool[37], T2 = pool[38], T3 = pool[39], S1 = new Poly(), S2 = new Poly(), S3 = new Poly();
   // keep only the part off the street (and off lots)
-  function offStreet(o, p, mat, lift, lots, fl = 0, side = false) { if (side) { // the paved frontage already is the sidewalk
+  function offStreet(o, p, mat, lift, lots, fl = 0, side = false, cut = KERB) { if (side) { // the paved frontage already is the sidewalk
     split(p, VS, 5.2, S1, S2); if (S2.n >= 3) emit(o, S2, mat, 1 + lift, fl); split(S1, VU, 0, S3, S2); if (S3.n < 3) return; p = S3; }
-    split(p, VS, KERB, T1, T2); let r = T2; if (r.n < 3) return; if (!lots) { split(r, VA, 0, T1, T3); r = T3; } emit(o, r, mat, 1 + lift, fl); }
+    split(p, VS, cut, T1, T2); let r = T2; if (r.n < 3) return; if (!lots) { split(r, VA, 0, T1, T3); r = T3; } emit(o, r, mat, 1 + lift, fl); }
   function onStreet(p, lim) { split(p, VS, lim, T1, T2); return T1; }
 
   function* ground(x0, z0, c, n) { const o = new Out(), w = new Out(); for (const m of maps) m.fill(-1); yield* sampleG(x0, z0, c, n); const N = n + 3; yield;

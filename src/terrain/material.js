@@ -19,11 +19,12 @@ vec3 tr(float l, float s){ const mat2 R=mat2(.8,.6,-.6,.8); return textureGrad(u
 vec2 hash2(vec2 p){ return fract(sin(vec2(dot(p,vec2(127.1,311.7)),dot(p,vec2(269.5,183.3))))*43758.5453); }
 float vn(vec2 p){ vec2 i=floor(p),f=fract(p); f=f*f*(3.-2.*f); float a=hash2(i).x,b=hash2(i+vec2(1,0)).x,c=hash2(i+vec2(0,1)).x,d=hash2(i+vec2(1,1)).x; return mix(mix(a,b,f.x),mix(c,d,f.x),f.y); }
 vec3 mixd(float l, float s, float k){ vec3 a=tx(l,s), b=tr(l,s*2.73); return mix(a,b,k); } // two scales hide the repeat
+float seal(float x, float w){ float f=max(fwidth(x),.002); return clamp((w-abs(x))/f+.5,0.,1.)*min(1.,2.*w/f); }
 float joint(float x, float n, float w){ float f=max(fwidth(x),.0005), j=abs(fract(x/n+.5)-.5)*n; return clamp((w+f-j)/f*.5+.0,0.,1.)*min(1.,2.*w/f)*step(f,n); }
 void lay(float w, float l, float s, vec3 dark, vec3 light, float n, float r, float k){ if(w<.004) return; vec3 t=mixd(l,s,k); gCol+=w*mix(dark,light,clamp(t.b*1.7-.35,0.,1.)); gN+=w*n*(t.rg*2.-1.); gR+=w*r; }
 void asphalt(vec3 base, float wear, float seed){ vec3 t=mixd(0.,2.5,.35); vec3 w=tx(8.,13.7); float big=vn(vWP.xz*.09+seed), mid=vn(vWP.xz*.6+seed*3.);
   gCol=base*(.62+.76*t.b)*(.86+.28*big)*(.94+.12*mid); gN=(t.rg*2.-1.)*.75; gR=.93;
-  float cr=w.r*smoothstep(.95-wear,1.15-wear,big*.6+mid*.4+.35); gCol*=1.-.62*cr; gN*=1.-.5*cr; float tar=w.g*step(.45,wear+big*.35); gCol=mix(gCol,vec3(.022),tar*.8); gR=mix(gR,.62,tar);
+  float cr=w.r*smoothstep(.95-wear,1.15-wear,big*.6+mid*.4+.35); gCol*=1.-.13*cr; gN*=1.-.3*cr; float tar=w.g*step(.45,wear+big*.35); gCol=mix(gCol,vec3(.030),tar*.55); gR=mix(gR,.62,tar);
   gCol*=1.-.24*w.b*wear; }
 void surface(){ int m=int(vM.x+.5); gCol=vec3(0); gR=0.; gN=vec2(0); vec2 p=vWP.xz; float lod=length(gdx)+length(gdy), big=vn(p*.021), mid=vn(p*.17+7.);
   if(m==0){ vec4 w=vW; float lawn=max(0.,1.-w.x-w.y-w.z-w.w); float k=.25+.5*mid; // break the borders between covers
@@ -38,7 +39,14 @@ void surface(){ int m=int(vM.x+.5); gCol=vec3(0); gR=0.; gN=vec2(0); vec2 p=vWP.
     float bare=lawn*smoothstep(.80,.95,vn(p*.33+3.)*.7+mid*.4); gCol=mix(gCol,vec3(.15,.115,.075)*(.6+.8*tx(5.,2.).b),bare*.55); gCol*=.88+.24*vn(p*.008+2.);
     float wall=smoothstep(.62,.50,gUp); if(wall>0.){ vec2 q=vec2(p.x+p.y,vWP.y); vec3 t=texture(uTex,vec3(q/2.6,1.)).rgb; gCol=mix(gCol,vec3(.31,.30,.275)*(.6+.8*t.b)*(1.-.35*texture(uTex,vec3(q*vec2(1.,.2)/6.,5.)).b)*(1.-.4*joint(q.x,4.,.015)),wall); } }
   else if(m==1||m==2){ float seed=vM.z*.37, fs=-vQ.y, fl=vM.w; bool two=m==1; float age=two?smoothstep(.15,.85,vn(p*.006+11.)):.55+.35*vn(p*.02); vec3 base=mix(vec3(.066,.067,.070),vec3(.122,.121,.119),age);
-    asphalt(base,.35+.5*age,2.);
+    if(two&&fl>63.){ // planned Main Street: worn grey, polished wheel paths, sealed joints, patches, oil where cars stand
+      float d=vW.x*8., s=vQ.x, ok=1.-step(32.,mod(fl,64.)); asphalt(mix(vec3(.088,.088,.090),vec3(.128,.126,.122),.25+.75*vn(p*.045)),0.,2.);
+      float k=exp(-pow((abs(d-1.8)-.78)/.30,2.)), oil=exp(-pow((d-1.8)/.36,2.)), bay=smoothstep(3.45,3.8,d)*smoothstep(3.9,4.8,vW.y*8.); gCol*=1.+.11*k-.12*oil*(.5+vn(p*.7))-.10*bay; gN*=1.-.45*k; gR-=.08*k;
+      float ci=floor(s/3.3), h1_=hash2(vec2(ci,sign(vW.z-.5))).x, h2_=hash2(vec2(ci,7.)).y, rr=.10+.22*h2_; float spot=smoothstep(rr,rr*.35,length(vec2((fract(s/3.3)-.5)*3.3-(h1_-.5)*1.6,d-4.7-(h2_-.5)*.9))+.16*(vn(p*7.)-.5)); gCol*=1.-.5*ok*bay*spot*step(.4,h1_);
+      float pi_=floor(s/23.), ph=hash2(vec2(pi_,3.)).x, pg=hash2(vec2(pi_,5.)).y; vec2 pq=abs(vec2(s-(pi_+.3+.4*pg)*23.,d-(1.+2.2*ph)))-vec2(.7+1.6*pg,.45+.55*ph); float pe=max(pq.x,pq.y), pin=step(.5,ph)*ok*step(4.,s); gCol*=mix(1.,pg<.6?.74:1.10,pin*smoothstep(.02,-.02,pe)); float tar=pin*seal(pe,.022);
+      float ti=floor(s/15.), th=hash2(vec2(ti,11.)).x; tar=max(tar,ok*step(.42,th)*seal(s-(ti+.2+.6*th)*15.-(vn(vec2(d*.8+ti*3.,ti))-.5)*1.5-d*.25*(th-.7),.020)*step(d,2.+6.*hash2(vec2(ti,2.)).y)); tar=max(tar,ok*step(.42,vn(vec2(s*.05,4.)))*seal(d-3.5-(vn(vec2(s*.35,9.))-.5)*.22,.024));
+      tar*=.75+.25*vn(p*3.); gCol=mix(gCol,vec3(.034,.034,.036),tar*.85); gR=mix(gR,.66,tar); gN*=1.-.7*tar; }
+    else { float mz=p.x<-200.?5.-(p.x+200.)*.45:p.x<200.?-75.-p.x*.2:-120.-(p.x-200.)*.5, near=two?smoothstep(75.,45.,abs(p.y-mz))*step(-330.,p.x)*step(p.x,480.):0.; base=mix(base,mix(vec3(.088,.088,.090),vec3(.128,.126,.122),.25+.75*vn(p*.045)),near); asphalt(base,(.35+.5*age)*(1.-near),2.); }
     if(two){ float hw=vM.y/8., d=hw-fs, L=max(1.,mod(fl,16.)), one=step(16.,mod(fl,32.)), lw=2.*hw/L; float ok=1.-step(32.,fl), q=mod(L,2.)<.5?d/lw:d/lw+.5; float f=fract(q); // tyre tracks polish lighter, oil drips darken lane centres
       float tr2=exp(-pow((abs(f-.5)-.25)*lw/.34,2.)), oil=exp(-pow((f-.5)*lw/.38,2.)); if(L>1.5||one>.5){ gCol*=1.+ok*(.11*tr2-.15*oil*(.6+.8*mid)); gN*=1.-.35*tr2; }
       float seam=smoothstep(.035,.012,abs((f<.5?f:1.-f)*lw+.05*(vn(p*1.3)-.5)))*step(.35,vn(p*.12)); gCol*=1.-.32*ok*seam*step(1.5,L)*smoothstep(.8,1.3,d);

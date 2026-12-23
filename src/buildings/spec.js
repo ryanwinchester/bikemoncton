@@ -8,16 +8,17 @@
 import { L, WIN, roof, inset, inside } from './geom.js';
 import { pt, rail, hvac, pyramid, bays, mask } from './emit.js';
 import { rng } from '../core/data.js';
+import { EXTRA } from './street-extras.js';
 
 export const MAT = { brick: L.BRICK, smooth: L.SMOOTH, vinyl: L.VINYL, cedar: L.CEDAR, shingle: L.SHINGLE, stone: L.STONE, metal: L.METAL, precast: L.PRECAST, block: L.BLOCK, seam: L.SEAM, board: L.BOARD, rib: L.VINYL };
-const STYLE = {
+export const STYLE = {
   none: { win: 0, bay: 3, ww: 1, wh: 1 }, punch: { win: WIN.PUNCH, bay: 3.2, ww: 1.4, wh: 1.7, sill: 1 }, square: { win: WIN.PUNCH, bay: 3, ww: 1.3, wh: 1.3, sill: 1.1 }, wide: { win: WIN.PUNCH, bay: 4.2, ww: 3.1, wh: 2, sill: .9, glass: 110 },
   sash: { win: WIN.PUNCH, bay: 2.6, ww: 1.05, wh: 2.1, sill: .75 }, sashw: { win: WIN.HUNG, bay: 2.8, ww: 1.05, wh: 1.9, sill: .8 }, six: { win: WIN.GRID, bay: 2.8, ww: 1.05, wh: 1.5, sill: .85 }, slot: { win: WIN.PUNCH, bay: 2.8, ww: .5, wh: 2.2, sill: .7, glass: 60 },
   ribbon: { win: WIN.RIBBON, bay: 5, ww: 4, wh: 1.6, sill: 1.05, glass: 120 }, curtain: { win: WIN.CURTAIN, bay: 1.5, ww: 1, wh: 1, sill: 1, glass: 220 }, fins: { win: WIN.FINS, bay: 1.6, ww: 1, wh: 1, sill: 1.1, glass: 130 },
   arch: { win: WIN.ARCH, bay: 2.8, ww: 1.3, wh: 2.4, sill: .6, glass: 30 }, seg: { win: WIN.SEG, bay: 2.8, ww: 1.3, wh: 2.2, sill: .7, glass: 30 }, slider: { win: WIN.SLIDER, bay: 3.6, ww: 1.7, wh: 1.35, sill: 1 }, picture: { win: WIN.PICTURE, bay: 4, ww: 2.4, wh: 1.5, sill: .8 },
   hotel: { win: WIN.HOTEL, bay: 3.8, ww: 1.8, wh: 1.5, sill: .8, glass: 40 }, doors: { win: WIN.OVERHEAD, bay: 4.4, ww: 3.4, wh: 3.2, sill: .05 }, blind: { win: WIN.LOUVRE, bay: 2.8, ww: 1.1, wh: 1.8, sill: .8 },
 };
-const num = c => typeof c === 'string' ? parseInt(c.replace('#', ''), 16) : c;
+export const num = c => typeof c === 'string' ? parseInt(c.replace('#', ''), 16) : c;
 
 // ---------- which wall is which
 const comp = e => Math.abs(e.nz) > Math.abs(e.nx) ? (e.nz > 0 ? 'S' : 'N') : e.nx > 0 ? 'E' : 'W';
@@ -28,7 +29,7 @@ export function spans(P, s, a = 0, b = 1) { if (a.length) { const q = spot(P, s,
   const es = P.E.filter(e => on(P, e, s)); if (!es.length) return []; if (s === 'A' || s === 'T' || s.length > 1) return es.map(e => ({ e, u0: 0, u1: e.l })); let t = es[0]; for (const e of es) if (e.l > t.l) t = e; let lo = 1e9, hi = -1e9; const q = (x, z) => x * t.dx + z * t.dz; for (const e of es) { lo = Math.min(lo, q(e.ax, e.az)); hi = Math.max(hi, q(e.bx, e.bz)); }
   const r = []; for (const e of es) { const k = e.dx * t.dx + e.dz * t.dz; if (k < .3) continue; const f = v => Math.max(0, Math.min(e.l, (lo + (hi - lo) * v - q(e.ax, e.az)) / k)), u0 = f(a), u1 = f(b); if (u1 - u0 > .2) r.push({ e, u0, u1 }); } return r; }
 // one spot on a side: the wall there that stands furthest out
-function spot(P, s, f) { if (f.length) { let b = null, bd = 1e9; for (const e of P.E) { if (s && !on(P, e, s)) continue; const u = Math.max(0, Math.min(e.l, (f[0] - e.ax) * e.dx + (f[1] - e.az) * e.dz)), d = Math.hypot(e.ax + e.dx * u - f[0], e.az + e.dz * u - f[1]) + (e.l < 6 ? 4 : 0); if (d < bd) { bd = d; b = { e, u }; } } return b; }
+export function spot(P, s, f) { if (f.length) { let b = null, bd = 1e9; for (const e of P.E) { if (s && !on(P, e, s)) continue; const u = Math.max(0, Math.min(e.l, (f[0] - e.ax) * e.dx + (f[1] - e.az) * e.dz)), d = Math.hypot(e.ax + e.dx * u - f[0], e.az + e.dz * u - f[1]) + (e.l < 6 ? 4 : 0); if (d < bd) { bd = d; b = { e, u }; } } return b; }
   let b = null, bd = -1e9; const L2 = spans(P, s, 0, 1), M = spans(P, s, Math.max(0, f - .02), Math.min(1, f + .02)); for (const q of M.length ? M : L2) { const F = q.e, d = F.ax * F.nx + F.az * F.nz + (q.e.l > 3 ? 2 : 0); if (d > bd) { bd = d; b = { e: q.e, u: (q.u0 + q.u1) / 2 }; } } return b; }
 
 export function applySpec(P, S) { // called by the planner in place of guessing
@@ -113,7 +114,7 @@ const EX = {
   // ['gabs', side, count, width, rise, roof colour, wall colour, seam] small gables along the eaves
   gabs(B, P, [, s, n, w, h, c, wc = 'e6e4dc', seam = 0, wall = 0], far) { const tot = spans(P, s).filter(q => q.e.l > w).reduce((a, q) => a + q.u1 - q.u0, 0) || 1; for (const { e, u0, u1 } of spans(P, s)) { const l = u1 - u0; if (l < w) continue; const k = Math.max(1, Math.round(n * l / tot)); for (let i = 0; i < k; i++) { const u = u0 + (i + .5) * l / k, dep = 3, p = pt(e, u, .55 - dep / 2), y = P.fy + P.H + wall; if (wall) { const o = { layer: P.layer, win: 0, col: num(wc), fy: y - wall }; pan(B, e, u - w / 2, u + w / 2, .5, y - wall - .5, y, o); } roof(B, { cx: p[0], cz: p[1], ux: e.nx, uz: e.nz, hl: dep / 2, hw: w / 2, a: 0, b: 1 }, y, h, { layer: seam ? L.SEAM : L.SHINGLE, col: num(c), trim: num(wc), end: 1, eave: .25, rake: .25, far, gable: { layer: 0, win: 0, col: num(wc) } }); } } },
 };
-EX.portal.far = EX.tower.far = EX.bays.far = EX.gabs.far = EX.box.far = EX.can.far = 1;
+Object.assign(EX, EXTRA); EX.portal.far = EX.tower.far = EX.bays.far = EX.gabs.far = EX.box.far = EX.can.far = 1;
 
 // ---------- close-up extras
 const DX = {

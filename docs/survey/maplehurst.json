@@ -1,0 +1,1627 @@
+{
+ "area": "maplehurst",
+ "coverage": {
+  "seen": 46,
+  "total": "about 157 footprints within 45 m of the street; seen count includes 488 Glencairn, just outside",
+  "years": "2015-06 (Mapillary, dusk), 2017-03 (KartaView, backlit, snow), 2025-2026 (3 listings)",
+  "gaps": [
+   "x -7240 to -8004: no street imagery, one listing photo",
+   "x -6680 to -6870 (100-162 Maplehurst, Maplehurst Park, Sorrento, Snowdon): no imagery",
+   "SE side Rockmaple to Twin Oaks: camera points to the other side, 5 houses seen from afar",
+   "Mountain Road end, x -6456 to -6497: KartaView files 195-199 missing",
+   "Maplehurst Middle School"
+  ],
+  "colour_note": "hex by eye; the 2015 photos are at dusk and read darker and bluer than daylight, corrected by estimate",
+  "storeys_note": "raised/split-entry houses are storeys 1 with the floor about 1.2 m up and a row of low basement windows; height_m is ridge height, estimated"
+ },
+ "buildings": [
+  {
+   "osm": 673973691,
+   "x": -6531,
+   "z": -3988,
+   "storeys": 1,
+   "type": "raised bungalow",
+   "roof": {
+    "form": "low gable, ridge parallel to the street",
+    "col": "#5a4a42"
+   },
+   "facades_seen": [
+    "NW",
+    "NE"
+   ],
+   "windows": "2 small windows and one 3-part picture window, all with dark brown shutters; brown door between",
+   "features": [
+    "dark brown gutter and downspout",
+    "round clipped evergreens along the front",
+    "big spruce and maple beside it"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#eceae3"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f3f2ee"
+    }
+   },
+   "source": "KartaView 51679/200",
+   "imagery_date": "2017-03",
+   "confidence": "medium"
+  },
+  {
+   "osm": 673972182,
+   "x": -6552,
+   "z": -3961,
+   "storeys": 1,
+   "type": "bungalow",
+   "roof": {
+    "form": "low front-to-back gable, white rake boards",
+    "col": "#4a4744"
+   },
+   "facades_seen": [
+    "NE",
+    "NW"
+   ],
+   "features": [
+    "gable end toward the driveway",
+    "two dense round cedars at the front",
+    "asphalt drive on the NE side"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#eceae3"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f3f2ee"
+    }
+   },
+   "source": "KartaView 51679/201",
+   "imagery_date": "2017-03",
+   "confidence": "medium"
+  },
+  {
+   "osm": 673972716,
+   "x": -6571,
+   "z": -3941,
+   "storeys": 1,
+   "type": "bungalow",
+   "roof": {
+    "form": "low hip-like roof, white fascia, deep eaves",
+    "col": "#54463f"
+   },
+   "facades_seen": [
+    "NW",
+    "NE"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#7a4a3c"
+    },
+    "side": {
+     "mat": "vinyl",
+     "col": "#eceae3"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f3f2ee"
+    }
+   },
+   "windows": "two tall windows with WHITE shutters",
+   "ground_floor": "recessed dark entrance; attached garage wing at the SW end",
+   "source": "KartaView 51679/202",
+   "imagery_date": "2017-03",
+   "confidence": "medium"
+  },
+  {
+   "osm": 672585773,
+   "x": -6592,
+   "z": -3919,
+   "storeys": 2,
+   "type": "house with front double garage",
+   "roof": {
+    "form": "gable above, separate lower roof over the garage",
+    "col": "#4b4a48"
+   },
+   "facades_seen": [
+    "NW",
+    "NE"
+   ],
+   "massing": "2-storey block with a wide one-storey double garage projecting in front",
+   "windows": "small paired upper windows",
+   "ground_floor": "wide dark double garage opening",
+   "features": [
+    "two spruces 10 m in the yard"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#eceae3"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f3f2ee"
+    }
+   },
+   "source": "KartaView 51679/202,203",
+   "imagery_date": "2017-03",
+   "confidence": "medium"
+  },
+  {
+   "osm": 672586009,
+   "x": -6629,
+   "z": -3879,
+   "storeys": 2,
+   "type": "house",
+   "roof": {
+    "form": "gable, ridge parallel to the street",
+    "col": "#55524f"
+   },
+   "facades_seen": [
+    "NW",
+    "NE"
+   ],
+   "height_m": 7.5,
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#eceae3"
+    },
+    "ground_front": {
+     "mat": "brick",
+     "col": "#a07a62"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f3f2ee"
+    }
+   },
+   "windows": "dark shutters on front and gable end; 3-4 windows upstairs and down",
+   "massing": "2-storey, upper floor slightly overhanging the brick ground floor; small one-storey wing on the SW side",
+   "source": "KartaView 51679/204,205",
+   "imagery_date": "2017-03",
+   "confidence": "high"
+  },
+  {
+   "osm": 672585596,
+   "x": -6661,
+   "z": -3842,
+   "storeys": 1,
+   "type": "side-split with projecting double garage",
+   "roof": {
+    "form": "gable, low",
+    "col": "#56534f"
+   },
+   "facades_seen": [
+    "NE",
+    "NW"
+   ],
+   "massing": "one-storey garage wing with its gable to Glencairn Drive, taller split-level block behind it",
+   "windows": "pairs with dark green/black shutters",
+   "ground_floor": "two separate white garage doors, facing Glencairn",
+   "features": [
+    "wide white lap siding",
+    "2 tall spruces between house and Maplehurst",
+    "street-name sign on the corner"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#eceae3"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f3f2ee"
+    }
+   },
+   "source": "KartaView 51679/205,207,209",
+   "imagery_date": "2017-03",
+   "confidence": "high"
+  },
+  {
+   "osm": 672584343,
+   "x": -6696,
+   "z": -3880,
+   "storeys": 1,
+   "type": "split-entry (raised) house",
+   "roof": {
+    "form": "low hip",
+    "col": "#574a43"
+   },
+   "facades_seen": [
+    "SE",
+    "NE"
+   ],
+   "height_m": 6,
+   "windows": "white windows with dark brown-red shutters, 2 left and 2 right of a recessed double-width entrance; low basement band",
+   "features": [
+    "large free-standing brick chimney on the SW end",
+    "very big spreading pine and low junipers on the corner",
+    "grey davit lamp on the corner"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#e6dfcb"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f3f2ee"
+    }
+   },
+   "source": "KartaView 51679/206,207,208",
+   "imagery_date": "2017-03",
+   "confidence": "high"
+  },
+  {
+   "osm": 672585717,
+   "x": -6659,
+   "z": -3910,
+   "storeys": 1,
+   "type": "bungalow",
+   "roof": {
+    "form": "low hip/gable, deep eaves",
+    "col": "#4e4741"
+   },
+   "facades_seen": [
+    "NE",
+    "SE"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#7d5344"
+    },
+    "side": {
+     "mat": "vinyl",
+     "col": "#eceae3"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f3f2ee"
+    }
+   },
+   "windows": "tall windows with rounded brick heads",
+   "features": [
+    "big spruce and dense bare shrubs in front"
+   ],
+   "source": "KartaView 51679/205,206",
+   "imagery_date": "2017-03",
+   "confidence": "medium"
+  },
+  {
+   "osm": 672585978,
+   "x": -6637,
+   "z": -3936,
+   "storeys": 1,
+   "type": "bungalow",
+   "roof": {
+    "form": "low hip, wide eaves",
+    "col": "#50463f"
+   },
+   "facades_seen": [
+    "NE"
+   ],
+   "note": "far corner of Kingsway Crescent, mostly behind 10-12 m spruces and pines; small dark-red shed behind",
+   "features": [
+    "row of tall conifers along Maplehurst"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#eceae3"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f3f2ee"
+    }
+   },
+   "source": "KartaView 51679/204",
+   "imagery_date": "2017-03",
+   "confidence": "medium"
+  },
+  {
+   "osm": 672584451,
+   "x": -6599,
+   "z": -3974,
+   "storeys": 2,
+   "type": "mansard-roofed house",
+   "roof": {
+    "form": "mansard, dark shingle, 2 white arched dormers toward the street",
+    "col": "#33302e"
+   },
+   "facades_seen": [
+    "SE",
+    "NE"
+   ],
+   "note": "pale lap siding under the mansard. Right beside it, on the Mountain Road side, stands a one-storey BEIGE house (big plain beige gable end to the NE, white door with number plate, bay-size window with grids) that has no separate footprint here: a wing of this house, or missing in OSM.",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#a89880"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f3f2ee"
+    }
+   },
+   "source": "KartaView 51679/202,203",
+   "imagery_date": "2017-03",
+   "confidence": "medium"
+  },
+  {
+   "osm": 673972592,
+   "x": -6574,
+   "z": -4003,
+   "storeys": 1,
+   "type": "bungalow",
+   "roof": {
+    "form": "low gable, ridge parallel to the street",
+    "col": "#5b4a42"
+   },
+   "facades_seen": [
+    "SE",
+    "NE"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#a98a72"
+    },
+    "gable_end": {
+     "mat": "vinyl",
+     "col": "#eceae3"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f3f2ee"
+    }
+   },
+   "windows": "3-part picture window, white",
+   "ground_floor": "brick arch, white door with dark railings; attached garage at the SW end",
+   "features": [
+    "3-5 tall pines and maples in the front yard"
+   ],
+   "source": "KartaView 51679/200,201",
+   "imagery_date": "2017-03",
+   "confidence": "medium"
+  },
+  {
+   "osm": 673971506,
+   "x": -6556,
+   "z": -4029,
+   "storeys": 2,
+   "type": "side-split",
+   "roof": {
+    "form": "gable, two levels",
+    "col": "#4d4c4a"
+   },
+   "facades_seen": [
+    "NE",
+    "SE"
+   ],
+   "height_m": 7,
+   "massing": "2-storey white block with gable end to the NE, lower brick-fronted wing beside it",
+   "windows": "upper windows with blue shutters",
+   "features": [
+    "big WHITE-painted chimney on the end wall",
+    "tall spruce at the driveway"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#eceae3"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f3f2ee"
+    }
+   },
+   "source": "KartaView 51679/200",
+   "imagery_date": "2017-03",
+   "confidence": "medium"
+  },
+  {
+   "osm": 672585734,
+   "x": -6637,
+   "z": -3826,
+   "storeys": 1,
+   "type": "bungalow",
+   "facades_seen": [
+    "NE"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#b98a5c"
+    },
+    "gable": {
+     "mat": "vinyl",
+     "col": "#eceae3"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f3f2ee"
+    }
+   },
+   "windows": "3 white picture windows with grey-green shutters and flower boxes",
+   "roof": {
+    "form": "low gable, ridge parallel to Glencairn",
+    "col": "#3f3d3b"
+   },
+   "features": [
+    "two chimneys side by side: yellow brick and brown stone",
+    "white side garage/porch wing on the NW"
+   ],
+   "note": "488 Glencairn, just off Maplehurst",
+   "source": "KartaView 51679/210",
+   "imagery_date": "2017-03",
+   "confidence": "high"
+  },
+  {
+   "osm": 598974831,
+   "x": -6869,
+   "z": -3693,
+   "storeys": 2,
+   "type": "house with side garage",
+   "roof": {
+    "form": "hip-and-gable, lower hip over the garage",
+    "col": "#3d3c3c"
+   },
+   "facades_seen": [
+    "SE",
+    "SW"
+   ],
+   "massing": "2-storey block, one-storey wing to the NE with door, shuttered window and single garage",
+   "note": "corner of Rockmaple, seen from across Maplehurst, half hidden by round maples",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#eceae3"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f3f2ee"
+    }
+   },
+   "source": "Mapillary bendauphinee, photo at about (-6850,-3650)",
+   "imagery_date": "2015-06",
+   "confidence": "medium"
+  },
+  {
+   "osm": 599040844,
+   "x": -6901,
+   "z": -3663,
+   "storeys": 1,
+   "type": "house",
+   "roof": {
+    "form": "not seen, under trees",
+    "col": "#4a4a4a"
+   },
+   "facades_seen": [
+    "SE"
+   ],
+   "windows": "long blank white side wall to Maplehurst",
+   "features": [
+    "4-5 dense trees 8-10 m on the lawn hide it",
+    "sidewalk and grass strip in front"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#eceae3"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f3f2ee"
+    }
+   },
+   "source": "Mapillary bendauphinee, photo at about (-6875,-3650)",
+   "imagery_date": "2015-06",
+   "confidence": "medium"
+  },
+  {
+   "osm": 672585065,
+   "x": -6910,
+   "z": -3640,
+   "storeys": 1,
+   "type": "bungalow",
+   "roof": {
+    "form": "gable with two small cross-gables over the front windows, hip step",
+    "col": "#4a5250"
+   },
+   "facades_seen": [
+    "SE",
+    "NE"
+   ],
+   "windows": "white with grids, dark shutters",
+   "features": [
+    "2-3 m cedars at the front",
+    "asphalt drive on the NE side"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#eceae3"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f3f2ee"
+    }
+   },
+   "source": "Mapillary bendauphinee, photo at about (-6871,-3645 and -6883,-3632)",
+   "imagery_date": "2015-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 672584798,
+   "x": -6923,
+   "z": -3625,
+   "storeys": 1,
+   "type": "bungalow",
+   "roof": {
+    "form": "low gable with small front gable",
+    "col": "#48504e"
+   },
+   "facades_seen": [
+    "SE"
+   ],
+   "windows": "BAY WINDOW at the NE end, two narrow windows with blue-grey shutters, dark blue door",
+   "features": [
+    "dark star ornament on the wall",
+    "unmown grass"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#eceae3"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f3f2ee"
+    }
+   },
+   "source": "Mapillary bendauphinee, photo at about (-6883,-3632)",
+   "imagery_date": "2015-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 672585964,
+   "x": -6933,
+   "z": -3611,
+   "storeys": 2,
+   "type": "1.5-storey steep-roofed house",
+   "roof": {
+    "form": "very steep, two parallel dark gable roofs stepped toward the street, white rake boards",
+    "col": "#2f3135"
+   },
+   "facades_seen": [
+    "SE",
+    "NE"
+   ],
+   "height_m": 8.5,
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#4c5052"
+    },
+    "garage_front": {
+     "mat": "stone",
+     "col": "#7a6a5a"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f3f2ee"
+    }
+   },
+   "ground_floor": "white door and single garage in the stone-faced wing",
+   "note": "the one dark house on this stretch; nothing else looks like it",
+   "source": "Mapillary bendauphinee, photo at about (-6895,-3619 and -6883,-3632)",
+   "imagery_date": "2015-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 672585328,
+   "x": -6945,
+   "z": -3598,
+   "storeys": 2,
+   "type": "split-entry (raised) house",
+   "roof": {
+    "form": "gable, ridge parallel to the street, small front gable over the entrance",
+    "col": "#3f4042"
+   },
+   "facades_seen": [
+    "SE",
+    "NE"
+   ],
+   "height_m": 7,
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#eceae3"
+    },
+    "entrance": {
+     "mat": "brick",
+     "col": "#7a5a45"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f3f2ee"
+    }
+   },
+   "windows": "black shutters; arched light over the door",
+   "ground_floor": "single white garage at the NE end of the lower level, small shuttered window beside it",
+   "massing": "projecting full-height brick entrance bay",
+   "source": "Mapillary bendauphinee, photo at about (-6907,-3607 and -6895,-3619)",
+   "imagery_date": "2015-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 672585842,
+   "x": -6958,
+   "z": -3580,
+   "storeys": 1,
+   "type": "bungalow",
+   "roof": {
+    "form": "gable, ridge parallel to the street",
+    "col": "#4a4a4a"
+   },
+   "facades_seen": [
+    "SE",
+    "NE"
+   ],
+   "features": [
+    "clump of birches hides the front",
+    "LOW GREY BLOCK RETAINING WALL along the front lawn"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#eceae3"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f3f2ee"
+    }
+   },
+   "source": "Mapillary bendauphinee, photo at about (-6919,-3594)",
+   "imagery_date": "2015-06",
+   "confidence": "medium"
+  },
+  {
+   "osm": 672585582,
+   "x": -6969,
+   "z": -3567,
+   "storeys": 1,
+   "type": "bungalow",
+   "roof": {
+    "form": "gable with front gable, small steep gable over the door",
+    "col": "#3c3b3c"
+   },
+   "facades_seen": [
+    "SE",
+    "NE"
+   ],
+   "windows": "picture window in the front gable, 2 white windows right",
+   "ground_floor": "white portico with dark arched door; white garage door set back at the SW end",
+   "features": [
+    "clipped shrubs",
+    "guy wire with yellow cover at the pole"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#a3a7a5"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f3f2ee"
+    }
+   },
+   "source": "Mapillary bendauphinee, photo at about (-6932,-3580)",
+   "imagery_date": "2015-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 672584766,
+   "x": -6983,
+   "z": -3550,
+   "storeys": 1,
+   "type": "bungalow",
+   "roof": {
+    "form": "gable with projecting front-gable wing",
+    "col": "#36383a"
+   },
+   "facades_seen": [
+    "SE",
+    "NE"
+   ],
+   "windows": "large picture window with grids",
+   "ground_floor": "recessed covered porch with dark railings and white skirting",
+   "features": [
+    "bigger porch than its neighbours"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#8f9790"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f3f2ee"
+    }
+   },
+   "source": "Mapillary bendauphinee, photo at about (-6945,-3565)",
+   "imagery_date": "2015-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 672585050,
+   "x": -6993,
+   "z": -3534,
+   "storeys": 1,
+   "type": "bungalow",
+   "roof": {
+    "form": "low gable with front gable",
+    "col": "#5e3b36"
+   },
+   "facades_seen": [
+    "SE",
+    "NE"
+   ],
+   "windows": "2 windows with dark green shutters; bright glazed bay toward the SW",
+   "features": [
+    "front maple 7 m",
+    "grey barn-roofed garden shed at its SW side"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#eceae3"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f3f2ee"
+    }
+   },
+   "source": "Mapillary bendauphinee, photo at about (-6957,-3548)",
+   "imagery_date": "2015-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 672585263,
+   "x": -7010,
+   "z": -3515,
+   "storeys": 1,
+   "type": "split-entry (raised) house",
+   "roof": {
+    "form": "gable, ridge parallel to Maplehurst",
+    "col": "#3f4042"
+   },
+   "facades_seen": [
+    "SE",
+    "NE"
+   ],
+   "height_m": 6.5,
+   "note": "fronts Anahid Street: its BACK, with wooden deck and stairs at upper level, faces Maplehurst",
+   "windows": "patio door and small windows upstairs",
+   "features": [
+    "wooden deck on posts with steps",
+    "tall cedars",
+    "hydrant with red marker in front"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#d9d0b8"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f3f2ee"
+    }
+   },
+   "source": "Mapillary bendauphinee, photo at about (-6970,-3532)",
+   "imagery_date": "2015-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 672585778,
+   "x": -7036,
+   "z": -3486,
+   "storeys": 1,
+   "type": "semi-detached, split-entry",
+   "roof": {
+    "form": "gable, wide shallow centre gable over the two middle windows",
+    "col": "#5a2f2c"
+   },
+   "facades_seen": [
+    "NE",
+    "SE"
+   ],
+   "height_m": 6.5,
+   "massing": "symmetrical pair facing Anahid Street",
+   "windows": "two large 3-part grid windows upstairs, two grid windows half in the ground below",
+   "ground_floor": "entrance door at each end under a small dark-red shed roof on white posts",
+   "features": [
+    "dish on the SE gable",
+    "wooden stair and deck behind"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#e9e4d2"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f3f2ee"
+    }
+   },
+   "source": "Mapillary bendauphinee, photo at about (-6989,-3508 and -7002,-3493)",
+   "imagery_date": "2015-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 672585521,
+   "x": -7057,
+   "z": -3499,
+   "storeys": 1,
+   "type": "bungalow",
+   "roof": {
+    "form": "gable, grey; small garage gable in front",
+    "col": "#5d666c"
+   },
+   "facades_seen": [
+    "NE"
+   ],
+   "features": [
+    "open porch with white posts and railing",
+    "round window in the side of the garage"
+   ],
+   "note": "on Anahid Street behind the corner semi",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#eceae3"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f3f2ee"
+    }
+   },
+   "source": "Mapillary bendauphinee, photo at about (-6989,-3508)",
+   "imagery_date": "2015-06",
+   "confidence": "low"
+  },
+  {
+   "osm": 672585908,
+   "x": -7055,
+   "z": -3461,
+   "storeys": 1,
+   "type": "bungalow",
+   "roof": {
+    "form": "gable, small front gable over the picture window",
+    "col": "#38383a"
+   },
+   "facades_seen": [
+    "SE",
+    "NE"
+   ],
+   "windows": "grey-green shutters; tall picture window in the projecting gable",
+   "features": [
+    "white steps and railing",
+    "2-3 m column cedars, flowers and low brick edging",
+    "board fence on the NE side"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#eceae3"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f3f2ee"
+    }
+   },
+   "source": "Mapillary bendauphinee, photo at about (-7026,-3465 and -7013,-3479)",
+   "imagery_date": "2015-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 672585385,
+   "x": -7065,
+   "z": -3448,
+   "storeys": 1,
+   "type": "split-entry (raised) house",
+   "roof": {
+    "form": "gable, ridge parallel to the street",
+    "col": "#424448"
+   },
+   "facades_seen": [
+    "SE",
+    "NE"
+   ],
+   "height_m": 6.5,
+   "windows": "two white windows upstairs over two grid windows below, no shutters",
+   "features": [
+    "wide asphalt drive"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#d5d7d5"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f3f2ee"
+    }
+   },
+   "source": "Mapillary bendauphinee, photo at about (-7038,-3451)",
+   "imagery_date": "2015-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 672585642,
+   "x": -7074,
+   "z": -3434,
+   "storeys": 2,
+   "type": "split-entry (raised) house",
+   "roof": {
+    "form": "gable parallel to the street plus large front gable",
+    "col": "#424348"
+   },
+   "facades_seen": [
+    "SE",
+    "NE"
+   ],
+   "height_m": 7,
+   "windows": "dark shutters, paired window in the front gable; arched light above the door",
+   "ground_floor": "single white garage under the front gable, side door in the end wall",
+   "features": [
+    "column cedar 4 m at the corner"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#eceae3"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f3f2ee"
+    }
+   },
+   "source": "Mapillary bendauphinee, photo at about (-7038,-3451)",
+   "imagery_date": "2015-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 672585125,
+   "x": -7088,
+   "z": -3417,
+   "storeys": 1,
+   "type": "bungalow",
+   "roof": {
+    "form": "low gable",
+    "col": "#4a4648"
+   },
+   "facades_seen": [
+    "NE",
+    "SE"
+   ],
+   "windows": "small pair of white windows",
+   "features": [
+    "front tree 5 m",
+    "hydrant with red marker"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#b4bab9"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f3f2ee"
+    }
+   },
+   "source": "Mapillary bendauphinee, photo at about (-7049,-3436)",
+   "imagery_date": "2015-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 672585523,
+   "x": -7097,
+   "z": -3403,
+   "storeys": 1,
+   "type": "bungalow",
+   "roof": {
+    "form": "low gable with small gable over the entrance",
+    "col": "#6b3630"
+   },
+   "facades_seen": [
+    "SE",
+    "NE"
+   ],
+   "windows": "picture window and small windows, all with BROWN-RED shutters matching the roof",
+   "features": [
+    "flag at the door",
+    "asphalt drive"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#eceae3"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f3f2ee"
+    }
+   },
+   "source": "Mapillary bendauphinee, photo at about (-7058,-3420)",
+   "imagery_date": "2015-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 672585780,
+   "x": -7107,
+   "z": -3391,
+   "storeys": 1,
+   "type": "raised bungalow",
+   "roof": {
+    "form": "gable with THREE front gables in a row, the NE one large",
+    "col": "#3b3b3e"
+   },
+   "facades_seen": [
+    "SE",
+    "NE"
+   ],
+   "windows": "grey-green shutters; picture window in the large gable; recessed door",
+   "features": [
+    "big round shrubs",
+    "front tree 6 m"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#e2e0d8"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f3f2ee"
+    }
+   },
+   "source": "Mapillary bendauphinee, photo at about (-7070,-3403)",
+   "imagery_date": "2015-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 672585019,
+   "x": -7123,
+   "z": -3376,
+   "storeys": 1,
+   "type": "split-entry (raised) house",
+   "roof": {
+    "form": "front gable plus gabled portico",
+    "col": "#404145"
+   },
+   "facades_seen": [
+    "SE",
+    "NE"
+   ],
+   "height_m": 6.5,
+   "ground_floor": "tall portico on white columns, door with sidelights, lower grid windows left",
+   "features": [
+    "two 4 m column cedars",
+    "guyed service pole at the drive"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#d5d7d5"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f3f2ee"
+    }
+   },
+   "source": "Mapillary bendauphinee, photo at about (-7083,-3387)",
+   "imagery_date": "2015-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 672584721,
+   "x": -7135,
+   "z": -3367,
+   "storeys": 1,
+   "type": "raised bungalow",
+   "roof": {
+    "form": "gable with small front gable over the picture window",
+    "col": "#44464a"
+   },
+   "facades_seen": [
+    "SE",
+    "NE"
+   ],
+   "windows": "black shutters, large picture window",
+   "features": [
+    "large dark-brown wooden front deck with steps"
+   ],
+   "note": "house number looks like 277",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#eceae3"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f3f2ee"
+    }
+   },
+   "source": "Mapillary bendauphinee, photo at about (-7096,-3371)",
+   "imagery_date": "2015-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 672585265,
+   "x": -7148,
+   "z": -3357,
+   "storeys": 1,
+   "type": "split-entry (raised) house",
+   "roof": {
+    "form": "front gable at the NE, gable roof to the SW, small gabled portico",
+    "col": "#3f4145"
+   },
+   "facades_seen": [
+    "SE",
+    "NE"
+   ],
+   "height_m": 6.5,
+   "windows": "dark grey shutters, large window in the front gable",
+   "features": [
+    "column cedar beside the door",
+    "grey community mailbox cabinet at its NE drive"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#eceae3"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f3f2ee"
+    }
+   },
+   "source": "Mapillary bendauphinee, photo at about (-7111,-3356)",
+   "imagery_date": "2015-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 672584391,
+   "x": -7164,
+   "z": -3344,
+   "storeys": 2,
+   "type": "side-split, 3 levels",
+   "roof": {
+    "form": "one large front gable plus small entry gable",
+    "col": "#46484b"
+   },
+   "facades_seen": [
+    "SE"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#c3ccd2"
+    },
+    "entrance": {
+     "mat": "stone",
+     "col": "#8d8378"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f3f2ee"
+    }
+   },
+   "windows": "picture window in the right wing, basement windows left",
+   "ground_floor": "dark-framed door with sidelights in a brown-grey stone gable",
+   "features": [
+    "asphalt drive on the right, no garage",
+    "shed behind"
+   ],
+   "note": "in 2015: white-grey siding and an arched window over the door",
+   "source": "realtor.ca listing 30228943 (287 Maplehurst); also Mapillary 2015 at (-7127,-3343)",
+   "imagery_date": "2025-2026",
+   "confidence": "high"
+  },
+  {
+   "osm": 672584691,
+   "x": -7185,
+   "z": -3327,
+   "storeys": 1,
+   "type": "split-entry (raised) house",
+   "roof": {
+    "form": "gable, ridge along Maplehurst",
+    "col": "#46484c"
+   },
+   "facades_seen": [
+    "SE",
+    "NE"
+   ],
+   "height_m": 6.5,
+   "note": "corner of Twin Oaks; its side, with wooden deck and stairs to an upper patio door, faces Maplehurst. A small white-doored garage with a gable stands NE of it (no footprint in OSM).",
+   "features": [
+    "asphalt drive to Maplehurst",
+    "2 round maples 6 m"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#b9c2c8"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f3f2ee"
+    }
+   },
+   "source": "Mapillary bendauphinee, photo at about (-7144,-3331)",
+   "imagery_date": "2015-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 672584360,
+   "x": -7219,
+   "z": -3295,
+   "storeys": 1,
+   "type": "raised bungalow",
+   "roof": {
+    "form": "gable, small front gable toward Twin Oaks",
+    "col": "#4b4f52"
+   },
+   "facades_seen": [
+    "SE",
+    "NE"
+   ],
+   "windows": "plain gable wall with meter and pipe on the Maplehurst end",
+   "features": [
+    "small spruces along the wall",
+    "4-way stop signs at the corner"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#c3bfb2"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f3f2ee"
+    }
+   },
+   "source": "Mapillary bendauphinee, photo at about (-7167,-3314 and Twin Oaks corner)",
+   "imagery_date": "2015-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 672585628,
+   "x": -7230,
+   "z": -3311,
+   "storeys": 1,
+   "type": "split-entry (raised) house",
+   "roof": {
+    "form": "gable with front gable",
+    "col": "#4a5158"
+   },
+   "facades_seen": [
+    "NE"
+   ],
+   "windows": "grid windows; arched light over the door",
+   "features": [
+    "dark board fence on the SE side"
+   ],
+   "note": "on Twin Oaks",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#d5d7d5"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f3f2ee"
+    }
+   },
+   "source": "Mapillary bendauphinee, photo at about (-7167,-3314)",
+   "imagery_date": "2015-06",
+   "confidence": "medium"
+  },
+  {
+   "osm": 672585141,
+   "x": -7131,
+   "z": -3315,
+   "storeys": 1,
+   "type": "bungalow with attached garage",
+   "roof": {
+    "form": "gable, small lit front gable",
+    "col": "#5a6064"
+   },
+   "facades_seen": [
+    "NW",
+    "NE"
+   ],
+   "windows": "dark shutters, bay/picture window",
+   "ground_floor": "projecting garage at the SW end, white door",
+   "features": [
+    "4 round clipped evergreens",
+    "282 Maplehurst"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#c9d3da"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f3f2ee"
+    }
+   },
+   "source": "Mapillary bendauphinee, photo at about (-7058,-3420)",
+   "imagery_date": "2015-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 672585401,
+   "x": -7157,
+   "z": -3296,
+   "storeys": 1,
+   "type": "raised bungalow",
+   "roof": {
+    "form": "gable, small centre gable on two white posts",
+    "col": "#5b4b43"
+   },
+   "facades_seen": [
+    "NE",
+    "NW"
+   ],
+   "windows": "large grid window left of the door, two small windows right, no shutters",
+   "features": [
+    "wood deck behind",
+    "no garage",
+    "open lawn, one bare tree"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#d9d0b8"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f3f2ee"
+    }
+   },
+   "source": "realtor.ca listing 30598388 (333 Twin Oaks); also Mapillary 2015",
+   "imagery_date": "2026",
+   "confidence": "high"
+  },
+  {
+   "osm": 672585002,
+   "x": -7188,
+   "z": -3265,
+   "storeys": 1,
+   "type": "split-entry (raised) house",
+   "roof": {
+    "form": "gable with front gable",
+    "col": "#54483f"
+   },
+   "facades_seen": [
+    "NW",
+    "NE"
+   ],
+   "height_m": 6.5,
+   "windows": "paired grid windows, wide white frames",
+   "features": [
+    "metal stove-pipe on the wall",
+    "sidewalkless lawn to the kerb on Maplehurst"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#aeb3b2"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f3f2ee"
+    }
+   },
+   "source": "Mapillary bendauphinee, photo at about (-7184,-3298 and -7058,-3420)",
+   "imagery_date": "2015-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 672585673,
+   "x": -7238,
+   "z": -3224,
+   "storeys": 1,
+   "type": "bungalow",
+   "roof": {
+    "form": "gable, brown-grey",
+    "col": "#5a4d44"
+   },
+   "facades_seen": [
+    "NE"
+   ],
+   "note": "316 Maplehurst, seen at 85 m behind trees",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#a8a294"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f3f2ee"
+    }
+   },
+   "source": "Mapillary bendauphinee, photo at about (-7184,-3298)",
+   "imagery_date": "2015-06",
+   "confidence": "low"
+  },
+  {
+   "osm": 672584666,
+   "x": -7009,
+   "z": -3451,
+   "storeys": 1,
+   "type": "split-entry (raised) house",
+   "roof": {
+    "form": "gable, ridge parallel to the street, white rake",
+    "col": "#403a38"
+   },
+   "facades_seen": [
+    "NE",
+    "NW"
+   ],
+   "height_m": 6.5,
+   "note": "236 Maplehurst: long plain white end wall, small low windows, evergreen at the front",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#eceae3"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f3f2ee"
+    }
+   },
+   "source": "Mapillary bendauphinee, photo at about (-6945,-3565 and -6957,-3548)",
+   "imagery_date": "2015-06",
+   "confidence": "medium"
+  },
+  {
+   "osm": 672584993,
+   "x": -7023,
+   "z": -3434,
+   "storeys": 1,
+   "type": "split-entry (raised) house",
+   "roof": {
+    "form": "front gable",
+    "col": "#4a4644"
+   },
+   "facades_seen": [
+    "NW"
+   ],
+   "height_m": 6.5,
+   "note": "240 Maplehurst, seen at 125 m: white front gable in a row of alike houses (246 and 250 look the same)",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#eceae3"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f3f2ee"
+    }
+   },
+   "source": "Mapillary bendauphinee, photo at about (-6945,-3565)",
+   "imagery_date": "2015-06",
+   "confidence": "low"
+  },
+  {
+   "osm": 1107628636,
+   "x": -7604,
+   "z": -3194,
+   "storeys": 2,
+   "type": "house with front garage",
+   "roof": {
+    "form": "steep front gable",
+    "col": "#3a3b3d"
+   },
+   "facades_seen": [
+    "NW"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#eeeeea",
+     "detail": "board-and-batten look plus horizontal siding"
+    },
+    "garage_front": {
+     "mat": "stone",
+     "col": "#8b8a87"
+    },
+    "trim": {
+     "mat": "metal",
+     "col": "#222222"
+    }
+   },
+   "ground_floor": "dark double garage door with top lights in the lower left wing; covered porch right on black posts",
+   "features": [
+    "double-width asphalt drive",
+    "sidewalk with kerb directly in front",
+    "larch and spruce woods behind the lot"
+   ],
+   "source": "realtor.ca listing 30559680 (420 Maplehurst)",
+   "imagery_date": "2025-2026",
+   "confidence": "high"
+  }
+ ],
+ "street": {
+  "basis": "Observed: NW side Rockmaple to Twin Oaks completely (21 houses), both sides Kingsway to Mountain Road partly (12), few SE-side houses. The rest is carried over from those, by age zone.",
+  "zones": [
+   {
+    "what": "A: Mountain Road to Glencairn, x -6445..-6660",
+    "age": "1970s-80s",
+    "observed": "about 60 %",
+    "houses": "low brick-front or white/beige bungalows .6, side-splits and 2-storeys .4; low roofs with DEEP eaves in brown-grey; brick on 5 of 12; attached garages on at least 4 of 12; 1 mansard; big end-wall chimneys on 2 of 12",
+    "trees": "mature maples and spruces/pines 10-15 m, 2-3 per front yard, both sides; they half hide the houses",
+    "lamps": "grey davit lamps on slim poles, SE side; one on the Glencairn corner",
+    "wires": "very few, no pole line seen between Kingsway and Glencairn"
+   },
+   {
+    "what": "B: Glencairn to Rockmaple, x -6660..-6870",
+    "age": "like A, turning into C",
+    "observed": "only the first 60 m, looking SW from Glencairn",
+    "detail": "woods/park on the NW side start right after 504 Glencairn; tall spruces on the SE side; davit lamps and wooden poles with transformers on the NW side; amber warning diamond sign on a pole"
+   },
+   {
+    "what": "C: Rockmaple to Twin Oaks, x -6870..-7190",
+    "age": "about 1990-2005",
+    "observed": "NW side 100 %, 5 SE-side houses, mostly from far",
+    "houses": "raised bungalows/split-entries .5, plain bungalows .43, steep 1.5-storey .05 (one house). All vinyl: white .52, pale grey/blue-grey .33, beige/cream .1, dark .05 (one house). Brick or stone on 3 of 21 only",
+    "height": "ridge 5-7 m, eave of raised houses about 4 m; NO full two-storey boxes",
+    "roofs": "charcoal .75, brown-red .15, grey .1; pitch about 25-30 deg; small front gables on about 3 of 4",
+    "windows": "white; dark shutters on about half; one large picture window with grids; lower half-buried windows on raised houses",
+    "garages": "on 4 of 21, all single, 2 of them under the house; the others have only a drive",
+    "porches": "small gabled portico or wooden steps; one large deck"
+   },
+   {
+    "what": "D: west of Twin Oaks to Teaberry, x -7190..-7500",
+    "age": "about 2005-2012",
+    "observed": "only from the Twin Oaks corner, looking down the street",
+    "houses": "rows of small front-gabled houses close together on both sides, light siding; treat like C, slightly newer"
+   },
+   {
+    "what": "E: Teaberry to Ryan, x -7500..-8004",
+    "age": "2015 and later",
+    "observed": "one listing photo",
+    "houses": "2-storey, dark roofs, front garages, white/black/beige; like Jonathan Park (carried over)",
+    "trees": "young, 2-3 m; woods behind the SE lots"
+   }
+  ],
+  "road": "about 9 m of asphalt, worn, crack-sealed. NO centre line and no edge lines visible in any photo of zones A and C (2015, 2017)",
+  "kerbs": "concrete, both sides",
+  "sidewalks": "zone C: ONE sidewalk, NW side, concrete, about 1.5 m, behind a grass strip of about 2 m. SE side: lawn straight to the kerb. Zone E: sidewalk at 420 (SE side). Zone A: hidden by snow",
+  "poles": "zone C: main line of wooden poles with crossarms, transformers and grey cobra lamps on the SE side; on the NW side slimmer wooden service poles just behind the sidewalk, no crossarms or lamps, some guyed with yellow covers; 4-6 wires crossing between",
+  "driveways": "one straight asphalt drive per house, 1-2 cars wide, crossing the sidewalk",
+  "setbacks": "zone C 14-17 m from the street centre, gaps 4-6 m; zone A about 14 m, gaps 8-12 m",
+  "trees_c": "front trees about 1 per 2 houses, 4-7 m, round maples, some birches; column cedars 2-4 m beside doors on about half",
+  "fences_hedges": "no front fences or hedges. A few wooden board fences between houses",
+  "signs": "4-way stop with bilingual STOP ARRET at Twin Oaks; stop on Rockmaple and Anahid; stop on Maplehurst at Glencairn; green street-name blades",
+  "hydrants": "red with white cap and tall red rod, NW side, at about x -7133, -7056, -6977, -6878",
+  "mailbox": {
+   "what": "grey community mailbox cabinet between sidewalk and kerb, NW side",
+   "x": -7122,
+   "z": -3362,
+   "confidence": "medium"
+  },
+  "water_tower": "white water tank visible to the SE from the Twin Oaks corner, over the trees",
+  "school": "Maplehurst Middle School (854271407, 320): no usable exterior photo found",
+  "text_only": "356: split-level with double garage, 2009. 426: 2 storeys, attached garage, 2021. No footprint match."
+ }
+}

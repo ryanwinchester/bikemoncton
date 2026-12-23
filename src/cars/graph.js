@@ -45,7 +45,7 @@ function bezier(a, b, r) { // smooth turn from {x,z,dx,dz} to {x,z,dx,dz}
 }
 
 export function parkingSide(r) { // 0 none, 1 = right of point order, -1 = left. Shared by lanes and parked cars.
-  if (r.bridge || r.tunnel || r.junction) return 0; if (r.c !== 'residential' && !(r.c === 'tertiary' && r.w > 8)) return 0; if (r.w < 7.5 || (r.one && r.l > 1)) return 0; return hash(r.id | 0) < .5 ? 1 : -1;
+  if (r.bridge || r.tunnel || r.junction || /^Ryan Street/.test(r.name || '')) return 0; /* no kerbside parking where the edge strip is a cycle lane */ if (r.c !== 'residential' && !(r.c === 'tertiary' && r.w > 8)) return 0; if (r.w < 7.5 || (r.one && r.l > 1)) return 0; return hash(r.id | 0) < .5 ? 1 : -1;
 }
 
 export function buildGraph(data) {
@@ -69,7 +69,7 @@ export function buildGraph(data) {
         const x = kmh(r); k.v = x / 3.6; k.off = []; let left = r.w / 2 - sh; // room to the left of the centreline; divided roads drawn closer together than their width share the space
         if (r.one && r.w > 6 && !r.junction && data.nearestRoad) for (let q = 25; q < L - 24; q += 20) { let i = 0, u = q; while (i < m / 2 - 2) { const l = Math.hypot(pts[i * 2 + 2] - pts[i * 2], pts[i * 2 + 3] - pts[i * 2 + 1]); if (u <= l) break; u -= l; i++; } const dx = pts[i * 2 + 2] - pts[i * 2], dz = pts[i * 2 + 3] - pts[i * 2 + 1], l = Math.hypot(dx, dz) || 1, X = pts[i * 2] + dx * u / l, Z = pts[i * 2 + 1] + dz * u / l, o = data.nearestRoad(X, Z, 13, e => e !== r && e.one && e.w > 6 && e.name === r.name && CLASS[e.c]); if (o) { const p = o.road.p, j = o.seg * 2; if ((p[j + 2] - p[j]) * dx + (p[j + 3] - p[j + 1]) * dz < 0) left = Math.min(left, o.d * r.w / (r.w + o.road.w) - .1); } }
         if (left < r.w / 2 - sh - .2) { const rt = r.w / 2 - sh; while (n > 1 && (left + rt) / n < 2.75) n--; k.n = n; k.lw = (left + rt) / n; k.shift = left; } // lane offsets to the right of the centreline, inner lane first
-        for (let q = 0; q < n; q++) k.off.push(k.shift !== undefined ? (q + .5) * k.lw - k.shift : r.one ? (q + .5) * lw - r.w / 2 + (r.w - lw * n) / 2 : (() => { const c = (r.w - sh * 2 - (nf + nb) * lw) / 2 + (dir > 0 ? (nb - nf) : (nf - nb)) / 2 * lw; let d = c + (q + .5) * lw; if (side && n === 1) d = side === dir ? Math.max(1.0, r.w / 2 - 3.25) : Math.min(2.25, r.w / 2 - 1.5); else if (n === 1) d = Math.min(d, r.w / 2 - 1.35, 2.3); return d; })());
+        for (let q = 0; q < n; q++) k.off.push(k.shift !== undefined ? (q + .5) * k.lw - k.shift : r.one ? (q + .5) * lw - r.w / 2 + (r.w - lw * n) / 2 : (() => { const c = (r.w - sh * 2 - (nf + nb) * lw) / 2 + (dir > 0 ? (nb - nf) : (nf - nb)) / 2 * lw; let d = c + (q + .5) * lw; if (side && n === 1) d = side === dir ? Math.max(1.0, r.w / 2 - 3.25) : Math.min(2.25, r.w / 2 - 1.5); else if (r.ms) d = r.ms.lane(0); else if (n === 1) d = Math.min(d, r.w / 2 - 1.35, 2.3); return d; })());
         links.push(k); from.out.push(k); to.in.push(k); return k;
       };
       // marked crosswalks near an end push the stop line back
@@ -149,7 +149,7 @@ export function proj(p, x, z) { let bd = 1e9, bs = 0, side = 0, s = 0, px = 0, p
 
 // ---- lanes and connectors are made on demand
 export function tracksOf(k) {
-  if (k.tracks) return k.tracks; const v = k.v; k.tracks = k.off.map((d, i) => { const t = new Track(cut(offset(k.p, d), k.t0, k.t1), k, i, null); t.speeds(v); t.stops = null; if (k.stops && i === k.n - 1) t.stops = k.stops.map(s => s - k.t0).filter(s => s > 6 && s < t.len - 4); if (k.midSig && i >= 0) t.midS = k.midSig.s - k.t0; return t; }); return k.tracks;
+  if (k.tracks) return k.tracks; const v = k.v; k.tracks = k.off.map((d, i) => { const t = new Track(cut(k.r.ms ? k.r.ms.path(k.p, k.dir) : offset(k.p, d), k.t0, k.t1), k, i, null); t.speeds(v); t.stops = null; if (k.stops && i === k.n - 1) t.stops = k.stops.map(s => s - k.t0).filter(s => s > 6 && s < t.len - 4); if (k.midSig && i >= 0) t.midS = k.midSig.s - k.t0; return t; }); return k.tracks;
 }
 const A = {}, B = {};
 export function exitsOf(t, G) { // connectors leaving a lane: [{t: Track, to: lane Track, turn, w: likelihood}]

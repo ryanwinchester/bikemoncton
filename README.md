@@ -23,6 +23,15 @@ They also start in low quality (`?q=high` overrides).
 
 Resolution drops by itself when frames run long. On a slow computer also add `?q=low` to the address.
 
+## Shop signs
+Signs are drawn from the shop's name in plain typefaces: no logos and no brand's own lettering. If you have the right to use a real sign,
+put the picture (PNG, WebP or SVG) in `public/signs/` and name it in `public/signs/index.json` by the shop's OpenStreetMap id
+(the number in its page address on openstreetmap.org, node or building):
+
+    { "1567236461": "my-sign.png" }
+
+The picture then replaces the lettering on that shop's sign, in its own proportions. Fonts and their licences: `public/signs/fonts`.
+
 ## Layout
 - `src/core` bike, camera, interface, sky. `src/terrain`, `src/buildings`, `src/trees`, `src/cars`: the world.
 - `docs/survey` what is really there, street by street; `tools/survey-build.py` (with `tools/survey_hand/`) compiles it into `public/buildings/survey.json`.

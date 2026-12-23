@@ -47,7 +47,9 @@ export class Buf {
   }
   // vertical wall from (ax,az) to (bx,bz), outside on the right-hand side; v is height above floor fy
   wall(ax, az, bx, bz, y0, y1, fy, u0 = 0, y1b = y1) {
-    const dx = bx - ax, dz = bz - az, l = Math.hypot(dx, dz); if (l < .02 || (y1 <= y0 && y1b <= y0)) return; const nx = -dz / l, nz = dx / l;
+    const dx = bx - ax, dz = bz - az, l = Math.hypot(dx, dz); if (l < .02 || (y1 <= y0 && y1b <= y0)) return;
+    if (this.front && (this.e[2] === 1 || this.e[2] === 2) && this.win >= -.5 && y0 < fy + .5) { const t = fy + Math.floor(this.e[1]) / 20; if (t <= Math.min(y1, y1b) + .03 && this.front(this, ax, az, bx, bz, y0, t, fy, u0)) { if (y1 <= t + .03) return; y0 = t; } } // a shopfront drawn elsewhere: keep only the wall above it
+    const nx = -dz / l, nz = dx / l;
     const a = this.v(ax, y0, az, nx, 0, nz, u0, y0 - fy), b = this.v(bx, y0, bz, nx, 0, nz, u0 + l, y0 - fy), c = this.v(bx, y1b, bz, nx, 0, nz, u0 + l, y1b - fy), d = this.v(ax, y1, az, nx, 0, nz, u0, y1 - fy);
     this.tri(a, b, c); this.tri(a, c, d);
   }

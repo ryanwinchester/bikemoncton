@@ -1,0 +1,4 @@
+Latin subsets of open fonts, renamed for this game; used for shop signs.
+SIL Open Font License 1.1 (https://openfontlicense.org): black = Archivo Black, cond = Anton, geo = Poppins Bold, round = Comic Relief Bold, slab = Bitter 800, serif = Crimson Text Bold, light = Montserrat 500.
+GUST Font License (https://www.gust.org.pl/projects/e-foundry/licenses): book = TeX Gyre Bonum Bold, adv = TeX Gyre Adventor Bold, script = TeX Gyre Chorus, narrow = TeX Gyre Heros Condensed Bold.
+The copyright notices are kept inside each file. To change a font, replace the .woff.

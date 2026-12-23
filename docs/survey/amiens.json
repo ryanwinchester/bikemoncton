@@ -1,0 +1,704 @@
+{
+ "area": "amiens",
+ "coverage": {
+  "seen": 17,
+  "seen_confidence": {
+   "high": 10,
+   "medium": 3,
+   "low": 4
+  },
+  "text_only_unplaced": [
+   "115 Amiens: bungalow, vinyl, attached garage, double paved drive, covered front verandah, 2013",
+   "180 Amiens: bungalow, stone and vinyl, oversized garage, shed, 2013"
+  ],
+  "total": "54 footprints within 45 m by survey-near.py; 2 others are in jonathan-park.json (672584352, 672585273) and one in ryan.json (672584842), so 20 of 54 have a record",
+  "years": "2026-09 and 2026-10 (listing and drone photos, south-east half); 2015-06 (Mapillary, north end only)",
+  "gaps": [
+   "Nothing seen for the middle, about z -2070 to -1840, on either side",
+   "KartaView: 18 points checked, nothing on Amiens or the inner cross streets; the 2017-03-09 pass that looks straight down Amiens (51680/69-76) has its files missing; 53142/181-184 shows only the corner",
+   "Mapillary: no track ON Amiens; the 2015 track on Evergreen and Ryan looks down it from the corner (the earlier note saying none was wrong)",
+   "180, 115, 91 Amiens, 24 Belay, 24 and 59 Rosenburg: listings gone, no photos",
+   "197, 191, 185 etc: numbering between listed houses is not recorded, only positions"
+  ],
+  "colour_note": "by eye; 2015 pictures are at dusk and read darker and bluer"
+ },
+ "buildings": [
+  {
+   "osm": 673257377,
+   "x": -7390,
+   "z": -1769,
+   "storeys": 2,
+   "type": "house",
+   "facades_seen": [
+    "E",
+    "N",
+    "W",
+    "S (part)"
+   ],
+   "massing": "two-storey block; one-storey double garage wing on the LEFT from the street (south), flush with the porch line; porch roof continues from the garage across the front and wraps the right (north) corner",
+   "cladding": {
+    "main": {
+     "mat": "vinyl, horizontal",
+     "col": "#4c4a4b"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f0efea"
+    },
+    "front_ground": {
+     "mat": "ledge stone, squared, grey-beige",
+     "col": "#8f887c"
+    },
+    "centre_bay": {
+     "mat": "shingle siding",
+     "col": "#5a5b60"
+    }
+   },
+   "windows": "white, grid bars; two wide triples upstairs, one tiny square window in the centre bay, one wide triple under the porch",
+   "roof": {
+    "form": "low hip over the main block, hips over garage and porch, two small stacked gables with white trim in the centre",
+    "col": "#4a494d"
+   },
+   "ground_floor": "two separate white panelled garage doors with a row of top lights, stone round them; white glazed front door beside the garage under the lower small gable",
+   "features": [
+    "wrap-around porch on the right, 4-5 white square posts, NO railing, timber floor, two stone steps",
+    "very wide asphalt driveway (two cars plus), faded grey-brown",
+    "big rounded shrubs by the entrance, weeping larch",
+    "back: brown timber deck, matching dark shed with hip roof and white corners, pool, black chain-link fence"
+   ],
+   "note": "145 Amiens. Siding is dark charcoal-brown, bluish in shade, taupe in sun on the back.",
+   "source": "realtor.ca 30398753 (listing for 145 Amiens), agent exterior photos 1, 41-43, 45-48; listing pin on the footprint",
+   "imagery_date": "2026-10 (upload stamp, autumn leaves)",
+   "confidence": "high"
+  },
+  {
+   "osm": 673257379,
+   "x": -7226,
+   "z": -1610,
+   "storeys": 2,
+   "type": "house",
+   "facades_seen": [
+    "NE",
+    "NW",
+    "SE",
+    "SW"
+   ],
+   "massing": "two-storey block at the left from the street (south-east), one-storey double garage wing on the RIGHT (north-west) carried forward to the porch line",
+   "cladding": {
+    "main": {
+     "mat": "vinyl, horizontal",
+     "col": "#857a68"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f0efea"
+    },
+    "garage_front": {
+     "mat": "ledge stone, mixed brown, rust and grey",
+     "col": "#7a6a5c"
+    },
+    "centre_bay": {
+     "mat": "shingle siding",
+     "col": "#8c8375"
+    }
+   },
+   "windows": "white, grid bars; wide triple upstairs over the garage side, a pair on the left, one narrow window in the centre bay",
+   "roof": {
+    "form": "hip main roof, hip over garage and porch, small centre gable with clipped (jerkinhead) end",
+    "col": "#6a6058"
+   },
+   "ground_floor": "two separate dark brown panelled garage doors (#3b3330) with top lights and white frames; white glazed front door",
+   "features": [
+    "covered porch on the left half wrapping the left corner, white square posts, no railing",
+    "red-brown-grey asphalt driveway two to three cars wide",
+    "two dense young trees 5-6 m in front of the porch",
+    "brown timber deck behind",
+    "black chain-link fence on the north-west side",
+    "unmown scrub starts right at the south-east side wall lot line: last house on this side"
+   ],
+   "note": "197 Amiens.",
+   "source": "realtor.ca 30292289 (listing for 197 Amiens), agent and drone photos 1, 42-50; listing pin on the footprint",
+   "imagery_date": "2026-09 (upload stamp)",
+   "confidence": "high"
+  },
+  {
+   "osm": 673257383,
+   "x": -7246,
+   "z": -1628,
+   "storeys": 1,
+   "type": "split-entry bungalow",
+   "facades_seen": [
+    "NE",
+    "SE",
+    "SW"
+   ],
+   "massing": "one storey over a half-exposed basement on the left; garage wing on the right at ground level",
+   "cladding": {
+    "main": {
+     "mat": "vinyl, horizontal",
+     "col": "#76806c"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f0efea"
+    }
+   },
+   "windows": "white; triple in the big front gable, low basement windows below it",
+   "roof": {
+    "form": "gable, ridge parallel to the street, two front gables (left window bay, right over the garage), side gable with a second lower one, rear gable",
+    "col": "#a3805f"
+   },
+   "ground_floor": "one wide light grey garage door under the right gable, entry recessed between the gables",
+   "features": [
+    "asphalt driveway, two cars, on the right half",
+    "low clipped shrubs along the front",
+    "raised lawn sloping to the street"
+   ],
+   "note": "Sage/olive green with a distinctly TAN-BROWN roof. Looks darker green in shade.",
+   "source": "realtor.ca 30292289 (listing for 197 Amiens), agent and drone photos 43, 45, 48-50; next house NW of 197",
+   "imagery_date": "2026-09 (upload stamp)",
+   "confidence": "high"
+  },
+  {
+   "osm": 673257395,
+   "x": -7268,
+   "z": -1644,
+   "storeys": 1,
+   "type": "bungalow",
+   "facades_seen": [
+    "NE",
+    "SE",
+    "NW"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "vinyl, horizontal",
+     "col": "#3b4250"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f0efea"
+    }
+   },
+   "windows": "white, grid bars; one ARCHED window in the small right gable, one square pair beside it; white cross-barred window high in the SE gable",
+   "roof": {
+    "form": "gable, ridge parallel to the street; big front gable over the garage at the LEFT, double nested front gable at the right",
+    "col": "#6d7178"
+   },
+   "ground_floor": "one wide double garage door with white frame at the left, entry in the recess",
+   "features": [
+    "PALE CONCRETE driveway, two cars wide",
+    "round white vents in the gables",
+    "shrub bed under the right windows, one red-leaved shrub in the lawn",
+    "small dark shed behind"
+   ],
+   "note": "Dark slate-navy, white trim. SE side wall reads mid grey in sun.",
+   "source": "realtor.ca 30292289 (listing for 197 Amiens), agent and drone photos 45, 49; second house NW of 197",
+   "imagery_date": "2026-09 (upload stamp)",
+   "confidence": "high"
+  },
+  {
+   "osm": 673257392,
+   "x": -7211,
+   "z": -1669,
+   "storeys": 1,
+   "type": "bungalow",
+   "facades_seen": [
+    "SE",
+    "SW"
+   ],
+   "massing": "long low house; front with gables and garage faces Belay Street, plain side faces Amiens",
+   "cladding": {
+    "main": {
+     "mat": "vinyl, horizontal",
+     "col": "#3c4a50"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f0efea"
+    },
+    "base": {
+     "mat": "ledge stone band to window-sill height",
+     "col": "#8a7f72"
+    }
+   },
+   "windows": "dark frames",
+   "roof": {
+    "form": "large hip and gable mix, several steep front gables towards Belay, one over a covered corner porch",
+    "col": "#45464a"
+   },
+   "features": [
+    "garage at the far (north-east) end, driveway goes to BELAY Street, not Amiens",
+    "covered entry with dark posts",
+    "planted bed with shrubs round the front",
+    "street-name sign on the corner lawn",
+    "sidewalk and kerb wrap the corner"
+   ],
+   "note": "Dark blue-green slate. No white trim to speak of on windows.",
+   "source": "realtor.ca 30292289 (listing for 197 Amiens), agent and drone photos 45, 49; corner of Belay Street, position solved from the photo",
+   "imagery_date": "2026-09 (upload stamp)",
+   "confidence": "high"
+  },
+  {
+   "osm": 1137239541,
+   "x": -7229,
+   "z": -1679,
+   "storeys": 2,
+   "type": "house, modern",
+   "facades_seen": [
+    "SW (part)",
+    "SE"
+   ],
+   "massing": "boxy two storeys",
+   "cladding": {
+    "main": {
+     "mat": "smooth panels or vinyl",
+     "col": "#b3a694"
+    },
+    "accent": {
+     "mat": "dark panels",
+     "col": "#4b4744"
+    },
+    "trim": {
+     "mat": "metal",
+     "col": "#2f2f31"
+    }
+   },
+   "windows": "black frames, no grid bars, small and square",
+   "roof": {
+    "form": "low hip, wide eaves; small hip roofs over the entry",
+    "col": "#48484c"
+   },
+   "note": "One of the few modern houses; no white trim. Ground floor hidden.",
+   "source": "realtor.ca 30292289 (listing for 197 Amiens), agent and drone photos 45; position solved from the photo",
+   "imagery_date": "2026-09 (upload stamp)",
+   "confidence": "high"
+  },
+  {
+   "osm": 673257397,
+   "x": -7246,
+   "z": -1694,
+   "storeys": 1,
+   "type": "bungalow",
+   "facades_seen": [
+    "SW",
+    "SE"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "vinyl, horizontal",
+     "col": "#34363c"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f0efea"
+    },
+    "base": {
+     "mat": "dark stone round the entry",
+     "col": "#5b5651"
+    },
+    "side": {
+     "mat": "vinyl",
+     "col": "#b5a890"
+    }
+   },
+   "windows": "white",
+   "roof": {
+    "form": "large steep gable roof, three front gables (garage at the left, entry, right), small dormer",
+    "col": "#50535a"
+   },
+   "ground_floor": "two separate white garage doors under the left gable",
+   "features": [
+    "fresh black asphalt driveway",
+    "shrubs along the front"
+   ],
+   "note": "Front near-black, SE side wall beige.",
+   "source": "realtor.ca 30292289 (listing for 197 Amiens), agent and drone photos 45; position solved from the photo",
+   "imagery_date": "2026-09 (upload stamp)",
+   "confidence": "high"
+  },
+  {
+   "osm": 673257386,
+   "x": -7265,
+   "z": -1710,
+   "storeys": 1,
+   "type": "bungalow",
+   "facades_seen": [
+    "SW (part)",
+    "SE"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "vinyl, horizontal",
+     "col": "#d3c3a3"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f0efea"
+    }
+   },
+   "windows": "white",
+   "roof": {
+    "form": "gable with front gable over the garage at the right end of the view (south-east)",
+    "col": "#80766c"
+   },
+   "ground_floor": "wide white garage door at the south-east end",
+   "note": "Cream/tan side wall; the part left of the garage reads greyer.",
+   "source": "realtor.ca 30292289 (listing for 197 Amiens), agent and drone photos 45; position solved from the photo",
+   "imagery_date": "2026-09 (upload stamp)",
+   "confidence": "high"
+  },
+  {
+   "osm": 673257382,
+   "x": -7282,
+   "z": -1725,
+   "storeys": 1,
+   "type": "bungalow",
+   "facades_seen": [
+    "SW"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "vinyl, horizontal",
+     "col": "#c9c7c2"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f0efea"
+    }
+   },
+   "windows": "white, dark recessed entry with a white door",
+   "roof": {
+    "form": "hip and gable mix, front gables",
+    "col": "#54575e"
+   },
+   "note": "Light grey, 170 m away. Garage not visible.",
+   "source": "realtor.ca 30292289 (listing for 197 Amiens), agent and drone photos 45; position solved from the photo",
+   "imagery_date": "2026-09 (upload stamp)",
+   "confidence": "medium"
+  },
+  {
+   "osm": 673257404,
+   "x": -7303,
+   "z": -1739,
+   "storeys": 1,
+   "type": "bungalow",
+   "facades_seen": [
+    "SW",
+    "SE (part)"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "vinyl, horizontal",
+     "col": "#8c95a0"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f0efea"
+    }
+   },
+   "windows": "not readable",
+   "roof": {
+    "form": "gable, ridge parallel to the street, white-trimmed front gable",
+    "col": "#7b746c"
+   },
+   "ground_floor": "white garage door at the north-west end",
+   "features": [
+    "two young spruces in the front lawn"
+   ],
+   "note": "Grey-blue in shade, 195 m away; colour uncertain.",
+   "source": "realtor.ca 30292289 (listing for 197 Amiens), agent and drone photos 45; position solved from the photo",
+   "imagery_date": "2026-09 (upload stamp)",
+   "confidence": "medium"
+  },
+  {
+   "osm": 673257390,
+   "x": -7375,
+   "z": -1745,
+   "storeys": 1,
+   "type": "bungalow",
+   "facades_seen": [
+    "N",
+    "W (part)"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "vinyl, horizontal",
+     "col": "#363e4e"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f0efea"
+    }
+   },
+   "windows": "white",
+   "roof": {
+    "form": "hip at the north (garage) end, gable and second hip behind",
+    "col": "#46454c"
+   },
+   "features": [
+    "white service door in the north wall, no windows there",
+    "covered back porch with white railing"
+   ],
+   "note": "Front not seen. North end is most likely the garage.",
+   "source": "realtor.ca 30398753 (listing for 145 Amiens), agent exterior photos 43, 45, 48; next house SOUTH of 145",
+   "imagery_date": "2026-10 (upload stamp, autumn leaves)",
+   "confidence": "high"
+  },
+  {
+   "osm": 672585126,
+   "x": -7397,
+   "z": -1794,
+   "storeys": 2,
+   "type": "house",
+   "facades_seen": [
+    "S",
+    "E (oblique)"
+   ],
+   "massing": "two-storey block, one-storey hip-roofed garage wing at the south end",
+   "cladding": {
+    "main": {
+     "mat": "vinyl, horizontal",
+     "col": "#8f8872"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f0efea"
+    },
+    "garage_front": {
+     "mat": "ledge stone, brown",
+     "col": "#7b6f62"
+    }
+   },
+   "windows": "white",
+   "roof": {
+    "form": "hips everywhere",
+    "col": "#50525a"
+   },
+   "ground_floor": "white garage door in the stone front; covered entry with white square posts to its right (north)",
+   "note": "Khaki-taupe siding.",
+   "source": "realtor.ca 30398753 (listing for 145 Amiens), agent exterior photos 41; next house NORTH of 145",
+   "imagery_date": "2026-10 (upload stamp, autumn leaves)",
+   "confidence": "high"
+  },
+  {
+   "osm": 672584865,
+   "x": -7401,
+   "z": -1818,
+   "storeys": 2,
+   "type": "house",
+   "facades_seen": [
+    "S (upper part)"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "vinyl, horizontal",
+     "col": "#5a5a60"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "several hips",
+    "col": "#5a5c64"
+   },
+   "note": "Dark walls, white trim. Match rests on order along the street.",
+   "source": "realtor.ca 30398753 (listing for 145 Amiens), agent exterior photos 41; second house north of 145, only its top shows",
+   "imagery_date": "2026-10 (upload stamp, autumn leaves)",
+   "confidence": "low"
+  },
+  {
+   "osm": 1137238953,
+   "x": -7342,
+   "z": -1785,
+   "storeys": 1,
+   "type": "house",
+   "facades_seen": [
+    "W corner"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "vinyl, horizontal",
+     "col": "#a9adb2"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "low, eaves at one-storey height",
+    "col": "#4d4d52"
+   },
+   "features": [
+    "white square corner post (porch)",
+    "asphalt driveway crossing the sidewalk"
+   ],
+   "note": "Only a corner behind a tree.",
+   "source": "realtor.ca 30398753 (listing for 145 Amiens), agent exterior photos 42; across the street from 145, left edge of the picture",
+   "imagery_date": "2026-10 (upload stamp, autumn leaves)",
+   "confidence": "low"
+  },
+  {
+   "osm": 672584249,
+   "x": -7313,
+   "z": -2141,
+   "storeys": 1,
+   "type": "bungalow, two dark sections side by side",
+   "facades_seen": [
+    "NE",
+    "NW (oblique)"
+   ],
+   "massing": "two wings with front gables towards the street, each with a white garage-type door; recess between them with stairs",
+   "cladding": {
+    "main": {
+     "mat": "vinyl, horizontal",
+     "col": "#343c47"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f0efea"
+    }
+   },
+   "windows": "white, grid bars, one on the side wall beside a white side door",
+   "roof": {
+    "form": "gable, front gables with wide white rakes",
+    "col": "#2c2d31"
+   },
+   "features": [
+    "white-railed steps in the recess",
+    "bare open lawn down to a guardrail",
+    "no trees"
+   ],
+   "note": "The two sections could be this footprint alone (best geometric fit) or this one plus 672585402. Either way the first thing you see on the left is a dark slate-blue, ONE-storey house.",
+   "source": "Mapillary, bendauphinee, looking down Amiens from the Evergreen stop line and from the Ryan corner; first house on the south-east side",
+   "imagery_date": "2015-06-17 (dusk, 140-260 m away)",
+   "confidence": "medium"
+  },
+  {
+   "osm": 672584978,
+   "x": -7408,
+   "z": -2106,
+   "storeys": 1,
+   "type": "split-entry house",
+   "facades_seen": [
+    "E"
+   ],
+   "massing": "split entry, half-exposed basement; steep narrow front gable overhanging a garage door at the left, second larger gable and a small garage gable at the right",
+   "cladding": {
+    "main": {
+     "mat": "vinyl, horizontal",
+     "col": "#8c8b85"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f0efea"
+    }
+   },
+   "windows": "white, tall window in the overhanging gable",
+   "roof": {
+    "form": "gable with several front gables",
+    "col": "#6b5a52"
+   },
+   "ground_floor": "two white garage doors, one under each end",
+   "note": "Could be 672585240 next door instead; geometry favours this one by about 1.5 degrees.",
+   "source": "Mapillary, bendauphinee, looking down Amiens from the Evergreen stop line and from the Ryan corner; right-hand side at the bend",
+   "imagery_date": "2015-06-17 (dusk, 140-260 m away)",
+   "confidence": "low"
+  },
+  {
+   "osm": 672585540,
+   "x": -7413,
+   "z": -2084,
+   "storeys": 1,
+   "type": "split-entry house",
+   "facades_seen": [
+    "E"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "vinyl, horizontal",
+     "col": "#7f8d9c"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f0efea"
+    }
+   },
+   "windows": "white, one in a small centre gable, basement window under it",
+   "roof": {
+    "form": "gable, small centre front gable",
+    "col": "#4b4d53"
+   },
+   "ground_floor": "white garage door at the left",
+   "note": "Blue-grey. If the previous match is one house off, so is this.",
+   "source": "Mapillary, bendauphinee, looking down Amiens from the Evergreen stop line and from the Ryan corner; next house beyond 672584978",
+   "imagery_date": "2015-06-17 (dusk, 140-260 m away)",
+   "confidence": "low"
+  }
+ ],
+ "street": {
+  "basis": "OBSERVED on Amiens itself: 17 houses above (4 of them low confidence), plus 5 houses seen from the back garden of 29 Salengro looking towards Amiens but not matched to footprints (blue-grey, yellow-tan, dark red, dark red, brown), plus 2 bungalows known from listing text only (115, 180). NOT seen: about 32 footprints, chiefly z -2110 to -1830. CARRIED OVER from Evergreen Drive only where it says so.",
+  "age": "Built about 2012-2015 (145, 115 and 180 are 2013 by listing text); a few infill houses later.",
+  "types": {
+   "bungalow, one storey, attached garage (about a third of them split-entry)": 0.62,
+   "two-storey detached, attached double garage": 0.35,
+   "modern boxy two-storey": 0.03
+  },
+  "types_basis": "observed: 12 one-storey or split-entry and 5 two-storey of 17, plus 2 text-only bungalows. Long, low footprints over 240 m2 were bungalows in every case seen (7 of 7: 244, 261, 279, 289, 306, 325, 370 m2). Shares for the unseen middle are pulled a little towards two-storey because Evergreen is mostly two-storey.",
+  "cladding": "Horizontal vinyl on nearly all. Observed (17): charcoal / near-black / dark slate #34363c-#4c4a4b .35; grey and blue-grey #8c95a0 .25; taupe / khaki #857a68 .15; cream / beige #d3c3a3 .1; sage green #76806c .06; light grey .06. Dark red, yellow-tan and brown exist near the north end but unplaced: at most one house in ten. NO saturated navy: the dark blues are greyish slate. White trim, corners and fascia except on 1137239541 and 673257392.",
+  "stone": "ledge stone on the garage front or as a low band on 6 of the 8 houses whose front could be read; brown-grey mix",
+  "windows": "white vinyl, grid bars on most; ONE wide triple or pair per room, not rows of equal windows. Typically 2-3 openings upstairs on the front.",
+  "roofs": "asphalt shingle: charcoal .6, brown-grey .25, tan-brown .1. Hips are common on the two-storey houses (4 of 4 readable); bungalows have a gable ridge parallel to the street with 2-3 front gables, one of them over the garage. Low to medium pitch on hips, steeper on front gables. No chimneys.",
+  "garages": "every house whose front was seen has an attached garage: two single doors .4, one wide door .6. White .65, dark brown .1, grey .15, unseen rest. Garage sits at one end, flush with or a little ahead of the front.",
+  "porches": "two-storey houses: covered porch from the front door to the far corner, white square posts, no railing. Bungalows: small recessed or gabled entry.",
+  "setbacks": "12-17 m from kerb to the nearest wall, from the footprints; 11-13 m of driveway in the drone picture",
+  "gaps_between_houses": "4-8 m, open grass",
+  "driveways": "grey to red-brown asphalt, 5.5-7 m wide, straight to the garage; one of five is pale concrete",
+  "fences": "none in front; black chain-link round back yards, some timber",
+  "trees": "front yards nearly treeless: about one tree per two lots, 2-6 m, plus low shrubs at the wall. WOODS: a block of tall birch, maple and poplar on the E side between z -1780 and -1745 (house 1137238953 to 673257404), right behind the sidewalk. Dense young mixed forest behind the SW-side lots from z -1690 to the end. Spruce, birch and scrub on both sides from Ryan Street to the first houses.",
+  "sidewalks": "ONE side only: SE side, then E, then NE side, the whole length (left when riding in from Ryan). About 1.5 m of concrete, with a grass verge of 2-3 m between it and the kerb; near Ryan it runs close to the kerb. None on the other side. Seen at both ends and at z -1770; OSM maps the same line in between.",
+  "kerbs": "concrete kerb both sides, lowered at driveways",
+  "surface": "faded asphalt, grey-brown to pinkish; no centre line, no edge lines seen",
+  "poles": "OBSERVED: wooden poles, crossarm on top, about 45-60 m apart, grey cobra-head lamp on a long arm over the street on most, a grey transformer on some. SE side near Ryan (first three poles, 2015). SW/W side from about z -1760 to the south-east end (2026), 3-4 m in from the kerb on the lawns, with short service poles on the sidewalk side opposite. Where the line changes sides between z -2100 and -1800 was not seen.",
+  "streetlights": "on the wooden poles only",
+  "distinctive": [
+   {
+    "what": "galvanised W-beam guardrail between sidewalk and lawn, SE side",
+    "x": -7265,
+    "z": -2215,
+    "detail": "starts about 10 m in from Ryan Street, runs about 50-60 m to the first lawn; end points by eye",
+    "confidence": "medium"
+   },
+   {
+    "what": "short guardrail on the NW side at the stream",
+    "x": -7275,
+    "z": -2222,
+    "detail": "curves away from the road at its near end",
+    "confidence": "medium"
+   },
+   {
+    "what": "\"Parc JONATHAN Park\" developer sign, white panel with a coloured plan on two timber posts",
+    "x": -7222,
+    "z": -2246,
+    "detail": "SE corner of Ryan and Amiens, facing Ryan; 2015, may be gone; not visible in the 2017 frames, which look the other way",
+    "confidence": "low"
+   },
+   {
+    "what": "street end",
+    "x": -7183,
+    "z": -1618,
+    "detail": "kerbs stop just past Belay Street; asphalt gives way to a rough reddish gravel turning patch about 20 m across, then scrub and forest. Sidewalk stub overgrown on the NE side",
+    "confidence": "high"
+   },
+   {
+    "what": "street-name sign at Belay Street, on the corner lawn of 673257392",
+    "x": -7203,
+    "z": -1650,
+    "confidence": "high"
+   }
+  ]
+ }
+}

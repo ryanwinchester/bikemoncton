@@ -38,12 +38,15 @@ void facade(vec3 T, vec3 B, vec3 N){
   int ly=int(vS.x+.5); float win=vS.y, sd=vS.z; vec3 V=normalize(cameraPosition-vW);
   float TS[12]=float[12](${TILE.map(t => t.toFixed(3)).join(',')}); vec2 tuv=vec2(u,v)/TS[ly]+vec2(fract(sd*.137),0.); vec4 tx=texture(tex,vec3(tuv,float(ly)));
   vec3 wall=alb8(vC.rgb), trim=alb8(vT.rgb); if(ly==1||ly==5){ wall=mix(vec3(dot(wall,vec3(.3,.6,.1))),wall,.9)*.95; } // weathered, never bright orange
+  float mz=vW.x<-200.?5.-(vW.x+200.)*.45:vW.x<200.?-75.-vW.x*.2:-120.-(vW.x-200.)*.5, ctr=step(abs(vW.x+155.),805.)*step(abs(vW.z-mz),70.)*step(-.5,win); // old Main Street: every front its own shade, uneven bricks, soot and rain marks
+  if(ctr>.5){ float q=h1(vec3(sd,4.,9.)), q2=h1(vec3(sd,8.,2.)); wall*=(.86+.30*q)*mix(vec3(1.),vec3(1.06,1.,.92),q2); tx.r=clamp(.5+(tx.r-.5)*(ly==1?1.55:1.2),0.,1.); }
   vec3 base=wall; vec3 mort=ly==1?vec3(.36,.33,.29):wall*.62;
   gM=0.; gE=vec3(0.); gR=ly==6||ly==9?.45:ly==0?.62:.9; gN=vec3((tx.gb*2.-1.)*(ly==5?1.5:1.15),1.); gN.z=sqrt(max(.05,1.-dot(gN.xy,gN.xy)*.8));
   float big=vn(vec2(u*.21+sd,v*.33)+vW.xz*.02), str=vn(vec2(u*1.7+sd*3.,v*.12));
   float gs=vE.z, gh=vE.y*.05;
   if(win>=-.5&&gs>3.5&&gs<4.5&&v<gh) base=trim;
   gA=mix(base*tx.r*2.,mort,tx.a*(ly==1?.85:.8)); gA*=ly==0||ly==7?.92+.1*big+.05*str:.87+.2*big+.06*str; gS=1.;
+  if(ctr>.5){ float run=smoothstep(.52,.86,vn(vec2(u*2.7+sd,v*.16)))*.6+smoothstep(.6,.9,vn(vec2(u*7.1+sd*2.,v*.28)))*.4, hi=smoothstep(2.2,.1,H-v); gA*=(1.-.20*run)*(1.-.26*hi)*(1.-.10*smoothstep(.5,.8,vn(vec2(u,v)*.55+sd))); gA=mix(gA,gA*.6+vec3(.10,.095,.085),.35*smoothstep(.78,.95,vn(vec2(u*1.1+sd*5.,v*.8)))*(ly==1?1.:.3)); }
   if(win<-.5){ if(vC.a>.5){ gR=.35; } return; }
   gA*=mix(.80,1.,smoothstep(-.1,.9,v)); // splashed base
   if(v<0.){ float c=texture(tex,vec3(vec2(u,v)/3.,7.)).r; gA=vec3(.33,.32,.30)*c*2.*(.8+.3*big); gN=vec3(0,0,1); return; }
@@ -71,7 +74,7 @@ void facade(vec3 T, vec3 B, vec3 N){
   if(mask>=0.){ float bit=fi*8.+bi; if(bi>7.5||bit>23.5||mod(floor(mask/exp2(bit)),2.)<.5) return; }
   int wt=int(win+.5);
   if(wt==6){ hw.x=cw*.5+.01; } if(wt==7||wt==14){ hw=vec2(cw*.5,fh*.5); p.y=vv-fi*fh-fh*.5; }
-  bool house=wt<=4; float cas=house?.11:0., dep=house?.075:wt==7?.03:wt==14?.22:wt==6?.16:wt>=8&&wt<=9||wt==15?.28:.17;
+  bool house=wt<=4; float cas=house?.11:0., dep=house?.075:wt==7?.03:wt==14?.22:wt==6?.16:wt>=8&&wt<=9||wt==15?.28:.17; dep+=ctr*(house?.06:.09); if(ctr>.5){ float dn=-(p.y+hw.y); gA*=1.-.34*smoothstep(1.5,.05,dn)*step(.02,dn)*smoothstep(hw.x+.16,hw.x-.05,abs(p.x))*(.25+.75*vn(vec2(u*9.,v*.6+sd))); }
   vec2 g=p-vt.xy/vt.z*dep*near; float o, ins;
   if(wt==8||wt==9||wt==15){ float R=wt==8?hw.x*2.4:wt==15?hw.x*1.45:hw.x, yc=hw.y-(wt==8?sqrt(R*R-(R-hw.x)*(R-hw.x)):R); vec2 a=vec2(abs(p.x)+(wt==8?R-hw.x:0.),max(p.y-yc,0.)), b=vec2(abs(g.x)+(wt==8?R-hw.x:0.),max(g.y-yc,0.)); float da=p.y>yc?R-length(a):hw.x-abs(p.x), db=g.y>yc?R-length(b):hw.x-abs(g.x); if(wt==15){ da=min(da,hw.x-abs(p.x)); db=min(db,hw.x-abs(g.x)); } o=clamp(da/am+.5,0.,1.)*clamp((p.y+hw.y)/aa.y+.5,0.,1.); ins=step(0.,db)*step(-hw.y,g.y); float e=clamp((da+.22)/am+.5,0.,1.)*clamp((p.y+hw.y+.18)/aa.y+.5,0.,1.); gA=mix(gA,trim*(.8+.3*tx.r),e*(1.-o)); }
   else { o=box(p,hw,aa); ins=step(abs(g.x),hw.x)*step(abs(g.y),hw.y); }
@@ -118,30 +121,35 @@ export function makeMaterial(tex, sunDir) {
   return m;
 }
 // Sign boards: every sign is one layer of an array texture, drawn on demand.
+import { draw } from './signs.js';
 export const SW = 512, SH = 64, SLOTS = 192;
 export class Signs {
   constructor() {
-    this.data = new Uint8Array(SW * SH * 4 * SLOTS); this.free = []; for (let i = SLOTS - 1; i >= 0; i--) this.free.push(i); const t = this.tex = new THREE.DataArrayTexture(this.data, SW, SH, SLOTS); t.colorSpace = THREE.SRGBColorSpace; t.magFilter = THREE.LinearFilter; t.minFilter = THREE.LinearMipmapLinearFilter; t.generateMipmaps = true; t.anisotropy = 8; t.needsUpdate = true;
+    this.data = new Uint8Array(SW * SH * 4 * SLOTS); this.used = new Map(); this.by = []; this.free = []; for (let i = SLOTS - 1; i >= 0; i--) this.free.push(i); const t = this.tex = new THREE.DataArrayTexture(this.data, SW, SH, SLOTS); t.colorSpace = THREE.SRGBColorSpace; t.magFilter = THREE.LinearFilter; t.minFilter = THREE.LinearMipmapLinearFilter; t.generateMipmaps = true; t.anisotropy = 8; t.needsUpdate = true;
     const c = document.createElement('canvas'); c.width = SW; c.height = SH; this.g = c.getContext('2d', { willReadFrequently: true });
-    this.mat = new THREE.MeshStandardMaterial({ roughness: .5, side: THREE.DoubleSide, alphaTest: .4 });
-    this.mat.onBeforeCompile = s => { s.uniforms.stx = { value: t }; s.vertexShader = 'attribute float lay; varying vec3 vq;\n' + s.vertexShader.replace('#include <begin_vertex>', '#include <begin_vertex>\nvq=vec3(uv,lay);'); s.fragmentShader = 'precision highp sampler2DArray; uniform sampler2DArray stx; varying vec3 vq;\n' + s.fragmentShader.replace('#include <color_fragment>', 'vec4 sc=texture(stx,vec3(vq.xy,floor(vq.z+.5))); diffuseColor*=sc;').replace('#include <emissivemap_fragment>', 'totalEmissiveRadiance+=sc.rgb*.06;'); };
+    this.mat = new THREE.MeshStandardMaterial({ roughness: .5, side: THREE.DoubleSide, transparent: true, depthWrite: false, alphaTest: .02, polygonOffset: true, polygonOffsetFactor: -1, polygonOffsetUnits: -2 });
+    this.mat.onBeforeCompile = s => { s.uniforms.stx = { value: t }; s.vertexShader = 'attribute float lay; attribute vec4 tg; varying vec3 vq; varying vec4 vTg;\n' + s.vertexShader.replace('#include <begin_vertex>', '#include <begin_vertex>\nvq=vec3(uv,lay); vTg=tg;'); s.fragmentShader = 'precision highp sampler2DArray; uniform sampler2DArray stx; varying vec3 vq; varying vec4 vTg;\n' + s.fragmentShader.replace('#include <color_fragment>', 'vec4 sc=texture(stx,vec3(vq.xy,floor(vq.z+.5))); sc.rgb*=vTg.rgb; diffuseColor*=sc;').replace('#include <emissivemap_fragment>', 'totalEmissiveRadiance+=sc.rgb*(.06+vTg.a);'); };
   }
   // o: {text, bg (css or null = cut-out letters), fg, aspect, font, vertical}
   slot(o) {
-    const l = this.free.pop(); if (l === undefined) return -1; const g = this.g; g.setTransform(1, 0, 0, 1, 0, 0); g.clearRect(0, 0, SW, SH); if (o.bg) { g.fillStyle = o.bg; g.fillRect(0, 0, SW, SH); }
+    const id = JSON.stringify(o), had = this.used.get(id); if (had) { had.n++; return had.l; } // equal signs (the two faces of a board) share a layer
+    const l = this.free.pop(); if (l === undefined) return -1; const e = { l, n: 1, id }; this.used.set(id, e); this.by[l] = e; const g = this.g; g.setTransform(1, 0, 0, 1, 0, 0); g.clearRect(0, 0, SW, SH); if (o.D) { g.scale(SW / (SH * o.aspect), 1); draw(g, SH * o.aspect, SH, o.D, o.F, o.mode); return this.keep(l, o.mode === 'soft' ? '#ffffff' : o.D.fg); } if (o.bg) { g.fillStyle = o.bg; g.fillRect(0, 0, SW, SH); }
     const sx = SW / (SH * o.aspect); g.scale(sx, 1); const w = SW / sx; if (o.bg && o.border) { g.strokeStyle = o.border; g.lineWidth = 3; g.strokeRect(3, 3, w - 6, SH - 6); }
     let fs = o.bg ? 40 : 54; g.textAlign = 'center'; g.textBaseline = 'middle'; const F = () => g.font = `${o.weight || 700} ${fs}px ${o.font || 'Arial, Helvetica, sans-serif'}`; F(); while (g.measureText(o.text).width > w * .92 && fs > 9) { fs -= 1.5; F(); }
     if (!o.bg) { g.strokeStyle = o.fg; g.lineWidth = 1; g.strokeText(o.text, w / 2, SH / 2 + 2); } g.fillStyle = o.fg; if (o.stack) { if (o.bg) { g.fillStyle = o.bg; g.fillRect(0, 0, w, SH); } g.fillStyle = o.fg; const n = o.text.length; g.font = `${o.weight || 700} ${Math.min(46, w / n * .95)}px ${o.font || 'Arial'}`; for (let i = 0; i < n; i++) { g.save(); g.translate((i + .5) * w / n, SH / 2); g.rotate(-Math.PI / 2); g.fillText(o.text[i], 0, 2); g.restore(); } } else g.fillText(o.text, w / 2, SH / 2 + 2);
-    const im = g.getImageData(0, 0, SW, SH).data, k = l * SW * SH * 4, row = SW * 4, fg = o.bg ? null : cssRGB(o.fg); for (let y = 0; y < SH; y++) this.data.set(im.subarray((SH - 1 - y) * row, (SH - y) * row), k + y * row);
+    return this.keep(l, o.bg ? null : o.fg); }
+  keep(l, clear) { const g = this.g;
+    const im = g.getImageData(0, 0, SW, SH).data, k = l * SW * SH * 4, row = SW * 4, fg = clear ? cssRGB(clear) : null; for (let y = 0; y < SH; y++) this.data.set(im.subarray((SH - 1 - y) * row, (SH - y) * row), k + y * row);
     if (fg) for (let i = k; i < k + SW * SH * 4; i += 4) if (this.data[i + 3] < 255) { this.data[i] = fg[0]; this.data[i + 1] = fg[1]; this.data[i + 2] = fg[2]; } // no dark fringe on cut-out letters
     if (this.ready) this.tex.addLayerUpdate(l); return l;
   }
-  release(l) { if (l >= 0) this.free.push(l); }
+  release(l) { const e = this.by[l]; if (e && --e.n === 0) { this.used.delete(e.id); this.by[l] = null; this.free.push(l); } }
   // quads: [{c:[x,y,z] centre, ux,uz: unit along text, nx,nz: outward, w,h, slot}]
   mesh(q) {
-    if (!q.length) return null; this.tex.needsUpdate = true; const n = q.length, p = new Float32Array(n * 12), no = new Float32Array(n * 12), uv = new Float32Array(n * 8), la = new Float32Array(n * 4), ix = new Uint16Array(n * 6);
-    q.forEach((s, i) => { for (let k = 0; k < 4; k++) { const a = k === 0 || k === 3 ? -1 : 1, b = k < 2 ? -1 : 1, j = i * 12 + k * 3; let l = a * s.w / 2, h = b * s.h / 2, U = (a + 1) / 2, Vv = (b + 1) / 2; if (s.vertical) { const t = U; U = 1 - Vv; Vv = t; } p[j] = s.c[0] + s.ux * l; p[j + 1] = s.c[1] + h; p[j + 2] = s.c[2] + s.uz * l; no[j] = s.nx; no[j + 2] = s.nz; uv[i * 8 + k * 2] = U; uv[i * 8 + k * 2 + 1] = Vv; la[i * 4 + k] = s.slot; } ix.set([0, 1, 2, 0, 2, 3].map(v => v + i * 4), i * 6); });
-    const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.BufferAttribute(p, 3)); g.setAttribute('normal', new THREE.BufferAttribute(no, 3)); g.setAttribute('uv', new THREE.BufferAttribute(uv, 2)); g.setAttribute('lay', new THREE.BufferAttribute(la, 1)); g.setIndex(new THREE.BufferAttribute(ix, 1)); const m = new THREE.Mesh(g, this.mat); m.userData.slots = q.map(s => s.slot); m.receiveShadow = true; return m;
+    if (!q.length) return null; q = q.flatMap(s => s.text.D || s.text.bg || s.w < .8 ? [s] : [0, 1, 2, 3, 4].map(i => i === 4 ? s : { ...s, tint: [.36, .36, .36], c: [s.c[0] + s.nx * i * .018, s.c[1], s.c[2] + s.nz * i * .018] }).map((v, i) => i === 4 ? { ...v, c: [v.c[0] + v.nx * .074, v.c[1], v.c[2] + v.nz * .074] } : v)); // cut-out letters get returns, so they stand off the wall
+    this.tex.needsUpdate = true; const n = q.length, p = new Float32Array(n * 12), no = new Float32Array(n * 12), uv = new Float32Array(n * 8), la = new Float32Array(n * 4), tg = new Float32Array(n * 16), ix = new Uint16Array(n * 6);
+    q.forEach((s, i) => { for (let k = 0; k < 4; k++) { const a = k === 0 || k === 3 ? -1 : 1, b = k < 2 ? -1 : 1, j = i * 12 + k * 3; let l = a * s.w / 2, h = b * s.h / 2, U = (a + 1) / 2, Vv = (b + 1) / 2; if (s.vertical) { const t = U; U = 1 - Vv; Vv = t; } p[j] = s.c[0] + s.ux * l; p[j + 1] = s.c[1] + h; p[j + 2] = s.c[2] + s.uz * l; no[j] = s.nx; no[j + 2] = s.nz; uv[i * 8 + k * 2] = U; uv[i * 8 + k * 2 + 1] = Vv; la[i * 4 + k] = s.slot; tg.set(s.tint || [1, 1, 1], i * 16 + k * 4); tg[i * 16 + k * 4 + 3] = s.glow || 0; } ix.set([0, 1, 2, 0, 2, 3].map(v => v + i * 4), i * 6); });
+    const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.BufferAttribute(p, 3)); g.setAttribute('normal', new THREE.BufferAttribute(no, 3)); g.setAttribute('uv', new THREE.BufferAttribute(uv, 2)); g.setAttribute('lay', new THREE.BufferAttribute(la, 1)); g.setAttribute('tg', new THREE.BufferAttribute(tg, 4)); g.setIndex(new THREE.BufferAttribute(ix, 1)); const m = new THREE.Mesh(g, this.mat); m.userData.slots = [...new Set(q.map(s => s.slot))]; m.renderOrder = 4; m.receiveShadow = true; return m;
   }
 }
 function cssRGB(s) { const n = parseInt(s.slice(1), 16); return [n >> 16, (n >> 8) & 255, n & 255]; }

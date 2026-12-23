@@ -1,0 +1,2 @@
+# Mountain Road: notes so far (raw, by the Ryan surveyor)
+Not surveyed by me. Leads only: Mapillary has tracks at the Hildegard junction (near Pet Valu). KartaView 53143 (2017-03-10) reaches Mountain Rd at about (-4840,-3230) after frame 99, and 51679 (2017-03-09) starts down Maplehurst from the Mountain Rd end at about frame 200 (-6513,-4046), so the frames just outside those ranges are worth checking first. magnetic-hill.json covers buildings at that end: check ids against it.

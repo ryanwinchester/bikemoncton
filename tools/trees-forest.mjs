@@ -2,7 +2,7 @@
 // and for views with "bench": trees.update() ms over 300 frames of riding at 8 m/s along yaw.  node tools/trees-forest.mjs OUT '{view}'... [--mods=] [--q=low] [--size=]
 import { spawn } from 'node:child_process';
 const LOCK = '/tmp/shot.lock';
-if (!process.env.LOCKED) { const r = spawn('flock', ['-w', '3000', LOCK, process.execPath, ...process.argv.slice(1)], { stdio: 'inherit', env: { ...process.env, LOCKED: '1' } }); r.on('exit', c => process.exit(c)); }
+if (!process.env.LOCKED) { const r = spawn('flock', ['-o', '-w', '6000', LOCK, process.execPath, ...process.argv.slice(1)], { stdio: 'inherit', env: { ...process.env, LOCKED: '1' } }); r.on('exit', c => process.exit(c)); }
 else {
   const a = process.argv.slice(2), out = a.shift(), opt = k => (a.find(s => s.startsWith(`--${k}=`)) || '').split('=')[1];
   const views = a.filter(s => s[0] === '{').map(s => JSON.parse(s)), [w, h] = (opt('size') || '960x540').split('x').map(Number), url = opt('url') || 'http://localhost:5199/';
