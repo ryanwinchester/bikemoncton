@@ -37,3 +37,5 @@ Same viewpoints, `shots/hildegard-survey-0..8.jpg` (22 December 2026).
 - 18 of the 30 bungalows on the east side, the house on the other Mailhot corner (673972323), and several Foxwood Drive and Baden Court houses.
 - Summer foliage, and any change after 2017 away from Mountain Road.
 - One white bungalow near (-5082,-3000) and a small garage near (-4950,-3150) are in the photos but not in OSM.
+
+Correction (Dec 2026, from a resident): the grey and dark brown board fences stand on the EAST side of Hildegard, not the west.

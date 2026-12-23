@@ -3,6 +3,7 @@ import { fixRoads } from './survey-roads.js';
 import { fixHildegard } from './hildegard.js';
 import { fixMaplehurst } from './maplehurst.js';
 import { fixMountain } from './mountain.js';
+import { fixNorthwest } from './northwest.js';
 const base = import.meta.env.BASE_URL + 'data/';
 const json = n => fetch(base + n + '.json').then(r => { if (!r.ok) throw Error(n + ' ' + r.status); return r.json(); });
 async function binz(n) {
@@ -26,7 +27,7 @@ export async function loadData(onProgress = () => {}) {
     return ((H[k] * (1 - u) + H[k + 1] * u) * (1 - v) + (H[k + nx] * (1 - u) + H[k + nx + 1] * u) * v) * .01;
   };
   const L = new Uint8Array(lc), lm = m.landcover;
-  d.landcoverGrid = L; d.LC = lm.classes;
+  d.landcoverGrid = L; d.LC = lm.classes; fixNorthwest(d);
   d.landcoverAt = (x, z) => {
     const i = ((x - m.x0) / lm.step) | 0, j = ((z - m.z0) / lm.step) | 0;
     return i < 0 || j < 0 || i >= lm.nx || j >= lm.nz ? 0 : L[j * lm.nx + i];

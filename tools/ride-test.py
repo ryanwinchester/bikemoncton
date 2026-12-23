@@ -10,4 +10,4 @@ return {name,dist:dist|0,maxStep:+maxStep.toFixed(3),where,air,stuck,resets,ms:+
 with sync_playwright() as p:
     b=p.chromium.launch(args=['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist']);g=b.new_page(viewport={'width':320,'height':200});g.set_default_timeout(580000);g.on('pageerror',lambda e:print('ERR',e))
     g.goto('http://localhost:5199/?shot=1');g.wait_for_function('window.__ready')
-    for c in [['Main west',175,-168,250,'Main'],['Main east',175,-168,70,'Main'],['Gunningsville',-520,1390,340,'Gunningsville'],['West end',-1500,-600,70,None],['Mountain Rd',-900,-1000,290,'Mountain'],['Causeway',-2300,2290,160,None],['Magnetic Hill',-8650,-5430,0,'Magnetic']]: print(g.evaluate(JS,c),flush=True)
+    for c in [['New start',494,-275,242,'Main'],['Main west',175,-168,250,'Main'],['Main east',175,-168,70,'Main'],['Gunningsville',-520,1390,340,'Gunningsville'],['West end',-1500,-600,70,None],['Mountain Rd',-900,-1000,290,'Mountain'],['Causeway',-2300,2290,160,None],['Magnetic Hill',-8650,-5430,0,'Magnetic']]: print(g.evaluate(JS,c),flush=True)

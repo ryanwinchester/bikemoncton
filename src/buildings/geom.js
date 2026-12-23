@@ -89,7 +89,7 @@ export class Buf {
     const m = new THREE.Mesh(g, material); m.castShadow = m.receiveShadow = true; m.matrixAutoUpdate = false; return m;
   }
 }
-function drop() { this.array = null; }
+function drop() { if (!globalThis.__keepGeometry) this.array = null; } // tools/front-check.py keeps them
 
 // footprint moved inwards by d (outwards when negative), mitred
 export function inset(E, d) { const n = E.length, o = []; for (let i = 0; i < n; i++) { const a = E[(i + n - 1) % n], b = E[i], c = Math.max(.35, 1 + a.nx * b.nx + a.nz * b.nz); o.push(b.ax - (a.nx + b.nx) / c * d, b.az - (a.nz + b.nz) / c * d); } return o; }

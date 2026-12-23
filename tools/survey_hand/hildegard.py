@@ -78,8 +78,9 @@ for d, y in ((4.35, 180), (W_WALK-.35, 0)): add('walksign', IVY+(6.4 if d > 0 el
 add('enginesign', 524, 4.5, 180)
 add('firesignal', 539.3, 4.7, 180, w=5.4); add('firesignal', 601.3, W_WALK-.5, 0, w=7.2)
 OBJECTS += [dict(k='iron', x=-5418, z=-2560, x2=-5417.6, z2=-2583), dict(k='iron', x=-5417.6, z=-2583, x2=-5412, z2=-2605)]
-run('fence', IVY+36, 1020, W_WALK-.9, h=1.55, c='8b867c'); run('fence', 1020, 1147, W_WALK-.9, h=1.55, c='4a3527')
-add('box', 1147.4, W_WALK-.9, 0, hl=.12, hw=.12, h=2.5, c='efe6c8')
+E_YARD = 8.6 # the 2017 pictures had these board fences on the west sidewalk; a local says they stand on the east side (Dec 2026)
+run('fence', IVY+36, 1020, E_YARD, h=1.55, c='8b867c'); run('fence', 1020, 1147, E_YARD, h=1.55, c='4a3527')
+add('box', 1147.4, E_YARD, 0, hl=.12, hw=.12, h=2.5, c='efe6c8')
 OBJECTS += [dict(k='fence', x=-5360, z=-2490, x2=-5378, z2=-2511.5, h=1.55, c='b7a07c')]
 run('rail', LAFORGE+12, LAFORGE+48, 7.4)
 a, b = at(914, -9), at(923, -9); OBJECTS.append(dict(k='fence', x=a[0], z=a[1], x2=b[0], z2=b[1], h=1.55, c='7a4030')); add('oval', 918.5, -8.75, 90, w=1.3, h=1.3, y=.55, rim='c98a8e', c='efeeea', bc='7a4030')

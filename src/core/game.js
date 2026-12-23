@@ -9,7 +9,7 @@ import { createBoost } from './boost.js';
 const G = 9.81, MASS = 86, clamp = (v, a, b) => v < a ? a : v > b ? b : v, wrap = a => Math.atan2(Math.sin(a), Math.cos(a)), damp = (k, dt) => 1 - Math.exp(-k * dt);
 const ROUGH = { road: 0, sidewalk: .12, path: .1, gravel: .6, grass: .8, dirt: .7, sand: 1, mud: 1.2, water: 1.5 }, ROLL = { road: .006, sidewalk: .007, path: .008, gravel: .016, grass: .032, dirt: .024, sand: .07, mud: .11, water: .3 };
 const PLACES = [
-  ['Main Street', 'City Hall to the Capitol', 175, -168, 250, 'Main'], ['Riverfront Park', 'Along the chocolate river', 560, -165, 230], ['Victoria Park', 'Old elms and grand houses', -930, -560, 170],
+  ['Main Street', 'From Steadman Street through downtown', 494, -275, 242, 'Main'], ['Riverfront Park', 'Along the chocolate river', 560, -165, 230], ['Victoria Park', 'Old elms and grand houses', -930, -560, 170],
   ['Gunningsville Bridge', 'Across to Riverview', -589, 1245, 153, 'Gunningsville'], ['Université de Moncton', 'Campus loop', -740, -1850, 0], ['Centennial Park', 'Woods, pond and trails', -2700, 160, 0], ['Champlain Place', 'Dieppe', 1330, -560, 0], ['Magnetic Hill', 'Which way is down?', -8650, -5430, 0]];
 
 export function createGame(ctx, q) {
