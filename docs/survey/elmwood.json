@@ -1,24 +1,28 @@
 {
  "area": "elmwood",
  "coverage": {
-  "seen": 48,
+  "seen": 80,
   "total": 230,
   "total_note": "230 footprints lie within 45 m of the road",
-  "years": "2019-06 (z -1580..-4260), 2017-04 (north of z -4260, dull light)",
+  "years": "2019-06 (z -1490..-4560, both directions in part), 2016-07 (z -3270..-4270), 2017-04 (north to z -8040, dull light); heritage register and site photos to 2026",
   "gaps": [
-   "east-side houses along the cemetery (z -2030..-2600): mostly hidden behind trees",
-   "junction with Granite Drive (z -4500..-4900): changed since 2017",
-   "houses north of z -5650 are too far back to describe one by one"
+   "z -1277..-1470 (Lewisville Road end): no open pictures",
+   "about 25 frames of the 2019 pass are missing on the server, mostly z -2100..-2300",
+   "most east-side houses along the cemetery stand behind trees",
+   "north of Granite Drive the road was widened after the 2017 pictures: lanes and bicycle lanes from the map, kerbs and sidewalks from the 2015-16 announcements, not seen",
+   "works of 2026 between Lewisville Road and Massey Avenue: only the city notice and the mapped trail",
+   "houses north of z -5650 too far back to describe one by one",
+   "apartments 323804567 and 323804568 and Leon's: not seen"
   ],
   "colour_note": "colours estimated by eye"
  },
  "buildings": [
   {
    "osm": 553355396,
-   "x": 343,
-   "z": -1621,
+   "x": 343.2,
+   "z": -1620.7,
    "storeys": 1,
-   "type": "commercial",
+   "type": "medical supplies shop",
    "facades_seen": [
     "E",
     "S"
@@ -26,17 +30,23 @@
    "height_m": 5,
    "cladding": {
     "main": {
-     "mat": "painted block/stucco",
-     "col": "#8fa0ad"
+     "mat": "painted block, dark brick on the street",
+     "col": "#a3a9ae"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#efeee9"
     }
    },
    "roof": {
-    "form": "flat, slightly stepped"
+    "form": "shallow gable",
+    "col": "#7d8790"
    },
-   "windows": "shop windows and a garage door; small rounded white canopy over the entrance",
-   "source": "KartaView 1529549/247",
+   "windows": "white sash",
+   "source": "KartaView 1529549",
    "imagery_date": "2019-06",
-   "confidence": "high"
+   "confidence": "high",
+   "note": "Harding Medical in 2019"
   },
   {
    "osm": 553355394,
@@ -123,41 +133,39 @@
   },
   {
    "osm": 559552610,
-   "x": 315,
-   "z": -1785,
+   "x": 314.8,
+   "z": -1785.5,
    "storeys": 1.5,
    "type": "house",
-   "facades_seen": [
-    "E"
-   ],
    "cladding": {
     "main": {
-     "mat": "vinyl",
-     "col": "#eceae3"
+     "mat": "white siding",
+     "col": "#eeede8"
     },
     "trim": {
-     "mat": "wood/vinyl",
+     "mat": "wood",
      "col": "#efeee9"
     }
    },
    "roof": {
-    "form": "low side gable over an inset porch, wide shed dormer",
-    "col": "#a3a7a8"
+    "form": "hip with front dormer",
+    "col": "#9a9c98"
    },
    "features": [
     "thick tapered white porch columns"
    ],
-   "note": "could be the neighbour 559552607",
-   "source": "KartaView 1529549/262",
+   "note": "triple window in the dormer, tapered white columns",
+   "source": "KartaView 1529549",
    "imagery_date": "2019-06",
-   "confidence": "low"
+   "confidence": "medium",
+   "windows": "white sash"
   },
   {
    "osm": 566439163,
-   "x": 286,
-   "z": -1889,
-   "storeys": 2.5,
-   "type": "large house",
+   "x": 285.9,
+   "z": -1888.5,
+   "storeys": 2,
+   "type": "C. L. Jones house, 3 Cross Street",
    "facades_seen": [
     "E",
     "S"
@@ -165,24 +173,26 @@
    "height_m": 10,
    "cladding": {
     "main": {
-     "mat": "vinyl",
-     "col": "#d9dcdc"
+     "mat": "rock-faced stone with white quoins",
+     "col": "#5a4e3f"
     },
     "trim": {
-     "mat": "wood/vinyl",
+     "mat": "wood",
      "col": "#efeee9"
     }
    },
    "roof": {
-    "form": "several steep gables and dormers",
-    "col": "#4a5058"
+    "form": "steep gables",
+    "col": "#3b3d42"
    },
    "features": [
     "two-storey white verandah in the centre of the front"
    ],
-   "source": "KartaView 1529549/265,266",
+   "source": "KartaView 1529549, 1530205; heritage register photograph",
    "imagery_date": "2019-06",
-   "confidence": "high"
+   "confidence": "high",
+   "windows": "white sash",
+   "note": "registered heritage place (1878, stone and porch 1883): front to Cross Street, verandah on paired Tuscan columns, two balconies. Not vinyl as the first survey had it"
   },
   {
    "osm": 566439161,
@@ -217,8 +227,8 @@
   },
   {
    "osm": 559754782,
-   "x": 318,
-   "z": -1924,
+   "x": 318.3,
+   "z": -1924.2,
    "name": "Sunny Brae Baptist Church",
    "storeys": 3,
    "type": "church (Sunny Brae Baptist)",
@@ -230,36 +240,33 @@
    "massing": "plain modern block; square stair tower at the SW corner rises one storey higher",
    "cladding": {
     "main": {
-     "mat": "panel",
-     "col": "#c3c7c2"
+     "mat": "grey panels",
+     "col": "#a9aca6"
     },
-    "pier": {
-     "mat": "brick",
-     "col": "#7a4330"
-    },
-    "ground": {
-     "mat": "panel",
-     "col": "#e4e4de"
+    "trim": {
+     "mat": "wood",
+     "col": "#efeee9"
     }
    },
-   "windows": "white multi-pane, sparse; none arched",
+   "windows": "white sash",
    "roof": {
-    "form": "flat, white fascia; flat canopy over the pavement side"
+    "form": "flat",
+    "col": "#77756f"
    },
    "features": [
     "blue sign board near the kerb"
    ],
-   "note": "it does NOT look like a traditional church; no steeple",
-   "source": "KartaView 1529549/265,268",
+   "note": "square tower with a cross-barred window, two brick-red piers, white covered walk on posts along the street, tan split-block wing with hip roof at the south end",
+   "source": "KartaView 1529549",
    "imagery_date": "2019-06",
    "confidence": "high"
   },
   {
    "osm": 121334954,
-   "x": 269,
-   "z": -2014,
+   "x": 268.7,
+   "z": -2014.3,
    "storeys": 1,
-   "type": "cemetery chapel/office",
+   "type": "cemetery chapel",
    "facades_seen": [
     "E",
     "S"
@@ -267,28 +274,33 @@
    "height_m": 5.5,
    "cladding": {
     "main": {
-     "mat": "brick",
-     "col": "#94452f"
+     "mat": "red brick",
+     "col": "#8a3f2f"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#efeee9"
     }
    },
    "roof": {
     "form": "steep gable",
-    "col": "#4c4a49"
+    "col": "#34353a"
    },
-   "windows": "one tall window in the gable",
+   "windows": "white sash",
    "features": [
     "row of white square cemetery-gate pillars beside it"
    ],
-   "source": "KartaView 1529549/270",
+   "source": "KartaView 1529549, 1530205; heritage register photograph",
    "imagery_date": "2019-06",
-   "confidence": "high"
+   "confidence": "high",
+   "note": "heritage register: three pointed windows on the south gable, white doors on the west side, chimney near the south end; white gate piers south of it"
   },
   {
    "osm": 559552629,
-   "x": 307,
-   "z": -2024,
+   "x": 306.9,
+   "z": -2024.2,
    "name": "St. Andrew's Anglican Church",
-   "storeys": 2,
+   "storeys": 1,
    "type": "church (Anglican)",
    "facades_seen": [
     "W",
@@ -296,21 +308,23 @@
    ],
    "cladding": {
     "main": {
-     "mat": "vinyl",
-     "col": "#eeeeea"
+     "mat": "white clapboard",
+     "col": "#f0efea"
     },
     "trim": {
-     "mat": "wood/vinyl",
+     "mat": "wood",
      "col": "#efeee9"
     }
    },
    "roof": {
     "form": "steep gable",
-    "col": "#3d3f42"
+    "col": "#33353a"
    },
-   "source": "KartaView 1529549/270",
+   "source": "KartaView 1529549",
    "imagery_date": "2019-06",
-   "confidence": "medium"
+   "confidence": "high",
+   "windows": "white sash",
+   "note": "belfry at the street end, round-topped windows, small triangular vents on the south slope"
   },
   {
    "osm": 574487698,
@@ -470,8 +484,8 @@
   },
   {
    "osm": 123750253,
-   "x": 287,
-   "z": -2833,
+   "x": 286.9,
+   "z": -2832.5,
    "name": "Shoppers Drug Mart",
    "storeys": 1,
    "type": "drug store",
@@ -481,49 +495,58 @@
    ],
    "cladding": {
     "main": {
-     "mat": "stucco/brick",
-     "col": "#b9aa98"
+     "mat": "stucco",
+     "col": "#bab5aa"
     },
-    "fascia": {
-     "mat": "metal",
-     "col": "#c0282c"
+    "trim": {
+     "mat": "wood",
+     "col": "#efeee9"
     }
    },
    "ground_floor": "long red fascia with white letters",
    "roof": {
-    "form": "flat"
+    "form": "flat",
+    "col": "#8b8984"
    },
-   "source": "KartaView 1529549/312,314",
+   "source": "KartaView 1529549",
    "imagery_date": "2019-06",
-   "confidence": "high"
+   "confidence": "high",
+   "windows": "white sash",
+   "note": "red sign wall between red columns on the south side"
   },
   {
    "osm": 309047713,
-   "x": 393,
-   "z": -2705,
+   "x": 392.6,
+   "z": -2705.0,
    "name": "Home Hardware",
    "storeys": 1,
-   "type": "building supplies",
+   "type": "Home Hardware building centre",
    "facades_seen": [
     "W"
    ],
    "cladding": {
     "main": {
      "mat": "metal",
-     "col": "#d8d5cc"
+     "col": "#e2e1db"
     },
-    "fascia": {
-     "mat": "metal",
-     "col": "#b3282a"
+    "trim": {
+     "mat": "wood",
+     "col": "#efeee9"
     }
    },
    "features": [
     "parking right up to the pavement",
     "orange-red pylon sign near (345,-2790)"
    ],
-   "source": "KartaView 1529549/312,314",
+   "source": "KartaView 1529549",
    "imagery_date": "2019-06",
-   "confidence": "medium"
+   "confidence": "medium",
+   "windows": "white sash",
+   "roof": {
+    "form": "flat",
+    "col": "#8b8984"
+   },
+   "note": "red band and awning, tall red sign box, front to the lot on the south"
   },
   {
    "osm": 309316993,
@@ -1436,6 +1459,864 @@
    "source": "KartaView 109264/346",
    "imagery_date": "2017-04",
    "confidence": "medium"
+  },
+  {
+   "osm": 317086615,
+   "x": -101.9,
+   "z": -7791.8,
+   "storeys": 1,
+   "type": "one-room school, museum",
+   "cladding": {
+    "main": {
+     "mat": "white clapboard",
+     "col": "#f1f0eb"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#efeee9"
+    }
+   },
+   "windows": "white sash",
+   "roof": {
+    "form": "two steep gables",
+    "col": "#3a3b3f"
+   },
+   "note": "Tankville School, 1665 Elmwood Drive: lower gabled entry on the west, six tall sashes on the south, brick chimney",
+   "source": "historicplaces.ca 4007; historicplacesdays.ca; KartaView 109264",
+   "imagery_date": "2026 (site photo), 2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 308964046,
+   "x": 586.6,
+   "z": -3868.7,
+   "storeys": 2,
+   "type": "drug store and clinic",
+   "cladding": {
+    "main": {
+     "mat": "stucco on fieldstone piers",
+     "col": "#c7b795"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#efeee9"
+    }
+   },
+   "windows": "white sash",
+   "roof": {
+    "form": "flat",
+    "col": "#8b8984"
+   },
+   "note": "two golden arched sign walls, middle part taller with windows, black awnings, front to the south",
+   "source": "KartaView 1529549",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 559552611,
+   "x": 305.0,
+   "z": -1804.8,
+   "storeys": 1,
+   "type": "hair salon",
+   "cladding": {
+    "main": {
+     "mat": "brown brick",
+     "col": "#6e5a4b"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#efeee9"
+    }
+   },
+   "windows": "white sash",
+   "roof": {
+    "form": "low gable",
+    "col": "#5d564e"
+   },
+   "note": "broad front gable in grey siding, white windows, lot to the sidewalk",
+   "source": "KartaView 1529549",
+   "imagery_date": "2019-06",
+   "confidence": "medium"
+  },
+  {
+   "osm": 319697394,
+   "x": 291.1,
+   "z": -1823.3,
+   "storeys": 1,
+   "type": "cafe",
+   "cladding": {
+    "main": {
+     "mat": "siding",
+     "col": "#e6e2d8"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#efeee9"
+    }
+   },
+   "windows": "white sash",
+   "roof": {
+    "form": "flat",
+    "col": "#8b8984"
+   },
+   "note": "Clementine: red awning, yellow and teal pylon sign by the street",
+   "source": "KartaView 1529549",
+   "imagery_date": "2019-06",
+   "confidence": "medium"
+  },
+  {
+   "osm": 559754806,
+   "x": 358.3,
+   "z": -1786.4,
+   "storeys": 2,
+   "type": "house (apartments)",
+   "cladding": {
+    "main": {
+     "mat": "white siding",
+     "col": "#efeeea"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#efeee9"
+    }
+   },
+   "windows": "white sash",
+   "roof": {
+    "form": "hip with dormer",
+    "col": "#8f968c"
+   },
+   "note": "green shutters, porch on white posts",
+   "source": "KartaView 1529549",
+   "imagery_date": "2019-06",
+   "confidence": "low"
+  },
+  {
+   "osm": 559754808,
+   "x": 354.2,
+   "z": -1802.8,
+   "storeys": 1.5,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "white siding",
+     "col": "#eceae4"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#efeee9"
+    }
+   },
+   "windows": "white sash",
+   "roof": {
+    "form": "side gable",
+    "col": "#6b6863"
+   },
+   "note": "porch on white posts behind two dark red maples",
+   "source": "KartaView 1529549",
+   "imagery_date": "2019-06",
+   "confidence": "low"
+  },
+  {
+   "osm": 559754809,
+   "x": 347.7,
+   "z": -1817.8,
+   "storeys": 2,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "tan siding",
+     "col": "#b9ad97"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#efeee9"
+    }
+   },
+   "windows": "white sash",
+   "roof": {
+    "form": "side gable",
+    "col": "#6a5748"
+   },
+   "note": "glazed porch, timber steps",
+   "source": "KartaView 1529549",
+   "imagery_date": "2019-06",
+   "confidence": "low"
+  },
+  {
+   "osm": 559552589,
+   "x": 342.8,
+   "z": -1830.9,
+   "storeys": 2.5,
+   "type": "house, office",
+   "cladding": {
+    "main": {
+     "mat": "white siding",
+     "col": "#f0efeb"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#efeee9"
+    }
+   },
+   "windows": "white sash",
+   "roof": {
+    "form": "steep front gable",
+    "col": "#45474a"
+   },
+   "note": "two brick chimneys, dark porch roof",
+   "source": "KartaView 1529549",
+   "imagery_date": "2019-06",
+   "confidence": "medium"
+  },
+  {
+   "osm": 578173728,
+   "x": 295.2,
+   "z": -2074.1,
+   "storeys": 2,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "dark red siding",
+     "col": "#6e2a26"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#efeee9"
+    }
+   },
+   "windows": "white sash",
+   "roof": {
+    "form": "steep front gable",
+    "col": "#4a4b4e"
+   },
+   "note": "white crown mouldings over the windows, small gabled entry",
+   "source": "KartaView 1529549",
+   "imagery_date": "2019-06",
+   "confidence": "low"
+  },
+  {
+   "osm": 574487700,
+   "x": 278.4,
+   "z": -2207.8,
+   "storeys": 2,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "white siding",
+     "col": "#efeeea"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#efeee9"
+    }
+   },
+   "windows": "white sash",
+   "roof": {
+    "form": "steep gable",
+    "col": "#6d3029"
+   },
+   "note": "red-brown roof, glazed sun porch to the street, red door",
+   "source": "KartaView 1529549",
+   "imagery_date": "2019-06",
+   "confidence": "medium"
+  },
+  {
+   "osm": 578173684,
+   "x": 302.3,
+   "z": -2432.0,
+   "storeys": 2,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "white siding",
+     "col": "#f0efeb"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#efeee9"
+    }
+   },
+   "windows": "white sash",
+   "roof": {
+    "form": "gable",
+    "col": "#54565a"
+   },
+   "note": "black shutters, low porch on the north",
+   "source": "KartaView 1529549",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 674112192,
+   "x": 324.8,
+   "z": -2577.0,
+   "storeys": 2,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "slate-grey siding",
+     "col": "#87909a"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#efeee9"
+    }
+   },
+   "windows": "white sash",
+   "roof": {
+    "form": "gable",
+    "col": "#3f4245"
+   },
+   "note": "broad fieldstone chimney",
+   "source": "KartaView 1529549",
+   "imagery_date": "2019-06",
+   "confidence": "medium"
+  },
+  {
+   "osm": 674112173,
+   "x": 331.1,
+   "z": -2594.0,
+   "storeys": 2,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "dark red siding",
+     "col": "#6d2a24"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#efeee9"
+    }
+   },
+   "windows": "white sash",
+   "roof": {
+    "form": "gable",
+    "col": "#4a4b4e"
+   },
+   "note": "full front porch",
+   "source": "KartaView 1529549",
+   "imagery_date": "2019-06",
+   "confidence": "low"
+  },
+  {
+   "osm": 674016455,
+   "x": 543.3,
+   "z": -3570.2,
+   "storeys": 3,
+   "type": "apartments",
+   "cladding": {
+    "main": {
+     "mat": "red brick",
+     "col": "#8a4030"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#efeee9"
+    }
+   },
+   "windows": "white sash",
+   "roof": {
+    "form": "flat",
+    "col": "#8b8984"
+   },
+   "note": "lowest floor half sunk, white-framed sliders",
+   "source": "KartaView 1529549",
+   "imagery_date": "2019-06",
+   "confidence": "medium"
+  },
+  {
+   "osm": 674024100,
+   "x": 520.1,
+   "z": -3413.9,
+   "storeys": 2,
+   "type": "shops",
+   "cladding": {
+    "main": {
+     "mat": "brown siding, cream ground floor",
+     "col": "#6d5d50"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#efeee9"
+    }
+   },
+   "windows": "white sash",
+   "roof": {
+    "form": "flat",
+    "col": "#8b8984"
+   },
+   "note": "pale awning band over the shop front",
+   "source": "KartaView 1529549",
+   "imagery_date": "2019-06",
+   "confidence": "medium"
+  },
+  {
+   "osm": 321739904,
+   "x": 536.1,
+   "z": -3472.0,
+   "storeys": 1,
+   "type": "Dooly's plaza",
+   "cladding": {
+    "main": {
+     "mat": "ribbed metal",
+     "col": "#b5bab9"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#efeee9"
+    }
+   },
+   "windows": "white sash",
+   "roof": {
+    "form": "flat",
+    "col": "#8b8984"
+   },
+   "note": "long pale band, brick shop fronts, raised sign over the entrance",
+   "source": "KartaView 1529549",
+   "imagery_date": "2019-06",
+   "confidence": "medium"
+  },
+  {
+   "osm": 674024109,
+   "x": 433.5,
+   "z": -3451.8,
+   "storeys": 1,
+   "type": "low long building",
+   "cladding": {
+    "main": {
+     "mat": "siding",
+     "col": "#bcb5a4"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#efeee9"
+    }
+   },
+   "windows": "white sash",
+   "roof": {
+    "form": "low gable",
+    "col": "#77756f"
+   },
+   "note": "",
+   "source": "KartaView 1529549",
+   "imagery_date": "2019-06",
+   "confidence": "low"
+  },
+  {
+   "osm": 674024043,
+   "x": 407.6,
+   "z": -3234.4,
+   "storeys": 1,
+   "type": "restaurant",
+   "cladding": {
+    "main": {
+     "mat": "siding",
+     "col": "#a9a598"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#efeee9"
+    }
+   },
+   "windows": "white sash",
+   "roof": {
+    "form": "hip",
+    "col": "#6d6a64"
+   },
+   "note": "Tran's Place, yellow sign on a red post",
+   "source": "KartaView 1529549",
+   "imagery_date": "2019-06",
+   "confidence": "medium"
+  },
+  {
+   "osm": 674016428,
+   "x": 590.5,
+   "z": -3981.6,
+   "storeys": 1,
+   "type": "bungalow",
+   "cladding": {
+    "main": {
+     "mat": "white siding",
+     "col": "#efeeea"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#efeee9"
+    }
+   },
+   "windows": "white sash",
+   "roof": {
+    "form": "low hip",
+    "col": "#8b8b88"
+   },
+   "note": "brick chimney, black shutters, blue-grey sun room on the north end",
+   "source": "KartaView 1529549",
+   "imagery_date": "2019-06",
+   "confidence": "medium"
+  },
+  {
+   "osm": 674016628,
+   "x": 618.2,
+   "z": -4280.2,
+   "storeys": 1.5,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "grey siding",
+     "col": "#a9adac"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#efeee9"
+    }
+   },
+   "windows": "white sash",
+   "roof": {
+    "form": "hip",
+    "col": "#55585b"
+   },
+   "note": "porch on the west",
+   "source": "KartaView 1529549",
+   "imagery_date": "2019-06",
+   "confidence": "low"
+  },
+  {
+   "osm": 674016346,
+   "x": 585.2,
+   "z": -5066.9,
+   "storeys": 1,
+   "type": "small house",
+   "cladding": {
+    "main": {
+     "mat": "white siding",
+     "col": "#eceae4"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#efeee9"
+    }
+   },
+   "windows": "white sash",
+   "roof": {
+    "form": "side gable",
+    "col": "#3b3c3f"
+   },
+   "note": "",
+   "source": "KartaView 1529549",
+   "imagery_date": "2017-04",
+   "confidence": "medium"
+  },
+  {
+   "osm": 674016330,
+   "x": 644.8,
+   "z": -5121.6,
+   "storeys": 1,
+   "type": "bungalow",
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#8a7360"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#efeee9"
+    }
+   },
+   "windows": "white sash",
+   "roof": {
+    "form": "low hip",
+    "col": "#55504c"
+   },
+   "note": "long, low, under big pines",
+   "source": "KartaView 1529549",
+   "imagery_date": "2017-04",
+   "confidence": "medium"
+  },
+  {
+   "osm": 673251096,
+   "x": 601.1,
+   "z": -5246.5,
+   "storeys": 1.5,
+   "type": "house with garage",
+   "cladding": {
+    "main": {
+     "mat": "dark green-grey siding",
+     "col": "#565b52"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#efeee9"
+    }
+   },
+   "windows": "white sash",
+   "roof": {
+    "form": "steep front gable",
+    "col": "#45413c"
+   },
+   "note": "two white garage doors",
+   "source": "KartaView 1529549",
+   "imagery_date": "2017-04",
+   "confidence": "medium"
+  },
+  {
+   "osm": 673251088,
+   "x": 577.9,
+   "z": -5318.1,
+   "storeys": 2,
+   "type": "house with garage",
+   "cladding": {
+    "main": {
+     "mat": "white siding",
+     "col": "#efeeea"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#efeee9"
+    }
+   },
+   "windows": "white sash",
+   "roof": {
+    "form": "side gable",
+    "col": "#3b3c3f"
+   },
+   "note": "black shutters, low garage wing",
+   "source": "KartaView 1529549",
+   "imagery_date": "2017-04",
+   "confidence": "low"
+  },
+  {
+   "osm": 673251123,
+   "x": 558.7,
+   "z": -5363.5,
+   "storeys": 1.5,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "grey-green siding",
+     "col": "#5a5a50"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#efeee9"
+    }
+   },
+   "windows": "white sash",
+   "roof": {
+    "form": "cross gables",
+    "col": "#5d5148"
+   },
+   "note": "craftsman porch gables",
+   "source": "KartaView 1529549",
+   "imagery_date": "2017-04",
+   "confidence": "low"
+  },
+  {
+   "osm": 673251144,
+   "x": 543.7,
+   "z": -5414.4,
+   "storeys": 1.5,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "brown siding",
+     "col": "#574c42"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#efeee9"
+    }
+   },
+   "windows": "white sash",
+   "roof": {
+    "form": "gables",
+    "col": "#4c433c"
+   },
+   "note": "porch on pale tapered posts",
+   "source": "KartaView 1529549",
+   "imagery_date": "2017-04",
+   "confidence": "low"
+  },
+  {
+   "osm": 673251083,
+   "x": 549.7,
+   "z": -5389.0,
+   "storeys": 1.5,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "pale yellow siding",
+     "col": "#dccf9c"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#efeee9"
+    }
+   },
+   "windows": "white sash",
+   "roof": {
+    "form": "gable",
+    "col": "#55504c"
+   },
+   "note": "",
+   "source": "KartaView 1529549",
+   "imagery_date": "2017-04",
+   "confidence": "low"
+  },
+  {
+   "osm": 673251050,
+   "x": 500.1,
+   "z": -5323.1,
+   "storeys": 1,
+   "type": "bungalow",
+   "cladding": {
+    "main": {
+     "mat": "white siding",
+     "col": "#eceae4"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#efeee9"
+    }
+   },
+   "windows": "white sash",
+   "roof": {
+    "form": "low gable",
+    "col": "#55585b"
+   },
+   "note": "low garage end to the south",
+   "source": "KartaView 1529549",
+   "imagery_date": "2017-04",
+   "confidence": "low"
+  },
+  {
+   "osm": 673251073,
+   "x": 490.5,
+   "z": -5365.1,
+   "storeys": 1.5,
+   "type": "house with garage",
+   "cladding": {
+    "main": {
+     "mat": "white siding",
+     "col": "#eceae4"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#efeee9"
+    }
+   },
+   "windows": "white sash",
+   "roof": {
+    "form": "cross gables",
+    "col": "#55585b"
+   },
+   "note": "",
+   "source": "KartaView 1529549",
+   "imagery_date": "2017-04",
+   "confidence": "low"
+  },
+  {
+   "osm": 673251063,
+   "x": 499.7,
+   "z": -5619.4,
+   "storeys": 1,
+   "type": "bungalow",
+   "cladding": {
+    "main": {
+     "mat": "dark green-grey siding",
+     "col": "#4f554d"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#efeee9"
+    }
+   },
+   "windows": "white sash",
+   "roof": {
+    "form": "hip",
+    "col": "#4a4642"
+   },
+   "note": "",
+   "source": "KartaView 1529549",
+   "imagery_date": "2017-04",
+   "confidence": "medium"
+  },
+  {
+   "osm": 1226629435,
+   "x": 567.6,
+   "z": -4687.5,
+   "storeys": 1,
+   "type": "shops, Granite Centre",
+   "cladding": {
+    "main": {
+     "mat": "charcoal split brick with grey piers",
+     "col": "#43464a"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#efeee9"
+    }
+   },
+   "windows": "white sash",
+   "roof": {
+    "form": "flat",
+    "col": "#8b8984"
+   },
+   "note": "black-framed shop windows on a grey block base",
+   "source": "huddle.today, July 2023",
+   "imagery_date": "2023",
+   "confidence": "medium"
+  },
+  {
+   "osm": 865459034,
+   "x": 575.1,
+   "z": -4818.5,
+   "storeys": 1,
+   "type": "restaurants, Granite Centre",
+   "cladding": {
+    "main": {
+     "mat": "charcoal split brick with grey piers",
+     "col": "#43464a"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#efeee9"
+    }
+   },
+   "windows": "white sash",
+   "roof": {
+    "form": "flat",
+    "col": "#8b8984"
+   },
+   "note": "not seen: finished like its neighbour of the same developer",
+   "source": "map names",
+   "imagery_date": "not seen",
+   "confidence": "low"
+  },
+  {
+   "osm": 321739905,
+   "x": 538.9,
+   "z": -4288.8,
+   "storeys": 1,
+   "type": "ice cream and grill",
+   "cladding": {
+    "main": {
+     "mat": "siding",
+     "col": "#8e3a2f"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#efeee9"
+    }
+   },
+   "windows": "white sash",
+   "roof": {
+    "form": "shallow mansard",
+    "col": "#6d2a24"
+   },
+   "note": "Dairy Queen, seen from a distance only",
+   "source": "KartaView 1529549",
+   "imagery_date": "2019-06",
+   "confidence": "low"
   }
  ],
  "street": {
@@ -1502,8 +2383,16 @@
    "fences": "rare",
    "setback": "nearest wall 12-18 m from the centre line, i.e. 5-9 m from the kerb"
   },
-  "road": "z -1600..-2620: 2 wide lanes with WHITE EDGE LINES and one thick single yellow line, about 11 m. z -2850..-4260: 4 lanes (2+2), single yellow, white dashes, kerbs and concrete sidewalks both sides. Pinkish-grey asphalt in the south, mid-grey with cracks and patches further north.",
-  "poles": "Main line of tall wooden poles with crossarms, 5-8 wires, transformers and grey cobra lamps on the EAST side all the way from the crossing to about z -5000; short bare poles on the WEST side every ~50 m. North of about z -5150 the main line is on the WEST side, and from about z -6900 it is back on the EAST.",
-  "trees": "large deciduous street-side trees are few but big (12-16 m); not a regular avenue"
+  "road": "z -1470..-1720: 4 lanes, one yellow line, sidewalks at the kerb. z -1720..-1990: two wide lanes, narrow grass strip before the sidewalk. z -1990..-2790: two lanes with white edge lines (bicycle lanes); kerb both sides, sidewalk on the EAST side only, behind a grass strip. z -2890..-4320: 4 lanes, one solid yellow line, white dashes, sidewalks at the kerbs both sides. Under Route 2 the sidewalk is on the WEST side. North of z -6900: two lanes, double yellow line, white edge lines, gravel shoulders, no kerb.",
+  "poles": "CORRECTED from positions: main line of tall poles with crossarms, wires and cobra lamps on the WEST side from Lewisville Road to Donald Avenue (z -1490..-1700), on the EAST from there to about z -5000, WEST to about z -6830, EAST again to the end. Short bare poles on the other side to z -4280.",
+  "trees": "large deciduous street-side trees are few but big (12-16 m); not a regular avenue",
+  "fences": "Chain-link fence, 1.5 m, on the WEST (cemetery) side only from about z -2055 to -2148; the rest of the cemetery is open to the kerb.",
+  "sources": [
+   "KartaView 1529549, 1530177, 1530205, 1524317, 1564449, 8770, 109264 (CC BY-SA)",
+   "historicplaces.ca 3967, 4007, 4044",
+   "historicplacesdays.ca (Tankville)",
+   "canada.ca 2015-07-08 and city notice 2026 (road works)",
+   "huddle.today 2023-07-10 (Granite Centre)"
+  ]
  }
 }

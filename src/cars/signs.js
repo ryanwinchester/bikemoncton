@@ -1,6 +1,7 @@
 // Traffic signals and road signs, streamed in chunks. Modelled on photographs of downtown Moncton: silver poles with a two-tube curved
 // mast arm, four-lens horizontal heads (red, amber, green, red) on a yellow backplate overhead, yellow vertical heads on the side poles,
 // dark pedestrian heads, and green street blades with white mixed-case lettering.
+import { LEAN, settle } from '../core/lean.js';
 import * as THREE from 'three';
 import { ChunkStream } from '../core/chunks.js';
 import { tracksOf } from './graph.js';
@@ -36,7 +37,7 @@ function faceAtlas() {
     else { const n = f.slice(2), tch = n === '2'; g.fillStyle = tch ? '#0b5b36' : '#efefed'; g.fillRect(0, 0, 128, 128); g.strokeStyle = tch ? '#eee' : '#0b5b36'; g.lineWidth = 6; g.strokeRect(7, 7, 114, 114); T(tch ? 'TRANS-CANADA' : 'N.B.', 64, 27, tch ? 15 : 20, tch ? '#eee' : '#0b5b36', 700, 100); T(n, 64, 78, 66, tch ? '#eee' : '#111', 700, 100); }
     g.restore();
   });
-  const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; return t;
+  const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; return settle(t, LEAN.tier ? .5 : 1);
 }
 const faceUV = f => { const i = FACES.indexOf(f), u = (i % COLS) / COLS, v = 1 - Math.floor(i / COLS) / 4, e = .002; return [u + e, v - 1 / 4 + e, u + 1 / COLS - e, v - e]; };
 function glyphAtlas() { // lens disc, hand, walking figure

@@ -1,4 +1,5 @@
 // Turns lattice values into triangles: each lattice triangle is cut along kerbs, sidewalks and asphalt edges, so borders are crisp geometry.
+import { sealed } from '../core/lean.js';
 import * as THREE from 'three';
 import { G, K, FS, FA, FB, P, U, KF, S, W0, WY, RI, HW, NF, SW0, SW1, MSW, PATH_LIFT, NOWATER, KERB } from './field.js';
 export const M = { ground: 0, street: 1, lot: 2, kerb: 3, walk: 4, paver: 5, gravel: 6, ballast: 7, pathA: 8, turf: 9, clay: 10, courtG: 11, courtB: 12, sand: 13, wood: 14, concrete: 15, plaza: 16, dirt: 17, far: 18, chips: 19 };
@@ -12,7 +13,7 @@ function split(p, f, t, lo, hi) { // lo: value < t, hi: value >= t; cut vertices
 }
 export class Out { constructor() { this.p = []; this.n = []; this.m = []; this.w = []; this.u = []; this.i = []; }
   get count() { return this.p.length / 3; }
-  geometry() { if (!this.i.length) return null; const g = new THREE.BufferGeometry(), N = this.p.length / 3; g.setAttribute('position', new THREE.BufferAttribute(new Float32Array(this.p), 3)); g.setAttribute('normal', new THREE.BufferAttribute(new Int8Array(this.n), 4, true)); g.setAttribute('aM', new THREE.BufferAttribute(new Uint8Array(this.m), 4)); if (this.w.length) g.setAttribute('aW', new THREE.BufferAttribute(new Uint8Array(this.w), 4, true)); g.setAttribute('uv', new THREE.BufferAttribute(new Float32Array(this.u), 2)); g.setIndex(new THREE.BufferAttribute(N > 65535 ? new Uint32Array(this.i) : new Uint16Array(this.i), 1)); g.computeBoundingSphere(); return g; } }
+  geometry() { if (!this.i.length) return null; const g = new THREE.BufferGeometry(), N = this.p.length / 3; g.setAttribute('position', new THREE.BufferAttribute(new Float32Array(this.p), 3)); g.setAttribute('normal', new THREE.BufferAttribute(new Int8Array(this.n), 4, true)); g.setAttribute('aM', new THREE.BufferAttribute(new Uint8Array(this.m), 4)); if (this.w.length) g.setAttribute('aW', new THREE.BufferAttribute(new Uint8Array(this.w), 4, true)); g.setAttribute('uv', new THREE.BufferAttribute(new Float32Array(this.u), 2)); g.setIndex(new THREE.BufferAttribute(N > 65535 ? new Uint32Array(this.i) : new Uint16Array(this.i), 1)); g.computeBoundingSphere(); return sealed(g); } }
 
 export function createMesher(F, roadInfo, main) {
   const lat = { x0: 0, z0: 0, c: 1, n: 64, A: null };

@@ -1,0 +1,3497 @@
+{
+ "area": "stgeorge",
+ "coverage": {
+  "seen": 137,
+  "total": 219,
+  "high_confidence": 104,
+  "years": "2017 (Apr), 2019 (Jan, Nov)",
+  "sources": "KartaView public sequences 123831, 2058866, 1324945, 121829, 121431 (CC BY-SA); Parks Canada, historicplaces.ca, waymarking.com, unb.ca pages",
+  "gaps": [
+   "364 St. George (1383553369) was only seen as a shell in 2019: the finish is a guess",
+   "the apartment block 1582529027 is newer than all pictures",
+   "x -2860..-3090 and -3620..-3730: frames missing, woods on both sides as far as seen",
+   "x -4510..-4750 not driven",
+   "houses more than 30 m behind the front row"
+  ],
+  "colour_note": "by eye; April 2017 is sunny (123831) or backlit (121829), January 2019 snow, November 2019 grey light. Tenants are of 2017-2019, map names win"
+ },
+ "buildings": [
+  {
+   "osm": 502764701,
+   "x": 412,
+   "z": -636,
+   "name": "Tim Hortons",
+   "storeys": 1,
+   "type": "building",
+   "height_m": 4.3,
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#4d392f"
+    },
+    "trim": {
+     "col": "#ecebe4"
+    }
+   },
+   "roof": {
+    "form": "flat",
+    "col": "#6b6966"
+   },
+   "note": "low brown brick coffee shop, tall red and yellow pylon",
+   "source": "KartaView 123831 (Apr 2017) 356-358",
+   "imagery_date": "2017",
+   "confidence": "high"
+  },
+  {
+   "osm": 553292499,
+   "x": 349,
+   "z": -606,
+   "storeys": 2,
+   "type": "building",
+   "height_m": 6.4,
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#8f9391"
+    },
+    "trim": {
+     "col": "#efeee8"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#4a4c4e"
+   },
+   "note": "grey vinyl gabled two-storey building behind a white picket fence",
+   "source": "KartaView 123831 (Apr 2017) 355",
+   "imagery_date": "2017",
+   "confidence": "low"
+  },
+  {
+   "osm": 553292497,
+   "x": 310,
+   "z": -595,
+   "storeys": 2,
+   "type": "house",
+   "height_m": null,
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#9b9d99"
+    },
+    "trim": {
+     "col": "#ecebe4"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#38393b"
+   },
+   "note": "grey two-storey house with a white porch",
+   "source": "KartaView 123831 (Apr 2017) 352",
+   "imagery_date": "2017",
+   "confidence": "medium"
+  },
+  {
+   "osm": 559786245,
+   "x": 297,
+   "z": -591,
+   "storeys": 2,
+   "type": "house",
+   "height_m": null,
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#e2cda2"
+    },
+    "trim": {
+     "col": "#ecebe4"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#6a4937"
+   },
+   "note": "peach house, brown roof, small cross gable, brick chimney, at the Belleview crossing",
+   "source": "KartaView 123831 (Apr 2017) 351-352",
+   "imagery_date": "2017",
+   "confidence": "high"
+  },
+  {
+   "osm": 553292469,
+   "x": 245,
+   "z": -574,
+   "storeys": 1,
+   "type": "house",
+   "height_m": null,
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#d9d5c8"
+    },
+    "trim": {
+     "col": "#ecebe4"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#3a393b"
+   },
+   "note": "small house with a white porch",
+   "source": "KartaView 123831 (Apr 2017) 350",
+   "imagery_date": "2017",
+   "confidence": "medium"
+  },
+  {
+   "osm": 559786284,
+   "x": 233,
+   "z": -569,
+   "storeys": 1,
+   "type": "house",
+   "height_m": null,
+   "cladding": {
+    "main": {
+     "mat": "cedar",
+     "col": "#a19a88"
+    },
+    "trim": {
+     "col": "#ecebe4"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#345038"
+   },
+   "note": "steep dark green roof, grey shingled walls, white porch, low annex to the street",
+   "source": "KartaView 123831 (Apr 2017) 349-350",
+   "imagery_date": "2017",
+   "confidence": "high"
+  },
+  {
+   "osm": 553292338,
+   "x": 187,
+   "z": -554,
+   "storeys": 2,
+   "type": "building",
+   "height_m": 6.6,
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#642a2b"
+    },
+    "trim": {
+     "col": "#ece9e0"
+    }
+   },
+   "roof": {
+    "form": "flat",
+    "col": "#6b6966"
+   },
+   "note": "dark red two-storey box right on the sidewalk, white windows, black shutters",
+   "source": "KartaView 123831 (Apr 2017) 347-348",
+   "imagery_date": "2017",
+   "confidence": "high"
+  },
+  {
+   "osm": 553292332,
+   "x": 168,
+   "z": -556,
+   "storeys": 2,
+   "type": "house",
+   "height_m": null,
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#8b7a55"
+    },
+    "trim": {
+     "col": "#ecebe4"
+    }
+   },
+   "roof": {
+    "form": "hip",
+    "col": "#3d3a38"
+   },
+   "note": "tan-brown house, dark hip roof",
+   "source": "KartaView 123831 (Apr 2017) 346",
+   "imagery_date": "2017",
+   "confidence": "medium"
+  },
+  {
+   "osm": 559786319,
+   "x": 156,
+   "z": -556,
+   "storeys": 2,
+   "type": "house",
+   "height_m": null,
+   "cladding": {
+    "main": {
+     "mat": "cedar",
+     "col": "#8d8b7a"
+    },
+    "trim": {
+     "col": "#f1efe7"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#29292b"
+   },
+   "note": "big grey shingled house, white front gable, black roof, red steps: the inn at number 89",
+   "source": "KartaView 123831 (Apr 2017) 344-346",
+   "imagery_date": "2017",
+   "confidence": "high"
+  },
+  {
+   "osm": 167710957,
+   "x": 90,
+   "z": -531,
+   "storeys": 2,
+   "type": "building",
+   "height_m": 7.8,
+   "cladding": {
+    "main": {
+     "mat": "board",
+     "col": "#77796a"
+    },
+    "trim": {
+     "col": "#3a3d3a"
+    }
+   },
+   "roof": {
+    "form": "hip",
+    "col": "#8c8f8a"
+   },
+   "note": "modern two-storey office: tan stone tower and piers, grey-green boards, window pairs, low pale hip roof",
+   "source": "KartaView 123831 (Apr 2017) 341-342; KartaView 2058866 (Nov 2019) 242",
+   "imagery_date": "2017, 2019, 2058",
+   "confidence": "high"
+  },
+  {
+   "osm": 553292551,
+   "x": 493,
+   "z": -607,
+   "storeys": 2,
+   "type": "building",
+   "height_m": 7.4,
+   "cladding": {
+    "main": {
+     "mat": "rib",
+     "col": "#9d2b27"
+    },
+    "trim": {
+     "col": "#e4e0d6"
+    }
+   },
+   "roof": {
+    "form": "flat",
+    "col": "#6b6966"
+   },
+   "note": "red ribbed metal upper floor over a brown stone ground floor, angled corner, shop windows",
+   "source": "KartaView 123831 (Apr 2017) 358-361",
+   "imagery_date": "2017",
+   "confidence": "high"
+  },
+  {
+   "osm": 553292516,
+   "x": 440,
+   "z": -597,
+   "storeys": 2,
+   "type": "house",
+   "height_m": null,
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#f2f1eb"
+    },
+    "trim": {
+     "col": "#ecebe4"
+    }
+   },
+   "roof": {
+    "form": "hip",
+    "col": "#59625d"
+   },
+   "note": "white house with green shutters, stacked corner porches, grey hip roof with dormer, brick chimney",
+   "source": "KartaView 123831 (Apr 2017) 356-358",
+   "imagery_date": "2017",
+   "confidence": "high"
+  },
+  {
+   "osm": 1582529027,
+   "x": 399,
+   "z": -586,
+   "storeys": 3,
+   "type": "building",
+   "height_m": 9.4,
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#a6aaab"
+    },
+    "trim": {
+     "col": "#e6e5df"
+    }
+   },
+   "roof": {
+    "form": "flat",
+    "col": "#6b6966"
+   },
+   "note": "apartment block built after 2017 on a vacant lot; not seen, plain guess",
+   "source": "OSM footprint",
+   "imagery_date": "undated",
+   "confidence": "low"
+  },
+  {
+   "osm": 553292530,
+   "x": 363,
+   "z": -558,
+   "storeys": 2,
+   "type": "house",
+   "height_m": null,
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#6f3f31"
+    },
+    "trim": {
+     "col": "#ecebe4"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#3a3634"
+   },
+   "note": "tall brown brick house",
+   "source": "KartaView 123831 (Apr 2017) 355-356",
+   "imagery_date": "2017",
+   "confidence": "medium"
+  },
+  {
+   "osm": 553292526,
+   "x": 334,
+   "z": -569,
+   "storeys": 2,
+   "type": "house",
+   "height_m": null,
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#e8e7e0"
+    },
+    "trim": {
+     "col": "#ecebe4"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#4a4b4d"
+   },
+   "note": "large off-white gabled house behind hedges and a big spruce",
+   "source": "KartaView 123831 (Apr 2017) 352",
+   "imagery_date": "2017",
+   "confidence": "medium"
+  },
+  {
+   "osm": 553292427,
+   "x": 268,
+   "z": -544,
+   "storeys": 1,
+   "type": "building",
+   "height_m": 3.9,
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#eeece4"
+    },
+    "trim": {
+     "col": "#ecebe4"
+    }
+   },
+   "roof": {
+    "form": "flat",
+    "col": "#6b6966"
+   },
+   "note": "corner store: white boards, glass front, red and white sign band",
+   "source": "KartaView 123831 (Apr 2017) 350-351",
+   "imagery_date": "2017",
+   "confidence": "high"
+  },
+  {
+   "osm": 553292430,
+   "x": 235,
+   "z": -533,
+   "storeys": 2,
+   "type": "building",
+   "height_m": 7,
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#eceae2"
+    },
+    "trim": {
+     "col": "#3a3a3a"
+    }
+   },
+   "roof": {
+    "form": "hip",
+    "col": "#2f3032"
+   },
+   "note": "white clapboard corner shop, dark hip roof, brick chimney, long shop front, lower white annex",
+   "source": "KartaView 123831 (Apr 2017) 348-350",
+   "imagery_date": "2017",
+   "confidence": "high"
+  },
+  {
+   "osm": 553292431,
+   "x": 244,
+   "z": -514,
+   "storeys": 2,
+   "type": "house",
+   "height_m": null,
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#efeee8"
+    },
+    "trim": {
+     "col": "#ecebe4"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#38393b"
+   },
+   "note": "white gabled house behind the vacant lot",
+   "source": "KartaView 123831 (Apr 2017) 347-348",
+   "imagery_date": "2017",
+   "confidence": "high"
+  },
+  {
+   "osm": 553292444,
+   "x": 115,
+   "z": -482,
+   "storeys": 1,
+   "type": "building",
+   "height_m": 4.3,
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#73543f"
+    },
+    "trim": {
+     "col": "#ecebe4"
+    }
+   },
+   "roof": {
+    "form": "flat",
+    "col": "#6b6966"
+   },
+   "note": "one-storey strip mall, dark fascia, shop windows, asphalt to both streets",
+   "source": "KartaView 123831 (Apr 2017) 341-346",
+   "imagery_date": "2017",
+   "confidence": "high"
+  },
+  {
+   "osm": 553291983,
+   "x": 53,
+   "z": -479,
+   "name": "Wilsons Gas Stops",
+   "storeys": 1,
+   "type": "building",
+   "height_m": 3.6,
+   "cladding": {
+    "main": {
+     "mat": "metal",
+     "col": "#f0efe9"
+    },
+    "trim": {
+     "col": "#ecebe4"
+    }
+   },
+   "roof": {
+    "form": "flat",
+    "col": "#6b6966"
+   },
+   "note": "gas bar kiosk with blue trim",
+   "source": "KartaView 123831 (Apr 2017) 341",
+   "imagery_date": "2017",
+   "confidence": "medium"
+  },
+  {
+   "osm": 553355418,
+   "x": -35,
+   "z": -492,
+   "storeys": 2,
+   "type": "house",
+   "height_m": null,
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#e9e7df"
+    },
+    "trim": {
+     "col": "#ecebe4"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#4b4d50"
+   },
+   "note": "white house with dark two-storey verandas",
+   "source": "KartaView 2058866 (Nov 2019) 238",
+   "imagery_date": "2019, 2058",
+   "confidence": "medium"
+  },
+  {
+   "osm": 553355419,
+   "x": -50,
+   "z": -492,
+   "storeys": 2,
+   "type": "house",
+   "height_m": null,
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#efeee8"
+    },
+    "trim": {
+     "col": "#ecebe4"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#2b2c2e"
+   },
+   "note": "white gabled house, black roof",
+   "source": "KartaView 123831 (Apr 2017) 333",
+   "imagery_date": "2017",
+   "confidence": "high"
+  },
+  {
+   "osm": 553355420,
+   "x": -64,
+   "z": -480,
+   "storeys": 2,
+   "type": "building",
+   "height_m": 6.6,
+   "cladding": {
+    "main": {
+     "mat": "board",
+     "col": "#84492a"
+    },
+    "trim": {
+     "col": "#2b2826"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#62676c"
+   },
+   "note": "two-storey pub in orange-brown wood siding, grey metal gable roof, white awning over the terrace",
+   "source": "KartaView 2058866 (Nov 2019) 234; KartaView 123831 (Apr 2017) 333",
+   "imagery_date": "2017, 2019, 2058",
+   "confidence": "high"
+  },
+  {
+   "osm": 561022956,
+   "x": -135,
+   "z": -463,
+   "storeys": 2,
+   "type": "house",
+   "height_m": null,
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#a598c2"
+    },
+    "trim": {
+     "col": "#f1f0ea"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#4c4d50"
+   },
+   "note": "lilac house, white porch and trim",
+   "source": "KartaView 2058866 (Nov 2019) 228-230",
+   "imagery_date": "2019, 2058",
+   "confidence": "high"
+  },
+  {
+   "osm": 561022953,
+   "x": -155,
+   "z": -463,
+   "storeys": 2,
+   "type": "house",
+   "height_m": null,
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#c8bfa7"
+    },
+    "trim": {
+     "col": "#ecebe4"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#46474a"
+   },
+   "note": "cream two-and-a-half-storey house with bay windows and dormers behind a huge old elm",
+   "source": "KartaView 2058866 (Nov 2019) 228-230",
+   "imagery_date": "2019, 2058",
+   "confidence": "high"
+  },
+  {
+   "osm": 561022954,
+   "x": -173,
+   "z": -452,
+   "storeys": 2,
+   "type": "house",
+   "height_m": null,
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#2c553d"
+    },
+    "trim": {
+     "col": "#efeee6"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#34373a"
+   },
+   "note": "dark green house, white trim, two street gables",
+   "source": "KartaView 123831 (Apr 2017) 327",
+   "imagery_date": "2017",
+   "confidence": "high"
+  },
+  {
+   "osm": 280165441,
+   "x": -203,
+   "z": -443,
+   "name": "Ivan's Camera",
+   "storeys": 2,
+   "type": "building",
+   "height_m": 7,
+   "cladding": {
+    "main": {
+     "mat": "metal",
+     "col": "#3a3e41"
+    },
+    "trim": {
+     "col": "#f0eee8"
+    }
+   },
+   "roof": {
+    "form": "flat",
+    "col": "#6b6966"
+   },
+   "note": "Ivan's Camera: charcoal two-storey box, white windows, red awning over the corner door, red base",
+   "source": "KartaView 2058866 (Nov 2019) 226",
+   "imagery_date": "2019, 2058",
+   "confidence": "high"
+  },
+  {
+   "osm": 561022941,
+   "x": -238,
+   "z": -430,
+   "storeys": 2,
+   "type": "building",
+   "height_m": 6.8,
+   "cladding": {
+    "main": {
+     "mat": "smooth",
+     "col": "#ebe7da"
+    },
+    "trim": {
+     "col": "#f1efe6"
+    }
+   },
+   "roof": {
+    "form": "flat",
+    "col": "#6b6966"
+   },
+   "note": "two-storey half-timber look: white panels, brown boards, many-paned bow windows",
+   "source": "KartaView 2058866 (Nov 2019) 224; KartaView 123831 (Apr 2017) 324",
+   "imagery_date": "2017, 2019, 2058",
+   "confidence": "high"
+  },
+  {
+   "osm": 561022940,
+   "x": -257,
+   "z": -431,
+   "storeys": 3,
+   "type": "building",
+   "height_m": 10.6,
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#eeebdf"
+    },
+    "trim": {
+     "col": "#5f5a50"
+    }
+   },
+   "roof": {
+    "form": "flat",
+    "col": "#6b6966"
+   },
+   "note": "white three-storey wooden block with a bracketed cornice, old shop front with a small stoop",
+   "source": "KartaView 2058866 (Nov 2019) 224; KartaView 123831 (Apr 2017) 322",
+   "imagery_date": "2017, 2019, 2058",
+   "confidence": "high"
+  },
+  {
+   "osm": 561022939,
+   "x": -271,
+   "z": -431,
+   "storeys": 2,
+   "type": "building",
+   "height_m": 7.8,
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#66382d"
+    },
+    "trim": {
+     "col": "#2e2a28"
+    }
+   },
+   "roof": {
+    "form": "flat",
+    "col": "#6b6966"
+   },
+   "note": "red-brown brick, two storeys, three round arches at street level",
+   "source": "KartaView 2058866 (Nov 2019) 222",
+   "imagery_date": "2019, 2058",
+   "confidence": "high"
+  },
+  {
+   "osm": 561022938,
+   "x": -276,
+   "z": -428,
+   "storeys": 2,
+   "type": "building",
+   "height_m": 6.4,
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#e8e6de"
+    },
+    "trim": {
+     "col": "#f2f0ea"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#2f5fb4"
+   },
+   "note": "white corner building with a bright blue metal gable roof and a red shop front, dark green shutters",
+   "source": "KartaView 2058866 (Nov 2019) 218-222; KartaView 123831 (Apr 2017) 320",
+   "imagery_date": "2017, 2019, 2058",
+   "confidence": "high"
+  },
+  {
+   "osm": 561022873,
+   "x": -302,
+   "z": -420,
+   "storeys": 1,
+   "type": "building",
+   "height_m": 4,
+   "cladding": {
+    "main": {
+     "mat": "metal",
+     "col": "#b4b8b4"
+    },
+    "trim": {
+     "col": "#ecebe4"
+    }
+   },
+   "roof": {
+    "form": "flat",
+    "col": "#6b6966"
+   },
+   "note": "fish market: low grey metal front to the street, white gabled house on top at the east end",
+   "source": "KartaView 2058866 (Nov 2019) 216-218; KartaView 123831 (Apr 2017) 318",
+   "imagery_date": "2017, 2019, 2058",
+   "confidence": "high"
+  },
+  {
+   "osm": 561022875,
+   "x": -367,
+   "z": -395,
+   "storeys": 2,
+   "type": "house",
+   "height_m": null,
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#dcddd8"
+    },
+    "trim": {
+     "col": "#ecebe4"
+    }
+   },
+   "roof": {
+    "form": "hip",
+    "col": "#585b5e"
+   },
+   "note": "pale two-storey house with a low glazed porch",
+   "source": "KartaView 2058866 (Nov 2019) 212",
+   "imagery_date": "2019, 2058",
+   "confidence": "high"
+  },
+  {
+   "osm": 553355333,
+   "x": -398,
+   "z": -388,
+   "storeys": 3,
+   "type": "building",
+   "height_m": 10.2,
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#6b382c"
+    },
+    "trim": {
+     "col": "#c7b494"
+    }
+   },
+   "roof": {
+    "form": "flat",
+    "col": "#6b6966"
+   },
+   "note": "three-storey red-brown brick corner block, stone sills, green metal cornice, shop below",
+   "source": "KartaView 2058866 (Nov 2019) 210-212; KartaView 123831 (Apr 2017) 313-315",
+   "imagery_date": "2017, 2019, 2058",
+   "confidence": "high"
+  },
+  {
+   "osm": 559772675,
+   "x": -428,
+   "z": -378,
+   "storeys": 2,
+   "type": "building",
+   "height_m": 8,
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#9f4a2e"
+    },
+    "trim": {
+     "col": "#17181a"
+    }
+   },
+   "roof": {
+    "form": "flat",
+    "col": "#6b6966"
+   },
+   "note": "orange-red brick and black steel-framed glass on two floors, tan brick stair tower with dark blue glass at the south-east corner, steel frame of a roof terrace, wall lamps",
+   "source": "KartaView 2058866 (Nov 2019) 206-210; KartaView 123831 (Apr 2017) 311-313",
+   "imagery_date": "2017, 2019, 2058",
+   "confidence": "high"
+  },
+  {
+   "osm": 561022860,
+   "x": -486,
+   "z": -366,
+   "storeys": 1,
+   "type": "building",
+   "height_m": 4.2,
+   "cladding": {
+    "main": {
+     "mat": "metal",
+     "col": "#e4e1d9"
+    },
+    "trim": {
+     "col": "#ecebe4"
+    }
+   },
+   "roof": {
+    "form": "flat",
+    "col": "#6b6966"
+   },
+   "note": "small garage with a red sign band behind a fenced lot with grasses",
+   "source": "KartaView 2058866 (Nov 2019) 206",
+   "imagery_date": "2019, 2058",
+   "confidence": "high"
+  },
+  {
+   "osm": 561022861,
+   "x": -503,
+   "z": -350,
+   "storeys": 2,
+   "type": "house",
+   "height_m": null,
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#d9d9d3"
+    },
+    "trim": {
+     "col": "#ecebe4"
+    }
+   },
+   "roof": {
+    "form": "hip",
+    "col": "#66696b"
+   },
+   "note": "big pale house, grey hip roof with dormer, full porch",
+   "source": "KartaView 2058866 (Nov 2019) 202-204",
+   "imagery_date": "2019, 2058",
+   "confidence": "high"
+  },
+  {
+   "osm": 561022863,
+   "x": -529,
+   "z": -355,
+   "storeys": 1,
+   "type": "building",
+   "height_m": 4.6,
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#77402f"
+    },
+    "trim": {
+     "col": "#ecebe4"
+    }
+   },
+   "roof": {
+    "form": "flat",
+    "col": "#6b6966"
+   },
+   "note": "post office: one storey, red-brown brick, glass front, red fascia",
+   "source": "KartaView 2058866 (Nov 2019) 202-204; KartaView 121431 (Apr 2017) 887",
+   "imagery_date": "2017, 2019, 2058",
+   "confidence": "high"
+  },
+  {
+   "osm": 561022865,
+   "x": -560,
+   "z": -342,
+   "storeys": 1,
+   "type": "building",
+   "height_m": 4,
+   "cladding": {
+    "main": {
+     "mat": "metal",
+     "col": "#dcddd8"
+    },
+    "trim": {
+     "col": "#ecebe4"
+    }
+   },
+   "roof": {
+    "form": "flat",
+    "col": "#6b6966"
+   },
+   "note": "low garage, white with a blue sign band",
+   "source": "KartaView 2058866 (Nov 2019) 200",
+   "imagery_date": "2019, 2058",
+   "confidence": "medium"
+  },
+  {
+   "osm": 561022866,
+   "x": -614,
+   "z": -314,
+   "name": "UNI Financial Cooperation",
+   "storeys": 2,
+   "type": "building",
+   "height_m": 8,
+   "cladding": {
+    "main": {
+     "mat": "stone",
+     "col": "#8a8072"
+    },
+    "trim": {
+     "col": "#33302d"
+    }
+   },
+   "roof": {
+    "form": "flat",
+    "col": "#6b6966"
+   },
+   "note": "UNI: two storeys of grey-brown ledge stone, dark metal upper volume sticking out over a glass entrance at the east end, gold figures on the wall",
+   "source": "KartaView 2058866 (Nov 2019) 195; KartaView 121431 (Apr 2017) 891",
+   "imagery_date": "2017, 2019, 2058",
+   "confidence": "high"
+  },
+  {
+   "osm": 559772719,
+   "x": -663,
+   "z": -308,
+   "storeys": 2,
+   "type": "building",
+   "height_m": 6,
+   "cladding": {
+    "main": {
+     "mat": "stone",
+     "col": "#b0a07a"
+    },
+    "trim": {
+     "col": "#4a4438"
+    }
+   },
+   "roof": {
+    "form": "flat",
+    "col": "#6b6966"
+   },
+   "note": "tan stone front, green awning",
+   "source": "KartaView 2058866 (Nov 2019) 191; KartaView 123831 (Apr 2017) 294",
+   "imagery_date": "2017, 2019, 2058",
+   "confidence": "medium"
+  },
+  {
+   "osm": 559772720,
+   "x": -672,
+   "z": -302,
+   "storeys": 2,
+   "type": "building",
+   "height_m": 6.8,
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#34433c"
+    },
+    "trim": {
+     "col": "#d8d2c0"
+    }
+   },
+   "roof": {
+    "form": "flat",
+    "col": "#6b6966"
+   },
+   "note": "dark green-grey boards, two storeys",
+   "source": "KartaView 2058866 (Nov 2019) 191; KartaView 123831 (Apr 2017) 294",
+   "imagery_date": "2017, 2019, 2058",
+   "confidence": "medium"
+  },
+  {
+   "osm": 559772721,
+   "x": -686,
+   "z": -302,
+   "storeys": 2,
+   "type": "building",
+   "height_m": 7.3,
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#3f4347"
+    },
+    "trim": {
+     "col": "#8e9294"
+    }
+   },
+   "roof": {
+    "form": "flat",
+    "col": "#6b6966"
+   },
+   "note": "charcoal painted brick (it was red in 2017), white sign band",
+   "source": "KartaView 2058866 (Nov 2019) 189-191",
+   "imagery_date": "2019, 2058",
+   "confidence": "high"
+  },
+  {
+   "osm": 559772722,
+   "x": -696,
+   "z": -291,
+   "storeys": 2,
+   "type": "building",
+   "height_m": 7.6,
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#3a3e42"
+    },
+    "trim": {
+     "col": "#8e9294"
+    }
+   },
+   "roof": {
+    "form": "flat",
+    "col": "#6b6966"
+   },
+   "note": "charcoal two-storey shop with a narrow beige neighbour under one roof",
+   "source": "KartaView 2058866 (Nov 2019) 189-191",
+   "imagery_date": "2019, 2058",
+   "confidence": "high"
+  },
+  {
+   "osm": 559772724,
+   "x": -709,
+   "z": -295,
+   "storeys": 2,
+   "type": "building",
+   "height_m": 7.6,
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#42464a"
+    },
+    "trim": {
+     "col": "#1d1f21"
+    }
+   },
+   "roof": {
+    "form": "flat",
+    "col": "#6b6966"
+   },
+   "note": "long charcoal brick front with stepped parapet, brown brick piers and windows at street level",
+   "source": "KartaView 2058866 (Nov 2019) 187-189",
+   "imagery_date": "2019, 2058",
+   "confidence": "high"
+  },
+  {
+   "osm": 559772725,
+   "x": -728,
+   "z": -298,
+   "storeys": 2,
+   "type": "building",
+   "height_m": 7.4,
+   "cladding": {
+    "main": {
+     "mat": "smooth",
+     "col": "#d4d2c9"
+    },
+    "trim": {
+     "col": "#6d7376"
+    }
+   },
+   "roof": {
+    "form": "flat",
+    "col": "#6b6966"
+   },
+   "note": "pale two-storey front with a window band, blue sign",
+   "source": "KartaView 2058866 (Nov 2019) 187; KartaView 123831 (Apr 2017) 291",
+   "imagery_date": "2017, 2019, 2058",
+   "confidence": "high"
+  },
+  {
+   "osm": 559772726,
+   "x": -737,
+   "z": -282,
+   "storeys": 2,
+   "type": "building",
+   "height_m": 7.3,
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#3b3f44"
+    },
+    "trim": {
+     "col": "#1d1f21"
+    }
+   },
+   "roof": {
+    "form": "flat",
+    "col": "#6b6966"
+   },
+   "note": "charcoal brick with three-stepped parapet",
+   "source": "KartaView 2058866 (Nov 2019) 187; KartaView 123831 (Apr 2017) 291",
+   "imagery_date": "2017, 2019, 2058",
+   "confidence": "high"
+  },
+  {
+   "osm": 559772727,
+   "x": -748,
+   "z": -279,
+   "storeys": 2,
+   "type": "building",
+   "height_m": 7,
+   "cladding": {
+    "main": {
+     "mat": "rib",
+     "col": "#dcddd8"
+    },
+    "trim": {
+     "col": "#7c8386"
+    }
+   },
+   "roof": {
+    "form": "flat",
+    "col": "#6b6966"
+   },
+   "note": "corner of Weldon Street: white metal upper floor with a long window band, red brick and stone piers below, dark sign band",
+   "source": "KartaView 2058866 (Nov 2019) 184; KartaView 123831 (Apr 2017) 289; KartaView 121829 (Apr 2017) 693",
+   "imagery_date": "2017, 2019, 2058",
+   "confidence": "high"
+  },
+  {
+   "osm": 559772732,
+   "x": -789,
+   "z": -279,
+   "storeys": 1,
+   "type": "building",
+   "height_m": 3.4,
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#665a4e"
+    },
+    "trim": {
+     "col": "#ecebe4"
+    }
+   },
+   "roof": {
+    "form": "mans",
+    "col": "#37786a"
+   },
+   "note": "optician: one storey of grey-brown brick under a teal-green metal mansard",
+   "source": "KartaView 2058866 (Nov 2019) 181-184; KartaView 121829 (Apr 2017) 693",
+   "imagery_date": "2017, 2019, 2058",
+   "confidence": "high"
+  },
+  {
+   "osm": 559772733,
+   "x": -822,
+   "z": -255,
+   "storeys": 1,
+   "type": "building",
+   "height_m": 3.5,
+   "cladding": {
+    "main": {
+     "mat": "board",
+     "col": "#393b3e"
+    },
+    "trim": {
+     "col": "#ecebe4"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#2d2f31"
+   },
+   "note": "barn-like restaurant, steep front gable, dark boards (red in 2017), covered walk on posts",
+   "source": "KartaView 2058866 (Nov 2019) 177-179; KartaView 121829 (Apr 2017) 697",
+   "imagery_date": "2017, 2019, 2058",
+   "confidence": "high"
+  },
+  {
+   "osm": 559772734,
+   "x": -848,
+   "z": -246,
+   "storeys": 2,
+   "type": "building",
+   "height_m": 8.2,
+   "cladding": {
+    "main": {
+     "mat": "smooth",
+     "col": "#d9c59d"
+    },
+    "trim": {
+     "col": "#55422f"
+    }
+   },
+   "roof": {
+    "form": "flat",
+    "col": "#6b6966"
+   },
+   "note": "cream stucco corner block with a curved parapet, blue sign bands, tall narrow windows",
+   "source": "KartaView 2058866 (Nov 2019) 174-177; KartaView 121829 (Apr 2017) 699",
+   "imagery_date": "2017, 2019, 2058",
+   "confidence": "high"
+  },
+  {
+   "osm": 559772742,
+   "x": -936,
+   "z": -228,
+   "storeys": 2,
+   "type": "building",
+   "height_m": 7.7,
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#69332a"
+    },
+    "trim": {
+     "col": "#d6c39b"
+    }
+   },
+   "roof": {
+    "form": "flat",
+    "col": "#6b6966"
+   },
+   "note": "red-brown brick, cream stone ground floor and window surrounds, stepped parapet; long painted mural on the east wall",
+   "source": "KartaView 2058866 (Nov 2019) 172-173; KartaView 121829 (Apr 2017) 701-703",
+   "imagery_date": "2017, 2019, 2058",
+   "confidence": "high"
+  },
+  {
+   "osm": 565847124,
+   "x": -949,
+   "z": -221,
+   "storeys": 1,
+   "type": "building",
+   "height_m": 5.4,
+   "cladding": {
+    "main": {
+     "mat": "board",
+     "col": "#93384a"
+    },
+    "trim": {
+     "col": "#ecebe4"
+    }
+   },
+   "roof": {
+    "form": "flat",
+    "col": "#6b6966"
+   },
+   "note": "wine-pink wooden shop front with two pink awnings",
+   "source": "KartaView 2058866 (Nov 2019) 170-173; KartaView 121829 (Apr 2017) 703",
+   "imagery_date": "2017, 2019, 2058",
+   "confidence": "high"
+  },
+  {
+   "osm": 559772740,
+   "x": -960,
+   "z": -216,
+   "storeys": 2,
+   "type": "house",
+   "height_m": null,
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#b9ab8c"
+    },
+    "trim": {
+     "col": "#ecebe4"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#6b6d70"
+   },
+   "note": "tan gabled house set back",
+   "source": "KartaView 2058866 (Nov 2019) 172",
+   "imagery_date": "2019, 2058",
+   "confidence": "high"
+  },
+  {
+   "osm": 559772741,
+   "x": -976,
+   "z": -213,
+   "storeys": 2,
+   "type": "building",
+   "height_m": 7.4,
+   "cladding": {
+    "main": {
+     "mat": "rib",
+     "col": "#d3d8d9"
+    },
+    "trim": {
+     "col": "#eef0ef"
+    }
+   },
+   "roof": {
+    "form": "flat",
+    "col": "#6b6966"
+   },
+   "note": "corner of High Street: two storeys of blue and teal glass panels in white frames, white metal side wall",
+   "source": "KartaView 2058866 (Nov 2019) 166-170",
+   "imagery_date": "2019, 2058",
+   "confidence": "high"
+  },
+  {
+   "osm": 559772749,
+   "x": -1034,
+   "z": -193,
+   "storeys": 3,
+   "type": "building",
+   "height_m": 9.4,
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#1e4637"
+    },
+    "trim": {
+     "col": "#eceae2"
+    }
+   },
+   "roof": {
+    "form": "flat",
+    "col": "#6b6966"
+   },
+   "note": "dark green three-storey house with white-framed glazed verandas across all floors",
+   "source": "KartaView 2058866 (Nov 2019) 160-163; KartaView 121829 (Apr 2017) 706",
+   "imagery_date": "2017, 2019, 2058",
+   "confidence": "high"
+  },
+  {
+   "osm": 564446883,
+   "x": -1049,
+   "z": -191,
+   "storeys": 2,
+   "type": "house",
+   "height_m": null,
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#e8e7e0"
+    },
+    "trim": {
+     "col": "#ecebe4"
+    }
+   },
+   "roof": {
+    "form": "hip",
+    "col": "#4a4c4f"
+   },
+   "note": "white house, deep porch, big trees",
+   "source": "KartaView 2058866 (Nov 2019) 160",
+   "imagery_date": "2019, 2058",
+   "confidence": "high"
+  },
+  {
+   "osm": 561660899,
+   "x": -1084,
+   "z": -183,
+   "storeys": 1,
+   "type": "building",
+   "height_m": 5.2,
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#83452f"
+    },
+    "trim": {
+     "col": "#eceae2"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#757c80"
+   },
+   "note": "former church: orange-red brick hall with grey gable roof, square flat-topped tower at the east end, white basement",
+   "source": "KartaView 2058866 (Nov 2019) 156-158; KartaView 121829 (Apr 2017) 709-711",
+   "imagery_date": "2017, 2019, 2058",
+   "confidence": "high"
+  },
+  {
+   "osm": 561660900,
+   "x": -1123,
+   "z": -177,
+   "name": "OMISTA Credit Union",
+   "storeys": 2,
+   "type": "building",
+   "height_m": 6.4,
+   "cladding": {
+    "main": {
+     "mat": "metal",
+     "col": "#6c7377"
+    },
+    "trim": {
+     "col": "#22262a"
+    }
+   },
+   "roof": {
+    "form": "flat",
+    "col": "#6b6966"
+   },
+   "note": "credit union: grey metal and orange brick bays under tilted roof edges, navy pylon at the corner",
+   "source": "KartaView 2058866 (Nov 2019) 153; KartaView 121829 (Apr 2017) 714",
+   "imagery_date": "2017, 2019, 2058",
+   "confidence": "high"
+  },
+  {
+   "osm": 561658505,
+   "x": -1175,
+   "z": -166,
+   "name": "Alzheimer Society",
+   "storeys": 1,
+   "type": "building",
+   "height_m": 3.7,
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#b0945c"
+    },
+    "trim": {
+     "col": "#4a2a2e"
+    }
+   },
+   "roof": {
+    "form": "mans",
+    "col": "#642a31"
+   },
+   "note": "legion hall: yellow brick below, burgundy metal mansard floor with tall white window groups",
+   "source": "KartaView 2058866 (Nov 2019) 146-151; KartaView 121829 (Apr 2017) 717",
+   "imagery_date": "2017, 2019, 2058",
+   "confidence": "high"
+  },
+  {
+   "osm": 561658517,
+   "x": -1273,
+   "z": -174,
+   "storeys": 1,
+   "type": "building",
+   "height_m": 7,
+   "cladding": {
+    "main": {
+     "mat": "metal",
+     "col": "#98a2a6"
+    },
+    "trim": {
+     "col": "#ecebe4"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#b4bbbe"
+   },
+   "note": "big metal hall with a low gable; yellow street front painted with a children’s mural",
+   "source": "KartaView 2058866 (Nov 2019) 142; KartaView 121829 (Apr 2017) 720",
+   "imagery_date": "2017, 2019, 2058",
+   "confidence": "high"
+  },
+  {
+   "osm": 561658518,
+   "x": -1339,
+   "z": -127,
+   "storeys": 1,
+   "type": "building",
+   "height_m": 4.2,
+   "cladding": {
+    "main": {
+     "mat": "stone",
+     "col": "#c6b288"
+    },
+    "trim": {
+     "col": "#ecebe4"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#2b7355"
+   },
+   "note": "strip of shops with a green metal roof and small gables",
+   "source": "KartaView 2058866 (Nov 2019) 137; KartaView 121829 (Apr 2017) 724",
+   "imagery_date": "2017, 2019, 2058",
+   "confidence": "high"
+  },
+  {
+   "osm": 561658504,
+   "x": -1211,
+   "z": -204,
+   "storeys": 1,
+   "type": "building",
+   "height_m": 5.4,
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#eceae4"
+    },
+    "trim": {
+     "col": "#ecebe4"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#6d7174"
+   },
+   "note": "white gabled hall",
+   "source": "KartaView 2058866 (Nov 2019) 142-144",
+   "imagery_date": "2019, 2058",
+   "confidence": "medium"
+  },
+  {
+   "osm": 553292000,
+   "x": -32,
+   "z": -452,
+   "storeys": 2,
+   "type": "house",
+   "height_m": null,
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#efede6"
+    },
+    "trim": {
+     "col": "#ecebe4"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#2e2f31"
+   },
+   "note": "big white house at Church Street, two brick chimneys, front gable, grey addition",
+   "source": "KartaView 123831 (Apr 2017) 333; KartaView 2058866 (Nov 2019) 234",
+   "imagery_date": "2017, 2019, 2058",
+   "confidence": "high"
+  },
+  {
+   "osm": 553291987,
+   "x": 6,
+   "z": -462,
+   "storeys": 2,
+   "type": "house",
+   "height_m": null,
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#f1efe8"
+    },
+    "trim": {
+     "col": "#ecebe4"
+    }
+   },
+   "roof": {
+    "form": "hip",
+    "col": "#5d5f60"
+   },
+   "note": "white two-storey house with bow windows and a beige awning",
+   "source": "KartaView 2058866 (Nov 2019) 238",
+   "imagery_date": "2019, 2058",
+   "confidence": "medium"
+  },
+  {
+   "osm": 502747164,
+   "x": -157,
+   "z": -414,
+   "storeys": 1,
+   "type": "building",
+   "height_m": 3.4,
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#77502f"
+    },
+    "trim": {
+     "col": "#ecebe4"
+    }
+   },
+   "roof": {
+    "form": "mans",
+    "col": "#2b84c4"
+   },
+   "note": "fish restaurant: brown brick under a bright blue metal roof, yellow lettering, terrace rail",
+   "source": "KartaView 2058866 (Nov 2019) 226-228; KartaView 123831 (Apr 2017) 327",
+   "imagery_date": "2017, 2019, 2058",
+   "confidence": "high"
+  },
+  {
+   "osm": 560099299,
+   "x": -239,
+   "z": -387,
+   "storeys": 2,
+   "type": "house",
+   "height_m": null,
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#f0eee7"
+    },
+    "trim": {
+     "col": "#ecebe4"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#3a3b3d"
+   },
+   "note": "white three-storey house with a bay and a blue shop front",
+   "source": "KartaView 123831 (Apr 2017) 322-324",
+   "imagery_date": "2017",
+   "confidence": "high"
+  },
+  {
+   "osm": 560099294,
+   "x": -253,
+   "z": -385,
+   "storeys": 2,
+   "type": "building",
+   "height_m": 7,
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#9aa09f"
+    },
+    "trim": {
+     "col": "#2b2d2f"
+    }
+   },
+   "roof": {
+    "form": "flat",
+    "col": "#6b6966"
+   },
+   "note": "corner of Lutz Street: two storeys, flat roof, new grey siding (rebuilt in 2019), shop fronts on both streets",
+   "source": "KartaView 2058866 (Nov 2019) 220-222; KartaView 123831 (Apr 2017) 320-322",
+   "imagery_date": "2017, 2019, 2058",
+   "confidence": "medium"
+  },
+  {
+   "osm": 553355334,
+   "x": -420,
+   "z": -327,
+   "storeys": 4,
+   "type": "building",
+   "height_m": 11,
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#88917f"
+    },
+    "trim": {
+     "col": "#e6e5df"
+    }
+   },
+   "roof": {
+    "form": "hip",
+    "col": "#6d7478"
+   },
+   "note": "grey-green vinyl apartments with stacked wooden balconies, small gables",
+   "source": "KartaView 2058866 (Nov 2019) 208-210; KartaView 123831 (Apr 2017) 313",
+   "imagery_date": "2017, 2019, 2058",
+   "confidence": "high"
+  },
+  {
+   "osm": 1301640924,
+   "x": -469,
+   "z": -323,
+   "storeys": 2,
+   "type": "building",
+   "height_m": 7.8,
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#733a2c"
+    },
+    "trim": {
+     "col": "#c4ad88"
+    }
+   },
+   "roof": {
+    "form": "flat",
+    "col": "#6b6966"
+   },
+   "note": "two-storey red brick shops",
+   "source": "KartaView 123831 (Apr 2017) 311; KartaView 2058866 (Nov 2019) 206",
+   "imagery_date": "2017, 2019, 2058",
+   "confidence": "high"
+  },
+  {
+   "osm": 553355306,
+   "x": -496,
+   "z": -311,
+   "storeys": 3,
+   "type": "building",
+   "height_m": 11.2,
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#6b392b"
+    },
+    "trim": {
+     "col": "#7d827e"
+    }
+   },
+   "roof": {
+    "form": "flat",
+    "col": "#6b6966"
+   },
+   "note": "three-storey office: brick end walls, two floors of window bands with grey spandrels, shops below",
+   "source": "KartaView 2058866 (Nov 2019) 204-206; KartaView 123831 (Apr 2017) 308-311",
+   "imagery_date": "2017, 2019, 2058",
+   "confidence": "high"
+  },
+  {
+   "osm": 553355308,
+   "x": -593,
+   "z": -279,
+   "storeys": 2,
+   "type": "building",
+   "height_m": 7.6,
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#96684a"
+    },
+    "trim": {
+     "col": "#e4dac0"
+    }
+   },
+   "roof": {
+    "form": "flat",
+    "col": "#6b6966"
+   },
+   "note": "light brown brick corner shop, wide upper windows, navy awnings; sky-blue mural of an old diner on the west wall",
+   "source": "KartaView 2058866 (Nov 2019) 195-198; KartaView 123831 (Apr 2017) 301",
+   "imagery_date": "2017, 2019, 2058",
+   "confidence": "high"
+  },
+  {
+   "osm": 553355309,
+   "x": -624,
+   "z": -262,
+   "storeys": 4,
+   "type": "building",
+   "height_m": 11.8,
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#877662"
+    },
+    "trim": {
+     "col": "#f2efe8"
+    }
+   },
+   "roof": {
+    "form": "hip",
+    "col": "#453b37"
+   },
+   "note": "four-storey apartments in taupe siding, rubble stone at the base, white windows, row of small gables, gabled entrance",
+   "source": "KartaView 2058866 (Nov 2019) 193; KartaView 123831 (Apr 2017) 301; KartaView 121431 (Apr 2017) 894",
+   "imagery_date": "2017, 2019, 2058",
+   "confidence": "high"
+  },
+  {
+   "osm": 553355310,
+   "x": -658,
+   "z": -253,
+   "name": "Shoppers Drug Mart",
+   "storeys": 2,
+   "type": "building",
+   "height_m": 8.6,
+   "cladding": {
+    "main": {
+     "mat": "block",
+     "col": "#e2e0d7"
+    },
+    "trim": {
+     "col": "#8f999c"
+    }
+   },
+   "roof": {
+    "form": "flat",
+    "col": "#6b6966"
+   },
+   "note": "drugstore: white split-face block, window band upstairs, red fascia",
+   "source": "KartaView 2058866 (Nov 2019) 184-191; KartaView 123831 (Apr 2017) 291-294",
+   "imagery_date": "2017, 2019, 2058",
+   "confidence": "high"
+  },
+  {
+   "osm": 1383553369,
+   "x": -778,
+   "z": -214,
+   "storeys": 5,
+   "type": "building",
+   "height_m": 16.8,
+   "cladding": {
+    "main": {
+     "mat": "metal",
+     "col": "#80868a"
+    },
+    "trim": {
+     "col": "#e6e5df"
+    }
+   },
+   "roof": {
+    "form": "flat",
+    "col": "#6b6966"
+   },
+   "note": "five storeys with projecting bays, shops below; only seen as green sheathing in 2019, so the finish is a guess",
+   "source": "KartaView 2058866 (Nov 2019) 179-184",
+   "imagery_date": "2019, 2058",
+   "confidence": "low"
+  },
+  {
+   "osm": 559772696,
+   "x": -811,
+   "z": -215,
+   "storeys": 1,
+   "type": "building",
+   "height_m": 4,
+   "cladding": {
+    "main": {
+     "mat": "board",
+     "col": "#3c3531"
+    },
+    "trim": {
+     "col": "#ecebe4"
+    }
+   },
+   "roof": {
+    "form": "flat",
+    "col": "#6b6966"
+   },
+   "note": "small dark corner café",
+   "source": "KartaView 123831 (Apr 2017) 285",
+   "imagery_date": "2017",
+   "confidence": "medium"
+  },
+  {
+   "osm": 559772697,
+   "x": -838,
+   "z": -214,
+   "storeys": 2,
+   "type": "building",
+   "height_m": 8,
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#67342b"
+    },
+    "trim": {
+     "col": "#eae6dc"
+    }
+   },
+   "roof": {
+    "form": "flat",
+    "col": "#6b6966"
+   },
+   "note": "long red-brown brick block, white paired sash windows, white shop fronts",
+   "source": "KartaView 2058866 (Nov 2019) 177; KartaView 121829 (Apr 2017) 697",
+   "imagery_date": "2017, 2019, 2058",
+   "confidence": "high"
+  },
+  {
+   "osm": 559772695,
+   "x": -830,
+   "z": -183,
+   "storeys": 7,
+   "type": "building",
+   "height_m": 19.5,
+   "cladding": {
+    "main": {
+     "mat": "precast",
+     "col": "#b0a58e"
+    },
+    "trim": {
+     "col": "#e6e5df"
+    }
+   },
+   "roof": {
+    "form": "flat",
+    "col": "#6b6966"
+   },
+   "note": "seven-storey beige apartment block behind the street",
+   "source": "KartaView 2058866 (Nov 2019) 174-175",
+   "imagery_date": "2019, 2058",
+   "confidence": "medium"
+  },
+  {
+   "osm": 559772753,
+   "x": -875,
+   "z": -190,
+   "storeys": 1,
+   "type": "building",
+   "height_m": 5,
+   "cladding": {
+    "main": {
+     "mat": "metal",
+     "col": "#cdd1d2"
+    },
+    "trim": {
+     "col": "#ecebe4"
+    }
+   },
+   "roof": {
+    "form": "flat",
+    "col": "#6b6966"
+   },
+   "note": "white metal building set back behind its lot",
+   "source": "KartaView 2058866 (Nov 2019) 174; KartaView 121829 (Apr 2017) 699",
+   "imagery_date": "2017, 2019, 2058",
+   "confidence": "medium"
+  },
+  {
+   "osm": 559772754,
+   "x": -913,
+   "z": -181,
+   "name": "Symplicity Designs",
+   "storeys": 2,
+   "type": "building",
+   "height_m": 7.6,
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#67372b"
+    },
+    "trim": {
+     "col": "#c2ab86"
+    }
+   },
+   "roof": {
+    "form": "flat",
+    "col": "#6b6966"
+   },
+   "note": "red-brown brick, two storeys, segment-arched windows, dark cornice",
+   "source": "KartaView 2058866 (Nov 2019) 170-173",
+   "imagery_date": "2019, 2058",
+   "confidence": "high"
+  },
+  {
+   "osm": 559772752,
+   "x": -934,
+   "z": -145,
+   "storeys": 1,
+   "type": "building",
+   "height_m": 5,
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#a39581"
+    },
+    "trim": {
+     "col": "#ecebe4"
+    }
+   },
+   "roof": {
+    "form": "flat",
+    "col": "#6b6966"
+   },
+   "note": "pharmacy behind a corner lot with a tall red and white pylon",
+   "source": "KartaView 2058866 (Nov 2019) 168",
+   "imagery_date": "2019, 2058",
+   "confidence": "medium"
+  },
+  {
+   "osm": 564446913,
+   "x": -993,
+   "z": -169,
+   "storeys": 2,
+   "type": "house",
+   "height_m": null,
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#cdd0ca"
+    },
+    "trim": {
+     "col": "#ecebe4"
+    }
+   },
+   "roof": {
+    "form": "hip",
+    "col": "#3a3c3e"
+   },
+   "note": "pale house, dark hip roof with dormer, clipped shrub",
+   "source": "KartaView 2058866 (Nov 2019) 166",
+   "imagery_date": "2019, 2058",
+   "confidence": "high"
+  },
+  {
+   "osm": 559772750,
+   "x": -1017,
+   "z": -148,
+   "storeys": 1,
+   "type": "building",
+   "height_m": 4.9,
+   "cladding": {
+    "main": {
+     "mat": "cedar",
+     "col": "#6a4d3a"
+    },
+    "trim": {
+     "col": "#ecebe4"
+    }
+   },
+   "roof": {
+    "form": "flat",
+    "col": "#6b6966"
+   },
+   "note": "furniture warehouse: brown shingled front with two small gables, yellow sign band, poster-filled windows",
+   "source": "KartaView 2058866 (Nov 2019) 158-163",
+   "imagery_date": "2019, 2058",
+   "confidence": "high"
+  },
+  {
+   "osm": 561660901,
+   "x": -1079,
+   "z": -145,
+   "name": "Coast Insurance",
+   "storeys": 1,
+   "type": "building",
+   "height_m": 3.1,
+   "cladding": {
+    "main": {
+     "mat": "stone",
+     "col": "#84765f"
+    },
+    "trim": {
+     "col": "#4a4038"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#4b4845"
+   },
+   "note": "one-storey insurance office of round field stones, low gable roof",
+   "source": "KartaView 121829 (Apr 2017) 709-711",
+   "imagery_date": "2017",
+   "confidence": "high"
+  },
+  {
+   "osm": 561660902,
+   "x": -1099,
+   "z": -125,
+   "storeys": 1,
+   "type": "building",
+   "height_m": 4.3,
+   "cladding": {
+    "main": {
+     "mat": "metal",
+     "col": "#e4e4de"
+    },
+    "trim": {
+     "col": "#ecebe4"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#c9cbc8"
+   },
+   "note": "corner store in a low white metal building, red sign",
+   "source": "KartaView 2058866 (Nov 2019) 153-156",
+   "imagery_date": "2019, 2058",
+   "confidence": "high"
+  },
+  {
+   "osm": 561658513,
+   "x": -1169,
+   "z": -85,
+   "storeys": 10,
+   "type": "building",
+   "height_m": 28.5,
+   "cladding": {
+    "main": {
+     "mat": "precast",
+     "col": "#433a35"
+    },
+    "trim": {
+     "col": "#8d8069"
+    }
+   },
+   "roof": {
+    "form": "flat",
+    "col": "#6b6966"
+   },
+   "note": "ten-storey dark brown slab with cream balcony bands",
+   "source": "KartaView 2058866 (Nov 2019) 142-146; KartaView 121829 (Apr 2017) 709-714",
+   "imagery_date": "2017, 2019, 2058",
+   "confidence": "high"
+  },
+  {
+   "osm": 561658511,
+   "x": -1247,
+   "z": -84,
+   "storeys": 1,
+   "type": "building",
+   "height_m": 3.4,
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#663a2f"
+    },
+    "trim": {
+     "col": "#ece9e1"
+    }
+   },
+   "roof": {
+    "form": "hip",
+    "col": "#39393b"
+   },
+   "note": "low brick house-like office, dark hip roof, white portico",
+   "source": "KartaView 2058866 (Nov 2019) 133-137",
+   "imagery_date": "2019, 2058",
+   "confidence": "medium"
+  },
+  {
+   "osm": 561658512,
+   "x": -1257,
+   "z": -68,
+   "storeys": 1,
+   "type": "building",
+   "height_m": 3.4,
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#663a2f"
+    },
+    "trim": {
+     "col": "#ece9e1"
+    }
+   },
+   "roof": {
+    "form": "hip",
+    "col": "#39393b"
+   },
+   "note": "low brick house-like office, dark hip roof, white portico",
+   "source": "KartaView 2058866 (Nov 2019) 133-137",
+   "imagery_date": "2019, 2058",
+   "confidence": "medium"
+  },
+  {
+   "osm": 674013697,
+   "x": -1504,
+   "z": -25,
+   "storeys": 2,
+   "type": "building",
+   "height_m": 6.3,
+   "cladding": {
+    "main": {
+     "mat": "smooth",
+     "col": "#ebe9e1"
+    },
+    "trim": {
+     "col": "#4a4c4e"
+    }
+   },
+   "roof": {
+    "form": "hip",
+    "col": "#2d2d2f"
+   },
+   "note": "white two-storey cube with a low dark hip roof beside the substation",
+   "source": "KartaView 2058866 (Nov 2019) 120-122; KartaView 123831 (Apr 2017) 245",
+   "imagery_date": "2017, 2019, 2058",
+   "confidence": "high"
+  },
+  {
+   "osm": 674013137,
+   "x": -1588,
+   "z": -1,
+   "storeys": 1,
+   "type": "house",
+   "height_m": null,
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#eceae4"
+    },
+    "trim": {
+     "col": "#ecebe4"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#4a4c4e"
+   },
+   "note": "small white gabled house",
+   "source": "KartaView 2058866 (Nov 2019) 120",
+   "imagery_date": "2019, 2058",
+   "confidence": "medium"
+  },
+  {
+   "osm": 674012826,
+   "x": -1632,
+   "z": 6,
+   "storeys": 2,
+   "type": "building",
+   "height_m": 7.4,
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#6b4532"
+    },
+    "trim": {
+     "col": "#2f2723"
+    }
+   },
+   "roof": {
+    "form": "flat",
+    "col": "#6b6966"
+   },
+   "note": "brown brick office, two storeys, tall slit windows, recessed entrance with balcony",
+   "source": "KartaView 2058866 (Nov 2019) 113-118",
+   "imagery_date": "2019, 2058",
+   "confidence": "high"
+  },
+  {
+   "osm": 674013867,
+   "x": -1721,
+   "z": 31,
+   "storeys": 2,
+   "type": "building",
+   "height_m": 5.8,
+   "cladding": {
+    "main": {
+     "mat": "rib",
+     "col": "#dadad4"
+    },
+    "trim": {
+     "col": "#6d7376"
+    }
+   },
+   "roof": {
+    "form": "flat",
+    "col": "#6b6966"
+   },
+   "note": "glass repair shop: white, big overhead doors, small upper windows",
+   "source": "KartaView 2058866 (Nov 2019) 113",
+   "imagery_date": "2019, 2058",
+   "confidence": "high"
+  },
+  {
+   "osm": 674013755,
+   "x": -1891,
+   "z": 80,
+   "storeys": 1,
+   "type": "building",
+   "height_m": 4.4,
+   "cladding": {
+    "main": {
+     "mat": "metal",
+     "col": "#33383b"
+    },
+    "trim": {
+     "col": "#ecebe4"
+    }
+   },
+   "roof": {
+    "form": "flat",
+    "col": "#6b6966"
+   },
+   "note": "dark one-storey shop, round signs, front lot",
+   "source": "KartaView 121829 (Apr 2017) 750",
+   "imagery_date": "2017",
+   "confidence": "medium"
+  },
+  {
+   "osm": 674012790,
+   "x": -1949,
+   "z": 93,
+   "storeys": 1,
+   "type": "building",
+   "height_m": 4.6,
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#7a664c"
+    },
+    "trim": {
+     "col": "#ecebe4"
+    }
+   },
+   "roof": {
+    "form": "flat",
+    "col": "#6b6966"
+   },
+   "note": "long low brown brick shop building, white awnings, ramp",
+   "source": "KartaView 121829 (Apr 2017) 753; KartaView 2058866 (Nov 2019) 99",
+   "imagery_date": "2017, 2019, 2058",
+   "confidence": "high"
+  },
+  {
+   "osm": 674013351,
+   "x": -2025,
+   "z": 97,
+   "storeys": 2,
+   "type": "building",
+   "height_m": 6.4,
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#775540"
+    },
+    "trim": {
+     "col": "#3a3f42"
+    }
+   },
+   "roof": {
+    "form": "flat",
+    "col": "#6b6966"
+   },
+   "note": "two-storey brown brick office with window bands; the private school",
+   "source": "KartaView 121829 (Apr 2017) 756; KartaView 1324945 (Jan 2019) 7516",
+   "imagery_date": "2017, 2019",
+   "confidence": "high"
+  },
+  {
+   "osm": 71495423,
+   "x": -2129,
+   "z": 121,
+   "storeys": 1,
+   "type": "building",
+   "height_m": 5.6,
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#7c4b38"
+    },
+    "trim": {
+     "col": "#33383b"
+    }
+   },
+   "roof": {
+    "form": "flat",
+    "col": "#6b6966"
+   },
+   "note": "long low red-brown brick building, glass strips, spruces on the lawn",
+   "source": "KartaView 121829 (Apr 2017) 759-762; KartaView 1324945 (Jan 2019) 7510",
+   "imagery_date": "2017, 2019",
+   "confidence": "high"
+  },
+  {
+   "osm": 71495380,
+   "x": -2312,
+   "z": 167,
+   "storeys": 1,
+   "type": "building",
+   "height_m": 6,
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#98794f"
+    },
+    "trim": {
+     "col": "#3a3a38"
+    }
+   },
+   "roof": {
+    "form": "flat",
+    "col": "#6b6966"
+   },
+   "note": "bakery plant: brown and buff brick office front, then a long charcoal metal hall",
+   "source": "KartaView 121829 (Apr 2017) 762-767; KartaView 1324945 (Jan 2019) 7235-7242",
+   "imagery_date": "2017, 2019",
+   "confidence": "high"
+  },
+  {
+   "osm": 71495406,
+   "x": -2434,
+   "z": 187,
+   "storeys": 1,
+   "type": "building",
+   "height_m": 6,
+   "cladding": {
+    "main": {
+     "mat": "precast",
+     "col": "#bdb6a0"
+    },
+    "trim": {
+     "col": "#55595a"
+    }
+   },
+   "roof": {
+    "form": "flat",
+    "col": "#6b6966"
+   },
+   "note": "long low tan block with a glazed front, concrete columns and a white fascia",
+   "source": "KartaView 121829 (Apr 2017) 767-769; KartaView 1324945 (Jan 2019) 7229",
+   "imagery_date": "2017, 2019",
+   "confidence": "high"
+  },
+  {
+   "osm": 674013318,
+   "x": -2512,
+   "z": 223,
+   "storeys": 1,
+   "type": "building",
+   "height_m": 6.2,
+   "cladding": {
+    "main": {
+     "mat": "metal",
+     "col": "#2a3858"
+    },
+    "trim": {
+     "col": "#ecebe4"
+    }
+   },
+   "roof": {
+    "form": "flat",
+    "col": "#6b6966"
+   },
+   "note": "auto parts: navy metal walls, tan upper band, shop windows",
+   "source": "KartaView 121829 (Apr 2017) 771; KartaView 1324945 (Jan 2019) 7221-7225",
+   "imagery_date": "2017, 2019",
+   "confidence": "high"
+  },
+  {
+   "osm": 674012758,
+   "x": -2622,
+   "z": 268,
+   "storeys": 1,
+   "type": "building",
+   "height_m": 6.8,
+   "cladding": {
+    "main": {
+     "mat": "metal",
+     "col": "#e0e3e4"
+    },
+    "trim": {
+     "col": "#ecebe4"
+    }
+   },
+   "roof": {
+    "form": "flat",
+    "col": "#6b6966"
+   },
+   "note": "truck dealer: white and blue metal, service doors, rows of tractors in front",
+   "source": "KartaView 121829 (Apr 2017) 773-776; KartaView 1324945 (Jan 2019) 7214",
+   "imagery_date": "2017, 2019",
+   "confidence": "high"
+  },
+  {
+   "osm": 128245588,
+   "x": -3464,
+   "z": 508,
+   "name": "Moncton Wesleyan Church",
+   "storeys": 2,
+   "type": "building",
+   "height_m": 9.4,
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#85604a"
+    },
+    "trim": {
+     "col": "#3a4448"
+    }
+   },
+   "roof": {
+    "form": "flat",
+    "col": "#6b6966"
+   },
+   "note": "Wesleyan Celebration Centre: long low brown brick hall; at the east end a three-storey brick block with pale concrete strips around stacked windows",
+   "source": "KartaView 1324945 (Jan 2019) 7162-7169; builder’s page",
+   "imagery_date": "2019",
+   "confidence": "high"
+  },
+  {
+   "osm": 391116824,
+   "x": -3378,
+   "z": 486,
+   "name": "Salvation Army",
+   "storeys": 1,
+   "type": "building",
+   "height_m": 4.2,
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#66452f"
+    },
+    "trim": {
+     "col": "#3a2d24"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#443830"
+   },
+   "note": "Salvation Army: brown brick under a broad dark gable roof, trees around",
+   "source": "KartaView 1324945 (Jan 2019) 7171-7173",
+   "imagery_date": "2019",
+   "confidence": "medium"
+  },
+  {
+   "osm": 615091037,
+   "x": -4278,
+   "z": 747,
+   "name": "Nordia",
+   "storeys": 1,
+   "type": "building",
+   "height_m": 5,
+   "cladding": {
+    "main": {
+     "mat": "precast",
+     "col": "#b0a389"
+    },
+    "trim": {
+     "col": "#3f4446"
+    }
+   },
+   "roof": {
+    "form": "flat",
+    "col": "#6b6966"
+   },
+   "note": "call centre: long low tan precast building with a window band, lawn and young trees",
+   "source": "KartaView 1324945 (Jan 2019) 7112-7120",
+   "imagery_date": "2019",
+   "confidence": "high"
+  },
+  {
+   "osm": 243284121,
+   "x": -4123,
+   "z": 701,
+   "storeys": 6,
+   "type": "building",
+   "height_m": 20.5,
+   "cladding": {
+    "main": {
+     "mat": "precast",
+     "col": "#4c433b"
+    },
+    "trim": {
+     "col": "#2b2d2f"
+    }
+   },
+   "roof": {
+    "form": "flat",
+    "col": "#6b6966"
+   },
+   "note": "dark six-storey office tower among trees",
+   "source": "KartaView 1324945 (Jan 2019) 7124-7129",
+   "imagery_date": "2019",
+   "confidence": "medium"
+  },
+  {
+   "osm": 297125492,
+   "x": -1406,
+   "z": 17,
+   "name": "Wholesale Club",
+   "storeys": 1,
+   "type": "building",
+   "height_m": 6.6,
+   "cladding": {
+    "main": {
+     "mat": "metal",
+     "col": "#e3e4e0"
+    },
+    "trim": {
+     "col": "#ecebe4"
+    }
+   },
+   "roof": {
+    "form": "flat",
+    "col": "#6b6966"
+   },
+   "note": "wholesale grocer: white block, blue band over a long strip of windows, shrubs and trees on the lawn",
+   "source": "KartaView 123831 (Apr 2017) 248-249; KartaView 121829 (Apr 2017) 727",
+   "imagery_date": "2017",
+   "confidence": "high"
+  },
+  {
+   "osm": 674105642,
+   "x": -1470,
+   "z": 22,
+   "storeys": 1,
+   "type": "building",
+   "height_m": 5.4,
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#6e392b"
+    },
+    "trim": {
+     "col": "#2f2a28"
+    }
+   },
+   "roof": {
+    "form": "flat",
+    "col": "#6b6966"
+   },
+   "note": "low red-brown brick building, one tall yellow sign strip, small shop at the corner",
+   "source": "KartaView 123831 (Apr 2017) 248; KartaView 121829 (Apr 2017) 732",
+   "imagery_date": "2017",
+   "confidence": "high"
+  },
+  {
+   "osm": 674012801,
+   "x": -1526,
+   "z": 37,
+   "storeys": 2,
+   "type": "building",
+   "height_m": 6,
+   "cladding": {
+    "main": {
+     "mat": "metal",
+     "col": "#26352e"
+    },
+    "trim": {
+     "col": "#eceae2"
+    }
+   },
+   "roof": {
+    "form": "flat",
+    "col": "#6b6966"
+   },
+   "note": "pharmacy: very dark green two-storey box, row of white windows, green lettering, front lot, billboard behind",
+   "source": "KartaView 2058866 (Nov 2019) 120-122; KartaView 123831 (Apr 2017) 245",
+   "imagery_date": "2017, 2019, 2058",
+   "confidence": "high"
+  },
+  {
+   "osm": 674013193,
+   "x": -1886,
+   "z": 138,
+   "storeys": 3,
+   "type": "building",
+   "height_m": 8.6,
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#84462f"
+    },
+    "trim": {
+     "col": "#e6e5df"
+    }
+   },
+   "roof": {
+    "form": "flat",
+    "col": "#6b6966"
+   },
+   "note": "three-storey red brick walk-up, flat roof, white sliders in pairs",
+   "source": "KartaView 123831 (Apr 2017) 233-234; KartaView 2058866 (Nov 2019) 99",
+   "imagery_date": "2017, 2019, 2058",
+   "confidence": "high"
+  },
+  {
+   "osm": 674012751,
+   "x": -1850,
+   "z": 136,
+   "storeys": 3,
+   "type": "building",
+   "height_m": 8.6,
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#84462f"
+    },
+    "trim": {
+     "col": "#e6e5df"
+    }
+   },
+   "roof": {
+    "form": "flat",
+    "col": "#6b6966"
+   },
+   "note": "three-storey red brick walk-up, flat roof, white sliders in pairs",
+   "source": "KartaView 123831 (Apr 2017) 233-234; KartaView 2058866 (Nov 2019) 99",
+   "imagery_date": "2017, 2019, 2058",
+   "confidence": "high"
+  },
+  {
+   "osm": 674012658,
+   "x": -1925,
+   "z": 155,
+   "storeys": 3,
+   "type": "building",
+   "height_m": 7.6,
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#773f30"
+    },
+    "trim": {
+     "col": "#e6e5df"
+    }
+   },
+   "roof": {
+    "form": "hip",
+    "col": "#5b463c"
+   },
+   "note": "three-storey red brick walk-up, very low brown hip roof with white eaves",
+   "source": "KartaView 123831 (Apr 2017) 233; KartaView 2058866 (Nov 2019) 99",
+   "imagery_date": "2017, 2019, 2058",
+   "confidence": "high"
+  },
+  {
+   "osm": 674013559,
+   "x": -1967,
+   "z": 168,
+   "storeys": 3,
+   "type": "building",
+   "height_m": 7.6,
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#773f30"
+    },
+    "trim": {
+     "col": "#e6e5df"
+    }
+   },
+   "roof": {
+    "form": "hip",
+    "col": "#5b463c"
+   },
+   "note": "three-storey red brick walk-up, very low brown hip roof with white eaves",
+   "source": "KartaView 123831 (Apr 2017) 233; KartaView 2058866 (Nov 2019) 99",
+   "imagery_date": "2017, 2019, 2058",
+   "confidence": "high"
+  },
+  {
+   "osm": 674013337,
+   "x": -2002,
+   "z": 178,
+   "storeys": 3,
+   "type": "building",
+   "height_m": 7.6,
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#773f30"
+    },
+    "trim": {
+     "col": "#e6e5df"
+    }
+   },
+   "roof": {
+    "form": "hip",
+    "col": "#5b463c"
+   },
+   "note": "three-storey red brick walk-up, very low brown hip roof with white eaves",
+   "source": "KartaView 123831 (Apr 2017) 233; KartaView 2058866 (Nov 2019) 99",
+   "imagery_date": "2017, 2019, 2058",
+   "confidence": "high"
+  },
+  {
+   "osm": 674013778,
+   "x": -2022,
+   "z": 201,
+   "storeys": 1,
+   "type": "building",
+   "height_m": 4.2,
+   "cladding": {
+    "main": {
+     "mat": "smooth",
+     "col": "#c9c0a4"
+    },
+    "trim": {
+     "col": "#ecebe4"
+    }
+   },
+   "roof": {
+    "form": "flat",
+    "col": "#6b6966"
+   },
+   "note": "cream strip of small shops with a slim pylon",
+   "source": "KartaView 121829 (Apr 2017) 756; KartaView 1324945 (Jan 2019) 7516",
+   "imagery_date": "2017, 2019",
+   "confidence": "high"
+  },
+  {
+   "osm": 391116831,
+   "x": -2093,
+   "z": 226,
+   "name": "Hillcrest School",
+   "storeys": 1,
+   "type": "building",
+   "height_m": 4.7,
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#86523d"
+    },
+    "trim": {
+     "col": "#e4e2da"
+    }
+   },
+   "roof": {
+    "form": "flat",
+    "col": "#6b6966"
+   },
+   "note": "Hillcrest School: one storey of brick, wide windows, blue panels, lawn with big trees",
+   "source": "KartaView 1324945 (Jan 2019) 7510-7513",
+   "imagery_date": "2019",
+   "confidence": "medium"
+  },
+  {
+   "osm": 123535296,
+   "x": -2229,
+   "z": 251,
+   "name": "Circle K",
+   "storeys": 1,
+   "type": "building",
+   "height_m": 4,
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#86674b"
+    },
+    "trim": {
+     "col": "#ecebe4"
+    }
+   },
+   "roof": {
+    "form": "flat",
+    "col": "#6b6966"
+   },
+   "note": "gas station shop, brown brick, red band, canopy and price pylon",
+   "source": "KartaView 1324945 (Jan 2019) 7238-7242; KartaView 121829 (Apr 2017) 764",
+   "imagery_date": "2017, 2019",
+   "confidence": "high"
+  },
+  {
+   "osm": 391116828,
+   "x": -2308,
+   "z": 277,
+   "name": "Codiac Cafe",
+   "storeys": 1,
+   "type": "building",
+   "height_m": 4.4,
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#a78456"
+    },
+    "trim": {
+     "col": "#ecebe4"
+    }
+   },
+   "roof": {
+    "form": "flat",
+    "col": "#6b6966"
+   },
+   "note": "buff brick shops with a dark band and a taller sign block",
+   "source": "KartaView 1324945 (Jan 2019) 7235",
+   "imagery_date": "2019",
+   "confidence": "high"
+  },
+  {
+   "osm": 391116829,
+   "x": -2356,
+   "z": 301,
+   "name": "Dulux Paints",
+   "storeys": 1,
+   "type": "building",
+   "height_m": 5,
+   "cladding": {
+    "main": {
+     "mat": "metal",
+     "col": "#3a4654"
+    },
+    "trim": {
+     "col": "#ecebe4"
+    }
+   },
+   "roof": {
+    "form": "flat",
+    "col": "#6b6966"
+   },
+   "note": "paint store, dark blue-grey metal",
+   "source": "KartaView 1324945 (Jan 2019) 7232-7235",
+   "imagery_date": "2019",
+   "confidence": "medium"
+  },
+  {
+   "osm": 391116830,
+   "x": -2414,
+   "z": 306,
+   "name": "Pomodori Pizzeria",
+   "storeys": 1,
+   "type": "building",
+   "height_m": 5.2,
+   "cladding": {
+    "main": {
+     "mat": "metal",
+     "col": "#bcc1c3"
+    },
+    "trim": {
+     "col": "#ecebe4"
+    }
+   },
+   "roof": {
+    "form": "flat",
+    "col": "#6b6966"
+   },
+   "note": "pizzeria: grey and white metal boxes with a blue-black middle, steel frames",
+   "source": "KartaView 1324945 (Jan 2019) 7229",
+   "imagery_date": "2019",
+   "confidence": "high"
+  },
+  {
+   "osm": 391116827,
+   "x": -2452,
+   "z": 343,
+   "name": "Terra Verde",
+   "storeys": 1,
+   "type": "building",
+   "height_m": 5,
+   "cladding": {
+    "main": {
+     "mat": "metal",
+     "col": "#8f9597"
+    },
+    "trim": {
+     "col": "#ecebe4"
+    }
+   },
+   "roof": {
+    "form": "flat",
+    "col": "#6b6966"
+   },
+   "note": "row of shops in grey boxes with dark red and dark green fronts between",
+   "source": "KartaView 1324945 (Jan 2019) 7225",
+   "imagery_date": "2019",
+   "confidence": "high"
+  },
+  {
+   "osm": 185850258,
+   "x": -2511,
+   "z": 344,
+   "name": "Tim Hortons",
+   "storeys": 1,
+   "type": "building",
+   "height_m": 4.2,
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#583e32"
+    },
+    "trim": {
+     "col": "#ecebe4"
+    }
+   },
+   "roof": {
+    "form": "flat",
+    "col": "#6b6966"
+   },
+   "note": "coffee shop, brown brick, pylon with red top and yellow panels",
+   "source": "KartaView 1324945 (Jan 2019) 7221",
+   "imagery_date": "2019",
+   "confidence": "high"
+  },
+  {
+   "osm": 71495382,
+   "x": -2593,
+   "z": 383,
+   "storeys": 1,
+   "type": "building",
+   "height_m": 4.6,
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#685747"
+    },
+    "trim": {
+     "col": "#3a3a38"
+    }
+   },
+   "roof": {
+    "form": "flat",
+    "col": "#6b6966"
+   },
+   "note": "low brown building hidden by a grove of tall pines",
+   "source": "KartaView 1324945 (Jan 2019) 7214-7217",
+   "imagery_date": "2019",
+   "confidence": "medium"
+  },
+  {
+   "osm": 123535293,
+   "x": -2698,
+   "z": 409,
+   "name": "St. George Boulevard Station # 2",
+   "storeys": 1,
+   "type": "building",
+   "height_m": 5.6,
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#bb9f63"
+    },
+    "trim": {
+     "col": "#ecebe4"
+    }
+   },
+   "roof": {
+    "form": "flat",
+    "col": "#6b6966"
+   },
+   "note": "fire station: yellow-tan brick, hose tower, red doors",
+   "source": "KartaView 1324945 (Jan 2019) 7204",
+   "imagery_date": "2019",
+   "confidence": "high"
+  },
+  {
+   "osm": 674013569,
+   "x": -2987,
+   "z": 477,
+   "storeys": 4,
+   "type": "building",
+   "height_m": 13.2,
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#574d46"
+    },
+    "trim": {
+     "col": "#e6e5df"
+    }
+   },
+   "roof": {
+    "form": "flat",
+    "col": "#6b6966"
+   },
+   "note": "dark brown four-storey apartments near Dickson Boulevard",
+   "source": "KartaView 1324945 (Jan 2019) 7189",
+   "imagery_date": "2019",
+   "confidence": "medium"
+  },
+  {
+   "osm": 71075028,
+   "x": -3316,
+   "z": 643,
+   "name": "Peoples Park Tower",
+   "storeys": 7,
+   "type": "building",
+   "height_m": 20,
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#743829"
+    },
+    "trim": {
+     "col": "#e6e5df"
+    }
+   },
+   "roof": {
+    "form": "flat",
+    "col": "#6b6966"
+   },
+   "note": "Peoples Park Tower: seven-storey red-brown brick slab bent round its lot, white-edged recessed balconies",
+   "source": "KartaView 1324945 (Jan 2019) 7169-7173",
+   "imagery_date": "2019",
+   "confidence": "high"
+  },
+  {
+   "osm": 391116825,
+   "x": -3424,
+   "z": 600,
+   "name": "K94.5",
+   "storeys": 1,
+   "type": "building",
+   "height_m": 4.2,
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#66392d"
+    },
+    "trim": {
+     "col": "#2b2d2f"
+    }
+   },
+   "roof": {
+    "form": "flat",
+    "col": "#6b6966"
+   },
+   "note": "radio station: low dark red brick, window band",
+   "source": "KartaView 1324945 (Jan 2019) 7166-7169",
+   "imagery_date": "2019",
+   "confidence": "high"
+  },
+  {
+   "osm": 391116826,
+   "x": -3500,
+   "z": 623,
+   "name": "Wawanesa Insurance",
+   "storeys": 2,
+   "type": "building",
+   "height_m": 6.8,
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#5a3227"
+    },
+    "trim": {
+     "col": "#2b2d2f"
+    }
+   },
+   "roof": {
+    "form": "flat",
+    "col": "#6b6966"
+   },
+   "note": "insurance office: two storeys of dark red brick with window bands, blue sign on the lawn",
+   "source": "KartaView 1324945 (Jan 2019) 7162-7166",
+   "imagery_date": "2019",
+   "confidence": "high"
+  },
+  {
+   "osm": 615091040,
+   "x": -4265,
+   "z": 884,
+   "storeys": 1,
+   "type": "building",
+   "height_m": 5.8,
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#70412d"
+    },
+    "trim": {
+     "col": "#ecebe4"
+    }
+   },
+   "roof": {
+    "form": "flat",
+    "col": "#6b6966"
+   },
+   "note": "brick building with a dark green metal roof band, glass entrance, stone-clad pylon",
+   "source": "KartaView 1324945 (Jan 2019) 7112-7120",
+   "imagery_date": "2019",
+   "confidence": "high"
+  },
+  {
+   "osm": 243284118,
+   "x": -4123,
+   "z": 871,
+   "storeys": 2,
+   "type": "building",
+   "height_m": 7.6,
+   "cladding": {
+    "main": {
+     "mat": "metal",
+     "col": "#484f53"
+    },
+    "trim": {
+     "col": "#8f979a"
+    }
+   },
+   "roof": {
+    "form": "flat",
+    "col": "#6b6966"
+   },
+   "note": "very large dark grey metal building with a window band",
+   "source": "KartaView 1324945 (Jan 2019) 7124-7129",
+   "imagery_date": "2019",
+   "confidence": "medium"
+  },
+  {
+   "osm": 243284115,
+   "x": -3985,
+   "z": 808,
+   "storeys": 3,
+   "type": "building",
+   "height_m": 10,
+   "cladding": {
+    "main": {
+     "mat": "metal",
+     "col": "#6b7276"
+    },
+    "trim": {
+     "col": "#3a3f42"
+    }
+   },
+   "roof": {
+    "form": "flat",
+    "col": "#6b6966"
+   },
+   "note": "three-storey office behind trees",
+   "source": "KartaView 1324945 (Jan 2019) 7133-7137",
+   "imagery_date": "2019",
+   "confidence": "low"
+  },
+  {
+   "osm": 615091038,
+   "x": -4442,
+   "z": 913,
+   "storeys": 1,
+   "type": "building",
+   "height_m": 8.6,
+   "cladding": {
+    "main": {
+     "mat": "rib",
+     "col": "#88826f"
+    },
+    "trim": {
+     "col": "#ecebe4"
+    }
+   },
+   "roof": {
+    "form": "flat",
+    "col": "#6b6966"
+   },
+   "note": "plumbing wholesaler at Edinburgh Drive: tall ribbed grey-brown metal building with a stepped top, blank walls, white sign",
+   "source": "KartaView 1324945 (Jan 2019) 7105",
+   "imagery_date": "2019",
+   "confidence": "high"
+  },
+  {
+   "osm": 71075014,
+   "x": -4619,
+   "z": 823,
+   "storeys": 1,
+   "type": "building",
+   "height_m": 7.6,
+   "cladding": {
+    "main": {
+     "mat": "metal",
+     "col": "#a7a8a2"
+    },
+    "trim": {
+     "col": "#ecebe4"
+    }
+   },
+   "roof": {
+    "form": "flat",
+    "col": "#6b6966"
+   },
+   "note": "very large plain industrial building; not seen, form from the map",
+   "source": "OSM footprint",
+   "imagery_date": "undated",
+   "confidence": "low"
+  },
+  {
+   "osm": 559772676,
+   "x": -554,
+   "z": -285,
+   "name": "Highfield Baptist Church",
+   "storeys": 3,
+   "type": "church",
+   "height_m": null,
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#8f3f2c"
+    },
+    "trim": {
+     "col": "#ecebe4"
+    }
+   },
+   "roof": {
+    "form": "flat",
+    "col": "#6b6966"
+   },
+   "note": "orange-red brick church of 1922, cream stone quoins, square corner tower with paired round-arched windows, two street gables with great arched windows, 1953 three-storey hall with two gabled porches",
+   "source": "KartaView 2058866 (Nov 2019) 198-202; KartaView 123831 (Apr 2017) 308; KartaView 121431 (Apr 2017) 887; historicplaces.ca 5554; waymarking.com WMQZ6E",
+   "imagery_date": "2017, 2019, 2058",
+   "confidence": "high"
+  },
+  {
+   "osm": 674013092,
+   "x": -1800,
+   "z": 120,
+   "storeys": 1,
+   "type": "church",
+   "height_m": null,
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#8a4632"
+    },
+    "trim": {
+     "col": "#ecebe4"
+    }
+   },
+   "roof": {
+    "form": "flat",
+    "col": "#6b6966"
+   },
+   "note": "low 1960s brick church, wide west gable with one tall white-mullioned window, red doors, brown roof",
+   "source": "KartaView 123831 (Apr 2017) 236-237",
+   "imagery_date": "2017",
+   "confidence": "high"
+  },
+  {
+   "osm": 297301148,
+   "x": -2698,
+   "z": 326,
+   "storeys": 1,
+   "type": "park pavilion",
+   "height_m": null,
+   "cladding": {
+    "main": {
+     "mat": "logs",
+     "col": "#5a4632"
+    },
+    "trim": {
+     "col": "#ecebe4"
+    }
+   },
+   "roof": {
+    "form": "flat",
+    "col": "#6b6966"
+   },
+   "note": "open log pavilion with dark hip roof at the park entrance; beside it a CF-100 jet on a pedestal, a Sherman tank and a ship’s anchor",
+   "source": "KartaView 121829 (Apr 2017) 780; KartaView 1324945 (Jan 2019) 7207-7211; unb.ca military heritage page",
+   "imagery_date": "2017, 2019",
+   "confidence": "high"
+  },
+  {
+   "osm": 71495376,
+   "x": -282,
+   "z": -333,
+   "name": "Notre-Dame De L'Assomption Cathedral",
+   "storeys": 1,
+   "type": "church",
+   "height_m": null,
+   "cladding": {
+    "main": {
+     "mat": "stone",
+     "col": "#7b694a"
+    },
+    "trim": {
+     "col": "#ecebe4"
+    }
+   },
+   "roof": {
+    "form": "flat",
+    "col": "#6b6966"
+   },
+   "note": "cathedral of 1939-40: olive-brown Shediac sandstone gone black in patches, lighter dressed stone round the three doors, paired round-headed aisle windows, copper eaves gone green, brown spire",
+   "source": "KartaView 123831 (Apr 2017) 315-318; KartaView 2058866 (Nov 2019) 212-214; Parks Canada 15415; waymarking.com WMPQPT",
+   "imagery_date": "2017, 2019, 2058",
+   "confidence": "high"
+  },
+  {
+   "osm": 1583389111,
+   "x": 474,
+   "z": -681,
+   "name": "Maison-Mère",
+   "storeys": 4,
+   "type": "convent",
+   "height_m": null,
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#95513c"
+    },
+    "trim": {
+     "col": "#ecebe4"
+    }
+   },
+   "roof": {
+    "form": "flat",
+    "col": "#6b6966"
+   },
+   "note": "convent range of red-brown brick on a rubble base, dark hip roofs, arched windows (already modelled)",
+   "source": "KartaView 123831 (Apr 2017) 358-363",
+   "imagery_date": "2017",
+   "confidence": "high"
+  },
+  {
+   "osm": 360439407,
+   "x": -337,
+   "z": -341,
+   "name": "Commerce House",
+   "storeys": 5,
+   "type": "building",
+   "height_m": 18,
+   "cladding": {
+    "main": {
+     "mat": "precast",
+     "col": "#978d79"
+    },
+    "trim": {
+     "col": "#4a4640"
+    }
+   },
+   "roof": {
+    "form": "flat",
+    "col": "#6b6966"
+   },
+   "note": "Commerce House: five storeys of grey-tan concrete, window bands, green copper roof edge and shop canopy, white letters; concrete planters on the sidewalk",
+   "source": "KartaView 123831 (Apr 2017) 315-317; KartaView 2058866 (Nov 2019) 210-212",
+   "imagery_date": "2017, 2019, 2058",
+   "confidence": "high"
+  }
+ ],
+ "street": {
+  "lanes": "x 487..-95: 2 lanes, about 9.8 m, one yellow line. x -95..-1210: 2 lanes with marked parking bays on both sides, about 12 m. x -1210..-1345: 4 lanes. Boulevard: 4 lanes and one yellow line, 14 m to Woodland Drive (x -1917), then 16 m with a painted 1.5 m shoulder on both sides",
+  "sidewalks": "both sides, against the kerb, east of Vaughan Harvey Boulevard; on the boulevard behind a grass verge",
+  "poles": "crossarm line with street lamps at the kerb: south side x 487..36, NORTH side x 36..-345, south side from x -345 west to the end; on the boulevard a second row of lamp poles with low wires on the north side",
+  "rail": "level crossing with gates and an overhead gantry just west of Church Street, about x -105",
+  "bridge": "Wheeler Boulevard crosses above at x -3770..-3880 on concrete beams, grass banks",
+  "trees": "few street trees; big old maples at Ivan’s corner, Capitol Avenue (south), Fairview Drive; pines at x -2570..-2640 south; woods both sides x -2870..-3300",
+  "unseen_houses": {
+   "count": 82,
+   "colours": {
+    "ebe9e2": 34,
+    "d9d9d3": 14,
+    "9b9d99": 12,
+    "c8bfa7": 12,
+    "e2cda2": 6,
+    "8b7a55": 5,
+    "2c553d": 5,
+    "6f8a9c": 4,
+    "7a3a2c": 5,
+    "a19a88": 3
+   },
+   "forms": "tall gabled 45, hip 25, low with steep roof 30"
+  }
+ }
+}

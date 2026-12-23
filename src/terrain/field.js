@@ -1,10 +1,16 @@
 // The ground, defined on a 1 m lattice. Every rendered triangle near the rider and every heightAt/groundAt answer comes from
 // these same lattice values, so wheels touch exactly what is drawn. Values are computed lazily and cached in 16 m tiles.
+import { LEAN } from '../core/lean.js';
 import { Hash, STREET, SERVICE, RAIL, smooth } from './net.js';
 import { fixDrives } from '../core/survey-roads.js';
 import { fixHildDrives } from '../core/hildegard.js';
 import { fixMapleDrives } from '../core/maplehurst.js';
 import { mtn, tOf, onMtn, MTN_LOTS } from '../core/mountain.js';
+import { LEW_LOTS } from '../core/lewisville.js';
+import { MCL_LOTS } from '../core/mclaughlin.js';
+import { MIL_LOTS } from '../core/millennium.js';
+import { STG_LOTS } from '../core/stgeorge.js';
+import { ELM_LOTS } from '../core/elmwood.js';
 export const G = 0, K = 1, FS = 2, FA = 3, FB = 4, P = 5, U = 6, KF = 7, S = 8, W0 = 9, WY = 13, RI = 14, HW = 15, NF = 16; // ground, kerb lift, street/asphalt/ballast distance, sidewalk, paved frontage, kerbed, along-road, 4 ground weights, water level, road, half width
 export const MSW = 12.5; // paved right up to the shopfronts on the planned part of Main Street
 export const KERB = .15, SW0 = 1.3, SW1 = 2.95, PATH_LIFT = .02, NOWATER = -1000;
@@ -29,7 +35,7 @@ export function createField(data, net, raw, main) {
   // ---------- polygons whose outline matters: water, asphalt lots ----------
   const polys = [], ph = new Hash(32), add = (kind, rings, pad) => { const id = polys.length; let a = 1e9, b = 1e9, c = -1e9, d = -1e9; const E = []; for (const r of rings) for (let i = 0, n = r.length; i < n; i += 2) { const x = r[i], z = r[i + 1], x2 = r[(i + 2) % n], z2 = r[(i + 3) % n]; if (x === x2 && z === z2) continue; a = Math.min(a, x); c = Math.max(c, x); b = Math.min(b, z); d = Math.max(d, z); ph.add(x, z, x2, z2, 0, edges.length); edges.push({ id, x, z, x2, z2 }); E.push(x, z, x2, z2); } polys.push({ kind, b: [a, b, c, d], E: new Float64Array(E) }); }, edges = [];
   for (const w of raw.waters) add(0, w.map(r => r.map(v => v / 10)));
-  const lots = data.areas.filter(a => (a.t.amenity === 'parking' && !['underground', 'multi-storey', 'rooftop'].includes(a.t.parking)) || a.t.amenity === 'fuel' || a.t['area:highway'] === 'service' || (a.t.highway === 'service')); for (const a of lots) add(1, [a.p, ...(a.h || [])]); for (const p of MTN_LOTS) add(1, [p]);
+  const lots = data.areas.filter(a => (a.t.amenity === 'parking' && !['underground', 'multi-storey', 'rooftop'].includes(a.t.parking)) || a.t.amenity === 'fuel' || a.t['area:highway'] === 'service' || (a.t.highway === 'service')); for (const a of lots) add(1, [a.p, ...(a.h || [])]); for (const p of [...MTN_LOTS, ...LEW_LOTS, ...ELM_LOTS, ...MCL_LOTS, ...MIL_LOTS]) add(1, [p]); for (const p of STG_LOTS) add(1, [p]);
   const inside = (p, x, z) => { let c = false; const E = p.E; for (let i = 0; i < E.length; i += 4) if ((E[i + 1] > z) !== (E[i + 3] > z) && x < (E[i + 2] - E[i]) * (z - E[i + 1]) / (E[i + 3] - E[i + 1]) + E[i]) c = !c; return c; };
   const polyCell = new Hash(256); polys.forEach((p, i) => polyCell.add(p.b[0], p.b[1], p.b[2], p.b[3], 0, i));
   // ---------- driveways, crossings, creeks, dykes ----------
@@ -42,10 +48,10 @@ export function createField(data, net, raw, main) {
   const creeks = [], ch = new Hash(32); for (const l of data.lines) { const w = l.t.waterway, k = w === 'stream' || w === 'river' ? (l.t.tunnel || l.t.layer < 0 ? 0 : 1) : w === 'ditch' || w === 'drain' ? .6 : l.t.man_made === 'dyke' ? -1 : 0; if (k) for (let i = 0; i < l.p.length - 2; i += 2) { ch.add(l.p[i], l.p[i + 1], l.p[i + 2], l.p[i + 3], 8, creeks.length); creeks.push([l.p[i], l.p[i + 1], l.p[i + 2] - l.p[i], l.p[i + 3] - l.p[i + 1], k]); } }
 
   // ---------- everything near one 16 m block ----------
-  const blocks = new Map(), SS = 12; let lastB = null, lastBK = NaN;
+  const blocks = new Map(), SS = 12, MAXB = LEAN.tier ? 1500 : 5000, MAXT = LEAN.tier ? 1100 : 3600, spare = []; let lastB = null, lastBK = NaN;
   function block(x, z) {
     const a = Math.floor(x / B), b = Math.floor(z / B), k = a * 65536 + b; if (k === lastBK) return lastB; let o = blocks.get(k);
-    if (!o) { if (blocks.size > 5000) blocks.clear(); blocks.set(k, o = make(a * B, b * B)); } lastB = o; lastBK = k; return o;
+    if (!o) { if (blocks.size > MAXB) blocks.clear(); blocks.set(k, o = make(a * B, b * B)); } lastB = o; lastBK = k; return o;
   }
   function make(x0, z0) {
     const x1 = x0 + B, z1 = z0 + B, sg = [], sm = [], idx = [], far = (q, p) => { const lx = Math.min(q.ax, q.ax + q.dx), hx = Math.max(q.ax, q.ax + q.dx), lz = Math.min(q.az, q.az + q.dz), hz = Math.max(q.az, q.az + q.dz); return lx > x1 + p || hx < x0 - p || lz > z1 + p || hz < z0 - p; };
@@ -101,13 +107,13 @@ export function createField(data, net, raw, main) {
 
   const crossing = (x, z) => { const sg = block(x, z).sg; let m = 60; for (let i = 0; i < sg.length; i += SS) if (sg[i + 7] !== RAIL) m = Math.min(m, segD(x, z, sg[i], sg[i + 1], sg[i + 2], sg[i + 3]) - sg[i + 5]); return m; };
   // ---------- lattice cache ----------
-  const tiles = new Map(); let lt = null, lk = NaN; const tmp = new Float64Array(NF);
+  const tiles = new Map(); let lt = null, lk = NaN, q3 = { A: null }; const tmp = new Float64Array(NF);
   function vertex(ix, iz) { // -> [tile array, offset] via this.A/this.o
-    const a = ix >> 4, b = iz >> 4, k = a * 65536 + b; if (k !== lk) { lt = tiles.get(k); if (!lt) { if (tiles.size > 3600) { let n = 0; for (const q of tiles.keys()) { tiles.delete(q); if (++n > 900) break; } } lt = new Float32Array(256 * NF); lt.fill(NaN); tiles.set(k, lt); } lk = k; }
+    const a = ix >> 4, b = iz >> 4, k = a * 65536 + b; if (k !== lk) { lt = tiles.get(k); if (!lt) { if (tiles.size > MAXT) { let n = 0; for (const [q, v] of tiles) { tiles.delete(q); if (v !== q3.A && v !== q3.B && v !== q3.C && v !== F.A) spare.push(v); if (++n > MAXT / 4) break; } } lt = spare.pop() || new Float32Array(256 * NF); lt.fill(NaN); tiles.set(k, lt); } lk = k; }
     const o = ((iz & 15) * 16 + (ix & 15)) * NF; if (lt[o] !== lt[o]) { evaluate(ix, iz, tmp, true); lt.set(tmp, o); } F.A = lt; return o;
   }
   const F = { A: null, crossing, vertex, evaluate, terrain, roadH, block, polys, lots, drives, paths, pth, ramps, terrainGrid: T, inside, segD, tiles, lc, g10, wl, run };
-  const q = { y: 0, fs: 0, a: 0, b: 0, c: 0, A: null, B: null, C: null, wa: 0, wb: 0, wc: 0, nx: 0, nz: 0 };
+  const q = q3 = { y: 0, fs: 0, a: 0, b: 0, c: 0, A: null, B: null, C: null, wa: 0, wb: 0, wc: 0, nx: 0, nz: 0 };
   F.probe = (x, z) => { const ix = Math.floor(x), iz = Math.floor(z), u = x - ix, v = z - iz; let a, b, c, wa, wb, wc;
     if (u + v <= 1) { a = vertex(ix, iz); q.A = F.A; b = vertex(ix + 1, iz); q.B = F.A; c = vertex(ix, iz + 1); q.C = F.A; wa = 1 - u - v; wb = u; wc = v; } else { a = vertex(ix + 1, iz + 1); q.A = F.A; b = vertex(ix, iz + 1); q.B = F.A; c = vertex(ix + 1, iz); q.C = F.A; wa = u + v - 1; wb = 1 - u; wc = 1 - v; }
     q.a = a; q.b = b; q.c = c; q.wa = wa; q.wb = wb; q.wc = wc; const s = u + v <= 1 ? 1 : -1, g0 = q.A[a], g1 = q.B[b], g2 = q.C[c]; q.fs = q.A[a + FS] * wa + q.B[b + FS] * wb + q.C[c + FS] * wc; q.y = g0 * wa + g1 * wb + g2 * wc; q.k = 0; if (q.fs >= 0) { q.k = q.A[a + K] * wa + q.B[b + K] * wb + q.C[c + K] * wc; q.y += q.k; } q.nx = -(g1 - g0) * s; q.nz = -(g2 - g0) * s; return q; };

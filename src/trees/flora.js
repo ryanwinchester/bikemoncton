@@ -20,7 +20,7 @@ export function createFlora(ctx) {
   const m4 = new THREE.Matrix4(), col = new THREE.Vector4(); for (const [b, id] of [[batch, 0], [under, 0]]) { b.setMatrixAt(b.addInstance(id), m4); b.setColorAt(0, col.set(1, 1, 1, 1)); b.setVisibleAt(0, false); scene.add(b); } const used = [1, 1];
 
   // impostor atlas
-  const T = low ? 128 : 256, W = COLS * T, H = ROWS * T, mk = c => { const r = new THREE.WebGLRenderTarget(W, H, { generateMipmaps: true, minFilter: THREE.LinearMipmapLinearFilter, magFilter: THREE.LinearFilter, depthBuffer: true, colorSpace: THREE.NoColorSpace }); r.texture.anisotropy = 1; return r; }, ra = mk(), rn = mk();
+  const T = low ? 96 : 256, W = COLS * T, H = ROWS * T, mk = c => { const r = new THREE.WebGLRenderTarget(W, H, { generateMipmaps: true, minFilter: THREE.LinearMipmapLinearFilter, magFilter: THREE.LinearFilter, depthBuffer: true, colorSpace: THREE.NoColorSpace }); r.texture.anisotropy = 1; return r; }, ra = mk(), rn = mk();
   const cap = captureMaterial(), cs = new THREE.Scene(), cam = new THREE.OrthographicCamera(-1, 1, 1, 0, .1, 400), mesh = new THREE.Mesh(geos[0][0], cap); mesh.frustumCulled = false; cs.add(mesh); const slots = [];
   const old = { rt: renderer.getRenderTarget(), ac: renderer.autoClear, cc: renderer.getClearColor(new THREE.Color()), ca: renderer.getClearAlpha(), sh: renderer.shadowMap.enabled }; renderer.autoClear = false; renderer.shadowMap.enabled = false;
   const shoot = (geo, t, wide, side, ang) => { mesh.geometry = geo; cam.left = -side * wide / 2; cam.right = side * wide / 2; cam.top = side; cam.bottom = 0; cam.position.set(Math.sin(ang) * 200, 0, Math.cos(ang) * 200); cam.rotation.set(0, ang, 0); cam.updateProjectionMatrix(); cap.uniforms.uAng.value = ang;
@@ -34,7 +34,7 @@ export function createFlora(ctx) {
   if (tile > COLS * 8) console.error('[trees] atlas full', tile);
   for (const rt of [ra, rn]) rt.scissorTest = false; drawStands(ctx, VARIANTS, cap, ra, rn, T, COLS * 8, slots); for (const rt of [ra, rn]) rt.scissorTest = false; renderer.setRenderTarget(old.rt); renderer.autoClear = old.ac; renderer.setClearColor(old.cc, old.ca); renderer.shadowMap.enabled = old.sh;
   U.uAtlas.value = ra.texture; U.uAtlasN.value = rn.texture; U.uAtlasSize.value.set(W, H); U.uSlot.value = slots;
-  const impMat = impostorMaterial(COLS, ROWS, slots.length); for (const v of VARIANTS) v.g = null;
+  const impMat = impostorMaterial(COLS, ROWS, slots.length); for (const v of VARIANTS) v.g = null; for (const rt of [ra, rn]) { const p = renderer.properties.get(rt); if (p.__webglDepthbuffer) { renderer.getContext().deleteRenderbuffer(p.__webglDepthbuffer); p.__webglDepthbuffer = null; } } // drawn once: the depth buffers are not needed again
   const quad = new THREE.BufferGeometry(); quad.setAttribute('position', new THREE.Float32BufferAttribute([-1, 0, 0, 1, 0, 0, 1, 1, 0, -1, 1, 0], 3)); quad.setAttribute('normal', new THREE.Float32BufferAttribute([0, 1, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0], 3)); quad.setIndex([0, 1, 2, 0, 2, 3]);
 
   // items: Float32Array, STRIDE per plant: x y z scale yaw variant r g b lodScale rank shade

@@ -3,6 +3,7 @@ import { loadData } from './core/data.js';
 import { createSky } from './core/sky.js';
 import { createPost } from './core/post.js';
 import { createGame } from './core/game.js';
+import { LEAN, detect, watch } from './core/lean.js';
 import { ChunkStream } from './core/chunks.js';
 const q = new URLSearchParams(location.search), shot = q.has('shot'), num = (k, d) => q.has(k) ? +q.get(k) : d;
 const canvas = document.getElementById('view');
@@ -10,7 +11,7 @@ const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, powerPrefere
 renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFShadowMap; renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = .76;
 const scene = new THREE.Scene(), camera = new THREE.PerspectiveCamera(62, 1, .15, 9000);
 const ctx = { THREE, scene, camera, renderer, quality: q.get('q') || (matchMedia('(pointer:coarse)').matches ? 'low' : 'high'), time: { value: 0 }, player: { pos: new THREE.Vector3(num('x', 0), 0, num('z', 0)), heading: 0, speed: 0 }, shot };
-window.__ctx = ctx; ctx.errors = [];
+window.__ctx = ctx; detect(ctx.quality === 'low' && !shot);  if (shot && ctx.quality === 'low') LEAN.tier = 1; ctx.errors = [];
 let sharp = 1; // render resolution, lowered automatically when frames run long
 function size() { const w = innerWidth, h = innerHeight; renderer.setPixelRatio(shot ? 1 : Math.min(devicePixelRatio, ctx.quality === 'low' ? 1 : 1.5) * sharp); renderer.setSize(w, h, false); camera.aspect = w / h; camera.updateProjectionMatrix(); }
 addEventListener('resize', size); size();
@@ -34,7 +35,7 @@ const game = ctx.game = createGame(ctx, q);
   // comes into view doesn't stall a frame. Anything added to the scene later whose materials were never drawn stays off the
   // camera's layer until its shaders have compiled in the background (a few frames), then shows as it was.
   let playing = false; // false while settling: settle compiles everything at the end instead
-  const settle = async () => { const was = playing; playing = false; try { for (const m of mods) await ctx[m].settle?.(); if (!shot) await post.compile(scene, camera); } finally { playing = was; } };
+  const settle = async () => { const was = playing; playing = false; try { for (const m of mods) { await ctx[m].settle?.(); if (LEAN.tier) await new Promise(r => setTimeout(r, 40)); } if (!shot) await post.compile(scene, camera); } finally { playing = was; } };
   if (!shot) {
     const add = THREE.Object3D.prototype.add, PENDING = 31, props = renderer.properties;
     const inScene = o => { for (let p = o; p; p = p.parent) if (p === scene) return true; return false; };
@@ -80,5 +81,6 @@ const game = ctx.game = createGame(ctx, q);
       if (ms > 21 && gpuBound && sharp > .55) sharp = Math.max(.55, sharp - .12); else if (sharp < 1 && (good > 6 || (ms > 21 && !gpuBound))) { sharp = Math.min(1, sharp + .08); good = 0; } if (sharp !== was) size();
       meter.textContent = `${Math.round(1000 / ms)} fps, ${Math.round(renderer.getPixelRatio() * 100)}% resolution, ${post.stats.calls} draws, ${(post.stats.triangles / 1e6).toFixed(1)}M triangles, CPU ${cpu.toFixed(1)} ms${gpu !== null ? `, GPU ${gpu.toFixed(1)} ms` : ''}`; }
   });
+  canvas.addEventListener('webglcontextlost', () => location.reload()); if (ctx.quality === 'low') watch(ctx); // the phone took its graphics memory back: start again, lighter
   window.__ready = true;
 })().catch(e => { console.error(e); game.fail(e); });

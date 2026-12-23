@@ -5,7 +5,7 @@ import { VARIANTS, CLUMP, STRIDE } from './flora.js';
 import { T, fbm, noise, hash2, strHash, inPoly } from './geo.js';
 import { createDepth, canopyCells, STAND, HEM } from './forest.js';
 import { eastBand, thicket, grove, STAKED, SPRUCES } from '../core/hildegard.js';
-import { treeShare } from '../core/mountain.js';
+import { treeShare as share0 } from '../core/elmwood.js'; import { lewShare } from '../core/lewisville.js'; import { milShare } from '../core/millennium.js'; const treeShare = (x, z) => Math.min(share0(x, z), lewShare(x, z), milShare(x, z) ?? 1); // Elmwood Drive, St. George Street and Mountain Road
 import { MTREES, mapleFront } from '../core/maplehurst.js';
 import { amiensLawn } from '../core/survey-roads.js';
 import { planLife } from './mainlife.js';

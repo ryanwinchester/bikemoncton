@@ -1,0 +1,2467 @@
+{
+ "area": "mclaughlin",
+ "coverage": {
+  "seen": 75,
+  "total": 204,
+  "years": "2010-2026, street pictures 2019-06/07",
+  "gaps": "KartaView passes run only from Morton Avenue to Hennessey Road; Mapillary has nothing on the road. South of Morton and north of Hennessey only buildings with photographs on web pages."
+ },
+ "buildings": [
+  {
+   "osm": 71368959,
+   "x": 66,
+   "z": -2177,
+   "name": "Sunny Brae Middle School",
+   "storeys": 2,
+   "type": "school",
+   "facades_seen": [
+    "W (Curry Street)"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#7d4030"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#c9c4b8"
+    }
+   },
+   "windows": "banks of three on both floors, upper half closed with pale panels",
+   "roof": {
+    "form": "flat, parapet",
+    "col": "#8b8984"
+   },
+   "ground_floor": "centre entrance in a taller brick bay, two pairs of white doors, lettering above",
+   "features": [
+    "flagpole"
+   ],
+   "note": "only this front was seen; which wall it is follows from the address and the longest straight wall",
+   "source": "school board directory photo (nbed.nb.ca); address 170 Curry Street",
+   "imagery_date": "winter, undated",
+   "confidence": "medium"
+  },
+  {
+   "osm": 319649476,
+   "x": -74,
+   "z": -2620,
+   "name": "Emmanuel Baptist Church",
+   "storeys": 1,
+   "type": "church",
+   "facades_seen": [
+    "W",
+    "N",
+    "E",
+    "S"
+   ],
+   "massing": "green gabled clapboard wing on Morton Avenue with a smaller gabled nose to the road, flat glazed link, gabled auditorium whose front comes forward to a point",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#64805a"
+    },
+    "auditorium": {
+     "mat": "brick",
+     "col": "#9c5a3a"
+    },
+    "front": {
+     "mat": "vertical boards",
+     "col": "#b8742f"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0f0ec"
+    }
+   },
+   "windows": "two rows of white windows along the south side of the auditorium",
+   "roof": {
+    "form": "gables",
+    "col": "#8f7653"
+   },
+   "features": [
+    "sign board on the nose, number 187 below it",
+    "blue-grey foundation at the back",
+    "brown chimney in the east gable",
+    "porch and steps from the car park in the angle"
+   ],
+   "note": "founded 1958, built 1962, enlarged 1968 and 1975",
+   "source": "Atlantic Baptist Built Heritage Project item 119 (6 photos); KartaView 1563257/174-178",
+   "imagery_date": "winter, about 2020; 2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 673253513,
+   "x": -2001,
+   "z": -5895,
+   "storeys": 2,
+   "type": "church",
+   "facades_seen": [
+    "W",
+    "S"
+   ],
+   "massing": "two crossing gables, entry porch in front with a cupola",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#f0f1ee"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "windows": "pointed windows in the west gable and the porch, plain sashes elsewhere",
+   "roof": {
+    "form": "steep gables, dark ribbed metal",
+    "col": "#23262a"
+   },
+   "features": [
+    "small louvred cupola with a copper-coloured metal spire on the porch",
+    "brown brick chimney up the middle of the south gable",
+    "white double doors under a pointed panel",
+    "sign on a brown slatted base by the road, north of the porch"
+   ],
+   "note": "Cherryfield mission house of 1888",
+   "source": "Atlantic Baptist Built Heritage Project item 124 (5 photos), 1199 McLaughlin Road",
+   "imagery_date": "winter, about 2020",
+   "confidence": "high"
+  },
+  {
+   "osm": 1119283682,
+   "x": -1092,
+   "z": -3958,
+   "storeys": 2,
+   "type": "school",
+   "facades_seen": [
+    "entrance front"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#6e3a30"
+    },
+    "panels": {
+     "mat": "metal panel",
+     "col": "#aab0b3"
+    },
+    "trim": {
+     "mat": "metal",
+     "col": "#d9dcdb"
+    }
+   },
+   "roof": {
+    "form": "flat",
+    "col": "#8b8984"
+   },
+   "ground_floor": "tan brick and a row of white glazed doors under a deep metal canopy, set back between a silver-panelled block with a dark base (left) and red-brown brick (right), tall window above",
+   "note": "École L'Odyssée. The style is certain, its place on the plan (middle of the south-west side, facing Belliveau Drive) is inferred",
+   "source": "Wikimedia Commons, Ecole Odyssee school.png (2010)",
+   "imagery_date": "2010-06",
+   "confidence": "low"
+  },
+  {
+   "osm": 1119283681,
+   "x": -1020,
+   "z": -3993,
+   "storeys": 2,
+   "type": "school",
+   "facades_seen": [],
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#6e3a30"
+    },
+    "trim": {
+     "mat": "metal",
+     "col": "#d9dcdb"
+    }
+   },
+   "roof": {
+    "form": "flat",
+    "col": "#8b8984"
+   },
+   "note": "École Le Mascaret, 610 McLaughlin: not seen, given the high school's materials; entrance towards McLaughlin guessed",
+   "source": "same picture; joined to the high school, same project of 2005",
+   "imagery_date": "2010-06",
+   "confidence": "low"
+  },
+  {
+   "osm": 319696193,
+   "x": 21,
+   "z": -2334,
+   "storeys": 1,
+   "type": "apartments",
+   "facades_seen": [
+    "E",
+    "N"
+   ],
+   "massing": "tall engine hall between two low brick wings",
+   "height_m": 5.8,
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#6e352b"
+    },
+    "hall": {
+     "mat": "ribbed metal",
+     "col": "#b9bbb5"
+    },
+    "frame": {
+     "mat": "metal",
+     "col": "#3c464c"
+    },
+    "trim": {
+     "mat": "metal",
+     "col": "#1f2325"
+    }
+   },
+   "windows": "former engine bays glazed in black frames; long low windows high up in the wings",
+   "roof": {
+    "form": "flat",
+    "col": "#8b8984"
+   },
+   "features": [
+    "grey metal block with a chimney on the roof",
+    "side doors to the car park on the north"
+   ],
+   "note": "former fire station",
+   "source": "owner's rental photos of Station 1, 132 McLaughlin Drive (padmapper.com)",
+   "imagery_date": "autumn, after 2020",
+   "confidence": "high"
+  },
+  {
+   "osm": 1417645606,
+   "x": -1,
+   "z": -2628,
+   "storeys": 6,
+   "type": "apartments",
+   "facades_seen": [
+    "drawing only"
+   ],
+   "height_m": 19.2,
+   "cladding": {
+    "main": {
+     "mat": "panel",
+     "col": "#e4e5e2"
+    },
+    "top floors": {
+     "mat": "panel",
+     "col": "#2c2b2b"
+    },
+    "centre": {
+     "mat": "brick",
+     "col": "#6e3a2e"
+    },
+    "trim": {
+     "mat": "metal",
+     "col": "#1d1f20"
+    }
+   },
+   "windows": "large square dark-framed windows",
+   "roof": {
+    "form": "flat",
+    "col": "#8b8984"
+   },
+   "features": [
+    "stacks of dark balconies"
+   ],
+   "note": "135 suites, six floors by the owner's text. A listing page showed an embedded Google picture of the site: closed, nothing taken from it",
+   "source": "owner's rendering and text (kijiji.ca, 165 McLaughlin)",
+   "imagery_date": "rendering, building let from 2025-09",
+   "confidence": "medium"
+  },
+  {
+   "osm": 309148203,
+   "x": -306,
+   "z": -2711,
+   "name": "MacArthur's Nurseries",
+   "storeys": 1,
+   "type": "store",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#2b62a0"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "several low gables",
+    "col": "#3f6f9c"
+   },
+   "facades_seen": [
+    "E"
+   ],
+   "features": [
+    "blue walls and roofs behind a wide car park",
+    "long flower bed with stone edging along the sidewalk",
+    "tall sign on two dark posts with a lit board, at the south end of the frontage"
+   ],
+   "note": "MacArthur's Nurseries: long blue store seen at 90 m only",
+   "source": "KartaView 1524305/118-122, 1563257/188",
+   "imagery_date": "2019-06",
+   "confidence": "medium"
+  },
+  {
+   "osm": 319649499,
+   "x": -107,
+   "z": -2678,
+   "storeys": 1,
+   "type": "store",
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#6b3a2e"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "flat, parapet",
+    "col": "#8b8984"
+   },
+   "facades_seen": [
+    "S",
+    "W"
+   ],
+   "ground_floor": "shopfront to the south under a deep green band with white lettering",
+   "features": [
+    "green and white price sign at the corner of Morton Avenue"
+   ],
+   "note": "Needs convenience, 99 Morton Avenue",
+   "source": "KartaView 1563257/174-178",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 556882894,
+   "x": -131,
+   "z": -2578,
+   "storeys": 1,
+   "type": "restaurant",
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#5d3a30"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "flat, parapet",
+    "col": "#8b8984"
+   },
+   "facades_seen": [
+    "E",
+    "N"
+   ],
+   "features": [
+    "tall dark green-grey corner panel standing above the brick"
+   ],
+   "note": "Subway at McLaughlin Place",
+   "source": "KartaView 1929249/115",
+   "imagery_date": "2019-06",
+   "confidence": "medium"
+  },
+  {
+   "osm": 556882893,
+   "x": -100,
+   "z": -2525,
+   "storeys": 1,
+   "type": "strip plaza",
+   "cladding": {
+    "main": {
+     "mat": "panel",
+     "col": "#b9b9b4"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "flat, parapet",
+    "col": "#8b8984"
+   },
+   "facades_seen": [
+    "N"
+   ],
+   "ground_floor": "shopfronts",
+   "note": "McLaughlin Place, 112 Morton Avenue",
+   "source": "KartaView 1929249/115,116",
+   "imagery_date": "2019-06",
+   "confidence": "medium"
+  },
+  {
+   "osm": 556882889,
+   "x": -164,
+   "z": -2507,
+   "storeys": 1,
+   "type": "strip plaza",
+   "cladding": {
+    "main": {
+     "mat": "panel",
+     "col": "#a9aaa8"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "flat, parapet",
+    "col": "#8b8984"
+   },
+   "facades_seen": [
+    "N"
+   ],
+   "ground_floor": "shopfronts between dark brick piers, taller pale entrance in the middle",
+   "features": [
+    "tall dark sign with white name panels by Morton Avenue"
+   ],
+   "source": "KartaView 1929249/116",
+   "imagery_date": "2019-06",
+   "confidence": "medium"
+  },
+  {
+   "osm": 319696196,
+   "x": -424,
+   "z": -3201,
+   "name": "A & C Convenience Store Ltd",
+   "storeys": 1,
+   "type": "store",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#e6e6e1"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "flat",
+    "col": "#8b8984"
+   },
+   "facades_seen": [
+    "W"
+   ],
+   "note": "A & C Convenience, 369 McLaughlin",
+   "source": "KartaView 1526501/30, 1563257/226-228",
+   "imagery_date": "2019-06",
+   "confidence": "medium"
+  },
+  {
+   "osm": 674022596,
+   "x": -447,
+   "z": -3197,
+   "storeys": 1,
+   "type": "fuel canopy",
+   "cladding": {
+    "main": {
+     "mat": "metal",
+     "col": "#f0f1ee"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "flat",
+    "col": "#e0e0dc"
+   },
+   "facades_seen": [
+    "W",
+    "S"
+   ],
+   "features": [
+    "white canopy with a thin red and blue edge",
+    "tall black price sign at the north end of the forecourt"
+   ],
+   "note": "Irving",
+   "source": "KartaView 1563257/226,228; 1526501/30",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 319657359,
+   "x": -58,
+   "z": -2449,
+   "storeys": 4,
+   "type": "apartments",
+   "facades_seen": [
+    "street front"
+   ],
+   "height_m": 11,
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#8a8883"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "windows": "white sashes; two stacks of white balconies, tall windows over a small gabled entrance in the middle",
+   "roof": {
+    "form": "low gable to the street",
+    "col": "#4c4a49"
+   },
+   "features": [
+    "pale lower storey half sunk in the ground"
+   ],
+   "source": "owner's photo, 150 McLaughlin (rental page)",
+   "imagery_date": "summer, undated",
+   "confidence": "high"
+  },
+  {
+   "osm": 319657365,
+   "x": 4,
+   "z": -2469,
+   "storeys": 2,
+   "type": "apartments",
+   "facades_seen": [
+    "one side"
+   ],
+   "height_m": 6.4,
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#a5a49b"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "windows": "white grid sashes",
+   "roof": {
+    "form": "hip",
+    "col": "#6b5a4b"
+   },
+   "source": "owner's photo, 145 McLaughlin (rentcafe.com)",
+   "imagery_date": "undated",
+   "confidence": "medium"
+  },
+  {
+   "osm": 319657361,
+   "x": 88,
+   "z": -2496,
+   "storeys": 4,
+   "type": "apartments",
+   "facades_seen": [
+    "car park side"
+   ],
+   "height_m": 11,
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#9d9b94"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "windows": "white sashes in pairs under small gables",
+   "roof": {
+    "form": "gable with small gables along the eaves",
+    "col": "#4c4a49"
+   },
+   "features": [
+    "stone-coloured base"
+   ],
+   "note": "which of the four blocks behind numbers 145-155 is 149 is not certain; all four are of one kind",
+   "source": "owner's photo, 149 McLaughlin (rentcafe.com)",
+   "imagery_date": "undated",
+   "confidence": "low"
+  },
+  {
+   "osm": 674022593,
+   "x": -282,
+   "z": -2824,
+   "storeys": 4,
+   "type": "apartments",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#b3ae9f"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "hip",
+    "col": "#6b665e"
+   },
+   "facades_seen": [
+    "E"
+   ],
+   "windows": "white sliders and sashes, vertical boards between them",
+   "height_m": 11,
+   "source": "KartaView 1524305/116, 1563257/196",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 674022698,
+   "x": -201,
+   "z": -2814,
+   "storeys": 3,
+   "type": "apartments",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#9c9484"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#5f5b55"
+   },
+   "facades_seen": [
+    "W",
+    "N"
+   ],
+   "windows": "white sashes",
+   "height_m": 9,
+   "features": [
+    "front gable with white trim",
+    "balconies"
+   ],
+   "source": "KartaView 1563049/164, 1563257/188",
+   "imagery_date": "2019-06",
+   "confidence": "medium"
+  },
+  {
+   "osm": 674022730,
+   "x": -339,
+   "z": -2836,
+   "storeys": 1,
+   "type": "clubhouse",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#e8e8e2"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "low gable",
+    "col": "#4a4c50"
+   },
+   "facades_seen": [
+    "corner"
+   ],
+   "features": [
+    "green awning"
+   ],
+   "source": "KartaView 1524305/114",
+   "imagery_date": "2019-06",
+   "confidence": "low"
+  },
+  {
+   "osm": 674022626,
+   "x": -331,
+   "z": -2871,
+   "storeys": 3,
+   "type": "apartments",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#5c6b7c"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#4c4e52"
+   },
+   "facades_seen": [
+    "E"
+   ],
+   "windows": "white sliders",
+   "height_m": 9,
+   "source": "KartaView 1563257/199",
+   "imagery_date": "2019-06",
+   "confidence": "low"
+  },
+  {
+   "osm": 674022702,
+   "x": -350,
+   "z": -2940,
+   "storeys": 4,
+   "type": "apartments",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#cfc4aa"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "low gable to the street",
+    "col": "#8a877f"
+   },
+   "facades_seen": [
+    "S",
+    "E"
+   ],
+   "windows": "white sashes in pairs",
+   "height_m": 11.4,
+   "features": [
+    "white band under the third floor",
+    "stack of white balconies on the street side",
+    "small entrance block with the number 300"
+   ],
+   "source": "KartaView 1563257/206, 1524305/107-109",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 674022619,
+   "x": -432,
+   "z": -3065,
+   "storeys": 3,
+   "type": "apartments",
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#a86a42"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#6a4038"
+   },
+   "facades_seen": [
+    "E",
+    "N"
+   ],
+   "windows": "white-framed, stacked in white panels",
+   "height_m": 8.6,
+   "features": [
+    "white gable end",
+    "small white porch"
+   ],
+   "source": "KartaView 1929249/71,74, 1563049/137",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 674022851,
+   "x": -441,
+   "z": -3093,
+   "storeys": 3,
+   "type": "apartments",
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#a86a42"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#6a4038"
+   },
+   "facades_seen": [
+    "N",
+    "E"
+   ],
+   "windows": "white-framed, stacked in white panels",
+   "height_m": 8.6,
+   "features": [
+    "white board fence towards the corner"
+   ],
+   "source": "KartaView 1929249/71, 1563257/221",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 674022821,
+   "x": -458,
+   "z": -3126,
+   "storeys": 4,
+   "type": "apartments",
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#8a6a45"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "low hip, white eaves",
+    "col": "#6a4438"
+   },
+   "facades_seen": [
+    "N",
+    "E"
+   ],
+   "windows": "small sliders in dark red brick panels",
+   "height_m": 11,
+   "features": [
+    "wooden balconies on the street end"
+   ],
+   "source": "KartaView 1524305/98-100",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 674022723,
+   "x": -487,
+   "z": -3120,
+   "storeys": 4,
+   "type": "apartments",
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#6e3530"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "low hip, white eaves",
+    "col": "#6a4438"
+   },
+   "facades_seen": [
+    "E"
+   ],
+   "windows": "small sliders",
+   "height_m": 11,
+   "features": [
+    "wooden balconies"
+   ],
+   "source": "KartaView 1524305/98,99",
+   "imagery_date": "2019-06",
+   "confidence": "medium"
+  },
+  {
+   "osm": 674022781,
+   "x": -529,
+   "z": -3114,
+   "storeys": 4,
+   "type": "apartments",
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#8a6a45"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "low hip, white eaves",
+    "col": "#6a4438"
+   },
+   "windows": "small sliders",
+   "height_m": 11,
+   "source": "KartaView 1524305/98",
+   "imagery_date": "2019-06",
+   "confidence": "low"
+  },
+  {
+   "osm": 674022810,
+   "x": -605,
+   "z": -3366,
+   "storeys": 4,
+   "type": "apartments",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#8d8272"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#55514b"
+   },
+   "facades_seen": [
+    "E",
+    "S",
+    "N"
+   ],
+   "windows": "white grid sashes with dark shutters",
+   "height_m": 11,
+   "features": [
+    "lowest storey of brown split block",
+    "open balconies set into the wall",
+    "single-storey entrance roof at the street"
+   ],
+   "source": "KartaView 1524305/82, 1563257/245, 1563049/111",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 674022894,
+   "x": -684,
+   "z": -3367,
+   "storeys": 4,
+   "type": "apartments",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#7d7467"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#4f4c48"
+   },
+   "facades_seen": [
+    "N"
+   ],
+   "windows": "white sashes",
+   "height_m": 11,
+   "features": [
+    "balconies"
+   ],
+   "source": "KartaView 1524305/78",
+   "imagery_date": "2019-06",
+   "confidence": "medium"
+  },
+  {
+   "osm": 674022724,
+   "x": -310,
+   "z": -3028,
+   "storeys": 1,
+   "type": "offices",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#6f7f86"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "several gables",
+    "col": "#5b6066"
+   },
+   "facades_seen": [
+    "N",
+    "W"
+   ],
+   "windows": "white grid sashes",
+   "height_m": 3.2,
+   "note": "corner of Beechwood Avenue; white eaves, porch roof on the south",
+   "source": "KartaView 1526501/44",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 674022700,
+   "x": -509,
+   "z": -3168,
+   "storeys": 1,
+   "type": "workshop",
+   "cladding": {
+    "main": {
+     "mat": "panel",
+     "col": "#a9a8a0"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "low gable",
+    "col": "#77787a"
+   },
+   "facades_seen": [
+    "E"
+   ],
+   "note": "behind the Netco Electric sign, white board fence",
+   "source": "KartaView 1563257/225,226",
+   "imagery_date": "2019-06",
+   "confidence": "medium"
+  },
+  {
+   "osm": 674022820,
+   "x": -168,
+   "z": -2744,
+   "storeys": 1,
+   "type": "hall",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#ecebe6"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "low gable",
+    "col": "#6a6b6b"
+   },
+   "facades_seen": [
+    "W",
+    "N"
+   ],
+   "windows": "sashes with dark shutters",
+   "height_m": 3.4,
+   "features": [
+    "brown chimney"
+   ],
+   "note": "a place of worship on the map; no name read",
+   "source": "KartaView 1526501/61, 1563273/171",
+   "imagery_date": "2019-06",
+   "confidence": "medium"
+  },
+  {
+   "osm": 674022653,
+   "x": -246,
+   "z": -2889,
+   "storeys": 1,
+   "type": "garage and office",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#dcdad2"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#5c5d5e"
+   },
+   "facades_seen": [
+    "W"
+   ],
+   "height_m": 4,
+   "features": [
+    "black and white sign by the road"
+   ],
+   "note": "joined to the brick bungalow north of it",
+   "source": "KartaView 1526501/55",
+   "imagery_date": "2019-06",
+   "confidence": "medium"
+  },
+  {
+   "osm": 574487717,
+   "x": -152,
+   "z": -2632,
+   "storeys": 1.5,
+   "type": "cape",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#2f62a4"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "steep gable",
+    "col": "#4b4d50"
+   },
+   "facades_seen": [
+    "E",
+    "S",
+    "N"
+   ],
+   "features": [
+    "two gabled dormers",
+    "brick chimney"
+   ],
+   "source": "KartaView 1524305/129, 1526501/68, 1563257/174",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 574487716,
+   "x": -163,
+   "z": -2648,
+   "storeys": 2,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#eceae4"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#4c4b4a"
+   },
+   "facades_seen": [
+    "E"
+   ],
+   "features": [
+    "red brick ground floor",
+    "arched hood over the door",
+    "red brick garage behind"
+   ],
+   "source": "KartaView 1524305/129",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 674022843,
+   "x": -191,
+   "z": -2700,
+   "storeys": 2,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#e4d9a8"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "steep front gable",
+    "col": "#3c4452"
+   },
+   "facades_seen": [
+    "E",
+    "N",
+    "S"
+   ],
+   "features": [
+    "navy shutters",
+    "glazed porch with steps and a dark rail",
+    "chimney"
+   ],
+   "source": "KartaView 1524305/121,122, 1563273/171",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 674022871,
+   "x": -288,
+   "z": -2849,
+   "storeys": 1.5,
+   "type": "cape",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#efefeb"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "steep gable",
+    "col": "#6b6d6e"
+   },
+   "facades_seen": [
+    "E",
+    "N"
+   ],
+   "features": [
+    "small porch"
+   ],
+   "source": "KartaView 1524305/114",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 674022751,
+   "x": -306,
+   "z": -2879,
+   "storeys": 2,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#7f93a6"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "front gable",
+    "col": "#55585c"
+   },
+   "facades_seen": [
+    "E"
+   ],
+   "features": [
+    "white glazed porch across the front"
+   ],
+   "source": "KartaView 1563273/185, 1563257/199",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 674022599,
+   "x": -344,
+   "z": -2913,
+   "storeys": 2,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#8a8b66"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "front gable",
+    "col": "#4f4d49"
+   },
+   "facades_seen": [
+    "N",
+    "E"
+   ],
+   "features": [
+    "porch on white posts",
+    "wide lawn with tall spruces"
+   ],
+   "source": "KartaView 1524305/109,110",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 674022683,
+   "x": -358,
+   "z": -2969,
+   "storeys": 1.5,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#a9c0cc"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "steep gable",
+    "col": "#6a3230"
+   },
+   "facades_seen": [
+    "N",
+    "E",
+    "S"
+   ],
+   "features": [
+    "glazed porch with its own maroon roof"
+   ],
+   "source": "KartaView 1524305/107, 1563257/206,208",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 674022784,
+   "x": -398,
+   "z": -3028,
+   "storeys": 1,
+   "type": "bungalow",
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#8a5a48"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "low gable",
+    "col": "#5b5a58"
+   },
+   "facades_seen": [
+    "E"
+   ],
+   "features": [
+    "behind tall pines"
+   ],
+   "source": "KartaView 1563257/216",
+   "imagery_date": "2019-06",
+   "confidence": "low"
+  },
+  {
+   "osm": 674022827,
+   "x": -483,
+   "z": -3179,
+   "storeys": 1.5,
+   "type": "cape",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#efe9d6"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "steep front gable",
+    "col": "#7a4a38"
+   },
+   "facades_seen": [
+    "N",
+    "E"
+   ],
+   "features": [
+    "glazed porch with bay window",
+    "navy shutters"
+   ],
+   "source": "KartaView 1524305/95, 1563257/228",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 674022799,
+   "x": -491,
+   "z": -3189,
+   "storeys": 1,
+   "type": "bungalow",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#efefea"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "low gable",
+    "col": "#7b7f80"
+   },
+   "facades_seen": [
+    "E",
+    "N"
+   ],
+   "features": [
+    "green trim and shutters",
+    "green metal fence at the sidewalk"
+   ],
+   "source": "KartaView 1524305/95",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 674022682,
+   "x": -500,
+   "z": -3209,
+   "storeys": 2,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#d3ccb8"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#6b665e"
+   },
+   "facades_seen": [
+    "E"
+   ],
+   "features": [
+    "small hood over double doors"
+   ],
+   "source": "KartaView 1524305/95",
+   "imagery_date": "2019-06",
+   "confidence": "medium"
+  },
+  {
+   "osm": 674022903,
+   "x": -511,
+   "z": -3222,
+   "storeys": 1,
+   "type": "bungalow",
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#7a3a32"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "front gable",
+    "col": "#5a5c5e"
+   },
+   "facades_seen": [
+    "S",
+    "E"
+   ],
+   "features": [
+    "white trim, wide white windows"
+   ],
+   "source": "KartaView 1563257/231",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 674022876,
+   "x": -515,
+   "z": -3239,
+   "storeys": 1,
+   "type": "bungalow",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#c9c0a8"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "low hip",
+    "col": "#5f5a52"
+   },
+   "facades_seen": [
+    "S",
+    "E"
+   ],
+   "features": [
+    "picture window"
+   ],
+   "source": "KartaView 1563257/233",
+   "imagery_date": "2019-06",
+   "confidence": "medium"
+  },
+  {
+   "osm": 674022630,
+   "x": -532,
+   "z": -3252,
+   "storeys": 2,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#efefeb"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "front gable",
+    "col": "#4d4f52"
+   },
+   "facades_seen": [
+    "N",
+    "E"
+   ],
+   "features": [
+    "glazed porch",
+    "brick chimney"
+   ],
+   "source": "KartaView 1524305/89,90",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 674022860,
+   "x": -539,
+   "z": -3269,
+   "storeys": 1,
+   "type": "bungalow",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#4f5743"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "low gable",
+    "col": "#4a4c4c"
+   },
+   "facades_seen": [
+    "E",
+    "S"
+   ],
+   "features": [
+    "red-brown brick below the windows",
+    "white door",
+    "broad chimney"
+   ],
+   "source": "KartaView 1524305/89,90, 1563257/236",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 674022833,
+   "x": -548,
+   "z": -3287,
+   "storeys": 1,
+   "type": "bungalow",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#e9e7e0"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "low hip",
+    "col": "#6a5a4e"
+   },
+   "facades_seen": [
+    "S",
+    "N"
+   ],
+   "features": [
+    "tall red brick chimney",
+    "brick below the windows",
+    "white garage"
+   ],
+   "source": "KartaView 1524305/87-89, 1563257/236",
+   "imagery_date": "2019-06",
+   "confidence": "medium"
+  },
+  {
+   "osm": 674022733,
+   "x": -557,
+   "z": -3302,
+   "storeys": 1.5,
+   "type": "cape",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#f1f1ee"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "steep gable",
+    "col": "#2e3033"
+   },
+   "facades_seen": [
+    "N",
+    "E"
+   ],
+   "features": [
+    "two gabled dormers",
+    "shutters"
+   ],
+   "source": "KartaView 1524305/86-88",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 674022602,
+   "x": -588,
+   "z": -3353,
+   "storeys": 1,
+   "type": "bungalow",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#e9e9e4"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "low hip",
+    "col": "#6a4a3c"
+   },
+   "facades_seen": [
+    "N",
+    "S"
+   ],
+   "features": [
+    "red brick below the windows",
+    "white grid windows"
+   ],
+   "source": "KartaView 1524305/84, 1563257/243",
+   "imagery_date": "2019-06",
+   "confidence": "medium"
+  },
+  {
+   "osm": 674022711,
+   "x": -631,
+   "z": -3415,
+   "storeys": 2,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#dcdcd6"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#4b4d50"
+   },
+   "facades_seen": [
+    "N",
+    "S"
+   ],
+   "features": [
+    "between tall spruces"
+   ],
+   "source": "KartaView 1524305/78, 1563257/245",
+   "imagery_date": "2019-06",
+   "confidence": "medium"
+  },
+  {
+   "osm": 674015545,
+   "x": -654,
+   "z": -3465,
+   "storeys": 1,
+   "type": "bungalow",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#efefea"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "low gable",
+    "col": "#5b5c5c"
+   },
+   "facades_seen": [
+    "S",
+    "E"
+   ],
+   "features": [
+    "black shutters",
+    "dark wooden deck"
+   ],
+   "source": "KartaView 1563273/228",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 674015599,
+   "x": -699,
+   "z": -3539,
+   "storeys": 1,
+   "type": "bungalow",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#c6bfac"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "low gable",
+    "col": "#4d4e50"
+   },
+   "facades_seen": [
+    "E",
+    "S"
+   ],
+   "features": [
+    "garage in the north end",
+    "dull purple shutters"
+   ],
+   "source": "KartaView 1563257/258, 256",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 674015363,
+   "x": -712,
+   "z": -3555,
+   "storeys": 2,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#dedad0"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#55524e"
+   },
+   "facades_seen": [
+    "E",
+    "N"
+   ],
+   "features": [
+    "dark brick ground floor behind porch columns"
+   ],
+   "source": "KartaView 1524305/70, 1929249/38",
+   "imagery_date": "2019-06",
+   "confidence": "medium"
+  },
+  {
+   "osm": 674014734,
+   "x": -725,
+   "z": -3571,
+   "storeys": 1,
+   "type": "bungalow",
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#a5835c"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "low gable",
+    "col": "#5c564e"
+   },
+   "facades_seen": [
+    "corner"
+   ],
+   "source": "KartaView 1524305/70",
+   "imagery_date": "2019-06",
+   "confidence": "low"
+  },
+  {
+   "osm": 674015441,
+   "x": -745,
+   "z": -3613,
+   "storeys": 1,
+   "type": "split entry",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#d8cfb8"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "low gable",
+    "col": "#4e4f50"
+   },
+   "facades_seen": [
+    "E",
+    "N",
+    "S"
+   ],
+   "features": [
+    "dark shutters",
+    "red door in the middle",
+    "windows half above ground below"
+   ],
+   "source": "KartaView 1524305/68, 1563273/239",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 674015628,
+   "x": -772,
+   "z": -3645,
+   "storeys": 1,
+   "type": "bungalow",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#c7ccce"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "low gable",
+    "col": "#5c5e60"
+   },
+   "facades_seen": [
+    "E"
+   ],
+   "features": [
+    "broad orange brick chimney at the south end",
+    "cedar shrubs"
+   ],
+   "source": "KartaView 1563049/91, 1563257/267",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 674015392,
+   "x": -776,
+   "z": -3667,
+   "storeys": 1.5,
+   "type": "cottage",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#ded6cc"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "steep gable with front gable",
+    "col": "#4b4d52"
+   },
+   "facades_seen": [
+    "E"
+   ],
+   "features": [
+    "light blue foundation",
+    "steps to a door in the front gable"
+   ],
+   "source": "KartaView 1563049/91",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 674014936,
+   "x": -786,
+   "z": -3679,
+   "storeys": 2,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#7f9a72"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#5b5c58"
+   },
+   "facades_seen": [
+    "S",
+    "E"
+   ],
+   "features": [
+    "garage under a gable at the south end",
+    "white eaves"
+   ],
+   "source": "KartaView 1563257/267,270",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 674022877,
+   "x": -262,
+   "z": -2901,
+   "storeys": 1,
+   "type": "bungalow",
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#7a4034"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "low gable",
+    "col": "#5f5d5a"
+   },
+   "facades_seen": [
+    "W",
+    "S"
+   ],
+   "features": [
+    "dark blue shutters",
+    "flower beds"
+   ],
+   "source": "KartaView 1526501/55, 1563257/199",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 674022778,
+   "x": -274,
+   "z": -2924,
+   "storeys": 1,
+   "type": "bungalow",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#dfded8"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "low gable",
+    "col": "#6b6c6c"
+   },
+   "facades_seen": [
+    "W"
+   ],
+   "source": "KartaView 1526501/53, 1563257/199",
+   "imagery_date": "2019-06",
+   "confidence": "medium"
+  },
+  {
+   "osm": 674022823,
+   "x": -310,
+   "z": -2991,
+   "storeys": 2,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#f0f0ec"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "gable along the road",
+    "col": "#7b7d7e"
+   },
+   "facades_seen": [
+    "N",
+    "W"
+   ],
+   "features": [
+    "big dark brick chimney on the north end",
+    "dark brick ground floor",
+    "porch on white posts across the front",
+    "dark shutters"
+   ],
+   "source": "KartaView 1563049/150, 1526501/46",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 674022710,
+   "x": -353,
+   "z": -3052,
+   "storeys": 1,
+   "type": "bungalow",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#c9ccc6"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "low gable",
+    "col": "#65686a"
+   },
+   "facades_seen": [
+    "N"
+   ],
+   "features": [
+    "wooden fence",
+    "white garage"
+   ],
+   "source": "KartaView 1563049/143, 1929249/74",
+   "imagery_date": "2019-06",
+   "confidence": "medium"
+  },
+  {
+   "osm": 674022705,
+   "x": -526,
+   "z": -3346,
+   "storeys": 2,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#d5d8d6"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "gable along the road",
+    "col": "#6a6c6e"
+   },
+   "facades_seen": [
+    "W",
+    "N"
+   ],
+   "features": [
+    "burgundy shutters",
+    "gabled hood on posts"
+   ],
+   "source": "KartaView 1563049/118",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 674022855,
+   "x": -518,
+   "z": -3328,
+   "storeys": 1,
+   "type": "bungalow",
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#7d3d33"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "low hip",
+    "col": "#6b4b40"
+   },
+   "facades_seen": [
+    "W"
+   ],
+   "source": "KartaView 1563049/118",
+   "imagery_date": "2019-06",
+   "confidence": "medium"
+  },
+  {
+   "osm": 674022804,
+   "x": -574,
+   "z": -3424,
+   "storeys": 1,
+   "type": "bungalow",
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#5f2f29"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "low hip",
+    "col": "#6b6460"
+   },
+   "facades_seen": [
+    "N",
+    "W"
+   ],
+   "features": [
+    "broad brick chimney",
+    "overgrown front"
+   ],
+   "source": "KartaView 1563049/111",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 674014895,
+   "x": -621,
+   "z": -3501,
+   "storeys": 1,
+   "type": "bungalow",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#9b9d9e"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "low gable",
+    "col": "#55585a"
+   },
+   "facades_seen": [
+    "N",
+    "W"
+   ],
+   "features": [
+    "white steps and rail"
+   ],
+   "source": "KartaView 1563265/95",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 674015485,
+   "x": -640,
+   "z": -3532,
+   "storeys": 1,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#cdbf9a"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "front gable",
+    "col": "#6a5f50"
+   },
+   "facades_seen": [
+    "S",
+    "W"
+   ],
+   "source": "KartaView 1563257/256",
+   "imagery_date": "2019-06",
+   "confidence": "medium"
+  },
+  {
+   "osm": 674015130,
+   "x": -650,
+   "z": -3548,
+   "storeys": 2,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#a8abab"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "gambrel",
+    "col": "#5d5f60"
+   },
+   "facades_seen": [
+    "S",
+    "W"
+   ],
+   "features": [
+    "white windows"
+   ],
+   "source": "KartaView 1563257/256,258",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 674015426,
+   "x": -656,
+   "z": -3559,
+   "storeys": 1,
+   "type": "bungalow",
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#b08f5e"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "gable with front gable",
+    "col": "#6b5a48"
+   },
+   "facades_seen": [
+    "N",
+    "W"
+   ],
+   "source": "KartaView 1929249/38",
+   "imagery_date": "2019-06",
+   "confidence": "medium"
+  },
+  {
+   "osm": 674015503,
+   "x": -710,
+   "z": -3652,
+   "storeys": 1.5,
+   "type": "cape",
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#8a6248"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "steep gable",
+    "col": "#6d655a"
+   },
+   "facades_seen": [
+    "S"
+   ],
+   "features": [
+    "white window pair in the gable",
+    "clipped hedge along the sidewalk"
+   ],
+   "note": "corner of Hennessey Road",
+   "source": "KartaView 1563257/267",
+   "imagery_date": "2019-06",
+   "confidence": "medium"
+  },
+  {
+   "osm": 674015417,
+   "x": -738,
+   "z": -3690,
+   "storeys": 1.5,
+   "type": "cape",
+   "cladding": {
+    "main": {
+     "mat": "shingle siding",
+     "col": "#8b8272"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "steep gable",
+    "col": "#77756f"
+   },
+   "facades_seen": [
+    "S"
+   ],
+   "features": [
+    "big shrub at the corner"
+   ],
+   "source": "KartaView 1563257/270",
+   "imagery_date": "2019-06",
+   "confidence": "medium"
+  },
+  {
+   "osm": 566439160,
+   "x": 255,
+   "z": -1959,
+   "storeys": 1.5,
+   "type": "house",
+   "facades_seen": [
+    "E",
+    "N"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "cedar shingle",
+     "col": "#8f8168"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#e4e2da"
+    }
+   },
+   "roof": {
+    "form": "steep gable",
+    "col": "#2f3134"
+   },
+   "features": [
+    "glazed white porch across the front",
+    "tall red brick chimney",
+    "woodland trees behind"
+   ],
+   "source": "rew.ca listing photo, 8-10 McLaughlin Drive",
+   "imagery_date": "winter 2025-26",
+   "confidence": "medium"
+  },
+  {
+   "osm": 674015327,
+   "x": -1344,
+   "z": -4591,
+   "storeys": 2,
+   "type": "house",
+   "facades_seen": [
+    "E",
+    "S"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#c9c3a4"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "steep gable, low wing",
+    "col": "#3c3e40"
+   },
+   "features": [
+    "low wing with a porch on timber posts",
+    "metal flue"
+   ],
+   "source": "rew.ca listing photo, 808 McLaughlin",
+   "imagery_date": "autumn, undated",
+   "confidence": "medium"
+  }
+ ],
+ "street": {
+  "width_m": 10.8,
+  "width_source": "by proportion from 2019 pictures (two lanes and two bike lanes), not measured",
+  "lanes": "Elmwood Drive to Kelly Road: one lane and one bike lane each way (bike lanes on the map; seen Morton-Hennessey). Morton to Redmond: two lanes southbound, one northbound, no bike lanes. Double yellow for a few metres at Hennessey Road.",
+  "centre_line": "single unbroken yellow",
+  "edge_lines": "white, 1.5 m from the kerb, bike symbols with diamonds at intervals",
+  "kerb": "low concrete, sandy gutters",
+  "sidewalks": "both sides from Morton Avenue to Hennessey Road, behind a strip of grass about 1.3 m wide; not seen elsewhere",
+  "poles": "EAST side: tall poles with cross-arms, transformers and cobra-head lamps on every second pole. WEST side: lower bare service poles. Checked in pictures looking south (lamps on the left) and north (lamps on the right).",
+  "signals": "Morton Avenue: horizontal heads on arms, yellow vertical heads on grey posts, green name plates. Southland Drive: overhead amber pedestrian signal with arms from both sides, zebra. Grant Street: zebra with yield triangles, walk signs. Hennessey Road: signals on the map only.",
+  "signs": [
+   {
+    "x": -207,
+    "z": -2744,
+    "side": "W",
+    "text": "MacArthur's Nurseries Inc.",
+    "form": "two dark blue posts, white name panel, lit board below"
+   },
+   {
+    "x": -118,
+    "z": -2660,
+    "side": "E",
+    "text": "Needs",
+    "form": "white and green price sign"
+   },
+   {
+    "x": -460,
+    "z": -3216,
+    "side": "E",
+    "text": "petrol prices, self serve, white on black",
+    "form": "tall black board"
+   },
+   {
+    "x": -480,
+    "z": -3194,
+    "side": "W",
+    "text": "Netco Electric Ltd.",
+    "form": "dark blue board in a pale timber frame"
+   },
+   {
+    "x": -245,
+    "z": -2872,
+    "side": "E",
+    "text": "black and white panels, not legible",
+    "form": "narrow post sign"
+   },
+   {
+    "x": -178,
+    "z": -2574,
+    "side": "S of Morton Avenue",
+    "text": "McLaughlin Place tenants",
+    "form": "tall dark board with white panels"
+   }
+  ],
+  "planting": "large maples close to the sidewalks both sides, tall pines at Westwood Drive (W), spruces before number 300 and at Bliss Street (W), open mown field on the east side south of the Grant Street shops, wood between the nursery and Edmond Street (W)",
+  "north": "beyond Granite Drive a country road; no open pictures at all (street data of the map kept)"
+ }
+}

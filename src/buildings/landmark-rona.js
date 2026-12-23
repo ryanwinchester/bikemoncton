@@ -1,17 +1,17 @@
-// RONA on Cabela Court, built in 2015 as a Cabela's: tan precast box behind a lodge front of rough reddish wood siding, green standing-seam roofs,
+// RONA on Cabela Court, built in 2015 as a Cabela's: tan precast box behind a lodge front of rough reddish wood siding, black standing-seam roofs,
 // a great glazed timber gable, dormers, long covered porches on timber posts, fieldstone pillars with lantern brackets.
 import { L, WIN as N, edges } from './geom.js';
 import { pt } from './emit.js';
 import { base, vol, sign, beam } from './landmarks.js';
 import { frame, face, neg, masonry } from './stonework.js';
-const TAN = 0xb79c6d, GRN = 0x125a40, GD = 0x103c2c, WOOD = 0x9c5a34, TIM = 0x5a3220, POST = 0x8f5b34, FR = 0x25463a;
+const TAN = 0xb79c6d, ROOF = 0x25282b, GD = 0x1a1c1e, WOOD = 0x9c5a34, TIM = 0x5a3220, POST = 0x8f5b34, FR = 0x23282a;
 export const RONA = { name: 'RONA, Cabela Court', ids: [389110356], x: -4390, z: -4400, build(T) {
   const B = T.B, E0 = T.get(389110356), { lo } = base(T, E0), F = frame([-4412.2, -4379.1], [.68, -.7332]), { U, V } = F, n3 = [V[0], 0, V[1]]; // u runs along the front from its left (south-west) corner, v comes out towards the parking lot
   let fy = -1e9; for (const u of [12, 25, 40, 55, 68]) { const q = F.at(u, 5); fy = Math.max(fy, T.hAt(q[0], q[1])); } fy += .06; const y0 = lo - fy - .5;
   const { put, facing, patch } = masonry(T, fy, 77, [0x5e4a37, 0x75604a, 0xa08862, 0x8c6f4d, 0x4f4237, 0xb19a74, 0x7a5a3e]);
   const P = (u, v, y) => { const q = F.at(u, v); return [q[0], fy + y, q[1]]; }, tim = (a, b, w = .16, c = TIM) => { B.mat(L.BOARD, c); beam(B, a, b, w); }, uE = (e, u, v) => { const q = F.at(u, v); return (q[0] - e.ax) * e.dx + (q[1] - e.az) * e.dz; };
   // one plane of metal roof with its wooden underside and dark edge
-  const slope = (a, b, c, d) => { B.mat(L.SEAM, GRN); facing([0, 1, 0], a, b, c, d); B.mat(L.BOARD, 0x6d4128); const k = p => [p[0], p[1] - .22, p[2]]; facing([0, -1, 0], k(a), k(b), k(c), k(d)); B.mat(0, GD); facing(n3, k(a), k(b), b, a); };
+  const slope = (a, b, c, d) => { B.mat(L.SEAM, ROOF); facing([0, 1, 0], a, b, c, d); B.mat(L.BOARD, 0x6d4128); const k = p => [p[0], p[1] - .22, p[2]]; facing([0, -1, 0], k(a), k(b), k(c), k(d)); B.mat(0, GD); facing(n3, k(a), k(b), b, a); };
   const wood = { layer: L.VINYL, col: WOOD, win: 0 }, tan = { layer: L.SMOOTH, col: TAN, win: 0 }, HW = 8.3;
   const R = E0.raw.p, keep = []; for (let i = 0; i < R.length; i += 2) { const v = (R[i] + 4412.2) * V[0] + (R[i + 1] + 4379.1) * V[1]; if (v < 1.5 && !(Math.abs(v) < .6 && Math.hypot(R[i] + 4412.2, R[i + 1] + 4379.1) > 2 && Math.hypot(R[i] + 4357.9, R[i + 1] + 4437.6) > 2)) keep.push(R[i], R[i + 1]); } const BX = edges(keep); // the porches and gable are drawn below, so the box keeps a straight front
   vol(T, BX, fy, y0, HW, tan, { par: .35, cope: GD, hvac: 9 });
@@ -19,7 +19,7 @@ export const RONA = { name: 'RONA, Cabela Court', ids: [389110356], x: -4390, z:
   for (const e of BX) if (e.l > 15) { B.mat(0, 0x9f8658); for (let i = 1; i < Math.round(e.l / 3.6); i++) put(e, e.l * i / Math.round(e.l / 3.6), .035, 0, HW, .012, false); B.mat(0, 0x8f7a55); put(e, e.l / 2, e.l, y0, .5 - y0, .05); }
   // fieldstone pillars with bell lanterns on timber brackets
   const pillar = (u, v, w, h, br) => { const E = F.box(u - w / 2, u + w / 2, v - w / 2, v + w / 2); vol(T, E, fy, y0, h, { layer: L.STONE, col: 0x86705a, win: 0 }, { noRoof: 1 }); for (const e of E) patch(e, h, { k: 1.6 }); const c = F.at(u, v); B.mat(L.PRECAST, 0xb3a58c); B.box(c[0], fy + h, c[1], U[0], U[1], w / 2 + .15, .22, w / 2 + .15, true); if (br) for (const e of E) { if (!br(e)) continue; const a = d => { const q = pt(e, e.l / 2, d); return [q[0], 0, q[1]]; }, at = (d, y) => { const q = a(d); return [q[0], fy + y, q[2]]; }; tim(at(.06, 2.6), at(.06, 4.6), .13); tim(at(0, 4.45), at(1.7, 4.45), .1); tim(at(.06, 3), at(1.15, 4.4), .09); bell(at(1.55, 4.35)); } };
-  const bell = p => { B.mat(0, 0x1c1f1e); B.tube(p[0], p[2], p[1] - .35, p[1], .025, .025, 5, false); B.mat(0, 0x17633f, 60); B.tube(p[0], p[2], p[1] - .62, p[1] - .35, .27, .1, 12); B.tube(p[0], p[2], p[1] - .78, p[1] - .62, .33, .27, 12, false); B.mat(0, 0xf6e7b8); B.tube(p[0], p[2], p[1] - .8, p[1] - .7, .12, .12, 8, true, 0, true); };
+  const bell = p => { B.mat(0, 0x1c1f1e); B.tube(p[0], p[2], p[1] - .35, p[1], .025, .025, 5, false); B.mat(0, 0x1e2123, 60); B.tube(p[0], p[2], p[1] - .62, p[1] - .35, .27, .1, 12); B.tube(p[0], p[2], p[1] - .78, p[1] - .62, .33, .27, 12, false); B.mat(0, 0xf6e7b8); B.tube(p[0], p[2], p[1] - .8, p[1] - .7, .12, .12, 8, true, 0, true); };
   const out = e => e.nx * V[0] + e.nz * V[1] > .9 || e.nx * U[0] + e.nz * U[1] < -.9; pillar(1.1, -.9, 3, 9.9, out); pillar(1.1, -47.5, 2.6, 9.4, null); pillar(78.7, -.9, 3, 9.9, e => e.nx * V[0] + e.nz * V[1] > .9 || e.nx * U[0] + e.nz * U[1] > .9);
 
   // ---- lodge front. porch u 7..73, upper storey 18..61, gable 28.9..50.3
@@ -43,7 +43,7 @@ export const RONA = { name: 'RONA, Cabela Court', ids: [389110356], x: -4390, z:
     for (const u of [a + .3, b - .3]) { const q = F.at(u, gv + 1.1), w = 1.5, E = F.box(u - w / 2, u + w / 2, gv + .35, gv + .35 + w); vol(T, E, fy, y0, 3.5, { layer: L.STONE, col: 0x86705a, win: 0 }, { noRoof: 1 }); for (const e of E) patch(e, 3.5, { k: 1.7 }); B.mat(L.PRECAST, 0xb3a58c); B.box(q[0], fy + 3.5, q[1], U[0], U[1], w / 2 + .12, .18, w / 2 + .12, true); for (const k of [-.3, .3]) tim(P(u + k, gv + 1.1, 3.65), P(u + k, gv + 1.1, lw + .5), .16, POST); }
     // open truss standing in the overhang
     const tv = ev - .45, Y = u => lw + (pk - lw) * (1 - Math.abs(u - c) / hw) - .75; tim(P(a + .3, tv, 8.6), P(b - .3, tv, 8.6), .2); for (const s of [-1, 1]) { tim(P(c + s * 10.6, tv, Y(c + 10.6)), P(c, tv, pk - .75), .2); tim(P(c, tv, 9.7), P(c + s * 5.6, tv, Y(c + 5.6)), .15); tim(P(c + s * 9, tv, 8.6), P(c + s * 3, tv, 11.4), .15); for (const v of [gv, ev - .4]) tim(P(c + s * 10.4, gv, 7.9), P(c + s * 10.4, tv, 7.9), .15); } tim(P(c, tv, 8.6), P(c, tv, pk - .9), .17); tim(P(c - 3.4, tv, 12.2), P(c + 3.4, tv, 12.2), .15);
-    sign(T, f, at(c), fy + 10.35, 8.6, 2.2, 'RONA', { fg: '#f6f3ea', d: 2.15 }); }
+    sign(T, f, at(c), fy + 10.35, 8.6, 2.2, 'RONA', { fg: '#f6f3ea', d: 2.15 }); sign(T, f, at(c), fy + 8.95, 4, .6, 'Moncton', { fg: '#4f9fe0', d: 2.15 }); }
   // doors either side, in the shade of the porch
   { const w = F.box(7, 73, -.1, .12), f = face(w, V), at = u => uE(f, u, .12); for (const [u, t] of [[25.6, 1], [53.6, 1], [15.5, 0], [63.8, 0]]) { B.mat(0, FR); put(f, at(u), t ? 4.4 : 3.6, t ? 0 : .7, t ? 3 : 2.1, .06); B.mat(0, 0x3f5057, 190); put(f, at(u), t ? 4.1 : 3.3, t ? .05 : .8, t ? 2.8 : 1.9, .09); B.mat(0, FR); for (const k of t ? [-1.02, 0, 1.02] : [-.8, 0, .8]) put(f, at(u + k), .09, t ? 0 : .8, t ? 2.85 : 1.9, .12); if (t) { put(f, at(u), 4.1, 2.25, .1, .12); sign(T, f, at(u), fy + 3.45, 2.2, .42, 'ENTRANCE', { bg: '#1d3b30', fg: '#e9e2c8', d: .1 }); } } B.mat(L.BOARD, 0x7b4a2b); for (const u of [11, 58.4, 69]) { const q = F.at(u, .7); B.box(q[0], fy + .45, q[1], U[0], U[1], .9, .08, .26, true); B.box(q[0], fy, q[1], U[0], U[1], .8, .45, .2); } }
   { const c = F.at(40, 3.2); B.mat(L.PRECAST, 0xb9b4a8); B.box(c[0], lo - .3, c[1], U[0], U[1], 34, fy - lo + .28, 3.4); } // apron

@@ -1,5 +1,7 @@
 // Road and rail network prepared for fast ground queries: 10 m pieces with solved heights, rounded corners, driveways, paths.
 import { mtnFlags } from '../core/mountain.js';
+import { milFlags } from '../core/millennium.js';
+import { elmFlags } from '../core/elmwood.js';
 const base = import.meta.env.BASE_URL + 'terrain/';
 export async function binz(n) { const r = await fetch(base + n + '.binz'); if (!r.ok) throw Error(n + ' ' + r.status); return new Response(r.body.pipeThrough(new DecompressionStream('deflate'))).arrayBuffer(); }
 export const getJSON = n => fetch(base + n + '.json').then(r => r.json());
@@ -27,7 +29,7 @@ export function buildNet(data, buf) {
   const cars = [...data.roads.map((r, i) => ({ r, i, p: r.p, n: r.n, w: r.w, br: !!r.bridge, tun: !!r.tunnel, on: r.car, kind: r.c === 'service' ? SERVICE : STREET })), ...data.rails.map((r, i) => ({ r, i, p: r.p, n: null, w: 3.4, br: !!r.t.bridge, tun: !!r.t.tunnel, on: r.t.railway === 'rail' || r.t.railway === 'disused', kind: RAIL }))];
   for (const c of cars) { if (!c.on) continue; const p = c.p, X = [p[0]], Z = [p[1]], S = [0]; c.v = [0];
     for (let i = 0; i < p.length - 2; i += 2) { const dx = p[i + 2] - p[i], dz = p[i + 3] - p[i + 1], l = Math.hypot(dx, dz), n = Math.max(1, Math.ceil(l / 10 - 1e-9)); for (let j = 1; j <= n; j++) { X.push(p[i] + dx * j / n); Z.push(p[i + 1] + dz * j / n); S.push(S[S.length - 1] + l / n); } c.v.push(X.length - 1); }
-    const h = new Float64Array(X.length), f = new Uint8Array(X.length); let a = 0; for (let i = 0; i < X.length; i++, k++) { a += dh[k]; h[i] = a / 200; f[i] = c.r.mtn ? mtnFlags(X[0] < X[X.length - 1], X[i], fl[k]) : fl[k]; }
+    const h = new Float64Array(X.length), f = new Uint8Array(X.length); let a = 0; if (c.r.id >= 9e6 && c.r.id < 1e7) for (let i = 0; i < X.length; i++) h[i] = data.demAt(X[i], Z[i]); /* surveyed roads added at run time have no solved heights in net.binz */ else for (let i = 0; i < X.length; i++, k++) { a += dh[k]; h[i] = a / 200; f[i] = c.r.elm ? elmFlags(Z[0] > Z[Z.length - 1], Z[i], fl[k]) : c.r.mil ? milFlags(X[0] > X[X.length - 1], X[i], fl[k]) : c.r.mtn ? mtnFlags(X[0] < X[X.length - 1], X[i], fl[k]) : fl[k]; }
     c.X = X; c.Z = Z; c.S = S; c.h = h; c.f = f; c.len = S[S.length - 1]; roads.push(c); c.k = roads.length - 1; c.skip = c.tun || (c.kind === SERVICE && c.r.layer < 0);
     if (c.r.ms) finer(c);
     if (c.n) for (let i = 0; i < c.n.length; i++) { let a = nodes.get(c.n[i]); if (!a) nodes.set(c.n[i], a = []); a.push({ c, i, v: c.v[i] }); } }

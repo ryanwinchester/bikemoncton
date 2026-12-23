@@ -3,7 +3,13 @@ import { fixRoads } from './survey-roads.js';
 import { fixHildegard } from './hildegard.js';
 import { fixMaplehurst } from './maplehurst.js';
 import { fixMountain } from './mountain.js';
+import { fixLewisville } from './lewisville.js';
+import { fixElmwood } from './elmwood.js';
+import { fixMclaughlin } from './mclaughlin.js';
+import { fixMillennium, fixMillenniumGround } from './millennium.js';
 import { fixNorthwest } from './northwest.js';
+import { fixMainWest } from './mainwest.js';
+import { fixStGeorge } from './stgeorge.js';
 const base = import.meta.env.BASE_URL + 'data/';
 const json = n => fetch(base + n + '.json').then(r => { if (!r.ok) throw Error(n + ' ' + r.status); return r.json(); });
 async function binz(n) {
@@ -16,7 +22,7 @@ export async function loadData(onProgress = () => {}) {
   let done = 0; const tick = p => p.then(v => (onProgress(++done / 10), v));
   const [js, h, lc] = await Promise.all([Promise.all(names.map(n => tick(json(n)))), tick(binz('height')), tick(binz('landcover'))]);
   const d = Object.fromEntries(names.map((n, i) => [n, js[i]]));
-  fixRoads(d); fixHildegard(d); fixMaplehurst(d); fixMountain(d); // before anything reads widths or paths
+  fixRoads(d); fixHildegard(d); fixMaplehurst(d); fixMountain(d); fixLewisville(d); fixElmwood(d); fixMclaughlin(d); fixStGeorge(d); fixMillennium(d); fixMainWest(d); // before anything reads widths or paths
   const m = d.meta, H = new Int16Array(h), { nx, nz, step } = m.height;
   d.heightGrid = H;
   // raw DEM height, bilinear, metres. Terrain may refine it: gameplay code uses ctx.terrain.heightAt.
@@ -27,7 +33,7 @@ export async function loadData(onProgress = () => {}) {
     return ((H[k] * (1 - u) + H[k + 1] * u) * (1 - v) + (H[k + nx] * (1 - u) + H[k + nx + 1] * u) * v) * .01;
   };
   const L = new Uint8Array(lc), lm = m.landcover;
-  d.landcoverGrid = L; d.LC = lm.classes; fixNorthwest(d);
+  d.landcoverGrid = L; d.LC = lm.classes; fixNorthwest(d); fixMillenniumGround(d);
   d.landcoverAt = (x, z) => {
     const i = ((x - m.x0) / lm.step) | 0, j = ((z - m.z0) / lm.step) | 0;
     return i < 0 || j < 0 || i >= lm.nx || j >= lm.nz ? 0 : L[j * lm.nx + i];

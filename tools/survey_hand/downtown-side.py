@@ -3,7 +3,7 @@ LANDMARK = {71495376: 1, 321476799: 1}
 FLAT = dict(g=None, gs='', o={})
 def apt(**k): return dict(dict(m='brick', c='a85a40', t='e9e4d8', w='slider', wo=dict(bay=4.2, ww=1.15, wh=1.4, sill=.9, k=2, gap=.12), bb=4.2, par=.7, cor='thin', cc='d2c4a8', **FLAT), **k)
 HAND = {
-360439407: dict(H=18, f=5, m='precast', c='8f8b80', w='ribbon', wo=dict(bay=5, wh=1.6, sill=1.05, glass=90), g=dict(k='glass', h=3.8, c='5a5850'), cor='thin', cc='5f9c7c', cop='5f9c7c', o=dict(p=1), par=.8),
+360439407: dict(house=None, sty=None, H=18, f=5, m='precast', c='8f8b80', w='ribbon', wo=dict(bay=5, wh=1.6, sill=1.05, glass=90), g=dict(k='glass', h=3.8, c='5a5850'), cor='thin', cc='5f9c7c', cop='5f9c7c', o=dict(p=1), par=.8),
 560099315: dict(sty='gable', end=1, rs=1.0, porch='hood'), 560099319: dict(sty='four', end=2, chim=1), 560099299: dict(sty='cape', brickf=0),
 560099294: dict(H=6.4, f=2, m='vinyl', w='sashw', t='efeee8', g=None, gs='', o=dict(p=.7)),
 360438755: dict(H=8.8, f=3, m='brick', c='7d4a3c', w='square', wo=dict(bay=3.8, ww=.95, wh=1.2, sill=1, k=2, gap=.15), bb=3.8, r=dict(k='gable', c='5a5c5e', sl=.45), x=[['gabs', 'T', 3, 4.4, 2, '5a5c5e', '8a8d8e'], ['balc', 'T', 3, 1, 2.8, '355a4c']], **FLAT),

@@ -1,5 +1,6 @@
 // Geometry kit for vehicle bodies: lofted shells, small parts, creased normals, and the paint canvas ("atlas") they are textured from.
 // Vehicle space: x = right, y = up, forward = -z. Design code uses f = forward (= -z), so f grows toward the nose.
+import { LEAN, settle } from '../core/lean.js';
 import * as THREE from 'three';
 
 export const clamp = (v, a, b) => v < a ? a : v > b ? b : v;
@@ -180,6 +181,6 @@ export class Atlas {
   rect(a, b, c, d) { return [[a, b], [c, b], [c, d], [a, d]]; }
   seam(pts, r = .05, w = .007) { return this.line(pts, w, ['#26282a', .55, .6, 0], r); }
   textures(aniso = 8) {
-    const t = new THREE.CanvasTexture(this.c.canvas), m = new THREE.CanvasTexture(this.m.canvas); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = aniso; m.anisotropy = 4; return { map: t, mask: m };
+    const t = new THREE.CanvasTexture(this.c.canvas), m = new THREE.CanvasTexture(this.m.canvas); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = aniso; m.anisotropy = 4; settle(t, LEAN.tier ? .6 : 1); settle(m); return { map: t, mask: m };
   }
 }

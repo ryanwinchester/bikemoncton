@@ -1,0 +1,1009 @@
+{
+ "area": "millennium",
+ "coverage": {
+  "seen": 32,
+  "total": 40,
+  "years": "2019 (Mapillary), 2026 (owner aerials)",
+  "gaps": "nothing at street level after 2019; 4-Plex arena outside not found; east faces of the factories only from an angle; 12 Millennium and houses behind the first row not seen"
+ },
+ "buildings": [
+  {
+   "osm": 575772579,
+   "x": -1980,
+   "z": -351,
+   "storeys": 2,
+   "type": "office",
+   "facades_seen": [
+    "S",
+    "E"
+   ],
+   "height_m": 8.5,
+   "cladding": {
+    "main": {
+     "mat": "precast",
+     "col": "#dcd8ce"
+    }
+   },
+   "windows": "square windows in even rows, dark glass bay at the corner",
+   "roof": {
+    "form": "flat",
+    "col": "#c9c6bd"
+   },
+   "features": [
+    "on a grass bank behind a row of maples"
+   ],
+   "source": "Mapillary, westbound pass by bendauphinee",
+   "imagery_date": "2019-06-22",
+   "confidence": "high"
+  },
+  {
+   "osm": 575772578,
+   "x": -2095,
+   "z": -330,
+   "storeys": 2,
+   "type": "office",
+   "facades_seen": [
+    "S"
+   ],
+   "height_m": 8.5,
+   "cladding": {
+    "main": {
+     "mat": "precast",
+     "col": "#dcd8ce"
+    }
+   },
+   "windows": "square windows in even rows",
+   "roof": {
+    "form": "flat",
+    "col": "#c9c6bd"
+   },
+   "features": [],
+   "source": "Mapillary, westbound pass by bendauphinee; LoopNet, 21 Ocean Limited Way (2 storeys, 2010)",
+   "imagery_date": "2019-06-22",
+   "confidence": "high"
+  },
+  {
+   "osm": 561658489,
+   "x": -1794,
+   "z": -306,
+   "storeys": 3,
+   "type": "office",
+   "facades_seen": [],
+   "height_m": 11.5,
+   "cladding": {
+    "main": {
+     "mat": "precast",
+     "col": "#dcd8ce"
+    }
+   },
+   "windows": "square windows",
+   "roof": {
+    "form": "flat",
+    "col": "#c9c6bd"
+   },
+   "features": [],
+   "source": "LoopNet, 12 Millennium Blvd (3 storeys, 2007); text only, the look is taken from the two offices opposite",
+   "imagery_date": "undated",
+   "confidence": "low"
+  },
+  {
+   "osm": 575772577,
+   "x": -1974,
+   "z": -232,
+   "storeys": 1,
+   "type": "strip",
+   "facades_seen": [
+    "N"
+   ],
+   "height_m": 4.2,
+   "cladding": {
+    "main": {
+     "mat": "stucco",
+     "col": "#a58f82"
+    }
+   },
+   "windows": "",
+   "roof": {
+    "form": "flat",
+    "col": "#8b8780"
+   },
+   "features": [
+    "small shops, seen through trees"
+   ],
+   "source": "Mapillary, westbound pass by bendauphinee",
+   "imagery_date": "2019-06-22",
+   "confidence": "medium"
+  },
+  {
+   "osm": 674020180,
+   "x": -2073,
+   "z": -252,
+   "storeys": 1,
+   "type": "workshop",
+   "facades_seen": [
+    "S",
+    "E"
+   ],
+   "height_m": 3.8,
+   "cladding": {
+    "main": {
+     "mat": "ribbed metal",
+     "col": "#b3a88e"
+    }
+   },
+   "windows": "",
+   "roof": {
+    "form": "low gable",
+    "col": "#a0686a"
+   },
+   "features": [
+    "faded red metal roof",
+    "name board on the east wall"
+   ],
+   "source": "Mapillary, westbound pass by bendauphinee",
+   "imagery_date": "2019-06-22",
+   "confidence": "high"
+  },
+  {
+   "osm": 674020701,
+   "x": -2123,
+   "z": -260,
+   "storeys": 1,
+   "type": "workshop",
+   "facades_seen": [
+    "S",
+    "E"
+   ],
+   "height_m": 4.8,
+   "cladding": {
+    "main": {
+     "mat": "smooth",
+     "col": "#3d3a38"
+    }
+   },
+   "windows": "two wide windows in the brick part",
+   "roof": {
+    "form": "flat",
+    "col": "#2a2a2a"
+   },
+   "features": [
+    "low red-brown brick office at the west end toward the street",
+    "big curved duct on the roof",
+    "chain-link fence and rough lot to the east"
+   ],
+   "source": "Mapillary, westbound pass by bendauphinee",
+   "imagery_date": "2019-06-22",
+   "confidence": "high"
+  },
+  {
+   "osm": 674020512,
+   "x": -2183,
+   "z": -268,
+   "storeys": 1,
+   "type": "garage",
+   "facades_seen": [
+    "S",
+    "E"
+   ],
+   "height_m": 5,
+   "cladding": {
+    "main": {
+     "mat": "ribbed metal",
+     "col": "#6d7276"
+    }
+   },
+   "windows": "",
+   "roof": {
+    "form": "gable to the street",
+    "col": "#75797b"
+   },
+   "features": [
+    "red eaves",
+    "red awning over the door",
+    "red sign: Roger B's Automotive",
+    "white roll-up doors"
+   ],
+   "source": "Mapillary, westbound pass by bendauphinee",
+   "imagery_date": "2019-06-22",
+   "confidence": "high"
+  },
+  {
+   "osm": 674021121,
+   "x": -2205,
+   "z": -277,
+   "storeys": 1,
+   "type": "garage",
+   "facades_seen": [
+    "S"
+   ],
+   "height_m": 4.6,
+   "cladding": {
+    "main": {
+     "mat": "ribbed metal",
+     "col": "#777c80"
+    }
+   },
+   "windows": "",
+   "roof": {
+    "form": "flat",
+    "col": "#55585a"
+   },
+   "features": [
+    "three dark roll-up doors with blue posts between",
+    "black awning"
+   ],
+   "source": "Mapillary, westbound pass by bendauphinee",
+   "imagery_date": "2019-06-22",
+   "confidence": "high"
+  },
+  {
+   "osm": 674020192,
+   "x": -2236,
+   "z": -282,
+   "storeys": 1,
+   "type": "warehouse",
+   "facades_seen": [
+    "S",
+    "E"
+   ],
+   "height_m": 4.6,
+   "cladding": {
+    "main": {
+     "mat": "board",
+     "col": "#a08e69"
+    }
+   },
+   "windows": "",
+   "roof": {
+    "form": "low gable to the street",
+    "col": "#b9bcbb"
+   },
+   "features": [
+    "white door"
+   ],
+   "source": "Mapillary, westbound pass by bendauphinee",
+   "imagery_date": "2019-06-22",
+   "confidence": "high"
+  },
+  {
+   "osm": 674019983,
+   "x": -2323,
+   "z": -300,
+   "storeys": 2,
+   "type": "office",
+   "facades_seen": [
+    "S",
+    "E",
+    "W"
+   ],
+   "height_m": 7.3,
+   "cladding": {
+    "main": {
+     "mat": "horizontal siding",
+     "col": "#3d3b3b"
+    }
+   },
+   "windows": "tall dark-framed windows",
+   "roof": {
+    "form": "flat",
+    "col": "#222224"
+   },
+   "features": [
+    "two fieldstone entrance towers with black canopies on posts",
+    "names Connetik, Millennium, StanceWise",
+    "clipped shrubs, lawn",
+    "greyer west wing with slit windows"
+   ],
+   "source": "Mapillary, westbound pass by bendauphinee (13 pictures in all along it)",
+   "imagery_date": "2019-06-22",
+   "confidence": "high"
+  },
+  {
+   "osm": 674019973,
+   "x": -2375,
+   "z": -307,
+   "storeys": 1,
+   "type": "office",
+   "facades_seen": [
+    "S",
+    "E"
+   ],
+   "height_m": 2.8,
+   "cladding": {
+    "main": {
+     "mat": "smooth",
+     "col": "#e4e2da"
+    }
+   },
+   "windows": "",
+   "roof": {
+    "form": "low hip",
+    "col": "#6e4038"
+   },
+   "features": [
+    "used-car lot with bunting to the west"
+   ],
+   "note": "name on today's map: Lintex Motors",
+   "source": "Mapillary, westbound pass by bendauphinee",
+   "imagery_date": "2019-06-22",
+   "confidence": "high"
+  },
+  {
+   "osm": 251085683,
+   "x": -2520,
+   "z": -336,
+   "name": "Larry Electric Building",
+   "storeys": 1,
+   "type": "warehouse",
+   "facades_seen": [
+    "S",
+    "E",
+    "W"
+   ],
+   "height_m": 5.3,
+   "cladding": {
+    "main": {
+     "mat": "block",
+     "col": "#e2e0d8"
+    }
+   },
+   "windows": "few",
+   "roof": {
+    "form": "flat",
+    "col": "#8b8780"
+   },
+   "features": [
+    "east to west: white block with black sign, red awning; two tall white doors; dark red mansard, green door; long red-and-white striped awning; pale block; brown brick workshop with a cream awning; brick garage with green sign and two white doors at the west end"
+   ],
+   "source": "Mapillary, westbound pass by bendauphinee",
+   "imagery_date": "2019-06-22",
+   "confidence": "high"
+  },
+  {
+   "osm": 251085682,
+   "x": -2589,
+   "z": -350,
+   "storeys": 2,
+   "type": "shop",
+   "facades_seen": [
+    "S",
+    "E"
+   ],
+   "height_m": 6.2,
+   "cladding": {
+    "main": {
+     "mat": "vertical metal siding",
+     "col": "#3a66a6"
+    }
+   },
+   "windows": "white windows, two over door and window",
+   "roof": {
+    "form": "gable to the street",
+    "col": "#8d9092"
+   },
+   "features": [
+    "white gable",
+    "blue and white sign over the door"
+   ],
+   "source": "Mapillary, westbound pass by bendauphinee",
+   "imagery_date": "2019-06-22",
+   "confidence": "high"
+  },
+  {
+   "osm": 251085681,
+   "x": -2631,
+   "z": -357,
+   "storeys": 1,
+   "type": "house",
+   "facades_seen": [
+    "S",
+    "E"
+   ],
+   "height_m": 3.2,
+   "cladding": {
+    "main": {
+     "mat": "stucco",
+     "col": "#aba79d"
+    }
+   },
+   "windows": "",
+   "roof": {
+    "form": "hip",
+    "col": "#3a3a3c"
+   },
+   "features": [
+    "glazed porch to the street"
+   ],
+   "source": "Mapillary, westbound pass by bendauphinee",
+   "imagery_date": "2019-06-22",
+   "confidence": "high"
+  },
+  {
+   "osm": 674020812,
+   "x": -2690,
+   "z": -366,
+   "storeys": 2,
+   "type": "office",
+   "facades_seen": [
+    "S",
+    "E",
+    "W"
+   ],
+   "height_m": 6.4,
+   "cladding": {
+    "main": {
+     "mat": "clapboard siding",
+     "col": "#93824a"
+    }
+   },
+   "windows": "ribbon window across the upper floor",
+   "roof": {
+    "form": "low gable",
+    "col": "#4a4642"
+   },
+   "features": [
+    "fieldstone ground floor, stone wall on the west part",
+    "black outside stair on the east wall"
+   ],
+   "source": "Mapillary, westbound pass by bendauphinee",
+   "imagery_date": "2019-06-22",
+   "confidence": "high"
+  },
+  {
+   "osm": 674020118,
+   "x": -2818,
+   "z": -391,
+   "storeys": 1,
+   "type": "office",
+   "facades_seen": [
+    "S",
+    "E"
+   ],
+   "height_m": 3,
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#7c5342"
+    }
+   },
+   "windows": "white window pairs",
+   "roof": {
+    "form": "hip",
+    "col": "#3b3d40"
+   },
+   "features": [
+    "porch on white columns",
+    "two tall pines"
+   ],
+   "source": "Mapillary, westbound pass by bendauphinee",
+   "imagery_date": "2019-06-22",
+   "confidence": "high"
+  },
+  {
+   "osm": 673983169,
+   "x": -3667,
+   "z": -559,
+   "storeys": 1,
+   "type": "warehouse",
+   "facades_seen": [
+    "S",
+    "E"
+   ],
+   "height_m": 7.6,
+   "cladding": {
+    "main": {
+     "mat": "ribbed metal",
+     "col": "#393b3e"
+    }
+   },
+   "windows": "few",
+   "roof": {
+    "form": "flat",
+    "col": "#2c2d2f"
+   },
+   "features": [
+    "tall blank east block with the name Ermen",
+    "lower west wing with entrance porch",
+    "big boulders on the grass"
+   ],
+   "source": "Mapillary, westbound pass by bendauphinee",
+   "imagery_date": "2019-06-22",
+   "confidence": "high"
+  },
+  {
+   "osm": 674019959,
+   "x": -2057,
+   "z": -198,
+   "storeys": 1,
+   "type": "cape",
+   "facades_seen": [
+    "N",
+    "E"
+   ],
+   "height_m": 3,
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#e2e0d8"
+    }
+   },
+   "windows": "",
+   "roof": {
+    "form": "gable",
+    "col": "#5a4a40"
+   },
+   "features": [],
+   "source": "Mapillary, westbound pass by bendauphinee",
+   "imagery_date": "2019-06-22",
+   "confidence": "medium"
+  },
+  {
+   "osm": 674021111,
+   "x": -2099,
+   "z": -211,
+   "storeys": 1.5,
+   "type": "cape",
+   "facades_seen": [
+    "N",
+    "E"
+   ],
+   "height_m": 3,
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#dedfdc"
+    }
+   },
+   "windows": "",
+   "roof": {
+    "form": "steep gable",
+    "col": "#6a6460"
+   },
+   "features": [
+    "window pair in the gable"
+   ],
+   "source": "Mapillary, westbound pass by bendauphinee",
+   "imagery_date": "2019-06-22",
+   "confidence": "medium"
+  },
+  {
+   "osm": 674020391,
+   "x": -2113,
+   "z": -214,
+   "storeys": 1.5,
+   "type": "cape",
+   "facades_seen": [
+    "N",
+    "E"
+   ],
+   "height_m": 3,
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#a4aebd"
+    }
+   },
+   "windows": "",
+   "roof": {
+    "form": "steep gable",
+    "col": "#5b5350"
+   },
+   "features": [
+    "pale gable with a small window"
+   ],
+   "source": "Mapillary, westbound pass by bendauphinee",
+   "imagery_date": "2019-06-22",
+   "confidence": "medium"
+  },
+  {
+   "osm": 674020293,
+   "x": -2134,
+   "z": -219,
+   "storeys": 1,
+   "type": "bungalow",
+   "facades_seen": [
+    "N"
+   ],
+   "height_m": 2.8,
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#d9d0ae"
+    }
+   },
+   "windows": "",
+   "roof": {
+    "form": "gable",
+    "col": "#5b5650"
+   },
+   "features": [],
+   "source": "Mapillary, westbound pass by bendauphinee",
+   "imagery_date": "2019-06-22",
+   "confidence": "low"
+  },
+  {
+   "osm": 674020714,
+   "x": -2190,
+   "z": -211,
+   "storeys": 1,
+   "type": "shop",
+   "facades_seen": [
+    "N",
+    "E"
+   ],
+   "height_m": 3.4,
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#c9c3b4"
+    }
+   },
+   "windows": "white windows",
+   "roof": {
+    "form": "hip",
+    "col": "#4a4644"
+   },
+   "features": [
+    "two brown gabled porches with white double doors",
+    "black letter-board sign and two spruces at the corner"
+   ],
+   "note": "BJW Electronics on the map",
+   "source": "Mapillary, westbound pass by bendauphinee",
+   "imagery_date": "2019-06-22",
+   "confidence": "high"
+  },
+  {
+   "osm": 251085680,
+   "x": -2244,
+   "z": -184,
+   "name": "Apex Industries Door Division",
+   "storeys": 1,
+   "type": "factory",
+   "facades_seen": [
+    "N",
+    "E"
+   ],
+   "height_m": 8,
+   "cladding": {
+    "main": {
+     "mat": "metal",
+     "col": "#dcd9ce"
+    }
+   },
+   "windows": "none",
+   "roof": {
+    "form": "flat",
+    "col": "#9ea6a8"
+   },
+   "features": [
+    "grey-blue roll-up doors",
+    "green unit on the roof"
+   ],
+   "note": "only the wall toward Tenth Street is seen well",
+   "source": "Mapillary, westbound pass by bendauphinee",
+   "imagery_date": "2019-06-22",
+   "confidence": "medium"
+  },
+  {
+   "osm": 71495411,
+   "x": -2331,
+   "z": -209,
+   "storeys": 1,
+   "type": "factory",
+   "facades_seen": [
+    "N",
+    "E",
+    "W"
+   ],
+   "height_m": 7.2,
+   "cladding": {
+    "main": {
+     "mat": "smooth",
+     "col": "#d6cfbf"
+    }
+   },
+   "windows": "windows in two rows at the street end",
+   "roof": {
+    "form": "flat",
+    "col": "#b9b3a5"
+   },
+   "features": [
+    "number 120 on the corner",
+    "roll-up doors east",
+    "red-brown west wall",
+    "three flag poles on the lawn"
+   ],
+   "source": "Mapillary, westbound pass by bendauphinee",
+   "imagery_date": "2019-06-22",
+   "confidence": "high"
+  },
+  {
+   "osm": 71495403,
+   "x": -2434,
+   "z": -168,
+   "name": "Codiac Transit Bus Garage",
+   "storeys": 1,
+   "type": "bus garage",
+   "facades_seen": [
+    "N",
+    "E"
+   ],
+   "height_m": 8,
+   "cladding": {
+    "main": {
+     "mat": "metal",
+     "col": "#e5e7e6"
+    }
+   },
+   "windows": "none",
+   "roof": {
+    "form": "flat",
+    "col": "#b8bcbd"
+   },
+   "features": [
+    "five bus doors numbered 1-5",
+    "tall panels in magenta, green, blue, yellow",
+    "blue-grey block foot"
+   ],
+   "source": "stantec.com project page (Codiac Transit Facility), Mapillary, westbound pass by bendauphinee",
+   "imagery_date": "undated; 2019-06-22",
+   "confidence": "high"
+  },
+  {
+   "osm": 674020704,
+   "x": -2535,
+   "z": -286,
+   "storeys": 1,
+   "type": "garage",
+   "facades_seen": [
+    "N",
+    "E"
+   ],
+   "height_m": 4.2,
+   "cladding": {
+    "main": {
+     "mat": "smooth",
+     "col": "#4a4b4c"
+    }
+   },
+   "windows": "white wide windows",
+   "roof": {
+    "form": "flat",
+    "col": "#2f3031"
+   },
+   "features": [
+    "glazed roll-up door"
+   ],
+   "source": "Mapillary, westbound pass by bendauphinee",
+   "imagery_date": "2019-06-22",
+   "confidence": "high"
+  },
+  {
+   "osm": 674020604,
+   "x": -2589,
+   "z": -283,
+   "storeys": 1,
+   "type": "office",
+   "facades_seen": [
+    "N",
+    "E"
+   ],
+   "height_m": 4.4,
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#4a3f39"
+    }
+   },
+   "windows": "ribbon of white-framed windows",
+   "roof": {
+    "form": "flat",
+    "col": "#2f3031"
+   },
+   "features": [
+    "low glazed front to the street"
+   ],
+   "note": "Comfort Car Care on the map",
+   "source": "Mapillary, westbound pass by bendauphinee",
+   "imagery_date": "2019-06-22",
+   "confidence": "medium"
+  },
+  {
+   "osm": 674021129,
+   "x": -2612,
+   "z": -302,
+   "storeys": 1,
+   "type": "workshop",
+   "facades_seen": [
+    "N",
+    "E"
+   ],
+   "height_m": 3.8,
+   "cladding": {
+    "main": {
+     "mat": "smooth",
+     "col": "#55554f"
+    }
+   },
+   "windows": "few",
+   "roof": {
+    "form": "flat",
+    "col": "#3a3b3b"
+   },
+   "features": [],
+   "source": "Mapillary, westbound pass by bendauphinee",
+   "imagery_date": "2019-06-22",
+   "confidence": "medium"
+  },
+  {
+   "osm": 71495394,
+   "x": -2655,
+   "z": -289,
+   "storeys": 1,
+   "type": "warehouse",
+   "facades_seen": [
+    "N",
+    "E"
+   ],
+   "height_m": 6.4,
+   "cladding": {
+    "main": {
+     "mat": "metal",
+     "col": "#51463e"
+    }
+   },
+   "windows": "few",
+   "roof": {
+    "form": "low gable",
+    "col": "#6a6763"
+   },
+   "features": [
+    "fieldstone foot",
+    "large unit on the roof",
+    "grey company board on the lawn"
+   ],
+   "source": "Mapillary, westbound pass by bendauphinee; therightchoicerealty.ca, 160 Millennium",
+   "imagery_date": "2019-06-22",
+   "confidence": "high"
+  },
+  {
+   "osm": 674020611,
+   "x": -2753,
+   "z": -341,
+   "storeys": 2,
+   "type": "house",
+   "facades_seen": [
+    "N",
+    "E",
+    "W"
+   ],
+   "height_m": 5.6,
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#e8e7e2"
+    }
+   },
+   "windows": "white sash",
+   "roof": {
+    "form": "gable",
+    "col": "#5f5c5a"
+   },
+   "features": [
+    "dark shutters",
+    "side deck and outside stair to the east"
+   ],
+   "source": "Mapillary, westbound pass by bendauphinee",
+   "imagery_date": "2019-06-22",
+   "confidence": "high"
+  },
+  {
+   "osm": 674019901,
+   "x": -2782,
+   "z": -334,
+   "storeys": 1,
+   "type": "shop",
+   "facades_seen": [
+    "N",
+    "E"
+   ],
+   "height_m": 3.4,
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#e4e3dd"
+    }
+   },
+   "windows": "white windows",
+   "roof": {
+    "form": "low gable",
+    "col": "#c2c4c3"
+   },
+   "features": [
+    "name board: Unplugged Power Systems",
+    "blue swoosh on the long wall",
+    "wooden steps"
+   ],
+   "source": "Mapillary, westbound pass by bendauphinee",
+   "imagery_date": "2019-06-22",
+   "confidence": "high"
+  },
+  {
+   "osm": 674020324,
+   "x": -2823,
+   "z": -342,
+   "storeys": 2,
+   "type": "shop",
+   "facades_seen": [
+    "N",
+    "E"
+   ],
+   "height_m": 6,
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#742824"
+    }
+   },
+   "windows": "white windows two over two",
+   "roof": {
+    "form": "low gable",
+    "col": "#a3a5a3"
+   },
+   "features": [
+    "long blank red wall to the west",
+    "white timber sign frame with a wheel"
+   ],
+   "source": "Mapillary, westbound pass by bendauphinee",
+   "imagery_date": "2019-06-22",
+   "confidence": "high"
+  },
+  {
+   "osm": 98969411,
+   "x": -2923,
+   "z": -552,
+   "name": "Moncton Sports Dome",
+   "storeys": 1,
+   "type": "sports dome",
+   "facades_seen": [
+    "SW"
+   ],
+   "height_m": 14.8,
+   "cladding": {
+    "main": {
+     "mat": "fabric",
+     "col": "#eceeed"
+    }
+   },
+   "windows": "",
+   "roof": {
+    "form": "air-supported dome",
+    "col": "#eceeed"
+   },
+   "features": [
+    "low entrance house with green roof"
+   ],
+   "source": "Wikimedia Commons, DundeeSportsDome.jpg; en.wikipedia.org/wiki/Moncton_Sports_Dome (120 x 36 x 15 m)",
+   "imagery_date": "undated",
+   "confidence": "high"
+  }
+ ],
+ "street": {
+  "width_m": 11.4,
+  "width_source": "by proportion from pictures: two lanes and two bicycle lanes",
+  "lanes": "one lane and one bicycle lane each way; wider with turning lanes at Vaughan Harvey Boulevard and Russ Howard Drive",
+  "centre_line": "single unbroken yellow, broken on short stretches",
+  "edge_lines": "white, bicycle lane signs on posts on the north side",
+  "sidewalks": "NORTH: concrete against the kerb from Vaughan Harvey Boulevard to Russ Howard Drive; west of it 4 m of grass, then the asphalt trail. SOUTH: at the houses near Ninth Street; grass from Tenth Street to Russ Howard Drive; concrete against the kerb from there west.",
+  "poles": "main line with cross-arms, transformers and cobra-head lamps on the SOUTH side all the way (left in every westbound picture); lower bare poles on the NORTH side between Ninth Street and number 151. Steel lamps by Vaughan Harvey Boulevard. Side checked again in the 280 Millennium aerial: poles between kerb and building, trail on the other side.",
+  "signs": "SportsPlexe board on the north-west corner at Russ Howard Drive; 50 km/h north side by the red barn",
+  "guard_rail": "south side at about x -3850 to -3915",
+  "planting": "maples on banks both sides by Vaughan Harvey Boulevard; hardly any trees at the workshops; maples in front of number 120; elms and pines near the brick bungalow; mixed wood both sides to Killam Drive",
+  "new_buildings": {
+   "source": "rentcafe.com owner pictures of 280 and 332 Millennium (aerial, uploaded 2026-07); skyscraperpage.com (numbers, dates); CBC (six storeys)",
+   "place": "from two aerial pictures by proportion, 10 m or so out; only 280 and 332 are numbered in the pictures, 290, 310 and 320 are placed in order",
+   "look": "six storeys, about 95 x 20 m, flat white roof, parapet, stacks of balconies with black rails, wraparound corner balconies, pale entrance tower in the middle, parking lots between. 332: four charcoal floors, two pale ones, pale open boxes round pairs of balconies, brown wood in the tower. 280: two white floors with grey stone at the ends, four charcoal ones with brown panels, white corner frame."
+  },
+  "to_come": "a one-storey retail plaza (246) is advertised for 2027: not built in the game"
+ }
+}

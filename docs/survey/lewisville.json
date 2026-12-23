@@ -1,0 +1,1004 @@
+{
+ "area": "lewisville",
+ "coverage": {
+  "seen": 35,
+  "total": 40,
+  "years": "2014-2019 street views, listing photographs undated",
+  "gaps": "KartaView frames missing near x 585-705 and 720; fronts of Kia and of the Leon's store never seen square on; houses on Dowd, Germain and Renfrew Streets not surveyed"
+ },
+ "buildings": [
+  {
+   "osm": 71368970,
+   "x": 278,
+   "z": -1271,
+   "name": "Taylor Ford",
+   "storeys": 1,
+   "type": "car dealer",
+   "facades_seen": [
+    "N",
+    "W"
+   ],
+   "height_m": 6.4,
+   "cladding": {
+    "main": {
+     "mat": "metal panel",
+     "col": "#e9ebea"
+    }
+   },
+   "massing": "white showroom with raised lettered wall, bronze portal at the north-east end, workshops behind",
+   "ground_floor": "glazed showroom",
+   "features": [
+    "white column sign beside the bridge",
+    "dark lot masts",
+    "display lot up to the sidewalk"
+   ],
+   "note": "rear half unseen",
+   "source": "Mapillary 2019-06-08 eastbound",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 503574083,
+   "x": 271,
+   "z": -1394,
+   "name": "Brunswick Auto Service",
+   "storeys": 1,
+   "type": "garage",
+   "facades_seen": [
+    "S",
+    "E"
+   ],
+   "height_m": 5.9,
+   "cladding": {
+    "main": {
+     "mat": "ribbed metal",
+     "col": "#c78b72"
+    }
+   },
+   "massing": "half-round steel hut, bare grey at the back, salmon towards the road, small red and white shop beside it",
+   "roof": {
+    "form": "barrel",
+    "col": "#a09f98"
+   },
+   "source": "Mapillary 2014-05-31 side view; Mapillary 2019-06-08 eastbound",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 123747801,
+   "x": 319,
+   "z": -1464,
+   "name": "Kia",
+   "storeys": 1,
+   "type": "car dealer",
+   "facades_seen": [
+    "E"
+   ],
+   "height_m": 7.3,
+   "cladding": {
+    "main": {
+     "mat": "panel",
+     "col": "#a52028"
+    }
+   },
+   "massing": "red front with a dark curved sweep, grey metal behind",
+   "note": "front face itself not seen square on; glazing assumed",
+   "source": "KartaView 1529549/237, KartaView 1530205/111,115; Mapillary 2019-06-08 eastbound",
+   "imagery_date": "2019-06",
+   "confidence": "medium"
+  },
+  {
+   "osm": 321520381,
+   "x": 408,
+   "z": -1379,
+   "name": "United Rentals",
+   "storeys": 2,
+   "type": "equipment rental store",
+   "facades_seen": [
+    "N",
+    "W"
+   ],
+   "height_m": 6.6,
+   "cladding": {
+    "main": {
+     "mat": "ribbed metal",
+     "col": "#a09680"
+    }
+   },
+   "massing": "long shed, low gable end to the road",
+   "roof": {
+    "form": "low gable",
+    "col": "#2f5a4a"
+   },
+   "windows": "five small square ones high in the gable end",
+   "ground_floor": "red-brown brick, wide shop window",
+   "features": [
+    "sign on posts and an electronic board at the road",
+    "three flags on the roof"
+   ],
+   "source": "Mapillary 2015-06-14 eastbound; Mapillary 2019-06-08 eastbound",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 503568470,
+   "x": 393,
+   "z": -1290,
+   "name": "Taylor Auto Village",
+   "storeys": 1,
+   "type": "auto parts store",
+   "facades_seen": [
+    "N"
+   ],
+   "height_m": 6.5,
+   "cladding": {
+    "main": {
+     "mat": "metal",
+     "col": "#b5ad9c"
+    }
+   },
+   "massing": "plain long shed far back from the road",
+   "note": "sign at the road: Marshland Auto Parts & Marine",
+   "source": "Mapillary 2015-06-14 eastbound",
+   "imagery_date": "2015-06",
+   "confidence": "medium"
+  },
+  {
+   "osm": 504285805,
+   "x": 440,
+   "z": -1430,
+   "storeys": 3,
+   "type": "store",
+   "facades_seen": [
+    "N",
+    "E",
+    "W"
+   ],
+   "height_m": 10.7,
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#3f6790"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#eeeee8"
+    }
+   },
+   "massing": "two-storey blue block, barn-like roof with three storeys of wall to Elmwood Drive; low hipped wing with gabled entrance to the west",
+   "roof": {
+    "form": "steep saltbox",
+    "col": "#3b3c3e"
+   },
+   "windows": "white framed, a row of six under the eaves",
+   "note": "tenants from the map (2026): Praise Foods, Namaste",
+   "source": "Mapillary 2015-06-14 eastbound; KartaView 1529549/233-238",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 559550582,
+   "x": 471,
+   "z": -1447,
+   "storeys": 2,
+   "type": "store",
+   "facades_seen": [
+    "N",
+    "E"
+   ],
+   "height_m": 6.4,
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#c3bfa9"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#efeee8"
+    }
+   },
+   "roof": {
+    "form": "low gable",
+    "col": "#6d6a66"
+   },
+   "ground_floor": "dark green awning over the shop front",
+   "source": "KartaView 1529549/235",
+   "imagery_date": "2019-06",
+   "confidence": "medium"
+  },
+  {
+   "osm": 559550581,
+   "x": 479,
+   "z": -1458,
+   "storeys": 1,
+   "type": "garage",
+   "facades_seen": [
+    "N"
+   ],
+   "height_m": 3.6,
+   "cladding": {
+    "main": {
+     "mat": "metal",
+     "col": "#a9adab"
+    }
+   },
+   "roof": {
+    "form": "low gable",
+    "col": "#6b6e70"
+   },
+   "source": "KartaView 1529549/235",
+   "imagery_date": "2019-06",
+   "confidence": "low"
+  },
+  {
+   "osm": 559550580,
+   "x": 491,
+   "z": -1473,
+   "storeys": 1,
+   "type": "shop",
+   "facades_seen": [
+    "N",
+    "E"
+   ],
+   "height_m": 4.2,
+   "cladding": {
+    "main": {
+     "mat": "metal",
+     "col": "#c9c9c2"
+    }
+   },
+   "ground_floor": "red metal front rising above the roof, door between two small windows",
+   "source": "KartaView 1529549/233, KartaView 1530205/111",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 559550578,
+   "x": 504,
+   "z": -1481,
+   "storeys": 2,
+   "type": "store",
+   "facades_seen": [
+    "N",
+    "E"
+   ],
+   "height_m": 6.4,
+   "cladding": {
+    "main": {
+     "mat": "ribbed metal",
+     "col": "#a08e70"
+    }
+   },
+   "roof": {
+    "form": "very low, brown edge",
+    "col": "#5c4a3c"
+   },
+   "ground_floor": "brown brick with separate windows and a glass door",
+   "source": "KartaView 1529549/231,233",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 559550557,
+   "x": 541,
+   "z": -1511,
+   "storeys": 2,
+   "type": "house",
+   "facades_seen": [
+    "N",
+    "E",
+    "W"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#c9d3bd"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#eceee4"
+    }
+   },
+   "roof": {
+    "form": "hip with a dormer",
+    "col": "#4f4d4a"
+   },
+   "features": [
+    "two-storey glazed porch on the road side",
+    "raised side door with stairs"
+   ],
+   "source": "KartaView 1529549/229",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 559550513,
+   "x": 594,
+   "z": -1549,
+   "storeys": 2,
+   "type": "house",
+   "facades_seen": [
+    "W",
+    "N"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#e9e8e2"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f3f2ee"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#4b4a49"
+   },
+   "features": [
+    "small dark-roofed entrance porch on the road side"
+   ],
+   "source": "Mapillary 2019-06-08 eastbound; KartaView 1529549/225",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 559550512,
+   "x": 624,
+   "z": -1563,
+   "storeys": 1,
+   "type": "garage",
+   "facades_seen": [
+    "W",
+    "N"
+   ],
+   "height_m": 3.4,
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#ecebe6"
+    }
+   },
+   "roof": {
+    "form": "low gable",
+    "col": "#77726c"
+   },
+   "features": [
+    "blue sign on posts towards the bridge",
+    "two steel flues"
+   ],
+   "source": "Mapillary 2019-06-08 eastbound",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 559519078,
+   "x": 572,
+   "z": -1636,
+   "storeys": 4,
+   "type": "apartments",
+   "facades_seen": [
+    "S",
+    "E"
+   ],
+   "height_m": 11.4,
+   "cladding": {
+    "main": {
+     "mat": "stone",
+     "col": "#9c8a74"
+    },
+    "trim": {
+     "mat": "stone",
+     "col": "#d8d3c4"
+    }
+   },
+   "massing": "long bent block, a row of dark gables above balcony bays",
+   "roof": {
+    "form": "hip with cross gables",
+    "col": "#4c4743"
+   },
+   "features": [
+    "boulders and a stone sign at the drive"
+   ],
+   "source": "Mapillary 2019-06-08 eastbound; KartaView 1529549/218,223",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 323720210,
+   "x": 722,
+   "z": -1586,
+   "storeys": 1,
+   "type": "office",
+   "facades_seen": [
+    "N"
+   ],
+   "height_m": 3.4,
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#cfc9b8"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#6b4238"
+   },
+   "source": "KartaView 1529549/218",
+   "imagery_date": "2019-06",
+   "confidence": "low"
+  },
+  {
+   "osm": 323720209,
+   "x": 774,
+   "z": -1581,
+   "storeys": 4,
+   "type": "apartments",
+   "facades_seen": [
+    "E",
+    "N"
+   ],
+   "height_m": 11.4,
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#9b9b90"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#eceae3"
+    }
+   },
+   "roof": {
+    "form": "hip and gables",
+    "col": "#7a4037"
+   },
+   "features": [
+    "stack of balconies at the north end"
+   ],
+   "source": "KartaView 1529549/213-215",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 323720208,
+   "x": 775,
+   "z": -1508,
+   "storeys": 4,
+   "type": "apartments",
+   "facades_seen": [
+    "W"
+   ],
+   "height_m": 11.4,
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#9b9b90"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#eceae3"
+    }
+   },
+   "roof": {
+    "form": "hip and gables",
+    "col": "#7a4037"
+   },
+   "source": "Mapillary 2019-06-08 eastbound",
+   "imagery_date": "2019-06",
+   "confidence": "medium"
+  },
+  {
+   "osm": 556816186,
+   "x": 793,
+   "z": -1659,
+   "storeys": 2,
+   "type": "house",
+   "facades_seen": [
+    "S",
+    "E"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "clapboard",
+     "col": "#dfe3e6"
+    },
+    "trim": {
+     "mat": "clapboard",
+     "col": "#f3f3ef"
+    }
+   },
+   "roof": {
+    "form": "steep gable",
+    "col": "#4c4a48"
+   },
+   "features": [
+    "bay window",
+    "concrete block retaining wall and old picket fence"
+   ],
+   "source": "KartaView 1529549/214, KartaView 1530205/89",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 553355402,
+   "x": 837,
+   "z": -1684,
+   "storeys": 1,
+   "type": "offices",
+   "facades_seen": [],
+   "height_m": 4.4,
+   "note": "only its sign board and fence are visible behind the trees; shape assumed",
+   "source": "KartaView 1529549/212,213",
+   "imagery_date": "2019-06",
+   "confidence": "low"
+  },
+  {
+   "osm": 553355403,
+   "x": 863,
+   "z": -1642,
+   "storeys": 2,
+   "type": "house",
+   "facades_seen": [
+    "S",
+    "E",
+    "W"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#a39d92"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#e6e4dc"
+    }
+   },
+   "roof": {
+    "form": "hip with a dormer",
+    "col": "#6a4e40"
+   },
+   "source": "KartaView 1529549/210; Mapillary 2019-06-08 eastbound",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 553355404,
+   "x": 898,
+   "z": -1653,
+   "storeys": 3,
+   "type": "apartments",
+   "facades_seen": [
+    "S",
+    "E",
+    "W"
+   ],
+   "height_m": 9,
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#e0d497"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#efeee6"
+    }
+   },
+   "roof": {
+    "form": "hip with gables",
+    "col": "#6e3630"
+   },
+   "windows": "white with black shutters",
+   "features": [
+    "balconies at the corner",
+    "stone-based gabled entrance"
+   ],
+   "source": "KartaView 1529549/207,208; Mapillary 2019-06-08 eastbound",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 553355397,
+   "x": 944,
+   "z": -1629,
+   "storeys": 1,
+   "type": "shopping plaza",
+   "facades_seen": [
+    "S",
+    "W"
+   ],
+   "height_m": 4.8,
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#8d6f4e"
+    }
+   },
+   "ground_floor": "shop fronts under a deep blue metal band",
+   "source": "KartaView 1529549/205-208; Mapillary 2019-06-08 eastbound",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 553355350,
+   "x": 850,
+   "z": -1608,
+   "storeys": 1.5,
+   "type": "house",
+   "facades_seen": [
+    "N",
+    "W"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "clapboard",
+     "col": "#eeede8"
+    },
+    "trim": {
+     "mat": "clapboard",
+     "col": "#f5f4f0"
+    }
+   },
+   "roof": {
+    "form": "steep gable",
+    "col": "#55524f"
+   },
+   "windows": "small panes",
+   "features": [
+    "hooded front door with iron rail"
+   ],
+   "source": "Mapillary 2019-06-08 eastbound",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 553355349,
+   "x": 876,
+   "z": -1597,
+   "storeys": 2,
+   "type": "house",
+   "facades_seen": [
+    "N",
+    "W"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "clapboard",
+     "col": "#edece6"
+    },
+    "trim": {
+     "mat": "clapboard",
+     "col": "#f5f4f0"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#55524f"
+   },
+   "windows": "small panes",
+   "source": "Mapillary 2019-06-08 eastbound",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 553355352,
+   "x": 817,
+   "z": -1604,
+   "storeys": 1,
+   "type": "house",
+   "facades_seen": [
+    "N"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#e6e5df"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f2f1ec"
+    }
+   },
+   "roof": {
+    "form": "low gable",
+    "col": "#5c5a57"
+   },
+   "source": "Mapillary 2019-06-08 eastbound",
+   "imagery_date": "2019-06",
+   "confidence": "low"
+  },
+  {
+   "osm": 553355360,
+   "x": 916,
+   "z": -1575,
+   "storeys": 1,
+   "type": "pub",
+   "facades_seen": [
+    "N",
+    "E"
+   ],
+   "height_m": 7.5,
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#6f6a66"
+    }
+   },
+   "massing": "deep pale grey metal fascia under a hipped roof",
+   "features": [
+    "covered terrace on the east side",
+    "blue sign standing on the fascia"
+   ],
+   "source": "KartaView 1529549/205-207; Mapillary 2019-06-08 eastbound",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 553355362,
+   "x": 968,
+   "z": -1532,
+   "storeys": 1,
+   "type": "shopping plaza",
+   "facades_seen": [
+    "N",
+    "E",
+    "W"
+   ],
+   "height_m": 5,
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#7a6350"
+    }
+   },
+   "ground_floor": "few windows, faded blue metal band",
+   "features": [
+    "black pylon sign at the road"
+   ],
+   "source": "KartaView 1529549/202-206; Mapillary 2019-06-08 eastbound",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 556816172,
+   "x": 981,
+   "z": -1613,
+   "storeys": 1.5,
+   "type": "house",
+   "facades_seen": [
+    "S",
+    "W"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#e9e8e3"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f3f2ee"
+    }
+   },
+   "roof": {
+    "form": "gable with shed dormer",
+    "col": "#5b5a58"
+   },
+   "source": "Mapillary 2019-06-08 eastbound",
+   "imagery_date": "2019-06",
+   "confidence": "medium"
+  },
+  {
+   "osm": 556816173,
+   "x": 995,
+   "z": -1607,
+   "storeys": 2,
+   "type": "house",
+   "facades_seen": [
+    "S",
+    "W"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#e6e6e2"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f3f2ee"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#4d4c4b"
+   },
+   "source": "Mapillary 2019-06-08 eastbound",
+   "imagery_date": "2019-06",
+   "confidence": "medium"
+  },
+  {
+   "osm": 557428920,
+   "x": 1055,
+   "z": -1521,
+   "storeys": 1.5,
+   "type": "house",
+   "facades_seen": [
+    "N",
+    "E"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "clapboard",
+     "col": "#e2dcae"
+    },
+    "trim": {
+     "mat": "clapboard",
+     "col": "#f0efe6"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#47474a"
+   },
+   "features": [
+    "black shutters",
+    "pillared gabled porch",
+    "brick chimney"
+   ],
+   "source": "KartaView 1529549/199",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 557428986,
+   "x": 1041,
+   "z": -1530,
+   "storeys": 1.5,
+   "type": "house",
+   "facades_seen": [
+    "N",
+    "E"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#ebebe8"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f5f5f2"
+    }
+   },
+   "roof": {
+    "form": "steep gable with two dormers",
+    "col": "#6b6d6c"
+   },
+   "source": "KartaView 1529549/199",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 557428918,
+   "x": 1060,
+   "z": -1466,
+   "name": "Best Western Plus Moncton",
+   "storeys": 3,
+   "type": "hotel",
+   "facades_seen": [
+    "E",
+    "N"
+   ],
+   "height_m": 12.8,
+   "cladding": {
+    "main": {
+     "mat": "block",
+     "col": "#9a8262"
+    },
+    "trim": {
+     "mat": "block",
+     "col": "#eeebe2"
+    }
+   },
+   "roof": {
+    "form": "hip with gables",
+    "col": "#4b4845"
+   },
+   "features": [
+    "arched windows on the top floor of the gabled bays",
+    "gabled porch over the drive",
+    "low pool wing"
+   ],
+   "source": "the hotel's listing photograph; KartaView 1529549/194",
+   "imagery_date": "undated",
+   "confidence": "high"
+  },
+  {
+   "osm": 180004826,
+   "x": 1141,
+   "z": -1577,
+   "name": "Comfort Inn East",
+   "storeys": 2,
+   "type": "hotel",
+   "facades_seen": [
+    "S"
+   ],
+   "height_m": 6,
+   "cladding": {
+    "main": {
+     "mat": "stucco",
+     "col": "#c9c8c4"
+    },
+    "trim": {
+     "mat": "stucco",
+     "col": "#e9e8e4"
+    }
+   },
+   "roof": {
+    "form": "low hip",
+    "col": "#33343a"
+   },
+   "features": [
+    "white and black canopy with a red band",
+    "red panels"
+   ],
+   "note": "red-brown brick in 2019, light grey since the renovation",
+   "source": "listing photograph after its renovation; KartaView 1529549/194",
+   "imagery_date": "undated",
+   "confidence": "medium"
+  },
+  {
+   "osm": 553355393,
+   "x": 346,
+   "z": -1514,
+   "storeys": 1,
+   "type": "store",
+   "facades_seen": [
+    "S",
+    "E"
+   ],
+   "height_m": 3.8,
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#a89a82"
+    }
+   },
+   "roof": {
+    "form": "low hip",
+    "col": "#5c4a3c"
+   },
+   "source": "Mapillary 2014-05-31; KartaView 1529549/241",
+   "imagery_date": "2019-06",
+   "confidence": "medium"
+  },
+  {
+   "osm": 71368951,
+   "x": 453,
+   "z": -1585,
+   "name": "Leon's",
+   "storeys": 1,
+   "type": "furniture store",
+   "facades_seen": [],
+   "height_m": 7.5,
+   "cladding": {
+    "main": {
+     "mat": "metal",
+     "col": "#cfc8b8"
+    }
+   },
+   "note": "building stands back behind the bank; front assumed",
+   "source": "pylon sign in KartaView 1529549/231-233",
+   "imagery_date": "2019-06",
+   "confidence": "low"
+  }
+ ],
+ "street": {
+  "lanes": "four, 13 m between kerbs, one unbroken yellow centre line, white dashes between lanes; turn pocket and raised islands at Shediac Road and before Wheeler Boulevard",
+  "sidewalks": "concrete, both sides, directly behind the kerb; a grass strip on the north side only between x 650 and 790; east of Shediac Road an asphalt trail on the north side and a sidewalk on the south side to the ramp",
+  "poles": "main line with cobra lamps on the NORTH side for the whole length; short bare service poles here and there on the south side",
+  "bridges": "Halls Creek (x 154-182): concrete kerb walks, four-bar steel railing between concrete end posts; Humphreys Brook (x 603-637): concrete parapets with a steel handrail",
+  "signals": "Elmwood Drive, Shediac Road (three lenses, yellow boxes, on curved arms), lit pedestrian crossing at x 256",
+  "planting": "almost none along the car lots; maples at Dowd Street, a clump of tall spruces west of the pub, tall poplars by the brook, purple-leaved maples at the apartment lot",
+  "north_field": "open hayfield from x 660 to 785",
+  "parking": "display cars up to the sidewalk on both sides from the creek to Elmwood Drive"
+ }
+}

@@ -1,29 +1,24 @@
 # Elmwood Drive
 
-South of Route 2: clear KartaView photos from June 2019, both directions for part of it. North of Route 2: April 2017 in dull light. Details are in `elmwood.json`; `street.sections` splits the road by z.
+Extended and corrected December 2026; `elmwood.json` has every building, `street` the road by z. Seen: June 2019 (z -1490 to -4560), July 2016 and April 2017 (north to the end, dull light), heritage register photographs, a 2026 photograph of the school.
 
 ## What makes it recognisable
-It changes character every few hundred metres: a railway crossing with gantries, an old village street with a red maple and porches, half a kilometre of open cemetery on one side, a strip of pylon signs and brick walk-ups, small white houses close to four lanes of traffic, two low concrete highway bridges, then a country road through spruce forest.
+It changes character every few hundred metres: a rail crossing under grey gantries, an old village street with dark red maples, the brown stone Jones house, two white-columned churches, half a kilometre of open cemetery on one side, a strip of pylon signs and brick walk-ups, small white houses close to four lanes, two low concrete highway bridges, then a country road to the one-room school at Tankville.
 
 ## Get these right first
-1. **Elmwood Cemetery on the west side**, z -2030 to -2620: open mown grass to the kerb, headstones, big scattered maples. No hedge.
-2. **Single yellow line**, with white edge lines beside the cemetery and white dashes on the four-lane part.
-3. **Pole line on the east side** with many wires; short bare poles opposite.
-4. **Small houses, mostly white**, z -3440 to -4260, with low gables and hips, 5-9 m from the kerb, no front garages.
-5. **Rail crossing** gantries and barriers at (398,-1572).
-6. **Sunny Brae Baptist Church** (559754782): a plain flat-roofed modern block, no steeple. Cemetery chapel (121334954): small steep red-brick gable.
-7. **Porch house** (553355394) with a red-brown sweeping roof and white columns, and the gabled house with a two-storey verandah (566439163).
-8. **Brick walk-ups** (674024018, 578173497, 321520382): dark red-brown or tan brick, flat roofs.
-9. **Route 2 overpass**: two low, wide concrete arches.
-10. **North of -5650**: no kerbs or sidewalks, gravel shoulders, forest close on the east.
+1. **C. L. Jones house** (566439163, 3 Cross Street): brown rock-faced stone, white quoins, steep gables, two balconies, verandah on paired Tuscan columns; front to the SOUTH. Registered 1878/1883.
+2. **Elmwood Cemetery**: brick chapel with three pointed windows (121334954), white gate piers south of it, open mown grass to the kerb on the WEST side; chain-link fence only z -2055 to -2148.
+3. **Tankville School** (317086615): white, lower gabled entry on the west, six tall dark green windows on the south.
+4. **Sunny Brae Baptist** (559754782): grey panels, square tower, brick-red piers, white covered walk, tan brick wing. **St. Andrew's** (559552629): white, dark roof, belfry at the street end, round-topped windows.
+5. **Big stores**: Home Hardware (red band, red sign box, faces south), Shoppers (red sign wall, faces south), Lawtons (golden arched signs, faces south).
+6. **Road**: one yellow line; white dashes only where there are four lanes; edge lines beside the cemetery.
+7. **Sidewalks**: at the kerb both sides z -2890 to -4320; EAST side only, behind a grass strip, beside the cemetery; WEST side only under Route 2.
+8. **Pole line**: WEST from Lewisville Road to Donald Avenue, EAST to about z -5000, WEST to about -6830, then EAST. The first survey had it east all the way from the crossing.
+9. **North of -6900**: two lanes, double yellow line, gravel shoulders, trail on the east side.
 
-## What the game gets wrong now
-From `shots/survey-res-5..8.jpg`.
-- A tall clipped hedge blocks the view into the cemetery by the road at (278,-2150). The photos show open lawn and stones.
-- Double yellow lines with a second dashed line, like a centre turn lane, on the four-lane part. The photos show one solid yellow line.
-- An orange-brick office block stands at about (540,-3590), where there is a low dark-red building with a black roof.
-- Houses are a bit too large and too varied in colour, and red-brown roofs are too common.
-- Flowering meadow lines the road north of Route 2, where the photos show gravel shoulder, ditch and rough grass, with forest behind.
+## Changed since the pictures
+- Granite Drive to Cedarwood Avenue was rebuilt after 2017. The announcements of 2015-16 speak of four lanes with kerbs and sidewalks, the map shows three lanes with bicycle lanes. The game follows the map for lanes, the announcements for kerbs and sidewalks.
+- 2026 works between Lewisville Road and Massey Avenue: the trail on the east side comes from the map; no picture of the result.
 
 ## Not seen
-Most east-side houses opposite the cemetery, the Granite Drive junction as it is now, and individual houses in the far north.
+Lewisville Road end (z -1277 to -1470), most east-side houses opposite the cemetery, Elmwood Plaza's front (319648409), McDonald's building at Granite Drive, apartments 323804567/8, individual houses in the far north.

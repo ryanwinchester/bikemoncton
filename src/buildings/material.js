@@ -1,4 +1,5 @@
 // The one building material: textured walls plus procedural windows, doors and shopfronts with real recess, blinds, rooms and sky reflections.
+import { LEAN } from '../core/lean.js';
 import * as THREE from 'three';
 import { TILE } from './textures.js';
 const vert = `
@@ -125,20 +126,20 @@ import { draw } from './signs.js';
 export const SW = 512, SH = 64, SLOTS = 192;
 export class Signs {
   constructor() {
-    this.data = new Uint8Array(SW * SH * 4 * SLOTS); this.used = new Map(); this.by = []; this.free = []; for (let i = SLOTS - 1; i >= 0; i--) this.free.push(i); const t = this.tex = new THREE.DataArrayTexture(this.data, SW, SH, SLOTS); t.colorSpace = THREE.SRGBColorSpace; t.magFilter = THREE.LinearFilter; t.minFilter = THREE.LinearMipmapLinearFilter; t.generateMipmaps = true; t.anisotropy = 8; t.needsUpdate = true;
-    const c = document.createElement('canvas'); c.width = SW; c.height = SH; this.g = c.getContext('2d', { willReadFrequently: true });
+    const K = this.K = LEAN.tier ? .75 : 1, PW = this.PW = SW * K, PH = this.PH = SH * K; this.data = new Uint8Array(PW * PH * 4 * SLOTS); this.used = new Map(); this.by = []; this.free = []; for (let i = SLOTS - 1; i >= 0; i--) this.free.push(i); const t = this.tex = new THREE.DataArrayTexture(this.data, PW, PH, SLOTS); t.colorSpace = THREE.SRGBColorSpace; t.magFilter = THREE.LinearFilter; t.minFilter = THREE.LinearMipmapLinearFilter; t.generateMipmaps = true; t.anisotropy = 8; t.needsUpdate = true;
+    const c = document.createElement('canvas'); c.width = PW; c.height = PH; this.g = c.getContext('2d', { willReadFrequently: true });
     this.mat = new THREE.MeshStandardMaterial({ roughness: .5, side: THREE.DoubleSide, transparent: true, depthWrite: false, alphaTest: .02, polygonOffset: true, polygonOffsetFactor: -1, polygonOffsetUnits: -2 });
     this.mat.onBeforeCompile = s => { s.uniforms.stx = { value: t }; s.vertexShader = 'attribute float lay; attribute vec4 tg; varying vec3 vq; varying vec4 vTg;\n' + s.vertexShader.replace('#include <begin_vertex>', '#include <begin_vertex>\nvq=vec3(uv,lay); vTg=tg;'); s.fragmentShader = 'precision highp sampler2DArray; uniform sampler2DArray stx; varying vec3 vq; varying vec4 vTg;\n' + s.fragmentShader.replace('#include <color_fragment>', 'vec4 sc=texture(stx,vec3(vq.xy,floor(vq.z+.5))); sc.rgb*=vTg.rgb; diffuseColor*=sc;').replace('#include <emissivemap_fragment>', 'totalEmissiveRadiance+=sc.rgb*(.06+vTg.a);'); };
   }
   // o: {text, bg (css or null = cut-out letters), fg, aspect, font, vertical}
   slot(o) {
     const id = JSON.stringify(o), had = this.used.get(id); if (had) { had.n++; return had.l; } // equal signs (the two faces of a board) share a layer
-    const l = this.free.pop(); if (l === undefined) return -1; const e = { l, n: 1, id }; this.used.set(id, e); this.by[l] = e; const g = this.g; g.setTransform(1, 0, 0, 1, 0, 0); g.clearRect(0, 0, SW, SH); if (o.D) { g.scale(SW / (SH * o.aspect), 1); draw(g, SH * o.aspect, SH, o.D, o.F, o.mode); return this.keep(l, o.mode === 'soft' ? '#ffffff' : o.D.fg); } if (o.bg) { g.fillStyle = o.bg; g.fillRect(0, 0, SW, SH); }
+    const l = this.free.pop(); if (l === undefined) return -1; const e = { l, n: 1, id }; this.used.set(id, e); this.by[l] = e; const g = this.g; g.setTransform(this.K, 0, 0, this.K, 0, 0); g.clearRect(0, 0, SW, SH); if (o.D) { g.scale(SW / (SH * o.aspect), 1); draw(g, SH * o.aspect, SH, o.D, o.F, o.mode); return this.keep(l, o.mode === 'soft' ? '#ffffff' : o.D.fg); } if (o.bg) { g.fillStyle = o.bg; g.fillRect(0, 0, SW, SH); }
     const sx = SW / (SH * o.aspect); g.scale(sx, 1); const w = SW / sx; if (o.bg && o.border) { g.strokeStyle = o.border; g.lineWidth = 3; g.strokeRect(3, 3, w - 6, SH - 6); }
     let fs = o.bg ? 40 : 54; g.textAlign = 'center'; g.textBaseline = 'middle'; const F = () => g.font = `${o.weight || 700} ${fs}px ${o.font || 'Arial, Helvetica, sans-serif'}`; F(); while (g.measureText(o.text).width > w * .92 && fs > 9) { fs -= 1.5; F(); }
     if (!o.bg) { g.strokeStyle = o.fg; g.lineWidth = 1; g.strokeText(o.text, w / 2, SH / 2 + 2); } g.fillStyle = o.fg; if (o.stack) { if (o.bg) { g.fillStyle = o.bg; g.fillRect(0, 0, w, SH); } g.fillStyle = o.fg; const n = o.text.length; g.font = `${o.weight || 700} ${Math.min(46, w / n * .95)}px ${o.font || 'Arial'}`; for (let i = 0; i < n; i++) { g.save(); g.translate((i + .5) * w / n, SH / 2); g.rotate(-Math.PI / 2); g.fillText(o.text[i], 0, 2); g.restore(); } } else g.fillText(o.text, w / 2, SH / 2 + 2);
     return this.keep(l, o.bg ? null : o.fg); }
-  keep(l, clear) { const g = this.g;
+  keep(l, clear) { const g = this.g, SW = this.PW, SH = this.PH;
     const im = g.getImageData(0, 0, SW, SH).data, k = l * SW * SH * 4, row = SW * 4, fg = clear ? cssRGB(clear) : null; for (let y = 0; y < SH; y++) this.data.set(im.subarray((SH - 1 - y) * row, (SH - y) * row), k + y * row);
     if (fg) for (let i = k; i < k + SW * SH * 4; i += 4) if (this.data[i + 3] < 255) { this.data[i] = fg[0]; this.data[i + 1] = fg[1]; this.data[i + 2] = fg[2]; } // no dark fringe on cut-out letters
     if (this.ready) this.tex.addLayerUpdate(l); return l;

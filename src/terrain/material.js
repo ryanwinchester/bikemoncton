@@ -1,14 +1,16 @@
 // One ground material for every surface: detail comes from a layered texture, the surface kind from a per-vertex id.
+import { LEAN, once } from '../core/lean.js';
 import * as THREE from 'three';
-const LAYERS = 9, TS = 1024;
+const LAYERS = 9;
 export async function loadLayers(renderer) {
-  const im = await createImageBitmap(await (await fetch(import.meta.env.BASE_URL + 'terrain/ground.webp')).blob()), cv = document.createElement('canvas'); cv.width = TS; cv.height = TS * LAYERS; const g = cv.getContext('2d', { willReadFrequently: true }); g.drawImage(im, 0, 0);
-  const t = new THREE.DataArrayTexture(new Uint8Array(g.getImageData(0, 0, TS, TS * LAYERS).data.buffer), TS, TS, LAYERS); t.wrapS = t.wrapT = THREE.RepeatWrapping; t.minFilter = THREE.LinearMipmapLinearFilter; t.magFilter = THREE.LinearFilter; t.generateMipmaps = true; t.anisotropy = Math.min(8, renderer.capabilities.getMaxAnisotropy()); t.needsUpdate = true; return t;
+  const TS = LEAN.tier ? 512 : 1024;
+  const im = await createImageBitmap(await (await fetch(import.meta.env.BASE_URL + 'terrain/ground.webp')).blob()), cv = document.createElement('canvas'); cv.width = TS; cv.height = TS * LAYERS; const g = cv.getContext('2d', { willReadFrequently: true }); g.drawImage(im, 0, 0, TS, TS * LAYERS); im.close?.();
+  const t = new THREE.DataArrayTexture(new Uint8Array(g.getImageData(0, 0, TS, TS * LAYERS).data.buffer), TS, TS, LAYERS); t.wrapS = t.wrapT = THREE.RepeatWrapping; t.minFilter = THREE.LinearMipmapLinearFilter; t.magFilter = THREE.LinearFilter; t.generateMipmaps = true; t.anisotropy = Math.min(8, renderer.capabilities.getMaxAnisotropy()); t.needsUpdate = true; cv.width = cv.height = 1; return once(t);
 }
 // far colours by land cover, linear albedo x 1000: open road building water wood wetland farmland park paved pitch sand residential industrial path rail scrub cemetery
 const PAL = [[88, 124, 38], [84, 83, 81], [120, 112, 102], [92, 66, 46], [30, 44, 17], [106, 118, 44], [116, 128, 44], [80, 122, 34], [82, 81, 79], [62, 104, 30], [190, 150, 100], [82, 120, 36], [112, 108, 80], [116, 108, 92], [104, 94, 80], [66, 78, 32], [70, 98, 32]];
-export function landTexture(data) { const m = data.meta.landcover, L = data.landcoverGrid, enc = v => Math.round(255 * Math.sqrt(v / 1000)), pal = new Uint32Array(PAL.map(c => (255 << 24 | enc(c[2]) << 16 | enc(c[1]) << 8 | enc(c[0])) >>> 0)), o = new Uint32Array(m.nx * m.nz); for (let i = 0; i < o.length; i++) o[i] = pal[L[i]];
-  const t = new THREE.DataTexture(new Uint8Array(o.buffer), m.nx, m.nz); t.minFilter = THREE.LinearMipmapLinearFilter; t.magFilter = THREE.LinearFilter; t.generateMipmaps = true; t.anisotropy = 4; t.needsUpdate = true; return t; }
+export function landTexture(data) { const m = data.meta.landcover, L = data.landcoverGrid, enc = v => Math.round(255 * Math.sqrt(v / 1000)), pal = new Uint32Array(PAL.map(c => (255 << 24 | enc(c[2]) << 16 | enc(c[1]) << 8 | enc(c[0])) >>> 0)), q = LEAN.tier ? 2 : 1, nx = Math.floor(m.nx / q), nz = Math.floor(m.nz / q), o = new Uint32Array(nx * nz); for (let j = 0, i = 0; j < nz; j++) for (let k = 0; k < nx; k++) o[i++] = pal[L[j * q * m.nx + k * q]];
+  const t = new THREE.DataTexture(new Uint8Array(o.buffer), nx, nz); t.minFilter = THREE.LinearMipmapLinearFilter; t.magFilter = THREE.LinearFilter; t.generateMipmaps = true; t.anisotropy = 4; t.needsUpdate = true; return once(t); }
 
 const HEAD = `
 uniform highp sampler2DArray uTex; uniform sampler2D uLand; uniform vec4 uLB;

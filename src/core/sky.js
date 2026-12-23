@@ -20,7 +20,7 @@ export function createSky(ctx) {
   const dir = ctx.sunDir = new THREE.Vector3(Math.sin(az) * Math.cos(el), Math.sin(el), -Math.cos(az) * Math.cos(el)), U = { sun: { value: dir }, t: { value: 0 }, disc: { value: 1 } };
   const mat = new THREE.ShaderMaterial({ uniforms: U, side: THREE.BackSide, depthWrite: false, fog: false, vertexShader: 'varying vec3 d; void main(){ d=(modelMatrix*vec4(position,0.)).xyz; vec4 p=projectionMatrix*modelViewMatrix*vec4(position,1.); gl_Position=p.xyww; }', fragmentShader: frag.replaceAll('undefined', '') });
   const sky = new THREE.Mesh(new THREE.SphereGeometry(4000, 48, 24), mat); sky.frustumCulled = false; sky.renderOrder = 900; scene.add(sky); // drawn last: only visible sky is shaded
-  const sun = new THREE.DirectionalLight(0xffe6c4, 4.5); sun.castShadow = true; const S = 110, N = ctx.quality === 'low' ? 2048 : 4096, sh = sun.shadow;
+  const sun = new THREE.DirectionalLight(0xffe6c4, 4.5); sun.castShadow = true; const S = ctx.quality === 'low' ? 80 : 110, N = ctx.quality === 'low' ? 1024 : 4096, sh = sun.shadow;
   sh.mapSize.set(N, N); Object.assign(sh.camera, { left: -S, right: S, top: S, bottom: -S, near: 1, far: 700 }); sh.bias = -.00012; sh.normalBias = .03; scene.add(sun, sun.target);
   scene.add(new THREE.HemisphereLight(0xcfd9e4, 0x8a8168, 1.0)); scene.fog = new THREE.FogExp2(new THREE.Color().setRGB(HZ[0] * .93, HZ[1] * .93, HZ[2] * .93), .00016);
   const pm = new THREE.PMREMGenerator(renderer), es = new THREE.Scene(), s2 = new THREE.Mesh(sky.geometry, mat), g = new THREE.Mesh(new THREE.CircleGeometry(3500, 32).rotateX(-Math.PI / 2).translate(0, -60, 0), new THREE.MeshBasicMaterial({ color: new THREE.Color(.20, .20, .15) })); es.add(s2, g);
