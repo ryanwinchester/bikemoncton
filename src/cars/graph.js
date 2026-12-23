@@ -60,7 +60,7 @@ export function buildGraph(data) {
       if (i < N - 1 && use.get(r.n[i]) < 3 && !(r.n[i] === r.n[s])) continue;
       const p = r.p.slice(s * 2, i * 2 + 2); let L = 0; for (let k = 2; k < p.length; k += 2) L += Math.hypot(p[k] - p[k - 2], p[k + 1] - p[k - 1]);
       if (L < .3) { continue; }
-      const a = node(r.n[s], p[0], p[1]), b = node(r.n[i], p[p.length - 2], p[p.length - 1]), lanes = r.l; const sh = r.c === 'motorway' || r.c === 'trunk' ? 1.5 : 0; let lw = (r.w - sh * 2 - (r.rs || 0)) / lanes, nf = r.l, nb = 0;
+      const a = node(r.n[s], p[0], p[1]), b = node(r.n[i], p[p.length - 2], p[p.length - 1]), lanes = r.l; const sh = r.c === 'motorway' || r.c === 'trunk' ? r.wst && r.sh || 1.5 : r.wst && r.sh || 0; let lw = (r.w - sh * 2 - (r.rs || 0)) / lanes, nf = r.l, nb = 0;
       if (!r.one) { const F = +r['lanes:forward'] || 0, K = +r['lanes:backward'] || 0; nf = F || (K ? r.l - K : r.l === 3 ? 1 : Math.floor(r.l / 2)); nb = K || (F ? r.l - F : r.l === 3 ? 1 : Math.floor(r.l / 2)); if (nf + nb > r.l) lw = (r.w - sh * 2) / (Math.max(1, nf) + Math.max(1, nb)); nf = Math.max(1, nf); nb = Math.max(1, nb); }
       const mid = r.n.slice(s + 1, i), side = parkingSide(r);
       const mk = (from, to, pts, n, dir) => {

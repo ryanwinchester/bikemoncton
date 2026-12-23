@@ -1,0 +1,3988 @@
+{
+ "area": "west",
+ "coverage": {
+  "seen": 101,
+  "total": null,
+  "years": "2008-2026, street pictures 2015-2019",
+  "gaps": "No street pictures: English, Baig, Russ Howard, Delong, Hump Yard, Price, Granite, MacNaughton; Edinburgh south of St. George; Purdy except two crossings; Gorge north of the church; Front Mountain x -7200..-8200. KartaView pass 51680 (Berry Mills west, Horsman, Evergreen) has no files left."
+ },
+ "buildings": [
+  {
+   "osm": 96778292,
+   "x": -4263,
+   "z": -3327,
+   "storeys": 1,
+   "type": "strip of big stores in an L",
+   "height_m": 8,
+   "front": "two fronts on the inner corner of the L: the north arm faces SSE (HomeSense, Bouclair, Superstore), the west arm faces ESE (Staples to Dollarama)",
+   "facades_seen": [
+    "SSE",
+    "ESE"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "stucco",
+     "col": "#b9b2a2"
+    },
+    "trim": {
+     "mat": "stucco",
+     "col": "#d8cdb0"
+    }
+   },
+   "massing": "north arm, west to east along the wall from (-4248,-3333) to (-4129,-3388): HomeSense, blank panels, Bouclair Home, then the Superstore, which takes the eastern 75 m. West arm, north to south from (-4250,-3322) to (-4309,-3208): Staples, Hop Skip Jump, Ardene bay, Dollarama. Each store has its own parapet, 7 to 10 m",
+   "ground_floor": [
+    {
+     "store": "Atlantic Superstore",
+     "share": "north arm .45-1",
+     "look": "long low front under a shingled brown pent roof (#7a5a41, eaves 4.5 m, top 7 m) with one orange-red fascia band (#c8452a) below it, grey ribbed wall; entrance = big glazed gable with a thick white frame, 14 m wide, 10 m high, roof ridge running back, letters SUPERSTORE white across it",
+     "conf": "high"
+    },
+    {
+     "store": "Bouclair Home",
+     "share": "north arm .27-.43",
+     "look": "cream square panels (#e4dfc8, joints every 1.2 m), dark brown-grey sign box (#4b4642) 15 x 4 m standing .4 m proud, letters red over white, 4 black-framed glass doors under it",
+     "conf": "high (2017)"
+    },
+    {
+     "store": "blank",
+     "share": "north arm .17-.27",
+     "look": "grey-beige stucco panels with a raised border",
+     "conf": "high"
+    },
+    {
+     "store": "HomeSense",
+     "share": "north arm 0-.17",
+     "look": "burgundy box (#5d2230) between two beige piers with a flared cornice, 10 m, white letters, tall glass with doors in the middle, buff stone feet on the piers",
+     "conf": "high"
+    },
+    {
+     "store": "Staples",
+     "share": "west arm 0-.3",
+     "look": "deep red ribbed metal box (#8e2027) 4.5 m high hanging 1.5 m over white painted block, stepped up at the north corner, white letters STAPLES, doors and glass in the middle, red bollards, lamps on arms on the parapet",
+     "conf": "high"
+    },
+    {
+     "store": "Hop Skip Jump (was Nygard)",
+     "share": "west arm .3-.52",
+     "look": "cream stucco with a round-arched parapet 9 m, dark blue barrel canopy on four blue posts over the door",
+     "conf": "medium: sign has changed"
+    },
+    {
+     "store": "former Ardene bay",
+     "share": "west arm .52-.75",
+     "look": "slate grey sign field (#5a5c66) in a tan frame, display windows with a dark block sill",
+     "conf": "medium: tenant moved"
+    },
+    {
+     "store": "Dollarama",
+     "share": "west arm .75-1",
+     "look": "dark green sign field (#1d5a35), yellow letters, tan frame, three glass bays",
+     "conf": "high"
+    }
+   ],
+   "features": [
+    "wide concrete pavement with yellow kerb marks",
+    "the Superstore's white-framed gable is the landmark of the car park"
+   ],
+   "note": "this footprint is by far the most visible thing on Trinity Drive",
+   "roof": {
+    "form": "flat, low parapet",
+    "col": "#8b8984"
+   },
+   "source": "KartaView 121308/98-121; tenants from the owner's 2026 brochure (leyad.ca)",
+   "imagery_date": "2017-04; 2026",
+   "confidence": "high"
+  },
+  {
+   "osm": 458327921,
+   "x": -4408,
+   "z": -3065,
+   "storeys": 1,
+   "type": "strip of stores",
+   "height_m": 8,
+   "front": "ESE to the car park; the end unit also faces SW to Mountain Road and S to Trinity Drive",
+   "facades_seen": [
+    "ESE",
+    "S"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "stucco",
+     "col": "#c9ab87"
+    },
+    "trim": {
+     "mat": "stucco",
+     "col": "#e3d3b8"
+    },
+    "base": {
+     "mat": "split block, dark brown",
+     "col": "#5b4a44"
+    }
+   },
+   "ground_floor": [
+    {
+     "store": "Bath Depot (was Pier 1)",
+     "share": "0-.12 from the Trinity end",
+     "look": "tan box, turquoise corner piers and window frame (#3fb8bf), black sign with white letters; the same sign on the Trinity side"
+    },
+    {
+     "store": "Laura | Melanie Lyne",
+     "share": ".12-.33",
+     "look": "all black stucco (#25272b) with black cornice, left part 7.5 m, right part 9 m; white serif capitals; in each part a pair of doors in the middle of black-framed windows with poster panels"
+    },
+    {
+     "store": "Ricki's Cleo, now International Clothiers",
+     "share": ".33-.44",
+     "look": "cream-grey front, thin dark letters"
+    },
+    {
+     "store": "The Shoe Company",
+     "share": ".44-.55",
+     "look": "navy panel (#1f3a66), white letters, orange-tan piers"
+    },
+    {
+     "store": "SoftMoc Shoe Rack",
+     "share": ".55-.66",
+     "look": "red panel (#c0282d), white letters"
+    },
+    {
+     "store": "Ardene, Mark's, Hallmark",
+     "share": ".66-1",
+     "look": "set back at the inner corner: plain grey panels with a big white door field, dark red pier"
+    }
+   ],
+   "features": [
+    "seven pale rooftop units in one row",
+    "grey gravel roof",
+    "dark reddish rock bank and pale block wall with a railing below the south end, at Trinity Drive"
+   ],
+   "note": "shares are read off the pictures, not measured",
+   "roof": {
+    "form": "flat, low parapet",
+    "col": "#8b8984"
+   },
+   "source": "owner's page leyad.ca (drone and ground pictures); KartaView 121308/71-72, 1279149/128-131",
+   "imagery_date": "2024-10; 2017-2018",
+   "confidence": "high"
+  },
+  {
+   "osm": 458327920,
+   "x": -4353,
+   "z": -3184,
+   "name": "Cineplex Cinemas Trinity Drive",
+   "storeys": 1,
+   "type": "cinema, 8 screens",
+   "height_m": 11,
+   "front": "ESE to the car park",
+   "facades_seen": [
+    "ESE"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "stucco",
+     "col": "#cbb48c"
+    },
+    "trim": {
+     "mat": "steel",
+     "col": "#2b4f9e"
+    },
+    "base": {
+     "mat": "brick",
+     "col": "#6d4a3c"
+    }
+   },
+   "massing": "stepped flat tan blocks, highest at the back; low brown brick front with a long flat canopy on brick piers",
+   "features": [
+    "two open lattice towers of blue steel, 1.6 m square, 15 m high, each with a star on top, standing in front of the entrance and joined by a blue lattice beam at 9 m; the cinema name hangs under the beam",
+    "ribbon of glass doors between the towers"
+   ],
+   "roof": {
+    "form": "flat, low parapet",
+    "col": "#8b8984"
+   },
+   "source": "KartaView 121308/115-121, 1279149/113,116; cinematreasures.org photo 464984",
+   "imagery_date": "2017-04; 1990s",
+   "confidence": "high"
+  },
+  {
+   "osm": 96778172,
+   "x": -4038,
+   "z": -3210,
+   "name": "The Brick",
+   "storeys": 1,
+   "type": "furniture store",
+   "height_m": 8,
+   "front": "SW, at the corner of the car park and Trinity Drive",
+   "facades_seen": [
+    "S",
+    "E",
+    "W"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "stucco",
+     "col": "#c39a7c"
+    },
+    "trim": {
+     "mat": "stucco",
+     "col": "#d8bfa4"
+    },
+    "base": {
+     "mat": "split block, brown",
+     "col": "#7d5a4a"
+    }
+   },
+   "ground_floor": "glass doors under the red box at the west end, otherwise blank wall with one steel door",
+   "features": [
+    "red sign box (#b8242c) 9 x 4 m, THE BRICK in white, on the south-west corner; the same red box again at the north end of the east wall with SAVING YOU MORE in dark letters beside it",
+    "wall splits into a dark block plinth 1.8 m, tan field and a pale cornice",
+    "grass bank between wall and road"
+   ],
+   "note": "replaces the placeholder in mapleton.json",
+   "roof": {
+    "form": "flat, low parapet",
+    "col": "#8b8984"
+   },
+   "source": "KartaView 121308/86-92, 1279149/104-105",
+   "imagery_date": "2017-04; 2018-08",
+   "confidence": "high"
+  },
+  {
+   "osm": 96778170,
+   "x": -4058,
+   "z": -3442,
+   "name": "Kent",
+   "storeys": 1,
+   "type": "building supply store",
+   "height_m": 8,
+   "front": "SSE to the car park",
+   "facades_seen": [
+    "SSE"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "ribbed metal",
+     "col": "#e2e4e2"
+    },
+    "trim": {
+     "mat": "metal",
+     "col": "#1f7a55"
+    },
+    "truss": {
+     "mat": "steel",
+     "col": "#e0cf8e"
+    }
+   },
+   "massing": "long low hall; above the entrance a green gabled block (18 m wide, 9 m at the ridge, 2 m proud) at .6 of the front from the west",
+   "ground_floor": "continuous canopy along the whole front: green edge 1 m, under it an open cream-yellow lattice truss .9 m deep, on round grey concrete columns every 11 m; behind it glass bays with a white block sill, double doors under the gable",
+   "features": [
+    "white upper wall",
+    "green sign field with KENT in white and yellow"
+   ],
+   "note": "the map now says Industrial Commercial Supplies (same owner); whether the lettering changed was not seen. Replaces the placeholder in mapleton.json",
+   "roof": {
+    "form": "flat, low parapet",
+    "col": "#8b8984"
+   },
+   "source": "contractor's page marcogroup.ca/projects/kent-building-supplies-moncton; KartaView 121308/95",
+   "imagery_date": "undated, about 2010; 2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 96778488,
+   "x": -4290,
+   "z": -3033,
+   "storeys": 1,
+   "type": "restaurant and small shops",
+   "height_m": 7,
+   "front": "N to the car park (not seen); the back is what Trinity Drive shows",
+   "facades_seen": [
+    "S",
+    "E"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "stucco",
+     "col": "#b9967b"
+    },
+    "trim": {
+     "mat": "stucco",
+     "col": "#cdb79f"
+    },
+    "base": {
+     "mat": "split block, dark brown",
+     "col": "#5a4440"
+    }
+   },
+   "massing": "tan box with three parapet heights and a pale flared cornice",
+   "features": [
+    "blind sign fields",
+    "steel doors",
+    "SELLOFFVACATIONS in blue at the west part",
+    "orange accent pier at the west end (Kelseys)",
+    "maples on the grass bank in front, clump of tall grass at the east corner"
+   ],
+   "roof": {
+    "form": "flat, low parapet",
+    "col": "#8b8984"
+   },
+   "source": "KartaView 1279149/120-125; owner's brochure",
+   "imagery_date": "2018-08; 2026",
+   "confidence": "high"
+  },
+  {
+   "osm": 96778487,
+   "x": -4205,
+   "z": -3099,
+   "name": "Scotiabank",
+   "storeys": 1,
+   "type": "bank",
+   "height_m": 6,
+   "front": "E, with a drive-through on the west side",
+   "facades_seen": [
+    "S",
+    "E"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "smooth panels",
+     "col": "#c4c6c6"
+    },
+    "trim": {
+     "mat": "metal",
+     "col": "#c1272d"
+    }
+   },
+   "windows": "large grids of black-framed glass on the two street corners",
+   "features": [
+    "red portal: a pillar 10 m high at the south-west end joined to a red beam over the drive-through",
+    "red fascia band with white letters"
+   ],
+   "roof": {
+    "form": "flat, low parapet",
+    "col": "#8b8984"
+   },
+   "source": "KartaView 1279149/113-118, 121308/84",
+   "imagery_date": "2018-08",
+   "confidence": "high"
+  },
+  {
+   "osm": 96778486,
+   "x": -4193,
+   "z": -3160,
+   "name": "East Side Mario's",
+   "storeys": 1,
+   "type": "restaurant",
+   "height_m": 6,
+   "facades_seen": [
+    "S"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "stucco",
+     "col": "#4a3b3c"
+    },
+    "trim": {
+     "mat": "metal",
+     "col": "#8d2028"
+    }
+   },
+   "features": [
+    "dark brown and wine-red front with white sign boards, striped lamps, big square windows"
+   ],
+   "roof": {
+    "form": "flat, low parapet",
+    "col": "#8b8984"
+   },
+   "source": "KartaView 1279149/113",
+   "imagery_date": "2018-08",
+   "confidence": "medium"
+  },
+  {
+   "osm": 121475445,
+   "x": -4438,
+   "z": -2916,
+   "storeys": 1,
+   "type": "shops",
+   "height_m": 7,
+   "front": "W and N, to the Mountain Road corner",
+   "facades_seen": [
+    "W",
+    "N"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "smooth panels",
+     "col": "#6d6f70"
+    },
+    "trim": {
+     "mat": "metal",
+     "col": "#4a4c4d"
+    },
+    "frame": {
+     "mat": "stucco",
+     "col": "#c3beb1"
+    },
+    "pier": {
+     "mat": "stone",
+     "col": "#8a7a68"
+    }
+   },
+   "massing": "mono-pitch parapet rising to the north corner",
+   "windows": "tall shop windows with grey surrounds between grey panels",
+   "features": [
+    "blue sign field SHERWIN-WILLIAMS PAINTS across the north-west corner in a pale frame",
+    "stone pier at the corner",
+    "gooseneck lamps along the top"
+   ],
+   "roof": {
+    "form": "flat, low parapet",
+    "col": "#8b8984"
+   },
+   "source": "KartaView 121308/71-72",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 96778171,
+   "x": -3900,
+   "z": -3380,
+   "name": "U-Haul",
+   "storeys": 1,
+   "type": "self storage, former warehouse store",
+   "height_m": 10,
+   "front": "long shop front with canopy on the car park side; the picture does not say which side, W fits the car park and the street views",
+   "facades_seen": [
+    "E",
+    "S",
+    "front"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "ribbed metal",
+     "col": "#e6e7e5"
+    },
+    "trim": {
+     "mat": "metal",
+     "col": "#b5272d"
+    },
+    "base": {
+     "mat": "painted block",
+     "col": "#ececea"
+    }
+   },
+   "features": [
+    "two thin red lines: at the roof edge and at half height",
+    "front: red lean-to canopy on blue-grey steel columns with pale stone feet, glass behind",
+    "floodlamps on arms along the parapet",
+    "Mapleton side: steel fire stair and landing, grass bank with chain-link rail",
+    "south side above a pale stone-block wall"
+   ],
+   "note": "U-Haul since 2023; new sign colours were not seen. Extends the entry in mapleton.json",
+   "roof": {
+    "form": "flat, low parapet",
+    "col": "#8b8984"
+   },
+   "source": "KartaView 1279149/84-92, 562945/619-628; Wikimedia Commons (2016)",
+   "imagery_date": "2016-2018",
+   "confidence": "high"
+  },
+  {
+   "osm": 96772847,
+   "x": -3968,
+   "z": -2951,
+   "name": "Walmart",
+   "storeys": 1,
+   "type": "big-box store",
+   "height_m": 8,
+   "front": "SW side with the entrance (only wall long and free enough towards the car park at Plaza Boulevard)",
+   "facades_seen": [
+    "front (2008)",
+    "SE garden centre"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "stucco over block",
+     "col": "#c8b48c"
+    },
+    "trim": {
+     "mat": "metal",
+     "col": "#e8e6df"
+    }
+   },
+   "massing": "long low box; entrance block 22 m wide with a shallow gable, 2 m higher and 1 m proud; garden centre at the south-east end behind a 4 m black mesh fence",
+   "ground_floor": "recessed glass doors 12 m wide in the entrance block",
+   "features": [
+    "2008: grey block, red band at 4 m, navy gable with a red edge. By 2017 the walls were tan with GARDEN CENTRE in black letters",
+    "dark blue sheet-steel pylon 15 m high beside the entrance road at (-3790,-2890)"
+   ],
+   "note": "today's colour of the entrance block was not seen; use mid-grey-blue with WALMART in white. A pallet fire outside the store closed it for a time in July 2026. Replaces the placeholder in mapleton.json",
+   "roof": {
+    "form": "flat, low parapet",
+    "col": "#8b8984"
+   },
+   "source": "KartaView 121308/7-9; Wikimedia Commons WalmartMoncton.JPG",
+   "imagery_date": "2017-04; 2008-10",
+   "confidence": "medium"
+  },
+  {
+   "osm": 96772636,
+   "x": -4127,
+   "z": -2898,
+   "storeys": 1,
+   "type": "strip of stores",
+   "height_m": 8,
+   "front": "SSW to the car park",
+   "facades_seen": [
+    "SSW"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "stucco",
+     "col": "#cdbf9f"
+    },
+    "trim": {
+     "mat": "stucco",
+     "col": "#ded3b8"
+    }
+   },
+   "ground_floor": [
+    {
+     "store": "Great Canadian Dollar Store",
+     "share": "west .0-.25",
+     "look": "low wall, red band with white letters"
+    },
+    {
+     "store": "Michaels",
+     "share": ".3-.55",
+     "look": "raised beige block with flat cornice, dark red letters"
+    },
+    {
+     "store": "Winners, Bulk Barn",
+     "share": ".55-1",
+     "look": "beige with glass bays, not read"
+    }
+   ],
+   "features": [
+    "pylon at (-4010,-2832): two black posts, black head WINNERS, eight coloured boards below"
+   ],
+   "roof": {
+    "form": "flat, low parapet",
+    "col": "#8b8984"
+   },
+   "source": "KartaView 121308/11-14",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 96772637,
+   "x": -4104,
+   "z": -2785,
+   "storeys": 1,
+   "type": "shops",
+   "height_m": 6,
+   "front": "NE to the car park, second front SE to Plaza Boulevard",
+   "facades_seen": [
+    "NE",
+    "SE"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "stucco",
+     "col": "#c9bfa8"
+    },
+    "trim": {
+     "mat": "stucco",
+     "col": "#d8d0bd"
+    }
+   },
+   "windows": "shop glass from end to end, dark frames, on a low sill",
+   "features": [
+    "sign letters on the plain wall above, left to right: Lole (grey), Sally Beauty (red), Spartan Fitness (black and red), EB Games (red and black)",
+    "tenants have changed: Pizza Hut and Mezza Lebanese Kitchen are on the map"
+   ],
+   "roof": {
+    "form": "flat, low parapet",
+    "col": "#8b8984"
+   },
+   "source": "KartaView 121308/14-16",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 96753802,
+   "x": -4017,
+   "z": -2735,
+   "name": "Best Buy",
+   "storeys": 1,
+   "type": "electronics store",
+   "height_m": 8,
+   "facades_seen": [
+    "N, far"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "smooth panels",
+     "col": "#4c5562"
+    },
+    "trim": {
+     "mat": "metal",
+     "col": "#f2d21f"
+    }
+   },
+   "features": [
+    "sign on two white posts at the road, (-3950,-2800), yellow head"
+   ],
+   "note": "building seen only as a dark blue-grey box at the picture edge",
+   "roof": {
+    "form": "flat, low parapet",
+    "col": "#8b8984"
+   },
+   "source": "KartaView 121308/9-12",
+   "imagery_date": "2017-04",
+   "confidence": "low"
+  },
+  {
+   "osm": 121475903,
+   "x": -3792,
+   "z": -2835,
+   "storeys": 1,
+   "type": "shop",
+   "name": "Bell",
+   "cladding": {
+    "main": {
+     "mat": "stucco",
+     "col": "#b9b4aa"
+    },
+    "trim": {
+     "mat": "metal",
+     "col": "#d9dbd9"
+    }
+   },
+   "note": "seen from behind only",
+   "roof": {
+    "form": "flat, low parapet",
+    "col": "#8b8984"
+   },
+   "source": "KartaView 121308/3",
+   "imagery_date": "2017-04",
+   "confidence": "low"
+  },
+  {
+   "osm": 121475901,
+   "x": -3742,
+   "z": -2848,
+   "name": "A&W",
+   "storeys": 1,
+   "type": "restaurant",
+   "height_m": 5,
+   "facades_seen": [
+    "W",
+    "N"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "clapboard",
+     "col": "#dfe2dd"
+    },
+    "trim": {
+     "mat": "metal",
+     "col": "#e2632b"
+    }
+   },
+   "windows": "big shop windows in white and black frames",
+   "roof": {
+    "form": "flat with a pale metal hood",
+    "col": "#a8aba6"
+   },
+   "features": [
+    "orange cornice box .9 m high round the front",
+    "flat dark canopy over the door",
+    "orange sign with a lettered board on a post"
+   ],
+   "source": "KartaView 121308/0-1",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 96775166,
+   "x": -3517,
+   "z": -2973,
+   "name": "Long & McQuade",
+   "storeys": 1,
+   "type": "music stores",
+   "height_m": 9,
+   "front": "S",
+   "facades_seen": [
+    "W",
+    "S"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "ribbed metal, vertical",
+     "col": "#d9dad6"
+    },
+    "trim": {
+     "mat": "stone block",
+     "col": "#b9a477"
+    }
+   },
+   "massing": "tall plain box, a second box 2 m higher at the east end",
+   "features": [
+    "buff split-stone screen 3 m high round the south-west corner, 14 m along the south side",
+    "white and dark red sign board above it: LONG & McQUADE, FRANK'S MUSIC",
+    "west wall blank with two small doors"
+   ],
+   "roof": {
+    "form": "flat, low parapet",
+    "col": "#8b8984"
+   },
+   "source": "KartaView 1526501/321-324, 69639/32, 2051334/246",
+   "imagery_date": "2017-2019",
+   "confidence": "high"
+  },
+  {
+   "osm": 323720211,
+   "x": -3433,
+   "z": -2980,
+   "name": "St-Hubert",
+   "storeys": 1,
+   "type": "restaurant",
+   "height_m": 6,
+   "facades_seen": [
+    "S"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "stucco",
+     "col": "#6b5b4d"
+    },
+    "trim": {
+     "mat": "metal",
+     "col": "#b5272d"
+    }
+   },
+   "features": [
+    "yellow-topped red sign on a post by the road at (-3440,-2950)"
+   ],
+   "note": "walls seen only at an angle",
+   "roof": {
+    "form": "flat, low parapet",
+    "col": "#8b8984"
+   },
+   "source": "KartaView 1526501/327,330",
+   "imagery_date": "2019-06",
+   "confidence": "medium"
+  },
+  {
+   "osm": 121475447,
+   "x": -3351,
+   "z": -3121,
+   "name": "Hyundai",
+   "storeys": 2,
+   "type": "car dealer",
+   "height_m": 8,
+   "front": "S",
+   "facades_seen": [
+    "S",
+    "E"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "metal panels",
+     "col": "#9a9b99"
+    },
+    "trim": {
+     "mat": "metal",
+     "col": "#1f4f9c"
+    }
+   },
+   "massing": "low grey box, higher grey service block at the east with a high strip window",
+   "features": [
+    "blue fascia box over the glass front",
+    "white portal in the middle",
+    "white sign column 7 m at Carson Drive with a blue head"
+   ],
+   "roof": {
+    "form": "flat, low parapet",
+    "col": "#8b8984"
+   },
+   "source": "KartaView 1526501/342-351, 2051334/278",
+   "imagery_date": "2019",
+   "confidence": "high"
+  },
+  {
+   "osm": 555587250,
+   "x": -3242,
+   "z": -3105,
+   "name": "Nissan",
+   "storeys": 2,
+   "type": "car dealer",
+   "height_m": 9,
+   "front": "W, long glass front turning round the south-west corner",
+   "facades_seen": [
+    "W",
+    "S"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "aluminium panels",
+     "col": "#d4d7d8"
+    },
+    "trim": {
+     "mat": "metal",
+     "col": "#c41f2f"
+    },
+    "base": {
+     "mat": "metal",
+     "col": "#3d4247"
+    }
+   },
+   "windows": "two-storey curtain wall, panes 1.6 m wide, one horizontal bar at 4.5 m",
+   "ground_floor": "white double door in the glass under the red cube",
+   "features": [
+    "red cube 6 x 6 m standing proud over the entrance with a plain ring",
+    "pale band 2 m above the glass with NISSAN in red and RALLY in grey",
+    "low white service wing to the north with a dark base and glazed overhead doors"
+   ],
+   "roof": {
+    "form": "flat, low parapet",
+    "col": "#8b8984"
+   },
+   "source": "KartaView 1526501/353-360",
+   "imagery_date": "2019-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 865451601,
+   "x": -3260,
+   "z": -3149,
+   "name": "Infiniti",
+   "storeys": 1,
+   "type": "car dealer",
+   "height_m": 7,
+   "facades_seen": [
+    "W"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "metal panels",
+     "col": "#eceeee"
+    },
+    "trim": {
+     "mat": "metal",
+     "col": "#3b3f44"
+    }
+   },
+   "features": [
+    "white cube front with dark glass in the lower half and a grey sign"
+   ],
+   "roof": {
+    "form": "flat, low parapet",
+    "col": "#8b8984"
+   },
+   "source": "KartaView 1526501/345,351,359",
+   "imagery_date": "2019-06",
+   "confidence": "medium"
+  },
+  {
+   "osm": 507314782,
+   "x": -3192,
+   "z": -2954,
+   "storeys": 4,
+   "type": "apartments",
+   "height_m": 15,
+   "front": "W (gable end) and S",
+   "cladding": {
+    "main": {
+     "mat": "siding and brick-look panels",
+     "col": "#5a5552"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#8d8a86"
+    }
+   },
+   "windows": "white pairs of sashes, 3 m bays",
+   "roof": {
+    "form": "low hips with front gables over every projecting bay",
+    "col": "#5d5650"
+   },
+   "features": [
+    "balconies between the bays, four high, pale posts and rails",
+    "lighter grey top storey"
+   ],
+   "source": "KartaView 1526501/333-339,355-357; 2051334/268-272",
+   "imagery_date": "2019",
+   "confidence": "high"
+  },
+  {
+   "osm": 507314783,
+   "x": -3170,
+   "z": -2876,
+   "storeys": 4,
+   "type": "apartments",
+   "height_m": 15,
+   "front": "W",
+   "cladding": {
+    "main": {
+     "mat": "siding and brick-look panels",
+     "col": "#5a5552"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#8d8a86"
+    }
+   },
+   "windows": "white pairs of sashes, 3 m bays",
+   "roof": {
+    "form": "low hips with front gables over every projecting bay",
+    "col": "#5d5650"
+   },
+   "features": [
+    "balconies between the bays, four high, pale posts and rails",
+    "lighter grey top storey"
+   ],
+   "source": "KartaView 1526501/333-339,355-357; 2051334/268-272",
+   "imagery_date": "2019",
+   "confidence": "medium"
+  },
+  {
+   "osm": 121475442,
+   "x": -3283,
+   "z": -2921,
+   "storeys": 1,
+   "type": "machine rental",
+   "height_m": 7,
+   "facades_seen": [
+    "W"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "ribbed metal",
+     "col": "#d8d2c0"
+    },
+    "trim": {
+     "mat": "metal",
+     "col": "#f0b81e"
+    }
+   },
+   "features": [
+    "yellow and black sign on a red post at (-3385,-2912): CAT RENTAL STORE",
+    "yellow machines in the yard"
+   ],
+   "roof": {
+    "form": "flat, low parapet",
+    "col": "#8b8984"
+   },
+   "source": "KartaView 1526501/330-339, 69639/40-44",
+   "imagery_date": "2017-2019",
+   "confidence": "medium"
+  },
+  {
+   "osm": 1086233478,
+   "x": -3454,
+   "z": -3073,
+   "name": "Milestones",
+   "storeys": 1,
+   "type": "restaurant",
+   "height_m": 7,
+   "note": "under construction in blue wrap when seen; opened later, look unknown",
+   "cladding": {
+    "main": {
+     "mat": "smooth panels",
+     "col": "#4b4a48"
+    },
+    "trim": {
+     "mat": "metal",
+     "col": "#d9dbd9"
+    }
+   },
+   "roof": {
+    "form": "flat, low parapet",
+    "col": "#8b8984"
+   },
+   "source": "KartaView 2051334/278",
+   "imagery_date": "2019-11",
+   "confidence": "low"
+  },
+  {
+   "osm": 330169916,
+   "x": -3963,
+   "z": -2240,
+   "name": "NBCC Moncton Campus",
+   "storeys": 3,
+   "type": "college",
+   "height_m": 12.5,
+   "facades_seen": [
+    "E block S and W",
+    "E block N (corner)",
+    "main building, one long side"
+   ],
+   "massing": "two parts: (1) E block, the axis-parallel box at the west end, x -4072..-4026, z -2274..-2245; (2) the old campus, everything turned by 35 degrees, east of it, 3 storeys; a glazed truss bridge joins them at the east end of the E block",
+   "cladding": {
+    "main": {
+     "mat": "ribbed metal, vertical, white",
+     "col": "#e4e7e8"
+    },
+    "trim": {
+     "mat": "metal",
+     "col": "#f0b400"
+    },
+    "panels": {
+     "mat": "horizontal ribbed metal, dark grey",
+     "col": "#5b5654"
+    },
+    "base": {
+     "mat": "split block, pinkish grey",
+     "col": "#a08f88"
+    },
+    "old": {
+     "mat": "white panels",
+     "col": "#e6e7e3"
+    },
+    "old_base": {
+     "mat": "brick, brown-red",
+     "col": "#7a4a3e"
+    },
+    "old_glass": {
+     "mat": "curtain wall with bright blue bars",
+     "col": "#3f7fd0"
+    }
+   },
+   "windows": "E block south front, west to east: 2 windows, stair tower with a slit window, then 9 windows, a shallow break, 1 window; each window 2.9 x 1.7 m, white frame, 3 panes over 3 low vents; same on all three floors. Main building: three-storey curtain wall, square panes 1.2 m, blue bars; its wing: white wall with separate square blue-framed windows",
+   "ground_floor": "E block: block plinth .8 m; door at the foot of the stair tower with a yellow slab canopy; main side entrance in the west gable, in the recess between two white volumes, under a yellow canopy on two tapered stone piers. Main building: brown brick with an open car passage under the curtain wall on columns of black and white pebbles",
+   "features": [
+    "dark grey rectangles laid across the windows at four places (upper left, middle right, ground floor left of centre)",
+    "two white smooth panels that rise 1 m above the parapet",
+    "yellow vertical fins between two window pairs, yellow eyebrow slabs over three windows",
+    "E2 on the stair tower",
+    "lawn with a pale curving path and five young staked trees in front"
+   ],
+   "note": "E block front faces S: its free east gable, the set-back link and the white old building at the right edge of the picture all fit. Which long side of the old campus has the blue curtain wall was not established; the north-north-east side along Mountain Road is my guess (low). Name sign by Mountain Road: small white and blue board at about (-3860,-2310)",
+   "roof": {
+    "form": "flat, low parapet",
+    "col": "#8b8984"
+   },
+   "source": "contractor's page marcogroup.ca/projects/nbcc-e-block-expansion (4 pictures); Wikimedia Commons NBCCMoncton.jpg",
+   "imagery_date": "about 2010; 2008-10",
+   "confidence": "high"
+  },
+  {
+   "osm": 243281152,
+   "x": -6415,
+   "z": -5192,
+   "name": "Murray Hall",
+   "storeys": 2,
+   "type": "university",
+   "height_m": 9,
+   "front": "SSW",
+   "facades_seen": [
+    "SSW",
+    "WNW"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "brick, orange-red",
+     "col": "#a5472e"
+    },
+    "trim": {
+     "mat": "metal",
+     "col": "#b7b2a4"
+    }
+   },
+   "massing": "west wing with a blind end wall to the front; entrance block with a deep two-storey square porch on brick piers; glazed atrium; east wing 6 m further forward; grey metal hall box (#a9acac, 3 m higher) behind",
+   "windows": "upper floor square 1.2 m, single; ground floor tall 1.6 x 2.8 m in the east wing, small squares in the west wing; bronze frames",
+   "ground_floor": "doors inside the porch, glass 2 storeys high behind",
+   "features": [
+    "bell-tower: open lattice of white steel tubes on the roof of the entrance block, 5 m square at the foot, 4 m at the top, 13 m high, carrying a 6 m pyramid of champagne metal; top about 28 m above ground",
+    "MURRAY HALL in metal letters high on the end wall of the west wing"
+   ],
+   "note": "front side from the shape of the footprint (porch notch at (-6425,-5172)) and the photographs",
+   "roof": {
+    "form": "flat, low parapet",
+    "col": "#8b8984"
+   },
+   "source": "crandallu.ca (two pictures)",
+   "imagery_date": "winter 2023; summer 2020",
+   "confidence": "high"
+  },
+  {
+   "osm": 243281153,
+   "x": -6434,
+   "z": -5285,
+   "name": "Stultz Hall",
+   "storeys": 3,
+   "type": "university",
+   "height_m": 13,
+   "front": "WNW to Gorge Road (the stepped outline there matches the glazed bays)",
+   "facades_seen": [
+    "entrance side"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "brick, dark red",
+     "col": "#6e2f28"
+    },
+    "trim": {
+     "mat": "metal panels, bronze grey",
+     "col": "#6b6761"
+    }
+   },
+   "massing": "tall glass prow at the entrance corner whose roof slopes down along the front; left of it a lower two-storey wing, brick below and grey metal above; right of it three glazed bays, each stepped back",
+   "windows": "curtain wall in dark bronze bars, clear and white panes in bands, three storeys",
+   "ground_floor": "four glass doors at the foot of the prow",
+   "features": [
+    "curved brick shield beside the prow with STULTZ HALL in metal letters"
+   ],
+   "note": "which end has the prow is not certain; north end assumed",
+   "roof": {
+    "form": "flat, low parapet",
+    "col": "#8b8984"
+   },
+   "source": "Wikimedia Commons Crandall University.jpg",
+   "imagery_date": "2022-07",
+   "confidence": "medium"
+  },
+  {
+   "osm": 572748254,
+   "x": -6485,
+   "z": -4753,
+   "name": "City Impact Church",
+   "storeys": 1,
+   "type": "church",
+   "height_m": 9,
+   "facades_seen": [
+    "E",
+    "S"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "ribbed metal",
+     "col": "#d2cfc0"
+    },
+    "trim": {
+     "mat": "metal",
+     "col": "#3a3c3c"
+    }
+   },
+   "roof": {
+    "form": "low gable",
+    "col": "#c9c8c0"
+   },
+   "massing": "long hall with the gable end to the road, second older hall with a hip roof beside it to the west",
+   "features": [
+    "CITY IMPACT CHURCH in dark letters on the long side",
+    "tall narrow black and white sign at the road",
+    "big lawn, spruces"
+   ],
+   "source": "KartaView 2058862/718-728",
+   "imagery_date": "2019-11",
+   "confidence": "high"
+  },
+  {
+   "osm": 120632739,
+   "x": -4033,
+   "z": -1707,
+   "name": "Birchmount School",
+   "storeys": 2,
+   "type": "school",
+   "height_m": 8,
+   "front": "E to Ayer Avenue",
+   "facades_seen": [
+    "E"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "brick, red-brown",
+     "col": "#8a4a3c"
+    },
+    "trim": {
+     "mat": "smooth stone or stucco",
+     "col": "#cdb68d"
+    }
+   },
+   "windows": "bands of four, white, lower row with grey-green panels below, both floors",
+   "ground_floor": "entrance block of tan masonry two storeys high, a little proud, right of the middle; two white doors in a recess",
+   "features": [
+    "BIRCHMOUNT SCHOOL in dark letters over the door",
+    "three large maples and one spruce in front",
+    "pavement and lawn strip"
+   ],
+   "roof": {
+    "form": "flat, low parapet",
+    "col": "#8b8984"
+   },
+   "source": "school page birchmount.nbed.ca",
+   "imagery_date": "summer, undated",
+   "confidence": "high"
+  },
+  {
+   "osm": 673256554,
+   "x": -8699,
+   "z": -5840,
+   "name": "Magnetic Hill Winery",
+   "storeys": 2,
+   "type": "winery in a former farm",
+   "height_m": 11,
+   "cladding": {
+    "main": {
+     "mat": "clapboard",
+     "col": "#e6dfc4"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f2efe4"
+    }
+   },
+   "roof": {
+    "form": "steep gable",
+    "col": "#8b9094"
+   },
+   "massing": "barn with a square belvedere tower at one gable (pyramid roof, 15 m); beside it a yellow house (#d9b45e) with two grey gables and a small yellow shop with a cupola",
+   "features": [
+    "vines behind",
+    "gravel yard"
+   ],
+   "note": "names of the three buildings from the caption; their match to 673256785 (house) and 1592390125 (shop) is by position",
+   "source": "Wikimedia Commons Magnetic Hill Winery Winter.jpg (drone)",
+   "imagery_date": "2022-01",
+   "confidence": "medium"
+  },
+  {
+   "osm": 1489007722,
+   "x": -6344,
+   "z": -1444,
+   "storeys": 1,
+   "type": "shops",
+   "name": "Horsman Plaza",
+   "height_m": 6.5,
+   "front": "W to Horsman Road, car park between",
+   "facades_seen": [
+    "W",
+    "S"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "vertical metal panels",
+     "col": "#3b3d3f"
+    },
+    "trim": {
+     "mat": "stone-look panels",
+     "col": "#c49a63"
+    }
+   },
+   "massing": "one long bar 86 m; five tan portals 1 m higher and .5 m proud, evenly spaced, the middle one widest",
+   "windows": "shop glass between, black frames, .6 m sill",
+   "roof": {
+    "form": "very low pitch behind the parapet",
+    "col": "#e3e6e8"
+   },
+   "features": [
+    "white band of the roof edge visible",
+    "paved walk from the road to the middle portal with a black sign pylon",
+    "wood behind"
+   ],
+   "source": "realtor.ca 91 Horsman Road (drone and ground)",
+   "imagery_date": "autumn, about 2025",
+   "confidence": "high"
+  },
+  {
+   "osm": 655633704,
+   "x": -5112,
+   "z": -484,
+   "storeys": 1,
+   "type": "truck depot",
+   "height_m": 6,
+   "front": "SW",
+   "facades_seen": [
+    "SW",
+    "W"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "board",
+     "col": "#e6e8e4"
+    },
+    "trim": {
+     "mat": "metal",
+     "col": "#c23b2e"
+    }
+   },
+   "roof": {
+    "form": "low gable, pale green metal",
+    "col": "#b9c4b8"
+   },
+   "massing": "two-storey house-like office with a front gable at the west end, long low garage behind",
+   "windows": "one square window in the gable",
+   "ground_floor": "two orange-red doors; row of white overhead doors in the garage behind a yellow pipe barrier",
+   "features": [
+    "concrete blocks along the yard"
+   ],
+   "source": "KartaView 121312/86-90; KartaView 1324945/6990",
+   "imagery_date": "2017-2019",
+   "confidence": "high"
+  },
+  {
+   "osm": 615091033,
+   "x": -5039,
+   "z": -420,
+   "storeys": 2,
+   "type": "offices and hall",
+   "height_m": 9,
+   "front": "SW",
+   "facades_seen": [
+    "SW",
+    "NW"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "metal panels",
+     "col": "#e4e6e6"
+    },
+    "trim": {
+     "mat": "metal",
+     "col": "#b32a30"
+    }
+   },
+   "windows": "one dark ribbon per floor round the corner",
+   "features": [
+    "red tower slab at the south corner, 1.5 m above the roof, blue foot, white lettering MIDLAND",
+    "blue spruces, flagpole with the Canadian flag",
+    "long white halls behind"
+   ],
+   "roof": {
+    "form": "flat, low parapet",
+    "col": "#8b8984"
+   },
+   "source": "KartaView 121312/84-86; KartaView 1324945/6996-6998",
+   "imagery_date": "2017-2019",
+   "confidence": "high"
+  },
+  {
+   "osm": 673979510,
+   "x": -5010,
+   "z": -302,
+   "storeys": 1,
+   "type": "office",
+   "height_m": 5,
+   "front": "SW",
+   "cladding": {
+    "main": {
+     "mat": "siding",
+     "col": "#3f5a4a"
+    },
+    "trim": {
+     "mat": "stone",
+     "col": "#b9b4a4"
+    }
+   },
+   "roof": {
+    "form": "hip",
+    "col": "#5a5c5a"
+   },
+   "features": [
+    "pale stone plinth to window height",
+    "white window frames",
+    "three tall trees on the lawn"
+   ],
+   "source": "KartaView 121312/79-81; KartaView 1324945/7000-7003",
+   "imagery_date": "2017-2019",
+   "confidence": "high"
+  },
+  {
+   "osm": 655633705,
+   "x": -4959,
+   "z": -237,
+   "storeys": 1,
+   "type": "offices",
+   "height_m": 5,
+   "front": "SW",
+   "cladding": {
+    "main": {
+     "mat": "ribbed metal",
+     "col": "#c6a55c"
+    },
+    "trim": {
+     "mat": "metal",
+     "col": "#8a6f3a"
+    }
+   },
+   "windows": "single dark sliders",
+   "features": [
+    "sign on a stone foot: IRVING, 535 EDINBURGH DRIVE",
+    "flagpole",
+    "behind it the grey silos of a concrete plant"
+   ],
+   "roof": {
+    "form": "flat, low parapet",
+    "col": "#8b8984"
+   },
+   "source": "KartaView 121312/72-77",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 615091028,
+   "x": -4910,
+   "z": -172,
+   "storeys": 1,
+   "type": "offices and stores",
+   "height_m": 5.5,
+   "cladding": {
+    "main": {
+     "mat": "ribbed metal",
+     "col": "#c6a55c"
+    },
+    "trim": {
+     "mat": "metal",
+     "col": "#8a6f3a"
+    }
+   },
+   "windows": "few single sliders",
+   "features": [
+    "flat grey rooftop unit"
+   ],
+   "roof": {
+    "form": "flat, low parapet",
+    "col": "#8b8984"
+   },
+   "source": "KartaView 121312/72-77",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 615091027,
+   "x": -4822,
+   "z": -100,
+   "storeys": 2,
+   "type": "shops and offices",
+   "height_m": 8,
+   "front": "SW, bent once",
+   "facades_seen": [
+    "SW"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "metal panels",
+     "col": "#dfe1dc"
+    },
+    "trim": {
+     "mat": "metal",
+     "col": "#3f8a78"
+    },
+    "base": {
+     "mat": "brick",
+     "col": "#8a6f5c"
+    }
+   },
+   "windows": "continuous dark ribbon on the upper floor broken by white posts",
+   "ground_floor": "shop glass and brick piers under a sloping green metal awning along the whole front with a small white gable over each of four doors",
+   "features": [
+    "555 on the parapet",
+    "coloured shop boards on the awning edge"
+   ],
+   "roof": {
+    "form": "flat, low parapet",
+    "col": "#8b8984"
+   },
+   "source": "KartaView 121312/65-72; KartaView 1324945/7024",
+   "imagery_date": "2017-2019",
+   "confidence": "high"
+  },
+  {
+   "osm": 615091026,
+   "x": -4735,
+   "z": 4,
+   "storeys": 1,
+   "type": "shops",
+   "height_m": 5,
+   "front": "SW",
+   "cladding": {
+    "main": {
+     "mat": "siding",
+     "col": "#4f5b63"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#e8e8e4"
+    }
+   },
+   "roof": {
+    "form": "low gable, long",
+    "col": "#5b5d5c"
+   },
+   "features": [
+    "three little white-edged gables with a round window over the doors",
+    "pale blue sign post with a gable top at the drive",
+    "birches at the south end"
+   ],
+   "source": "KartaView 121312/61-68; KartaView 1324945/7028-7032",
+   "imagery_date": "2017-2019",
+   "confidence": "high"
+  },
+  {
+   "osm": 615091023,
+   "x": -4674,
+   "z": 224,
+   "storeys": 2,
+   "type": "industrial supply store",
+   "height_m": 8,
+   "front": "SW and NW",
+   "cladding": {
+    "main": {
+     "mat": "vertical board siding",
+     "col": "#3b4145"
+    },
+    "trim": {
+     "mat": "brick",
+     "col": "#5f4a42"
+    }
+   },
+   "windows": "upper floor: short dark ribbons, eight small panes; ground floor: narrow tall windows between brick piers",
+   "features": [
+    "black sign band ACKLANDS-GRAINGER, white and red",
+    "overhang of the upper floor .6 m"
+   ],
+   "roof": {
+    "form": "flat, low parapet",
+    "col": "#8b8984"
+   },
+   "source": "KartaView 121312/56-60; KartaView 1324945/7040-7048",
+   "imagery_date": "2017-2019",
+   "confidence": "high"
+  },
+  {
+   "osm": 615091021,
+   "x": -4628,
+   "z": 317,
+   "storeys": 1,
+   "type": "shop hall",
+   "height_m": 5,
+   "cladding": {
+    "main": {
+     "mat": "ribbed metal",
+     "col": "#6f8396"
+    },
+    "trim": {
+     "mat": "metal",
+     "col": "#d9dbd9"
+    }
+   },
+   "roof": {
+    "form": "low gable",
+    "col": "#c9ccca"
+   },
+   "source": "KartaView 1324945/7052",
+   "imagery_date": "2019-01",
+   "confidence": "medium"
+  },
+  {
+   "osm": 71075035,
+   "x": -4610,
+   "z": 416,
+   "storeys": 1,
+   "type": "halls",
+   "height_m": 5.5,
+   "front": "SW",
+   "cladding": {
+    "main": {
+     "mat": "ribbed metal",
+     "col": "#9fb0bf"
+    },
+    "trim": {
+     "mat": "metal",
+     "col": "#5b6d80"
+    }
+   },
+   "roof": {
+    "form": "low gable",
+    "col": "#c4c7c6"
+   },
+   "features": [
+    "open yard with pallets and blue containers on the south side"
+   ],
+   "source": "KartaView 121312/50-54; KartaView 1324945/7057",
+   "imagery_date": "2017-2019",
+   "confidence": "high"
+  },
+  {
+   "osm": 615091019,
+   "x": -4579,
+   "z": 482,
+   "storeys": 1,
+   "type": "building products",
+   "height_m": 5,
+   "front": "SW",
+   "cladding": {
+    "main": {
+     "mat": "brick, tan",
+     "col": "#b08f5e"
+    },
+    "trim": {
+     "mat": "metal",
+     "col": "#4a3f36"
+    }
+   },
+   "massing": "low flat-roofed brick office in front, brown ribbed hall behind",
+   "windows": "floor-high pairs between brick piers",
+   "features": [
+    "sign 425, BIRD STAIRS, white on green",
+    "low dark junipers at the corner"
+   ],
+   "roof": {
+    "form": "flat, low parapet",
+    "col": "#8b8984"
+   },
+   "source": "KartaView 121312/48-53; KartaView 1324945/7062",
+   "imagery_date": "2017-2019",
+   "confidence": "high"
+  },
+  {
+   "osm": 615091017,
+   "x": -4558,
+   "z": 541,
+   "storeys": 2,
+   "type": "tyre depot",
+   "height_m": 7,
+   "front": "SW",
+   "cladding": {
+    "main": {
+     "mat": "brick, red",
+     "col": "#8a4433"
+    },
+    "trim": {
+     "mat": "metal",
+     "col": "#3c3d3d"
+    }
+   },
+   "windows": "few narrow dark openings",
+   "features": [
+    "GCR in red on a white board",
+    "pylon with red and white boards by the road"
+   ],
+   "roof": {
+    "form": "flat, low parapet",
+    "col": "#8b8984"
+   },
+   "source": "KartaView 121312/46-50",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 615091018,
+   "x": -4505,
+   "z": 564,
+   "storeys": 1,
+   "type": "workshops",
+   "height_m": 5,
+   "cladding": {
+    "main": {
+     "mat": "stucco",
+     "col": "#cbb67f"
+    },
+    "trim": {
+     "mat": "metal",
+     "col": "#3f3f3d"
+    }
+   },
+   "features": [
+    "deep dark fascia",
+    "six pale doors"
+   ],
+   "roof": {
+    "form": "flat, low parapet",
+    "col": "#8b8984"
+   },
+   "source": "KartaView 121312/42-43",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 615091014,
+   "x": -4519,
+   "z": 641,
+   "name": "Traction",
+   "storeys": 1,
+   "type": "truck parts store",
+   "height_m": 8,
+   "front": "W and S",
+   "facades_seen": [
+    "W",
+    "S"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "ribbed metal",
+     "col": "#9da3a8"
+    },
+    "trim": {
+     "mat": "metal",
+     "col": "#b8282c"
+    },
+    "base": {
+     "mat": "metal",
+     "col": "#24386e"
+    }
+   },
+   "windows": "corner glass 4 m high",
+   "features": [
+    "navy south part with a red and white stripe",
+    "red pier frame round the entrance corner, red canopy",
+    "blue board TRACTION with yellow letters",
+    "separate slanted sign on a white pillar at the drive"
+   ],
+   "roof": {
+    "form": "flat, low parapet",
+    "col": "#8b8984"
+   },
+   "source": "KartaView 121312/40-43; KartaView 1324945/7080",
+   "imagery_date": "2017-2019",
+   "confidence": "high"
+  },
+  {
+   "osm": 71075036,
+   "x": -4449,
+   "z": 747,
+   "name": "NAPA Auto Parts",
+   "storeys": 1,
+   "type": "parts warehouse",
+   "height_m": 7,
+   "cladding": {
+    "main": {
+     "mat": "ribbed metal",
+     "col": "#2c3a5e"
+    },
+    "trim": {
+     "mat": "metal",
+     "col": "#d9b52c"
+    }
+   },
+   "features": [
+    "blue and yellow board on two posts at the drive",
+    "thick birch wood in front of the north half"
+   ],
+   "roof": {
+    "form": "flat, low parapet",
+    "col": "#8b8984"
+   },
+   "source": "KartaView 121312/34-38; KartaView 1324945/7087",
+   "imagery_date": "2017-2019",
+   "confidence": "high"
+  },
+  {
+   "osm": 655633684,
+   "x": -4541,
+   "z": 951,
+   "storeys": 1,
+   "type": "workshop",
+   "height_m": 5,
+   "cladding": {
+    "main": {
+     "mat": "block",
+     "col": "#cfc49a"
+    },
+    "trim": {
+     "mat": "metal",
+     "col": "#d9dbd9"
+    }
+   },
+   "roof": {
+    "form": "flat, low parapet",
+    "col": "#8b8984"
+   },
+   "source": "KartaView 1324945/7086-7094",
+   "imagery_date": "2019-01",
+   "confidence": "medium"
+  },
+  {
+   "osm": 655633692,
+   "x": -5351,
+   "z": -736,
+   "storeys": 1,
+   "type": "trailer dealer",
+   "cladding": {
+    "main": {
+     "mat": "ribbed metal",
+     "col": "#c9cbc8"
+    },
+    "trim": {
+     "mat": "metal",
+     "col": "#d9dbd9"
+    }
+   },
+   "note": "only the rows of trailers in the yard were clear",
+   "roof": {
+    "form": "flat, low parapet",
+    "col": "#8b8984"
+   },
+   "source": "KartaView 121312/104",
+   "imagery_date": "2017-04",
+   "confidence": "low"
+  },
+  {
+   "osm": 615091034,
+   "x": -5233,
+   "z": -426,
+   "storeys": 1,
+   "type": "depot",
+   "height_m": 6,
+   "cladding": {
+    "main": {
+     "mat": "metal panels",
+     "col": "#a9adab"
+    },
+    "trim": {
+     "mat": "metal",
+     "col": "#d8dad8"
+    }
+   },
+   "windows": "white-framed band",
+   "features": [
+    "yard with tractor units, spruces"
+   ],
+   "roof": {
+    "form": "flat, low parapet",
+    "col": "#8b8984"
+   },
+   "source": "KartaView 121312/88-90; KartaView 1324945/6990",
+   "imagery_date": "2017-2019",
+   "confidence": "high"
+  },
+  {
+   "osm": 615091032,
+   "x": -5173,
+   "z": -386,
+   "storeys": 1,
+   "type": "hall",
+   "height_m": 6,
+   "cladding": {
+    "main": {
+     "mat": "ribbed metal",
+     "col": "#8f9698"
+    },
+    "trim": {
+     "mat": "metal",
+     "col": "#d9dbd9"
+    }
+   },
+   "features": [
+    "clump of big maples at the street, boats on trailers"
+   ],
+   "roof": {
+    "form": "flat, low parapet",
+    "col": "#8b8984"
+   },
+   "source": "KartaView 1324945/6998-7000",
+   "imagery_date": "2019-01",
+   "confidence": "medium"
+  },
+  {
+   "osm": 615091030,
+   "x": -5118,
+   "z": -311,
+   "storeys": 1,
+   "type": "offices",
+   "height_m": 6,
+   "cladding": {
+    "main": {
+     "mat": "ribbed metal",
+     "col": "#b9bdbb"
+    },
+    "trim": {
+     "mat": "metal",
+     "col": "#d9dbd9"
+    }
+   },
+   "features": [
+    "framed sign with a black G and ENTER board",
+    "grey concrete silos behind"
+   ],
+   "roof": {
+    "form": "flat, low parapet",
+    "col": "#8b8984"
+   },
+   "source": "KartaView 1324945/7001-7003",
+   "imagery_date": "2019-01",
+   "confidence": "medium"
+  },
+  {
+   "osm": 615091029,
+   "x": -4996,
+   "z": -112,
+   "storeys": 1,
+   "type": "offices",
+   "height_m": 7,
+   "cladding": {
+    "main": {
+     "mat": "precast",
+     "col": "#c7c2b0"
+    },
+    "trim": {
+     "mat": "metal",
+     "col": "#d9dbd9"
+    }
+   },
+   "features": [
+    "square windows in deep frames",
+    "spruces, one big maple"
+   ],
+   "roof": {
+    "form": "flat, low parapet",
+    "col": "#8b8984"
+   },
+   "source": "KartaView 1324945/7014",
+   "imagery_date": "2019-01",
+   "confidence": "medium"
+  },
+  {
+   "osm": 655633708,
+   "x": -4911,
+   "z": -57,
+   "storeys": 1,
+   "type": "workshop",
+   "height_m": 4.5,
+   "cladding": {
+    "main": {
+     "mat": "block",
+     "col": "#d6d3c6"
+    },
+    "trim": {
+     "mat": "metal",
+     "col": "#2f55a5"
+    }
+   },
+   "features": [
+    "rounded blue fascia",
+    "sign MPS on two posts",
+    "behind: a railway loading rack with black and yellow-white tank cars"
+   ],
+   "roof": {
+    "form": "flat, low parapet",
+    "col": "#8b8984"
+   },
+   "source": "KartaView 121312/71; KartaView 1324945/7025",
+   "imagery_date": "2017-2019",
+   "confidence": "medium"
+  },
+  {
+   "osm": 615091024,
+   "x": -4812,
+   "z": 108,
+   "storeys": 2,
+   "type": "offices and hall",
+   "height_m": 8,
+   "front": "NE",
+   "facades_seen": [
+    "NE",
+    "S"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "metal panels",
+     "col": "#34383b"
+    },
+    "trim": {
+     "mat": "metal",
+     "col": "#8e2a33"
+    },
+    "rear": {
+     "mat": "ribbed metal",
+     "col": "#e3e5e3"
+    }
+   },
+   "features": [
+    "dark red upper field with white sign on the front",
+    "white hall with dock doors behind",
+    "chain-link fence"
+   ],
+   "roof": {
+    "form": "flat, low parapet",
+    "col": "#8b8984"
+   },
+   "source": "KartaView 121312/63; KartaView 1324945/7030,7043",
+   "imagery_date": "2017-2019",
+   "confidence": "high"
+  },
+  {
+   "osm": 615091022,
+   "x": -4763,
+   "z": 238,
+   "storeys": 2,
+   "type": "office",
+   "height_m": 8,
+   "front": "NE",
+   "facades_seen": [
+    "NE",
+    "N"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "siding",
+     "col": "#6d869c"
+    },
+    "trim": {
+     "mat": "brick",
+     "col": "#7d5a4c"
+    }
+   },
+   "roof": {
+    "form": "hip with a low cross gable",
+    "col": "#55595c"
+   },
+   "massing": "two-storey house-like office of brick in front, long blue-grey hall behind with white dock doors",
+   "windows": "white pairs, 5 bays",
+   "ground_floor": "white gabled porch on two posts in the middle",
+   "source": "KartaView 1324945/7048-7052",
+   "imagery_date": "2019-01",
+   "confidence": "high"
+  },
+  {
+   "osm": 615091020,
+   "x": -4748,
+   "z": 309,
+   "storeys": 1,
+   "type": "hall",
+   "height_m": 6,
+   "cladding": {
+    "main": {
+     "mat": "ribbed metal",
+     "col": "#8296a4"
+    },
+    "trim": {
+     "mat": "metal",
+     "col": "#d9dbd9"
+    }
+   },
+   "roof": {
+    "form": "flat, low parapet",
+    "col": "#8b8984"
+   },
+   "source": "KartaView 1324945/7050",
+   "imagery_date": "2019-01",
+   "confidence": "medium"
+  },
+  {
+   "osm": 71075003,
+   "x": -4746,
+   "z": 394,
+   "storeys": 1,
+   "type": "electrical wholesaler",
+   "height_m": 6,
+   "cladding": {
+    "main": {
+     "mat": "ribbed metal",
+     "col": "#5c7a80"
+    },
+    "trim": {
+     "mat": "metal",
+     "col": "#3f6b63"
+    }
+   },
+   "roof": {
+    "form": "very low gable, dark green edge",
+    "col": "#6b8078"
+   },
+   "features": [
+    "white board WESCO at the drive",
+    "group of eight tall pines at the north corner"
+   ],
+   "source": "KartaView 1324945/7057,7067",
+   "imagery_date": "2019-01",
+   "confidence": "medium"
+  },
+  {
+   "osm": 71074993,
+   "x": -4706,
+   "z": 536,
+   "storeys": 1,
+   "type": "warehouse",
+   "height_m": 11,
+   "front": "NE",
+   "facades_seen": [
+    "NE",
+    "N"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "ribbed metal",
+     "col": "#c3c8c7"
+    },
+    "trim": {
+     "mat": "metal",
+     "col": "#8b9290"
+    }
+   },
+   "windows": "none; a translucent strip 3 m high under the roof along the whole length",
+   "features": [
+    "sign 400 with a small gable top",
+    "five spruces in a row on the lawn"
+   ],
+   "roof": {
+    "form": "flat, low parapet",
+    "col": "#8b8984"
+   },
+   "source": "KartaView 1324945/7067-7076",
+   "imagery_date": "2019-01",
+   "confidence": "high"
+  },
+  {
+   "osm": 655629430,
+   "x": -4049,
+   "z": 1580,
+   "storeys": 1,
+   "type": "industrial halls in units",
+   "height_m": 6,
+   "front": "both long sides (E and W); gable ends N to Baig Boulevard",
+   "facades_seen": [
+    "W",
+    "N"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "brick, red-brown",
+     "col": "#6b4032"
+    },
+    "trim": {
+     "mat": "metal",
+     "col": "#2f5a46"
+    },
+    "base": {
+     "mat": "split block, pinkish grey",
+     "col": "#a3958c"
+    },
+    "fins": {
+     "mat": "ribbed metal, grey-green",
+     "col": "#8b958a"
+    }
+   },
+   "massing": "flat bar; every 20 m or so a double entrance recess",
+   "windows": "sliders 1.8 x 1.4 m in the block base",
+   "roof": {
+    "form": "flat gravel",
+    "col": "#7a5a47"
+   },
+   "features": [
+    "at each entrance pair two sloping metal hoods lean out from the roof edge down to door height",
+    "dark green line at the roof edge",
+    "square sign post with white tenant boards by each drive",
+    "spruces and lawn at the street end"
+   ],
+   "note": "numbers 270 to 330 by the listings; which number is which hall was not proven. Built 2000",
+   "source": "realtor.ca 290 Baig Boulevard (drone, 2026); loopnet.com 270 Baig Boulevard",
+   "imagery_date": "2026; about 2015",
+   "confidence": "medium"
+  },
+  {
+   "osm": 655629431,
+   "x": -3985,
+   "z": 1571,
+   "storeys": 1,
+   "type": "industrial halls in units",
+   "height_m": 6,
+   "front": "both long sides (E and W); gable ends N to Baig Boulevard",
+   "facades_seen": [
+    "W",
+    "N"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "brick, red-brown",
+     "col": "#6b4032"
+    },
+    "trim": {
+     "mat": "metal",
+     "col": "#2f5a46"
+    },
+    "base": {
+     "mat": "split block, pinkish grey",
+     "col": "#a3958c"
+    },
+    "fins": {
+     "mat": "ribbed metal, grey-green",
+     "col": "#8b958a"
+    }
+   },
+   "massing": "flat bar; every 20 m or so a double entrance recess",
+   "windows": "sliders 1.8 x 1.4 m in the block base",
+   "roof": {
+    "form": "flat gravel",
+    "col": "#7a5a47"
+   },
+   "features": [
+    "at each entrance pair two sloping metal hoods lean out from the roof edge down to door height",
+    "dark green line at the roof edge",
+    "square sign post with white tenant boards by each drive",
+    "spruces and lawn at the street end"
+   ],
+   "note": "numbers 270 to 330 by the listings; which number is which hall was not proven. Built 2000",
+   "source": "realtor.ca 290 Baig Boulevard (drone, 2026); loopnet.com 270 Baig Boulevard",
+   "imagery_date": "2026; about 2015",
+   "confidence": "high"
+  },
+  {
+   "osm": 655629432,
+   "x": -3913,
+   "z": 1562,
+   "storeys": 1,
+   "type": "industrial halls in units",
+   "height_m": 6,
+   "front": "both long sides (E and W); gable ends N to Baig Boulevard",
+   "facades_seen": [
+    "W",
+    "N"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "brick, red-brown",
+     "col": "#6b4032"
+    },
+    "trim": {
+     "mat": "metal",
+     "col": "#2f5a46"
+    },
+    "base": {
+     "mat": "split block, pinkish grey",
+     "col": "#a3958c"
+    },
+    "fins": {
+     "mat": "ribbed metal, grey-green",
+     "col": "#8b958a"
+    }
+   },
+   "massing": "flat bar; every 20 m or so a double entrance recess",
+   "windows": "sliders 1.8 x 1.4 m in the block base",
+   "roof": {
+    "form": "flat gravel",
+    "col": "#7a5a47"
+   },
+   "features": [
+    "at each entrance pair two sloping metal hoods lean out from the roof edge down to door height",
+    "dark green line at the roof edge",
+    "square sign post with white tenant boards by each drive",
+    "spruces and lawn at the street end"
+   ],
+   "note": "numbers 270 to 330 by the listings; which number is which hall was not proven. Built 2000",
+   "source": "realtor.ca 290 Baig Boulevard (drone, 2026); loopnet.com 270 Baig Boulevard",
+   "imagery_date": "2026; about 2015",
+   "confidence": "high"
+  },
+  {
+   "osm": 655629433,
+   "x": -3850,
+   "z": 1552,
+   "storeys": 1,
+   "type": "industrial halls in units",
+   "height_m": 6,
+   "front": "both long sides (E and W); gable ends N to Baig Boulevard",
+   "facades_seen": [
+    "W",
+    "N"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "brick, red-brown",
+     "col": "#6b4032"
+    },
+    "trim": {
+     "mat": "metal",
+     "col": "#2f5a46"
+    },
+    "base": {
+     "mat": "split block, pinkish grey",
+     "col": "#a3958c"
+    },
+    "fins": {
+     "mat": "ribbed metal, grey-green",
+     "col": "#8b958a"
+    }
+   },
+   "massing": "flat bar; every 20 m or so a double entrance recess",
+   "windows": "sliders 1.8 x 1.4 m in the block base",
+   "roof": {
+    "form": "flat gravel",
+    "col": "#7a5a47"
+   },
+   "features": [
+    "at each entrance pair two sloping metal hoods lean out from the roof edge down to door height",
+    "dark green line at the roof edge",
+    "square sign post with white tenant boards by each drive",
+    "spruces and lawn at the street end"
+   ],
+   "note": "numbers 270 to 330 by the listings; which number is which hall was not proven. Built 2000",
+   "source": "realtor.ca 290 Baig Boulevard (drone, 2026); loopnet.com 270 Baig Boulevard",
+   "imagery_date": "2026; about 2015",
+   "confidence": "medium"
+  },
+  {
+   "osm": 71074995,
+   "x": -5285,
+   "z": 72,
+   "storeys": 2,
+   "type": "offices and hall",
+   "height_m": 8,
+   "cladding": {
+    "main": {
+     "mat": "ribbed metal",
+     "col": "#3f4347"
+    },
+    "trim": {
+     "mat": "block",
+     "col": "#b9b8b2"
+    }
+   },
+   "windows": "tall narrow slots with red panels between the floors",
+   "features": [
+    "red metal awnings over the doors",
+    "big pines at the corner"
+   ],
+   "note": "building style certain, footprint not: placed by size and number (400) on the west side of English Drive",
+   "roof": {
+    "form": "flat, low parapet",
+    "col": "#8b8984"
+   },
+   "source": "loopnet.com 400 English Drive",
+   "imagery_date": "about 2020",
+   "confidence": "low",
+   "coverage": "listing only"
+  },
+  {
+   "osm": 321981804,
+   "x": 887,
+   "z": -4232,
+   "storeys": 1,
+   "type": "warehouse",
+   "height_m": 10,
+   "cladding": {
+    "main": {
+     "mat": "ribbed metal",
+     "col": "#eceeed"
+    },
+    "trim": {
+     "mat": "metal",
+     "col": "#c3c8ca"
+    }
+   },
+   "roof": {
+    "form": "flat, white",
+    "col": "#e8eaea"
+   },
+   "features": [
+    "row of dock doors along one long side",
+    "asphalt all round"
+   ],
+   "note": "matched by floor area: 17,000 m2 in the listing",
+   "source": "loopnet.com 114 Price Street (small drone picture)",
+   "imagery_date": "about 2024",
+   "confidence": "medium",
+   "coverage": "listing only"
+  },
+  {
+   "osm": 865459036,
+   "x": 435,
+   "z": -4677,
+   "storeys": 1,
+   "type": "shops",
+   "height_m": 6.5,
+   "front": "SE to Granite Drive",
+   "cladding": {
+    "main": {
+     "mat": "metal panels",
+     "col": "#2e3236"
+    },
+    "trim": {
+     "mat": "plank siding, grey",
+     "col": "#85807b"
+    },
+    "base": {
+     "mat": "smooth block, pale grey",
+     "col": "#b9b7b1"
+    },
+    "ends": {
+     "mat": "ribbed metal",
+     "col": "#e6e8e8"
+    }
+   },
+   "windows": "shop glass 2.6 m high between .9 m sills, silver frames",
+   "roof": {
+    "form": "flat, white",
+    "col": "#dfe2e2"
+   },
+   "massing": "long bar with black sign blocks 1 m higher and .5 m proud at the ends and in the middle",
+   "features": [
+    "row of white rooftop units",
+    "left to right from the west: Simply for Life, Nomadi, The Trail Shop",
+    "planted islands in the car park, white and blue pylon at the drive"
+   ],
+   "source": "granitecentremoncton.com gallery; huddle.today 2022",
+   "imagery_date": "2022-2026",
+   "confidence": "high"
+  },
+  {
+   "osm": 1427742271,
+   "x": 354,
+   "z": -4651,
+   "storeys": 1,
+   "type": "shops",
+   "height_m": 6.5,
+   "front": "SE to Granite Drive",
+   "cladding": {
+    "main": {
+     "mat": "metal panels",
+     "col": "#2e3236"
+    },
+    "trim": {
+     "mat": "plank siding, grey",
+     "col": "#85807b"
+    },
+    "base": {
+     "mat": "smooth block, pale grey",
+     "col": "#b9b7b1"
+    },
+    "ends": {
+     "mat": "ribbed metal",
+     "col": "#e6e8e8"
+    }
+   },
+   "windows": "shop glass 2.6 m high between .9 m sills, silver frames",
+   "roof": {
+    "form": "flat, white",
+    "col": "#dfe2e2"
+   },
+   "massing": "long bar with black sign blocks 1 m higher and .5 m proud at the ends and in the middle",
+   "features": [
+    "row of white rooftop units",
+    "Pizzeria Bros, Infinity Vapes, V Nails, Fades, Board Miniatures",
+    "planted islands in the car park, white and blue pylon at the drive"
+   ],
+   "source": "granitecentremoncton.com gallery; huddle.today 2022",
+   "imagery_date": "2022-2026",
+   "confidence": "medium"
+  },
+  {
+   "osm": 865459035,
+   "x": 508,
+   "z": -4823,
+   "storeys": 1,
+   "type": "shops",
+   "height_m": 6.5,
+   "front": "N to Granite Drive",
+   "cladding": {
+    "main": {
+     "mat": "metal panels",
+     "col": "#2e3236"
+    },
+    "trim": {
+     "mat": "plank siding, grey",
+     "col": "#85807b"
+    },
+    "base": {
+     "mat": "smooth block, pale grey",
+     "col": "#b9b7b1"
+    },
+    "ends": {
+     "mat": "ribbed metal",
+     "col": "#e6e8e8"
+    }
+   },
+   "windows": "shop glass 2.6 m high between .9 m sills, silver frames",
+   "roof": {
+    "form": "flat, white",
+    "col": "#dfe2e2"
+   },
+   "massing": "long bar with black sign blocks 1 m higher and .5 m proud at the ends and in the middle",
+   "features": [
+    "row of white rooftop units",
+    "Starbucks at the west end, Bone and Biscuit",
+    "planted islands in the car park, white and blue pylon at the drive"
+   ],
+   "source": "granitecentremoncton.com gallery; huddle.today 2022",
+   "imagery_date": "2022-2026",
+   "confidence": "medium"
+  },
+  {
+   "osm": 673970233,
+   "x": -5835,
+   "z": -3698,
+   "storeys": 1.5,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#93a3b1"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#efefea"
+    }
+   },
+   "roof": {
+    "form": "gable, end to the street",
+    "col": "#4c4d4e"
+   },
+   "facades_seen": [
+    "NW"
+   ],
+   "note": "garage on the north side",
+   "source": "KartaView 2058862/798",
+   "imagery_date": "2019-11",
+   "confidence": "medium"
+  },
+  {
+   "osm": 673971737,
+   "x": -5841,
+   "z": -3681,
+   "storeys": 1.5,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#c9bfa6"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#efefea"
+    }
+   },
+   "roof": {
+    "form": "side gable",
+    "col": "#4c4d4e"
+   },
+   "facades_seen": [
+    "NW"
+   ],
+   "note": "split entry, brick base, dark shutters",
+   "source": "KartaView 2058862/798-800",
+   "imagery_date": "2019-11",
+   "confidence": "medium"
+  },
+  {
+   "osm": 673970672,
+   "x": -5850,
+   "z": -3662,
+   "storeys": 1.5,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#8fa08c"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#efefea"
+    }
+   },
+   "roof": {
+    "form": "side gable with a front gable",
+    "col": "#4c4d4e"
+   },
+   "facades_seen": [
+    "NW"
+   ],
+   "note": "split entry",
+   "source": "KartaView 2058862/800",
+   "imagery_date": "2019-11",
+   "confidence": "medium"
+  },
+  {
+   "osm": 673972868,
+   "x": -5863,
+   "z": -3645,
+   "storeys": 1.5,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#eceeea"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#efefea"
+    }
+   },
+   "roof": {
+    "form": "side gable",
+    "col": "#4c4d4e"
+   },
+   "facades_seen": [
+    "NW"
+   ],
+   "note": "long split entry, small lower windows",
+   "source": "KartaView 2058862/800-802",
+   "imagery_date": "2019-11",
+   "confidence": "medium"
+  },
+  {
+   "osm": 673971112,
+   "x": -5875,
+   "z": -3631,
+   "storeys": 1,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#b3bec8"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#efefea"
+    }
+   },
+   "roof": {
+    "form": "side gable, low",
+    "col": "#4c4d4e"
+   },
+   "facades_seen": [
+    "NW"
+   ],
+   "note": "raised bungalow, bow window, white steps in the middle, grey block base",
+   "source": "KartaView 2058862/804",
+   "imagery_date": "2019-11",
+   "confidence": "medium"
+  },
+  {
+   "osm": 673973835,
+   "x": -5887,
+   "z": -3617,
+   "storeys": 1.5,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#5f7892"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#efefea"
+    }
+   },
+   "roof": {
+    "form": "side gable",
+    "col": "#4c4d4e"
+   },
+   "facades_seen": [
+    "NW"
+   ],
+   "note": "split entry",
+   "source": "KartaView 2058862/804-806",
+   "imagery_date": "2019-11",
+   "confidence": "medium"
+  },
+  {
+   "osm": 673971675,
+   "x": -5898,
+   "z": -3603,
+   "storeys": 1.5,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#d9d0b4"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#efefea"
+    }
+   },
+   "roof": {
+    "form": "side gable",
+    "col": "#4c4d4e"
+   },
+   "facades_seen": [
+    "NW"
+   ],
+   "note": "split entry with shutters and a small upper balcony",
+   "source": "KartaView 2058862/806",
+   "imagery_date": "2019-11",
+   "confidence": "medium"
+  },
+  {
+   "osm": 673972733,
+   "x": -5910,
+   "z": -3586,
+   "storeys": 1.5,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#eceeea"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#efefea"
+    }
+   },
+   "roof": {
+    "form": "gable, end to the street",
+    "col": "#4c4d4e"
+   },
+   "facades_seen": [
+    "NW"
+   ],
+   "source": "KartaView 2058862/806-808",
+   "imagery_date": "2019-11",
+   "confidence": "medium"
+  },
+  {
+   "osm": 673971240,
+   "x": -5937,
+   "z": -3555,
+   "storeys": 1.5,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#4c5054"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#efefea"
+    }
+   },
+   "roof": {
+    "form": "side gable",
+    "col": "#4c4d4e"
+   },
+   "facades_seen": [
+    "NW"
+   ],
+   "note": "split entry, white double door, three big trees",
+   "source": "KartaView 2058862/808-809",
+   "imagery_date": "2019-11",
+   "confidence": "medium"
+  },
+  {
+   "osm": 673973225,
+   "x": -5962,
+   "z": -3531,
+   "storeys": 1,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#857a6c"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#efefea"
+    }
+   },
+   "roof": {
+    "form": "gable, end to the street",
+    "col": "#4c4d4e"
+   },
+   "facades_seen": [
+    "NW"
+   ],
+   "note": "front recess with wooden deck, reddish brick base, two white sashes",
+   "source": "KartaView 2058862/813,816",
+   "imagery_date": "2019-11",
+   "confidence": "medium"
+  },
+  {
+   "osm": 673971458,
+   "x": -5974,
+   "z": -3517,
+   "storeys": 1.5,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#e2dca9"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#efefea"
+    }
+   },
+   "roof": {
+    "form": "side gable",
+    "col": "#4c4d4e"
+   },
+   "facades_seen": [
+    "NW"
+   ],
+   "note": "split entry, black shutters, little gabled door hood",
+   "source": "KartaView 2058862/813-815",
+   "imagery_date": "2019-11",
+   "confidence": "medium"
+  },
+  {
+   "osm": 673971602,
+   "x": -5987,
+   "z": -3503,
+   "storeys": 1.5,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#a9b8c0"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#efefea"
+    }
+   },
+   "roof": {
+    "form": "gable, end to the street",
+    "col": "#4c4d4e"
+   },
+   "facades_seen": [
+    "NW"
+   ],
+   "note": "round shrubs at the front",
+   "source": "KartaView 2058862/814-815",
+   "imagery_date": "2019-11",
+   "confidence": "medium"
+  },
+  {
+   "osm": 673972548,
+   "x": -6000,
+   "z": -3489,
+   "storeys": 1.5,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#e6e0c6"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#efefea"
+    }
+   },
+   "roof": {
+    "form": "side gable",
+    "col": "#4c4d4e"
+   },
+   "facades_seen": [
+    "NW"
+   ],
+   "source": "KartaView 2058862/815",
+   "imagery_date": "2019-11",
+   "confidence": "medium"
+  },
+  {
+   "osm": 673973284,
+   "x": -5943,
+   "z": -3618,
+   "storeys": 1.5,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#cfc5ac"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#efefea"
+    }
+   },
+   "roof": {
+    "form": "side gable",
+    "col": "#4c4d4e"
+   },
+   "facades_seen": [
+    "SE"
+   ],
+   "note": "split entry, dark shutters",
+   "source": "KartaView 2058862/808-809",
+   "imagery_date": "2019-11",
+   "confidence": "medium"
+  },
+  {
+   "osm": 674015464,
+   "x": -107,
+   "z": -3894,
+   "storeys": 2,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#c2c9cd"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#efefea"
+    }
+   },
+   "roof": {
+    "form": "side gable",
+    "col": "#58585a"
+   },
+   "facades_seen": [
+    "N"
+   ],
+   "source": "KartaView 1526489/29",
+   "imagery_date": "2019-06",
+   "confidence": "medium"
+  },
+  {
+   "osm": 674015083,
+   "x": -126,
+   "z": -3888,
+   "storeys": 2,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#8fa2b3"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#efefea"
+    }
+   },
+   "roof": {
+    "form": "side gable",
+    "col": "#58585a"
+   },
+   "facades_seen": [
+    "N"
+   ],
+   "note": "white porch roof along the front",
+   "source": "KartaView 1526489/29",
+   "imagery_date": "2019-06",
+   "confidence": "medium"
+  },
+  {
+   "osm": 674014981,
+   "x": -148,
+   "z": -3890,
+   "storeys": 2,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#aba79a"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#efefea"
+    }
+   },
+   "roof": {
+    "form": "side gable",
+    "col": "#58585a"
+   },
+   "facades_seen": [
+    "N"
+   ],
+   "note": "porch with a pent roof",
+   "source": "KartaView 1526489/31",
+   "imagery_date": "2019-06",
+   "confidence": "medium"
+  },
+  {
+   "osm": 674015647,
+   "x": -172,
+   "z": -3890,
+   "storeys": 1.5,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#b3a88f"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#efefea"
+    }
+   },
+   "roof": {
+    "form": "front gable",
+    "col": "#58585a"
+   },
+   "facades_seen": [
+    "N"
+   ],
+   "source": "KartaView 1526489/31",
+   "imagery_date": "2019-06",
+   "confidence": "medium"
+  },
+  {
+   "osm": 674015287,
+   "x": -195,
+   "z": -3883,
+   "storeys": 2,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#eceeea"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#efefea"
+    }
+   },
+   "roof": {
+    "form": "side gable, front gable over the garage",
+    "col": "#58585a"
+   },
+   "facades_seen": [
+    "N"
+   ],
+   "note": "double garage forward of the house, open porch beside it",
+   "source": "KartaView 1526489/33-34",
+   "imagery_date": "2019-06",
+   "confidence": "medium"
+  },
+  {
+   "osm": 674015351,
+   "x": -215,
+   "z": -3882,
+   "storeys": 2,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#8b9298"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#efefea"
+    }
+   },
+   "roof": {
+    "form": "side gable",
+    "col": "#58585a"
+   },
+   "facades_seen": [
+    "N"
+   ],
+   "note": "brick ground floor, bay window",
+   "source": "KartaView 1526489/33-34",
+   "imagery_date": "2019-06",
+   "confidence": "medium"
+  },
+  {
+   "osm": 674014851,
+   "x": -259,
+   "z": -3875,
+   "storeys": 1,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#cdc3a4"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#efefea"
+    }
+   },
+   "roof": {
+    "form": "side gable, low",
+    "col": "#58585a"
+   },
+   "facades_seen": [
+    "N"
+   ],
+   "note": "dark shutters, hedge",
+   "source": "KartaView 1526489/38",
+   "imagery_date": "2019-06",
+   "confidence": "medium"
+  },
+  {
+   "osm": 674015538,
+   "x": -313,
+   "z": -3859,
+   "storeys": 1.5,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#5c5a52"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#efefea"
+    }
+   },
+   "roof": {
+    "form": "very steep gable down to the ground floor, end to the street",
+    "col": "#58585a"
+   },
+   "facades_seen": [
+    "N"
+   ],
+   "note": "dark house in high shrubs on the corner",
+   "source": "KartaView 1526489/41-43",
+   "imagery_date": "2019-06",
+   "confidence": "medium"
+  },
+  {
+   "osm": 674015591,
+   "x": -358,
+   "z": -3846,
+   "storeys": 2,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#e9ebe8"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#efefea"
+    }
+   },
+   "roof": {
+    "form": "gable, end to the street",
+    "col": "#58585a"
+   },
+   "facades_seen": [
+    "N"
+   ],
+   "note": "white siding above brown brick, garage in the brick, dark shutters",
+   "source": "KartaView 1526489/45",
+   "imagery_date": "2019-06",
+   "confidence": "medium"
+  },
+  {
+   "osm": 674014860,
+   "x": -382,
+   "z": -3839,
+   "storeys": 2,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#e9ebe8"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#efefea"
+    }
+   },
+   "roof": {
+    "form": "side gable",
+    "col": "#58585a"
+   },
+   "facades_seen": [
+    "N"
+   ],
+   "note": "white porch",
+   "source": "KartaView 1526489/45",
+   "imagery_date": "2019-06",
+   "confidence": "medium"
+  },
+  {
+   "osm": 674015633,
+   "x": -438,
+   "z": -3817,
+   "storeys": 2,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#e9ebe8"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#efefea"
+    }
+   },
+   "roof": {
+    "form": "side gable",
+    "col": "#58585a"
+   },
+   "facades_seen": [
+    "N"
+   ],
+   "note": "two garage doors",
+   "source": "KartaView 1526489/50",
+   "imagery_date": "2019-06",
+   "confidence": "medium"
+  },
+  {
+   "osm": 674014978,
+   "x": -521,
+   "z": -3772,
+   "storeys": 1,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#a3a6a3"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#efefea"
+    }
+   },
+   "roof": {
+    "form": "front gable",
+    "col": "#58585a"
+   },
+   "facades_seen": [
+    "N"
+   ],
+   "note": "white bay in the gable",
+   "source": "KartaView 1526489/55",
+   "imagery_date": "2019-06",
+   "confidence": "low"
+  },
+  {
+   "osm": 674014693,
+   "x": -538,
+   "z": -3757,
+   "storeys": 2,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#eceeea"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#efefea"
+    }
+   },
+   "roof": {
+    "form": "side gable",
+    "col": "#58585a"
+   },
+   "facades_seen": [
+    "N"
+   ],
+   "note": "black shutters, small porch",
+   "source": "KartaView 1526489/55",
+   "imagery_date": "2019-06",
+   "confidence": "low"
+  },
+  {
+   "osm": 674015706,
+   "x": -563,
+   "z": -3744,
+   "storeys": 1.5,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#d8cfb4"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#efefea"
+    }
+   },
+   "roof": {
+    "form": "steep side gable with two dormers",
+    "col": "#6a5a4c"
+   },
+   "facades_seen": [
+    "N"
+   ],
+   "note": "cream stucco, garage in the base, chimney",
+   "source": "KartaView 1526489/57",
+   "imagery_date": "2019-06",
+   "confidence": "low"
+  },
+  {
+   "osm": 674014900,
+   "x": -611,
+   "z": -3714,
+   "storeys": 1,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#e9ebe8"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#efefea"
+    }
+   },
+   "roof": {
+    "form": "side gable, low",
+    "col": "#58585a"
+   },
+   "facades_seen": [
+    "N"
+   ],
+   "note": "long bungalow, grey brick at the corner, three-part window",
+   "source": "KartaView 1526489/64",
+   "imagery_date": "2019-06",
+   "confidence": "medium"
+  },
+  {
+   "osm": 674014753,
+   "x": -629,
+   "z": -3702,
+   "storeys": 1.5,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#eceeea"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#efefea"
+    }
+   },
+   "roof": {
+    "form": "side gable",
+    "col": "#58585a"
+   },
+   "facades_seen": [
+    "N"
+   ],
+   "note": "split entry",
+   "source": "KartaView 1526489/64-67",
+   "imagery_date": "2019-06",
+   "confidence": "medium"
+  },
+  {
+   "osm": 673982165,
+   "x": -3727,
+   "z": -928,
+   "storeys": 1,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#b07c42"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#efefea"
+    }
+   },
+   "roof": {
+    "form": "side gable, low",
+    "col": "#4c4d4e"
+   },
+   "facades_seen": [
+    "W"
+   ],
+   "note": "bungalow of ochre brick, white window in three parts, small front gable over the door",
+   "source": "Mapillary, Ayer Avenue (-3759,-949) looking SSE",
+   "imagery_date": "2019-06-22",
+   "confidence": "medium"
+  },
+  {
+   "osm": 673983249,
+   "x": -3722,
+   "z": -912,
+   "storeys": 1,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#a7b1b8"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#efefea"
+    }
+   },
+   "roof": {
+    "form": "side gable, low",
+    "col": "#4c4d4e"
+   },
+   "facades_seen": [
+    "W"
+   ],
+   "note": "bungalow with a brick chimney at the north end",
+   "source": "Mapillary, Ayer Avenue (-3759,-949) looking SSE",
+   "imagery_date": "2019-06-22",
+   "confidence": "medium"
+  },
+  {
+   "osm": 673982266,
+   "x": -3774,
+   "z": -933,
+   "storeys": 1,
+   "type": "house",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#8f979c"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#efefea"
+    }
+   },
+   "roof": {
+    "form": "hip, low",
+    "col": "#4c4d4e"
+   },
+   "facades_seen": [
+    "E"
+   ],
+   "note": "bungalow, dark red brick up to the sills on the street side, broad chimney",
+   "source": "Mapillary, Ayer Avenue (-3759,-949) looking SSE",
+   "imagery_date": "2019-06-22",
+   "confidence": "medium"
+  }
+ ],
+ "street": {
+  "Wheeler Boulevard": {
+   "lanes": "Divided. 2 + 2 lanes of 3.7 m everywhere; a third lane only as merge or exit lane between ramps. Right shoulder paved and paler grey, 2.5-3 m; left shoulder 1 m. White edge line right, yellow edge line on the median side, white dashes 3 m long, 9 m gap; exit and merge lanes have short thick dashes. Dark new asphalt on the westbound side x 0..-3700 (Sept 2017), elsewhere mid-grey with long tar cracks. Signs say 100 km/h (at (-440,-1335), north side).",
+   "median": {
+    "west leg, z 1450 to -2450": "open grass, about 12 m, slightly hollow, yellow plastic marker posts; steel W-beam only beside gantries and bridges",
+    "north leg, x -4400 to -2600": "grass, 8-10 m, no barrier",
+    "x -2550 (z -2870) to x 560 (z -1035)": "pale concrete barrier 1.05 m high with sloped foot in the middle, 1 m paved each side, no grass; interrupted at the signals at x 100",
+    "east of x 600": "grass again, wide, in the interchange"
+   },
+   "guardrails": "Grey steel W-beam on timber posts on the right-hand side at ramps, embankments and every gantry leg; never continuous. Chain-link fence at the wood edge x -4850..-4700, z -2450..-2550 (east side) and along the southbound side near z -2400; also south side x -1600..-1450.",
+   "lamps": "Only at interchanges: single galvanised posts about 12 m with a curved arm, on the outer sides, 50-60 m apart (both carriageways): x -2800..-3700 to z 700; Berry Mills z -500..-1150; Mountain Road and Mapleton; Morton x -1200..-1550; Universite x -400..-850; Church x -300..150. Dark in between. East of x 450 a few 30 m high-mast poles of dark steel.",
+   "bridges_over_wheeler": [
+    {
+     "road": "Berry Mills Road / Killam Drive",
+     "at": [
+      -4600,
+      -722
+     ],
+     "look": "long flat deck on four spans, plain pale grey steel or concrete fascia 1.5 m, dark girders, three rows of four square columns with cap beams, thin rail; grass banks"
+    },
+    {
+     "road": "Mapleton Road",
+     "at": [
+      -3748,
+      -3200
+     ],
+     "look": "low flat concrete deck, two rows of columns, solid concrete parapet with a pale fence above; banks of cut grass"
+    },
+    {
+     "road": "Morton Avenue / Connaught Avenue",
+     "at": [
+      -1283,
+      -1908
+     ],
+     "look": "two spans, pale concrete girders 1.6 m deep, one round-ended pier with cap in the median barrier line, vertical-bar railing, lamps on the bridge"
+    },
+    {
+     "road": "Universite Avenue",
+     "at": [
+      -587,
+      -1383
+     ],
+     "look": "as Morton, slightly rising to the north, yellow clearance board over the eastbound lane"
+    },
+    {
+     "road": "Church Street",
+     "at": [
+      -74,
+      -1260
+     ],
+     "look": "three spans, dark deck underside, two piers of two square columns, vertical-bar railing; bushes on the banks. Green boards on the west face, a small blue board on the east face"
+    }
+   ],
+   "wheeler_over_others": [
+    {
+     "road": "St. George Boulevard",
+     "at": [
+      -3835,
+      688
+     ],
+     "look": "two bridges; solid board-marked concrete wall 2 m high on the median side of the northbound bridge, three-rail steel parapet on the outside with concrete end blocks"
+    },
+    {
+     "road": "Mountain Road",
+     "at": [
+      -4420,
+      -2790
+     ],
+     "look": "see mountain.json; from above just a slim steel-topped parapet"
+    },
+    {
+     "what": "brook or road between x 470 and 560, z -1050",
+     "look": "solid concrete parapets 1 m high both sides"
+    }
+   ],
+   "railway_bridge": {
+    "at": [
+     -2745,
+     1515
+    ],
+    "look": "one track over the southbound end of the expressway: dark brown steel girders on two high abutments of big squared brown-red sandstone blocks streaked white, wing walls stepping down with a stone coping. Green board on it: 106 WEST OUEST / Salisbury, arrow up right; small blue lighthouse sign on a post"
+   },
+   "gantries": [
+    {
+     "dir": "S",
+     "at": [
+      -4780,
+      -1255
+     ],
+     "type": "truss over the southbound lanes, two lattice posts",
+     "boards": [
+      "15 WEST OUEST TO VERS 114 | Moncton Centre | Riverview | Fundy (blue field) | two arrows down",
+      "3 | 128 TO VERS 2 WEST OUEST | Prom Killam Dr | Fredericton | Saint John | arrow up right"
+     ]
+    },
+    {
+     "dir": "S",
+     "at": [
+      -4215,
+      235
+     ],
+     "type": "truss",
+     "boards": [
+      "15 WEST OUEST TO VERS 114 | Moncton Centre | Riverview | Fundy | arrows down",
+      "1 B-A | Boul St George Blvd | INDUSTRIAL PARK / PARC INDUSTRIEL (outlined) | arrow up right"
+     ]
+    },
+    {
+     "dir": "S",
+     "at": [
+      -3205,
+      1218
+     ],
+     "type": "truss",
+     "boards": [
+      "Moncton Centre | Riverview | Fundy | arrow down",
+      "0 | Boul Baig Blvd | arrow up right (lower half orange in 2018)"
+     ]
+    },
+    {
+     "dir": "N",
+     "at": [
+      -2885,
+      1345
+     ],
+     "type": "truss",
+     "boards": [
+      "0 | Boul Baig Blvd | arrow left",
+      "15 EAST EST TO VERS 2 | Dieppe | Shediac | arrow down"
+     ]
+    },
+    {
+     "dir": "N",
+     "at": [
+      -3345,
+      1140
+     ],
+     "type": "truss",
+     "boards": [
+      "1 B | Boul St George Blvd WEST-OUEST | INDUSTRIAL PARK | EXIT SORTIE 500 m",
+      "1 A | Boul St George Blvd EAST-EST | arrow up right"
+     ]
+    },
+    {
+     "dir": "N",
+     "at": [
+      -4590,
+      -700
+     ],
+     "type": "boards fixed to the Berry Mills bridge",
+     "boards": [
+      "15 EAST EST TO VERS 2 EAST EST | Dieppe | Shediac | Sackville | two arrows down",
+      "3 | 128 TO VERS 2 WEST OUEST | Prom Killam Dr. | Fredericton | Saint John | arrow up right"
+     ]
+    },
+    {
+     "dir": "N",
+     "at": [
+      -4795,
+      -2455
+     ],
+     "type": "truss",
+     "boards": [
+      "15 EAST EST TO VERS 2 EAST EST | arrow down",
+      "6 | Ch Mapleton Rd | EXIT SORTIE 1 km",
+      "5 | 126 | Ch Mountain Rd | arrow up right"
+     ]
+    },
+    {
+     "dir": "W",
+     "at": [
+      -1275,
+      -1900
+     ],
+     "type": "boards fixed to the Morton bridge",
+     "boards": [
+      "15 WEST OUEST TO VERS 114 | Riverview | Fundy | two arrows down",
+      "7 | Av Morton Ave | Av Connaught Ave | arrow up right"
+     ]
+    },
+    {
+     "dir": "E",
+     "at": [
+      -80,
+      -1262
+     ],
+     "type": "boards fixed to the Church Street bridge",
+     "boards": [
+      "Ch Lewisville Rd | arrow left",
+      "15 EAST EST TO VERS 2 | Dieppe | Shediac | Sackville | two arrows down",
+      "106 SOUTH SUD | Rue Botsford St | arrow up right"
+     ]
+    },
+    {
+     "dir": "W",
+     "at": [
+      375,
+      -1086
+     ],
+     "type": "truss",
+     "boards": [
+      "Rue Botsford St | arrow left",
+      "15 WEST OUEST TO VERS 114 | Riverview | Fundy | arrow down",
+      "134 NORTH NORD (number not sure) | Ch Lewisville Rd | arrow up right"
+     ]
+    },
+    {
+     "dir": "E",
+     "at": [
+      515,
+      -1042
+     ],
+     "type": "truss",
+     "boards": [
+      "15 EAST EST TO VERS 2 EAST EST | Aeroport-Airport Romeo-LeBlanc | Shediac | Sackville | arrow down",
+      "106 TO VERS 132 | Rue Main St | Dieppe | arrow down"
+     ]
+    },
+    {
+     "dir": "E",
+     "at": [
+      880,
+      -888
+     ],
+     "type": "truss",
+     "boards": [
+      "four boards: airport (blue strip) / Shediac Sackville / Dieppe / Rue Main St, arrows down; wording partly unread"
+     ]
+    }
+   ],
+   "ground_signs": [
+    {
+     "dir": "S",
+     "side": "W",
+     "at": [
+      -4992,
+      -2050
+     ],
+     "text": "3 | 128 TO 2 WEST | Prom Killam Dr | Fredericton | Saint John | EXIT SORTIE 1 km",
+     "posts": 3
+    },
+    {
+     "dir": "S",
+     "side": "W",
+     "at": [
+      -4560,
+      -590
+     ],
+     "text": "1 B-A | Boul St George Blvd | INDUSTRIAL PARK | EXIT SORTIE 1 km",
+     "posts": 2
+    },
+    {
+     "dir": "N",
+     "side": "E",
+     "at": [
+      -3730,
+      805
+     ],
+     "text": "1 B | Boul St George Blvd WEST OUEST | INDUSTRIAL PARK | arrow",
+     "posts": 3
+    },
+    {
+     "dir": "N",
+     "side": "E",
+     "at": [
+      -4335,
+      5
+     ],
+     "text": "3 | 128 TO 2 WEST | Prom Killam Dr | Fredericton | Saint John | EXIT SORTIE 800 m",
+     "posts": 2
+    },
+    {
+     "dir": "E",
+     "side": "S",
+     "at": [
+      -2875,
+      -3095
+     ],
+     "text": "Av Morton Ave, Av Connaught Ave 1 km | Av de l'Universite Ave 2 km",
+     "posts": 2
+    },
+    {
+     "dir": "E",
+     "side": "S",
+     "at": [
+      -1700,
+      -2228
+     ],
+     "text": "7 | Av Morton Ave | Av Connaught Ave | arrow; H below",
+     "posts": 2
+    },
+    {
+     "dir": "E",
+     "side": "S",
+     "at": [
+      -915,
+      -1622
+     ],
+     "text": "8 | Av Universite Ave | Universite de Moncton | arrow; H and a blue campus sign below",
+     "posts": 2
+    },
+    {
+     "dir": "W",
+     "side": "N",
+     "at": [
+      285,
+      -1100
+     ],
+     "text": "Av Universite Ave 700 m | Av Morton Ave, Av Connaught Ave 2 km",
+     "posts": 2
+    },
+    {
+     "dir": "W",
+     "side": "N",
+     "at": [
+      -150,
+      -1290
+     ],
+     "text": "8 | Av Universite Ave | Universite de Moncton | arrow; H below",
+     "posts": 2
+    },
+    {
+     "dir": "W",
+     "side": "N",
+     "at": [
+      -2015,
+      -2478
+     ],
+     "text": "Ch Mapleton Rd 1.7 km | Ch Mountain Rd 2.5 km | Prom Killam Dr. 5.0 km",
+     "posts": 2
+    },
+    {
+     "dir": "W",
+     "side": "N",
+     "at": [
+      -2350,
+      -2745
+     ],
+     "text": "6 | Ch Mapleton Rd | Ch Mountain Rd | EXIT SORTIE 1 km",
+     "posts": 2
+    },
+    {
+     "dir": "W",
+     "side": "N",
+     "at": [
+      -3600,
+      -3292
+     ],
+     "text": "arrow up TO VERS Ch Mountain Rd | arrows left and right Ch Mapleton Rd | TO VERS 2, arrow; blue tourist signs below",
+     "posts": 2
+    }
+   ],
+   "gore_signs": "At every exit nose: green EXIT / SORTIE board with a slanted arrow and the exit number on top, yellow-black chevrons below. Numbers 0, 3, 5, 7 and 8 seen; 0, 7 and 8 are the narrow kind with only number and arrow.",
+   "signals_on_the_road": "At (100,-1190) (Lewisville Road / Botsford Street) the expressway stops at lights: horizontal yellow heads on long curved grey arms, double lamps on tall posts, painted stop lines, concrete barrier ends.",
+   "exit_to_mapleton_westbound": "Ramp climbs from x -3450 to signals at (-3730,-3300): 3 lanes with white arrows, gravel verge, north side open grass and scrub; tall square lattice pylon at (-3700,-3345), dark blue-grey with stacked boards and a flat yellow cap, 16 m.",
+   "noise_walls": "none seen anywhere",
+   "beside_it": {
+    "west leg z -2300 to -900": "unbroken wood of spruce, pine, birch, 12-16 m, 12-15 m from the edge line, both sides; mown strip then tall grass",
+    "z -900 to -650": "interchange lawns; lattice radio mast 45 m and a dark gravel heap east at (-4490,-860)",
+    "z -500 to 250": "wood both sides, cut banks with brush on the east side",
+    "z 300 to 700": "west side opens: grey office blocks with dark ribbon windows of the industrial park behind a car park at (-4180,330); two rows of steel lattice power pylons cross towards the south-east",
+    "x -3400 to -2850": "pine wood, then car dealers on the south side (rows of cars, flags, white Toyota building at (-2851,1491))",
+    "north leg x -4400 to -3200": "shopping area on both sides across broad grass slopes with small spruces",
+    "x -3100 to -2600": "wood on a cut bank 6 m high on the south side, scrub and spruce on the north side; power line crosses at x -2620 on tall single poles",
+    "x -2500 to -1500": "south: rows of big dark pines, white and brick apartment blocks behind; north: rough meadow with a low pole line from x -1750 to -1450",
+    "x -1100 to -700": "south: pines, brick chimney and flat blocks of the hospital and university at (-900,-1500); north: meadow, single trees",
+    "x -500 to 0": "south: car parks, dark spruces; north: grass, bushes",
+    "x 100 to 700": "south: group of tall spruces x 300-420; north: scrub, wet meadow"
+   }
+  },
+  "Berry Mills Road": {
+   "section x -4600..-5300": "4 lanes, one double yellow line, turn pockets, W-beam and concrete parapet at the bridge; curves gently",
+   "section x -5300..-6650": "4 lanes (2 + 2) since 2018, yellow centre line, white dashes, white edge line, paved shoulder 1.5 m, no kerb, no sidewalk; left-turn lanes at Horsman and at Sequoia/yards",
+   "section x -6700..-8500": "2 lanes, solid or broken yellow line, white edge lines, paved shoulder 2.5 m, ditch, no lamps; hatched yellow left-turn bay at x -7750",
+   "speed": "60 km/h east of x -6700 (yellow warning board with 60 at (-6990,-1225), south side), 100 beyond",
+   "lamps": "tall grey steel posts with a curved arm on the SOUTH side only, about 45 m apart, x -5000..-6700",
+   "poles": "wooden pole line with sagging black cables on the south side 8 m behind the lamps, x -5300..-6700; from there west along the south ditch, bare",
+   "power": "four big steel lattice towers and their lines cross at x -4950..-5400",
+   "trees": "north side: unbroken spruce, pine and birch 10-14 m, 12 m from the lane; south side broken by yards, open grass, billboards at x -6100 and -5480",
+   "signals": "at Edinburgh Drive and at Horsman Road: horizontal yellow heads on curved arms, yellow-black lane chevrons on the islands; hanging amber advance board on a mast at (-6770,-1190)",
+   "corner_shop": "Shell and Tim Hortons north side at Horsman Road: low pavilion with a pale hipped roof, canopy, brown sign board behind trees (seen from 100 m)",
+   "source": "1324945/6830-6970 eastbound January 2019; 1279213 westbound August 2018 (under construction x -5000..-6000)"
+  },
+  "Edinburgh Drive": {
+   "road": "two wide lanes, 11 m between kerbs, yellow line (solid in bends, broken on straights), faint white dashed line 1.5 m off the kerb for bicycles (diamond signs on posts), cracked grey asphalt",
+   "kerbs": "low concrete kerb both sides, no sidewalk; grass 3-4 m, then lawns and yards",
+   "poles": "one row on the EAST (north-east) side all along: wooden poles 9 m with a cobra lamp on a short rising arm, single wire, 45 m apart. No poles on the west side south of z -450",
+   "level_crossing": "one track at (-5222,-607): on each side a grey mast with a lattice arm over the road carrying two black round lamp pairs, crossbuck and lamps on the mast, no barriers",
+   "substation": "big steel lattice switchyard east side z -640..-790 behind bushes; red and white radio mast at (-5170,-830)",
+   "planting": "single maples 8-10 m on lawns on both sides, groups of spruces at (-4960,-190), (-4835,30), (-4690,350), birch wood east side z 580..780",
+   "fuel_yard": "card-lock station (no shop) at (-4692,145), east side: dark blue canopy 30 x 10 m on grey posts, four pumps, white two-post sign with blue letters IRVING 24",
+   "east side at St. George": "long brown building on the corner, 615091038, is in stgeorge.json; so is the warehouse store 71075014, whose Edinburgh side is pale grey ribbed, 9 m, with one sign band broken into green, yellow, red and dark blocks 3 m high at 3 m height",
+   "not_seen": "everything south of St. George Boulevard (z 880..1990)",
+   "width_source": "by proportion"
+  },
+  "Horsman Road": {
+   "road": "2 lanes with bicycle lanes, 11 m, yellow line, white edge lines, concrete kerb on the west side with grass behind, dark smooth asphalt",
+   "sidewalk": "none on the west side; a paved trail runs on the east side according to the map",
+   "poles": "main line with cobra lamps on the EAST side; single guy poles on the west side near Sequoia Drive",
+   "west_side": "closed wood: tall birch, poplar, some pines to 16 m, 5 m from the kerb, x -6480..-6350",
+   "east_side": "scrub, then Horsman Plaza",
+   "north_end": "roundabout at Ryan Street with splitter islands and zebra; school with coloured panels north-east of it",
+   "source": "Mapillary 2015-06-17 (evening), KartaView 53142/150-155 (2017-03); plaza from the 2025 listing",
+   "not_seen": "south of Berry Mills Road"
+  },
+  "Trinity Drive": {
+   "road": "4 lanes plus turn lanes, one solid yellow line, white dashes and big white arrows, 15-17 m; dark asphalt",
+   "west_end": "bends round to signals at Mountain Road (-4530,-2920)",
+   "north_side": "concrete kerb, sidewalk 1.6 m at the kerb from Mapleton to x -3930, then grass bank without sidewalk to x -4430; stone-block retaining wall x -3800..-3930, 5 to 6 courses of pinkish-grey rough blocks (2.5-3 m), grass strip in front, steel guardrail and car park above; two red bollards round a hydrant at (-3860,-3268)",
+   "south_side": "kerb and narrow walk near Mountain Road, elsewhere kerb and rough grass down to Wheeler Boulevard, few bushes, no buildings between x -4350 and -3800",
+   "lamps": "grey steel posts with a straight rising arm, north side, 45 m apart",
+   "poles": "big wooden line with crossarms on the north side x -4300..-3950, crossing to the south at both ends",
+   "signals": "at the main car park entrance (-4090,-3118) and at both ends; horizontal yellow heads, islands with yellow-black chevrons",
+   "trees": "row of maples on the bank behind Kelseys, one dense round spruce at (-4305,-3003)",
+   "pylons": [
+    {
+     "at": [
+      -3942,
+      -3238
+     ],
+     "side": "N",
+     "look": "white slab 9 m with an arched red top WHEELER PARK POWER CENTRE; boards from the top: KENT (green), HOMESENSE, STAPLES, BOUCLAIR HOME (reds), THE SHOE COMPANY (navy), DOLLARAMA (green), ARDENE (red), SCOTIABANK"
+    },
+    {
+     "at": [
+      -4118,
+      -3150
+     ],
+     "side": "N",
+     "look": "white slab 8 m, blue head CINEPLEX, five boards"
+    },
+    {
+     "at": [
+      -4500,
+      -2972
+     ],
+     "side": "N",
+     "look": "two-sided board on a post, red over navy: STAPLES, HOMESENSE, OLD NAVY"
+    }
+   ],
+   "steel_poles": "two very tall brown steel power poles at (-4500,-3010)"
+  },
+  "Plaza Boulevard": {
+   "road": "4 lanes, one yellow line, turn lanes at the signals, 15 m",
+   "north_side": "kerb, sidewalk 1.5 m, high wooden pole line with cobra lamps; lawn bank with two big spruces at (-3840,-2890); bus stop with two glass shelters at (-3905,-2872)",
+   "south_side": "kerb and grass, wood and bushes x -3750..-3860",
+   "signals": "at the Walmart entrance (-3860,-2868): two curved arms facing each other, and at both ends",
+   "source": "121308/0-18 April 2017"
+  },
+  "Carson Drive": {
+   "road": "5 lanes from Mapleton to x -3400 (2 + 2 + turn), yellow line that opens into a double one with hatching; patched asphalt; then 2 lanes round to a dead end at the wood, 1 ramp road north to Wheeler (2 lanes, double yellow)",
+   "south_side": "grass strip 2 m and concrete sidewalk, steel lamps with a straight arm every 40 m; small trees to x -3480, then open field",
+   "north_side": "kerb, grass, car parks; wooden pole line only from x -3290 east",
+   "junction": "three-way stop at (-3372,-2952) with zigzag yellow hatching"
+  },
+  "Evergreen Drive": {
+   "east part, Mountain Road to x -5980": "10 m, no lines (a yellow line and a left-turn arrow only at Mountain Road), concrete kerb, 1.5-2 m grass strip and concrete sidewalk on BOTH sides; brown-grey lamp posts with a straight arm, on the NW side to x -5930 and on the SE side from there; no wires along the road, one pole line crosses at (-5850,-3700). Maples 6-9 m, large single spruces on corners",
+   "middle, Twin Oaks Drive to z -3000": "2-storey houses of about 2000, front gables, garage at the front, beige and grey; sidewalk with grass strip on the west side, lamps west; the school on the east side is built already",
+   "west part x -6950..-7230": "2 lanes, broken yellow line, white edge lines, wooden poles with crossarms and lamps on the NW side, sidewalk SE side; 2-storey houses in strong colours (see jonathan-park.json)",
+   "house_statistics east part (14 seen)": {
+    "form": {
+     "split entry, side gable": 0.6,
+     "bungalow, side gable": 0.15,
+     "gable end to the street": 0.25
+    },
+    "colours": {
+     "white #eceeea": 0.3,
+     "cream, pale yellow #e2dcb8": 0.2,
+     "blue-grey #93a3b1": 0.25,
+     "grey #4c5054-#a3a6a3": 0.1,
+     "beige, taupe #c9bfa6": 0.1,
+     "green-grey #8fa08c": 0.05
+    },
+    "roof": "dark grey to black shingles, low pitch",
+    "garage at the front": 0,
+    "setback": "8-9 m"
+   },
+   "house_statistics middle (about 8 seen, June 2015)": {
+    "storeys 2": 0.95,
+    "colours": {
+     "beige/tan #cbbd9d": 0.6,
+     "grey-brown #8a8378": 0.25,
+     "cream #e0d6b4": 0.15
+    },
+    "roof": "steep, brown-grey, front gables",
+    "front_garage": 0.8,
+    "porch": 0.7
+   }
+  },
+  "Hennessey Road": {
+   "road": "10.5 m between kerbs, one broken yellow line, no edge lines; pinkish-grey asphalt with many darker patches",
+   "sidewalks": "both sides, concrete, behind 1.5-2 m of grass",
+   "poles": "NORTH side: tall poles with crossarms, transformers, seven wires and cobra lamps every 40 m; SOUTH side: short bare poles with cross wires",
+   "trees": "many street maples 8-12 m, a few with purple leaves, spruces in gardens",
+   "west_end": "stop at McLaughlin Drive",
+   "house_statistics (about 22 seen, x -740..10)": {
+    "storeys": {
+     "1": 0.3,
+     "1.5": 0.25,
+     "2": 0.45
+    },
+    "colours": {
+     "white #eceeea": 0.45,
+     "grey, blue-grey #8fa2b3": 0.25,
+     "beige #cdc3a4": 0.2,
+     "brick or dark": 0.1
+    },
+    "roof": "side gable .75, front gable .25; dark grey",
+    "front_garage": 0.3
+   },
+   "not_seen": "houses east of x 20, seen only from the side road"
+  },
+  "Gorge Road": {
+   "x -5890..-6300": "2 lanes with bicycle symbols, one yellow line, white edge lines; kerb both sides, sidewalk only NE side, tight behind a narrow strip; high pole line with 7 wires and lamps SW side; road falls to the motorway bridge",
+   "motorway_bridge": "at (-6365,-4650) two flat concrete decks, three spans, rows of three square columns with cap beams, slim double rail, rock slopes; green board south side: arrow up Moncton, arrow left 2 EAST EST Sackville; curved-arm lamps on the west side",
+   "mast": "grey steel mobile-phone pole about 35 m at (-6365,-4545)",
+   "north_of_it": "City Impact Church west side, Crandall University east side; beyond z -5350 rural: not seen, use the look of Front Mountain Road",
+   "buildings south part": "white and grey bungalows, two houses turned into clinics; tall row of spruces NE at (-6030,-4190)",
+   "hall_at_815": "pale blue-grey ribbed hall with grey gable roofs in a bare earth yard (listing 2026, footprint not identified)"
+  },
+  "Front Mountain Road": {
+   "road": "2 lanes 7.4 m, solid yellow line (one side broken in places), white edge lines, gravel edge .6 m, grass ditch; no kerb, no sidewalk",
+   "poles": "NORTH side: tall poles with crossarm and transformers, a lamp only here and there at drives and junctions; SOUTH side: short poles where wires cross",
+   "land": "north: rising bank with alder, birch and spruce; south: open lots and fields with a wide view over the city",
+   "houses": "bungalows and small two-storeys on the south side, 40-60 m apart, white .5, grey-blue .3, brown .2; low gable roofs",
+   "west_end": "triangle island at (-9050,-5700) with kerbs, checkered yellow-black boards on the outside of the bend",
+   "zoo_exit": "at (-8210,-6245) south side, white picket fence",
+   "not_seen": "x -7200..-8200",
+   "source": "800689/1131-1175 and 510511/82-122, 2017"
+  },
+  "Ayer Avenue": {
+   "road": "10.5 m, unmarked, pale grey chip asphalt with straight tar joints; concrete kerb, grass strip and sidewalk on both sides; hydrants with orange stakes",
+   "poles": "no lamp line visible at z -950; short poles east side",
+   "houses": "1960s bungalows: brick .4 (ochre #b07c42, dark red #7a4034), light siding .6; low side-gable roofs .7, hip .3; broad chimneys; drives at the side, no front garages",
+   "basis": "one picture (June 2019) and about 8 houses; carry over the shares of Killam Drive side streets for the rest",
+   "school": "Birchmount School on the west side at z -1700"
+  },
+  "Crandall Street": {
+   "road": "10 m, unmarked, cracked grey asphalt",
+   "south_side": "kerb, grass, sidewalk; tall pole line with crossarms and lamps on bracket arms; maples",
+   "north_side": "kerb and grass, no sidewalk; chain-link fence with trees along the U-Haul store x -3560..-3440; green board fence 1.6 m at x -3600..-3560",
+   "source": "Mapillary 2019-06-22 at (-3490,-1830); KartaView 162418/242,252"
+  },
+  "Purdy Avenue": {
+   "road": "10 m, faint white dashed line at the crossings, brown-grey cracked asphalt; concrete kerbs, grass strip, sidewalks both sides at the Mountain Road end",
+   "poles": "wooden poles with lamps on curved brackets, both sides at the north end",
+   "houses": "small 1- to 1.5-storey houses of the 1940s-50s, white .5, grey .2, blue .15, yellow .1, brick .05, many front gables; seen only at Hastings Street and at Crandall Street",
+   "source": "162418/252-257, 121312/228-234, April 2017",
+   "gaps": "no pass along the street"
+  },
+  "Baig Boulevard": {
+   "from_pictures": "grey road with lawns 12 m deep, kerb, no sidewalk on the south side; pole line on the north side (one listing drone picture); four brick halls end-on on the south side",
+   "gaps": "no street pictures"
+  },
+  "Granite Drive": {
+   "road": "east part 2 + turn lanes, yellow centre lines, 5 lanes at Elmwood Drive with a planted kerbed island; concrete sidewalk on both sides, 3-5 m from the kerb across mown grass",
+   "land": "stores in shallow rows with red-brown asphalt lots; behind them scrub and wood; Costco at the west end (picture not found)",
+   "lamps": "not clear",
+   "source": "Granite Centre gallery, drone pictures 2026"
+  },
+  "English Drive, Russ Howard Drive, Delong Drive, Hump Yard Road, Price Street, MacNaughton Avenue": {
+   "gaps": "no KartaView or Mapillary pass on any of them; OSM gives bicycle lanes on MacNaughton. Keep the generated look with industrial defaults: ribbed metal halls white .35, grey .3, tan .15, blue .1, brick base .1; 5-8 m; lawns, chain-link yards, no sidewalks, one pole line. These shares come from the 30 or so halls seen on Edinburgh Drive"
+  }
+ }
+}

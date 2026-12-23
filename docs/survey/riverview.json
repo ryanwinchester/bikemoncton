@@ -1,0 +1,7935 @@
+{
+ "area": "riverview",
+ "coverage": {
+  "seen": 223,
+  "total": null,
+  "years": "street pictures 2017-04 to 2019-01; town, forum and owner pictures 2007-2026",
+  "gaps": "No open street pictures: Coverdale Road W of x -3230, Salisbury Road, Turtle Creek Road, Dickey Boulevard, Trites Road S of z 3400, Whitepine Road W of x -2100, Pine Glen Road S of z 4900; Bridgedale, Runneymeade and Pinewood only from above or at crossings. Milner Road and Route 114: road and house types only. Buildings not seen are left out."
+ },
+ "buildings": [
+  {
+   "osm": 330371227,
+   "x": -2045,
+   "z": 2905,
+   "name": "Riverview Town Hall",
+   "storeys": 1,
+   "type": "town hall and library",
+   "height_m": 6,
+   "front": "curved canopy at a rounded end of the building; the plan has rounded corners at both ends: W end (-2074,2894), facing WNW to the car park, taken as the main entrance (medium: the photo shows the brick wing running off to the right of the canopy, which fits the S wall seen from the SW); library at the E end",
+   "facades_seen": [
+    "entrance",
+    "E / SE from the park"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#a4553f"
+    },
+    "trim": {
+     "mat": "stucco",
+     "col": "#c69a5a"
+    }
+   },
+   "massing": "long one-storey brick building, 65 x 38 m, with a higher tan stucco clerestory volume (about 7.5 m, sloping roof edge) in the middle behind the entrance",
+   "windows": "square, 1.3 m, white grid, one every 3 m in the brick",
+   "ground_floor": "entrance under a quarter-round tan canopy: fascia 2 m deep with three stepped mouldings, underside at 3.2 m, on square tan columns (.7 m) with brick feet 1 m high; dark double doors behind",
+   "roof": {
+    "form": "hip over the wings, shingle; flat canopy",
+    "col": "#8d8a86"
+   },
+   "features": [
+    "white separate letters TOWN OF RIVERVIEW, .5 m, round the curve of the canopy",
+    "clock tower on the Caseley Park side, near the E end: four square brick piers, open below, tan cornice, white round clock face, grey pyramid roof, about 9 m high, 3 m wide",
+    "two tall columnar cedars, rounded shrubs, maples",
+    "crosswalk with two red maple leaves in front"
+   ],
+   "note": "brick looks pinkish red in sun, dark red from the road",
+   "source": "townofriverview.ca, three photos (canopy in snow, view from Caseley Park, news); KartaView 1279149/260",
+   "imagery_date": "2022-2026",
+   "confidence": "high"
+  },
+  {
+   "osm": 9366087,
+   "x": -1804,
+   "z": 3450,
+   "name": "Riverview High School",
+   "storeys": 2,
+   "type": "high school",
+   "height_m": 8.5,
+   "front": "entrance court with a turning circle; the W side (253) at (-1846,3461) where the drive comes in is the best fit, not proven",
+   "facades_seen": [
+    "entrance"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#8a4038"
+    },
+    "trim": {
+     "mat": "metal",
+     "col": "#2a2523"
+    }
+   },
+   "massing": "plain flat-roofed brick boxes, two storeys and a taller blind block, stepping in and out by 2-4 m",
+   "windows": "few: dark tinted strips 1.2 m high; one strip of five small lights high over the entrance; larger dark pair on the block right of the entrance",
+   "ground_floor": "recess 12 m wide and 2.7 m high with seven dark bronze glazed doors, plain brick lintel above",
+   "features": [
+    "small white letters RIVERVIEW SENIOR HIGH SCHOOL on the lintel",
+    "kerbed turning circle, concrete apron, maples",
+    "woods between the school and Findlay Boulevard"
+   ],
+   "note": "photo is 19 years old; no newer one found",
+   "roof": {
+    "form": "flat, low parapet",
+    "col": "#8b8984"
+   },
+   "source": "Wikimedia Commons \"RHS Entrance Crop.png\"",
+   "imagery_date": "2007 summer",
+   "confidence": "medium"
+  },
+  {
+   "osm": 71495422,
+   "x": -1349,
+   "z": 2795,
+   "name": "Riverview Middle School",
+   "storeys": 1,
+   "type": "middle school",
+   "height_m": 7,
+   "front": "N (345) to Devere Road, long wing with the gable end at its W end (medium for the compass side)",
+   "facades_seen": [
+    "N",
+    "gable end"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#8c3f33"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#ecece8"
+    }
+   },
+   "massing": "one tall classroom storey on a raised basement; long wing with a gable roof, gable end with a slightly projecting brick chimney breast; lower flat and gabled wings beyond",
+   "windows": "on the long wall near the gable a group of five tall dark windows (1.4 x 2.6 m) close together on a pale sill; small louvred basement openings below; then groups of three",
+   "ground_floor": "two small gabled brick porches: one on the long side with concrete steps and a steel rail, one with a low gable at the gable end",
+   "roof": {
+    "form": "gable, about 30 degrees, pale grey shingle",
+    "col": "#a9a8a3"
+   },
+   "features": [
+    "triangular louvre in the gable",
+    "sign in the lawn: red frame 4 x 1.4 m, white board, RIVERVIEW MIDDLE SCHOOL, number 45",
+    "three tall dark flagpoles right behind the sign",
+    "maples, one red-leaved"
+   ],
+   "source": "school site rms.nbed.ca header photo; Wikimedia Commons \"RHS Old.png\" (the same wing)",
+   "imagery_date": "2025 spring; 2007",
+   "confidence": "high"
+  },
+  {
+   "osm": 71663906,
+   "x": -1316,
+   "z": 2983,
+   "name": "Frank L. Bowser School",
+   "storeys": 1,
+   "type": "elementary school",
+   "height_m": 4.2,
+   "front": "W (255) to Cleveland Avenue, set back 45 m",
+   "facades_seen": [
+    "W"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#c9a271"
+    },
+    "trim": {
+     "mat": "metal",
+     "col": "#c9ced2"
+    },
+    "recess": {
+     "mat": "metal",
+     "col": "#4a352b"
+    }
+   },
+   "massing": "very long and low; the gym rises 2 m behind the middle: tan brick with the same pale band",
+   "windows": "one low wide dark-framed window (3.5 x 1.5 m) per bay of 7 m; between the bays a dark brown vertical recess 1 m wide",
+   "ground_floor": "brown double door with side lights a little N of the middle",
+   "features": [
+    "pale grey-white metal band 1.1 m high along the whole roof edge",
+    "red-brown brick chimney at the gym",
+    "white air ducts on the roof",
+    "blue board on two posts: FRANK L. BOWSER ELEMENTARY SCHOOL in white",
+    "big spruce, flagpole, black pipe fences by the drive",
+    "at the back (-1318,2911) the Rebecca Schofield playground: brown wooden castle 20 x 20 m with tan and green pyramid spires"
+   ],
+   "roof": {
+    "form": "flat, low parapet",
+    "col": "#8b8984"
+   },
+   "source": "school site flb.nbed.ca header photo",
+   "imagery_date": "2025 spring",
+   "confidence": "high"
+  },
+  {
+   "osm": 71663902,
+   "x": -2549,
+   "z": 2879,
+   "name": "West Riverview School",
+   "storeys": 2,
+   "type": "elementary school",
+   "height_m": 7.5,
+   "front": "N (342) to Coverdale Road, 45 m back",
+   "facades_seen": [
+    "N",
+    "E",
+    "S"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#9b4a35"
+    },
+    "trim": {
+     "mat": "metal",
+     "col": "#2c2f31"
+    },
+    "panel": {
+     "mat": "metal panel",
+     "col": "#3a4246"
+    }
+   },
+   "massing": "two two-storey blocks side by side with a court open to the S between them, joined by a one-storey link along the N",
+   "windows": "long sides (E and W): dark slate panels with bands of ten narrow lights with pale mullions on both floors; short N ends are blank brick with one narrow dark window at the corner",
+   "ground_floor": "entrance in the link, W of the E block: red-framed door under a deep flat canopy with a black edge, next to a big dark window of 6 x 3 panes in a pale stone frame; brick laid in a basket pattern",
+   "features": [
+    "raised white letters WEST / RIVERVIEW / SCHOOL, stepped to the right, high on the blank N end of the E block",
+    "slim brick chimney behind the link",
+    "row of maples along Coverdale Road, flagpole",
+    "court on the S side is a car park; playground with red slides and blue roofs and chain-link fence E of it"
+   ],
+   "roof": {
+    "form": "flat, low parapet",
+    "col": "#8b8984"
+   },
+   "source": "school site westriverview.nbed.ca header photo; KartaView 107556/272-276 (N) and 386-390 (S)",
+   "imagery_date": "2025 summer; 2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 71663884,
+   "x": -3046,
+   "z": 4215,
+   "name": "Claude D. Taylor School",
+   "storeys": 1,
+   "type": "elementary school",
+   "height_m": 7.5,
+   "front": "S (163) to Whitepine Road, across a big lawn",
+   "facades_seen": [
+    "S",
+    "E"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#7d5340"
+    },
+    "trim": {
+     "mat": "metal",
+     "col": "#1f2022"
+    },
+    "panel": {
+     "mat": "panel",
+     "col": "#a88a68"
+    }
+   },
+   "massing": "low classroom wing (4 m) in the W, gym (7.5 m) at the E end, roof line rises towards the gym",
+   "windows": "almost none to the front: classroom wing is a saw-tooth of angled brick bays with a narrow window in each notch and a tan panel over it",
+   "ground_floor": "recessed entrance with steps under a beige lintel with letters, just W of the gym",
+   "features": [
+    "small white letters CLAUDE D. TAYLOR SCHOOL high on the blind E wall of the gym, one blue door in that wall",
+    "thin black roof edge, pale grey foundation",
+    "flagpole, two columnar cedars, one blue spruce, yellow bicycle rack"
+   ],
+   "note": "compass sides from the plan and the listing picture (medium)",
+   "roof": {
+    "form": "flat, low parapet",
+    "col": "#8b8984"
+   },
+   "source": "school site claudedtaylor.nbed.ca header photo; realtor.ca listing of 160-162 Trites Road (drone picture)",
+   "imagery_date": "2025 summer; 2026",
+   "confidence": "high"
+  },
+  {
+   "osm": 672778311,
+   "x": -20,
+   "z": 2183,
+   "name": "Riverview East School",
+   "storeys": 2,
+   "type": "elementary school",
+   "height_m": 8.5,
+   "front": "car park side with canopy; which compass side was not proven (S or E, where the drive from Chambers Street comes in)",
+   "facades_seen": [
+    "entrance side"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#a34f3e"
+    },
+    "trim": {
+     "mat": "metal",
+     "col": "#2f3336"
+    },
+    "teal": {
+     "mat": "panel",
+     "col": "#4fa79a"
+    },
+    "mint": {
+     "mat": "panel",
+     "col": "#bcd58c"
+    },
+    "charcoal": {
+     "mat": "panel",
+     "col": "#3f4146"
+    }
+   },
+   "massing": "two-storey classroom block about 45 m long with a flat roof; at its end a stair tower half black, half white; a lower one- and two-storey brick wing at right angles",
+   "windows": "four upper fields 9 m wide between brick piers, each with vertical stripes of teal, mint and charcoal round one band of four white-framed windows; plain bands of windows in brick below",
+   "ground_floor": "entrance wing: green steel trusses on slim white columns carry a flat canopy 25 m long",
+   "features": [
+    "stair tower with triangular panes over white double doors",
+    "pale concrete sign block, green letters RIVERVIEW EAST SCHOOL",
+    "playground with green leaf-shaped roofs behind chain link"
+   ],
+   "roof": {
+    "form": "flat, low parapet",
+    "col": "#8b8984"
+   },
+   "source": "school site rivervieweast.nbed.ca header photo",
+   "imagery_date": "2025 spring",
+   "confidence": "high"
+  },
+  {
+   "osm": 186187578,
+   "x": -3153,
+   "z": 2720,
+   "storeys": 2,
+   "type": "arena, two rinks",
+   "height_m": 9,
+   "name": "Byron Dobson Memorial Arena",
+   "front": "E (71) to Biggs Drive, wall centre (-3107,2699)",
+   "facades_seen": [
+    "E"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#d6b47e"
+    },
+    "trim": {
+     "mat": "ribbed metal",
+     "col": "#1f5d8f"
+    },
+    "side": {
+     "mat": "ribbed metal",
+     "col": "#d5d8d6"
+    }
+   },
+   "massing": "long halls with low gable roofs; lower 3 m buff brick, everything above vertical blue ribbed metal; roof edge slopes gently",
+   "windows": "none",
+   "ground_floor": "entrance box 11 m wide, 1.5 m proud, 5.5 m high, blue metal with a very flat gable, brick below; dark bronze double doors with a light above, 1 m over the street",
+   "features": [
+    "raised grey letters in two lines: BYRON DOBSON / MEMORIAL ARENA",
+    "two floodlights above the letters",
+    "six concrete steps to the right, long ramp to the left, black pipe rails"
+   ],
+   "roof": {
+    "form": "low gables, metal",
+    "col": "#b9bcbb"
+   },
+   "source": "townofriverview.ca, news picture",
+   "imagery_date": "2025",
+   "confidence": "high"
+  },
+  {
+   "osm": 123534686,
+   "x": -922,
+   "z": 3886,
+   "name": "Riverview Fire Department",
+   "storeys": 1,
+   "type": "fire station",
+   "height_m": 8,
+   "front": "S (167) to Pinewood Road",
+   "facades_seen": [
+    "S"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#7c2f33"
+    },
+    "trim": {
+     "mat": "stucco",
+     "col": "#e6ddc0"
+    },
+    "quoin": {
+     "mat": "brick",
+     "col": "#c79a6b"
+    }
+   },
+   "massing": "middle block with a wide low gable (pediment) over three engine bays; one lower bay with a hip roof on each side; office wing with an open tower porch at one end",
+   "windows": "few",
+   "ground_floor": "cream sectional doors with one row of small panes, each under a flat arch of cream blocks",
+   "roof": {
+    "form": "gable and hips, grey-brown shingle",
+    "col": "#77726d"
+   },
+   "features": [
+    "cream pediment, bare, with one lamp",
+    "gold letters RIVERVIEW FIRE AND RESCUE on the brick under it",
+    "corners and door edges with blocks of buff brick",
+    "porch tower: two brick piers, cream open arched upper part, grey pyramid roof, 7.5 m",
+    "carved sign on two posts: blue with red edge, RIVERVIEW, FIRE & RESCUE, 650; low juniper bed"
+   ],
+   "source": "Wikimedia Commons \"Riverview NB FireStation.png\"; townofriverview.ca, photo 4706",
+   "imagery_date": "2007; about 2022",
+   "confidence": "high"
+  },
+  {
+   "osm": 589098438,
+   "x": 729,
+   "z": 3533,
+   "name": "Riverview Operations Centre",
+   "storeys": 2,
+   "type": "town works yard",
+   "height_m": 8,
+   "front": "W side towards Robertson Street (medium)",
+   "facades_seen": [
+    "entrance",
+    "garage side"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "smooth and finely ribbed metal",
+     "col": "#eef0f0"
+    },
+    "trim": {
+     "mat": "aluminium",
+     "col": "#b9bfc0"
+    }
+   },
+   "massing": "tall white box whose top edge rises towards one end, a low office box, a glazed gap between them; behind, a long white garage hall",
+   "windows": "one strip window about 24 x 2.6 m high up in the tall box, diagonal steel braces visible behind the glass; low strip in the office box",
+   "ground_floor": "all-glass lobby in the gap under a thin white slab, white double doors",
+   "features": [
+    "grey letters RIVERVIEW OPERATIONS CENTRE above the strip window",
+    "garage: at least eight sectional doors in a row, upper half glass, yellow bollards between, grey louvres above",
+    "rounded white air hoods on the end wall",
+    "gravel yard"
+   ],
+   "roof": {
+    "form": "flat, low parapet",
+    "col": "#8b8984"
+   },
+   "source": "engineer's page exp.com, Riverview Operations Centre (2 outside photos)",
+   "imagery_date": "2017 upload",
+   "confidence": "high"
+  },
+  {
+   "osm": 330373023,
+   "x": -2166,
+   "z": 2872,
+   "name": "Immaculate Heart of Mary",
+   "storeys": 1,
+   "type": "church",
+   "height_m": 11,
+   "front": "not seen",
+   "facades_seen": [
+    "NE, from the ramp, half hidden by trees"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "stucco or panel",
+     "col": "#a39a8e"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#5c4a40"
+    }
+   },
+   "massing": "fan-shaped modern church; big shingled roof planes rising from low eaves to a high ridge that ends in a sharp point towards the E",
+   "roof": {
+    "form": "steep monopitch planes, brown-grey shingle, small roof windows",
+    "col": "#5f5149"
+   },
+   "features": [
+    "dark glazing high up under the point of the roof",
+    "ring of maples on the grass bank"
+   ],
+   "note": "known only from one distant view; renovated since (news 2010s)",
+   "source": "KartaView 1279149/262; KartaView 1324945/12304 (far)",
+   "imagery_date": "2018-08",
+   "confidence": "low"
+  },
+  {
+   "osm": 633884920,
+   "x": -3457,
+   "z": 4067,
+   "name": "Whitepine Baptist Church",
+   "storeys": 1,
+   "type": "church",
+   "height_m": 6.5,
+   "front": "E or NE to the drive from Canusa Drive (medium)",
+   "facades_seen": [
+    "front gable"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#7a4b38"
+    },
+    "trim": {
+     "mat": "metal",
+     "col": "#2f2520"
+    }
+   },
+   "massing": "one storey, very wide low gable (about 20 degrees); a second, lower gabled wing to the right",
+   "windows": "tall dark bronze grid of glass, 5 m wide, up to the ridge in the middle of the gable; otherwise blank brick",
+   "roof": {
+    "form": "low gable, brown-grey",
+    "col": "#6d625a"
+   },
+   "features": [
+    "white birches and a big pine at the front"
+   ],
+   "source": "Wikimedia Commons \"Whitepine Church2.jpg\"",
+   "imagery_date": "2009-03",
+   "confidence": "high"
+  },
+  {
+   "osm": 674007941,
+   "x": -2418,
+   "z": 2836,
+   "storeys": 1,
+   "type": "church",
+   "height_m": 8,
+   "name": "Bethel Presbyterian Church",
+   "front": "N (340) gable end to Coverdale Road",
+   "facades_seen": [
+    "N",
+    "E"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#7a4a3c"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#ecebe5"
+    }
+   },
+   "massing": "low brick hall under one long steep shingled roof",
+   "windows": "small white windows low in the brick",
+   "roof": {
+    "form": "steep gable, long side to E, brown shingle",
+    "col": "#5d4b41"
+   },
+   "features": [
+    "front gable with a glazed A-frame in white timber",
+    "thin cross on a mast",
+    "large snow-dump lawn E of it"
+   ],
+   "note": "600 Coverdale Road",
+   "source": "KartaView 107556/266-268",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 656361629,
+   "x": -6760,
+   "z": 4673,
+   "storeys": 1,
+   "type": "church, now shop or hall",
+   "height_m": 9,
+   "front": "N (345) gable end to Coverdale Road, by the Turtle Creek Road corner",
+   "facades_seen": [
+    "N",
+    "W"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "narrow clapboard",
+     "col": "#eceeee"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f4f4f0"
+    },
+    "accent": {
+     "mat": "wood",
+     "col": "#2d3a44"
+    }
+   },
+   "massing": "small wooden gable church, about 13 x 17 m, belfry over the front gable",
+   "windows": "pointed: tall two-part window each side of the door, blue-grey glass, small hood moulds; one short pointed window in the gable; same tall ones along the sides",
+   "ground_floor": "pointed double door, dark, with iron ornament, two steps",
+   "roof": {
+    "form": "steep gable about 50 degrees, moss grey-green shingle",
+    "col": "#6e7566"
+   },
+   "features": [
+    "octagonal belfry 3 m high with dark louvres on a flared shingled base, small pinnacles at its corners",
+    "corner boards",
+    "flower beds and shrubs along the front, tall maples E of it"
+   ],
+   "note": "the best landmark of the western half of Coverdale Road",
+   "source": "loopnet.ca listing 39816982, 1174 Coverdale Road (its map point lies on this footprint)",
+   "imagery_date": "2025 summer",
+   "confidence": "high"
+  },
+  {
+   "osm": 133683743,
+   "x": -1834,
+   "z": 3895,
+   "name": "Cobb's Funeral Home",
+   "storeys": 1,
+   "type": "funeral home",
+   "height_m": 6.5,
+   "front": "S (161) and W to the corner of Whitepine Road and Buckingham Avenue",
+   "facades_seen": [
+    "S",
+    "W"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#8d8273"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#efeee8"
+    }
+   },
+   "windows": "white grids in shallow bays, one round-topped window in the W gable",
+   "roof": {
+    "form": "gable, long and steep, dark shingle",
+    "col": "#4b4844"
+   },
+   "ground_floor": "low wing with a drive-through porch on the W side",
+   "features": [
+    "wide lawn, car park W of it",
+    "larches and woods behind"
+   ],
+   "source": "KartaView 121595/328; KartaView 117533/75",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 638305078,
+   "x": -2748,
+   "z": 2847,
+   "name": "Riverview Lions Community Centre",
+   "storeys": 1,
+   "type": "community hall",
+   "height_m": 7,
+   "front": "S (161) gable end to Coverdale Road",
+   "facades_seen": [
+    "S"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "clapboard",
+     "col": "#e9ebea"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#d8dad8"
+    }
+   },
+   "windows": "none in the gable",
+   "ground_floor": "grey double doors in the middle under a small gabled hood on curved brackets",
+   "roof": {
+    "form": "gable 40 degrees, dark shingle",
+    "col": "#3f4144"
+   },
+   "features": [
+    "black board with white letters RIVERVIEW LIONS COMMUNITY CENTRE left of the door",
+    "round emblem right of the door",
+    "big blue notice board on the lawn by the road",
+    "car park W of it, two spruces behind"
+   ],
+   "source": "KartaView 107556/280",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 332763997,
+   "x": 1241,
+   "z": 1745,
+   "name": "Coverdale Centre",
+   "storeys": 1,
+   "type": "former rink and centre",
+   "height_m": 6,
+   "front": "W to Runneymeade Road",
+   "facades_seen": [
+    "NW, far",
+    "S"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "ribbed metal",
+     "col": "#dfe2e2"
+    },
+    "trim": {
+     "mat": "metal",
+     "col": "#8a9296"
+    }
+   },
+   "roof": {
+    "form": "low gable, pale",
+    "col": "#c5c8c8"
+   },
+   "features": [
+    "long low hall behind a wide lawn",
+    "splash pad and a grey block hut with a white hip roof beside it",
+    "LED sign with a green round-topped board on two posts near (1290,1415)"
+   ],
+   "source": "KartaView 1279149/372; townofriverview.ca, splash pad picture",
+   "imagery_date": "2018-08; 2020s",
+   "confidence": "medium"
+  },
+  {
+   "osm": 867835295,
+   "x": 1047,
+   "z": 1936,
+   "storeys": 1,
+   "type": "water tower",
+   "height_m": 35,
+   "name": "Riverview water tower",
+   "facades_seen": [
+    "all"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "steel",
+     "col": "#c8452e"
+    },
+    "trim": {
+     "mat": "steel",
+     "col": "#e6e9ea"
+    }
+   },
+   "massing": "plain steel cylinder 12 m across, about 33 m to the edge, flat cone on top",
+   "roof": {
+    "form": "low cone, faded red",
+    "col": "#c96a58"
+   },
+   "windows": "none",
+   "features": [
+    "horizontal bands from the top: red, white, red, white, red, white, red, all about equal",
+    "green and yellow RIVERVIEW tree emblem in the top white band (use plain lettering)",
+    "ring of antennas and a lattice mast on the rim",
+    "fenced yard with three small huts, gravel track, spruce wood all round"
+   ],
+   "note": "footprint is a circle of 12 m; height by proportion (medium). Seen from Runneymeade Road and Bridgedale Boulevard",
+   "source": "townofriverview.ca, news picture of 2024",
+   "imagery_date": "2024-08",
+   "confidence": "high"
+  },
+  {
+   "osm": 71495387,
+   "x": -1564,
+   "z": 2365,
+   "name": "Chocolate River Station (Holy Whale)",
+   "storeys": 2,
+   "type": "beer hall and shops, former fire station",
+   "height_m": 9,
+   "front": "SE (143) to Coverdale Road; the busy side with shop doors is NE (53) to the car park",
+   "facades_seen": [
+    "SE",
+    "NE",
+    "NW (drone)"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "stucco",
+     "col": "#d3b57e"
+    },
+    "trim": {
+     "mat": "ribbed metal",
+     "col": "#b0302c"
+    },
+    "street": {
+     "mat": "brick",
+     "col": "#7d4a3b"
+    }
+   },
+   "massing": "two-storey block, front part highest; square tower 4 m wide at the E corner, 12 m; the river end is a storey with a long window band between two red roofs",
+   "windows": "street side: four small square windows upstairs; NE side: few, small red awnings upstairs; river end: ribbon",
+   "ground_floor": "street side brick with three round-arched glazed overhead doors (old engine bays); NE side four shop entrances with white double doors under dark red boards with a gooseneck lamp each",
+   "roof": {
+    "form": "flat, hidden behind a rounded red metal mansard edge 1.5 m high all round",
+    "col": "#b0302c"
+   },
+   "features": [
+    "tower with a red pyramid roof and a clock-like round opening",
+    "red script letters on the stucco: write CHOCOLATE RIVER STATION",
+    "pylon at the E corner of the drive: red board on two red posts with white tenant boards below",
+    "timber deck with post-and-mesh railing along NE and river side",
+    "small kiosk with red and white stripes in the car park",
+    "long flower bed along the street wall"
+   ],
+   "note": "the building people know the street by. Tenants 2025-26: Holy Whale, an Italian restaurant",
+   "source": "KartaView 166913/456-458; KartaView 1324945/12208-12236; townofriverview.ca, drone picture 0058",
+   "imagery_date": "2017-05; 2019-01; about 2022",
+   "confidence": "high"
+  },
+  {
+   "osm": 1427732298,
+   "x": -1581,
+   "z": 2354,
+   "name": "Holy Whale Beer Garden",
+   "storeys": 1,
+   "type": "beer garden",
+   "cladding": {
+    "main": {
+     "mat": "wood",
+     "col": "#8b7355"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#c9b48a"
+    }
+   },
+   "features": [
+    "open paved yard W of the station with tables; no real building was seen"
+   ],
+   "roof": {
+    "form": "flat, low parapet",
+    "col": "#8b8984"
+   },
+   "source": "townofriverview.ca, drone picture 0058",
+   "imagery_date": "about 2022",
+   "confidence": "low"
+  },
+  {
+   "osm": 332980808,
+   "x": -1454,
+   "z": 2295,
+   "storeys": 1,
+   "type": "restaurant",
+   "height_m": 6,
+   "name": "Greco Pizza",
+   "front": "SE to Coverdale Road, entrance on the NE side",
+   "facades_seen": [
+    "SE",
+    "NE"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "horizontal siding",
+     "col": "#66788a"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#eef0ee"
+    }
+   },
+   "windows": "white-framed shop windows, 2 x 1.6 m",
+   "roof": {
+    "form": "hip with a wide flared skirt over a porch, small square cupola, black shingle",
+    "col": "#2b2c30"
+   },
+   "features": [
+    "white fascia .8 m round the skirt",
+    "white porch posts",
+    "sign on two tall black posts through the roof line: blue GRECO PIZZA above a white board"
+   ],
+   "source": "KartaView 166913/454; KartaView 1324945/12208",
+   "imagery_date": "2017-05; 2019-01",
+   "confidence": "high"
+  },
+  {
+   "osm": 284161337,
+   "x": -1654,
+   "z": 2418,
+   "name": "Wonder Auto & Tire",
+   "storeys": 1,
+   "type": "garage and tyres",
+   "height_m": 5.5,
+   "front": "SE",
+   "facades_seen": [
+    "SE",
+    "W"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "ribbed metal",
+     "col": "#3f6b4a"
+    },
+    "trim": {
+     "mat": "metal",
+     "col": "#d9dbd8"
+    }
+   },
+   "roof": {
+    "form": "low gable, pale metal",
+    "col": "#a9a59a"
+   },
+   "ground_floor": "three roller doors and an office window",
+   "features": [
+    "sign on two green posts by the road: white board, green WONDER AUTO & TIRE"
+   ],
+   "note": "green in the drone picture, nearly black in January light",
+   "source": "KartaView 1324945/12258-12264; townofriverview.ca, drone picture 0058",
+   "imagery_date": "2019-01",
+   "confidence": "high"
+  },
+  {
+   "osm": 658461462,
+   "x": -1695,
+   "z": 2464,
+   "name": "McDonald's",
+   "storeys": 1,
+   "type": "fast food",
+   "height_m": 5,
+   "front": "SE",
+   "facades_seen": [
+    "SE",
+    "E"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "panel",
+     "col": "#4a4b4c"
+    },
+    "trim": {
+     "mat": "wood panel",
+     "col": "#7a5a3c"
+    }
+   },
+   "windows": "large dark shop windows",
+   "features": [
+    "flat box with a stepped parapet",
+    "red square sign with yellow letters on one post by the crossing, 6 m",
+    "terrace with a black fence at the street"
+   ],
+   "roof": {
+    "form": "flat, low parapet",
+    "col": "#8b8984"
+   },
+   "source": "KartaView 1324945/12258-12270; KartaView 166913/464; KartaView 1279183/1684-1687",
+   "imagery_date": "2017-2019",
+   "confidence": "high"
+  },
+  {
+   "osm": 180427552,
+   "x": -1796,
+   "z": 2512,
+   "name": "Atlantic Superstore",
+   "storeys": 1,
+   "type": "supermarket",
+   "height_m": 8.5,
+   "front": "S corner; signs on the wall along Coverdale Road (SSE, 164, 61 m) and entrance at its W end to the car park (W side not seen)",
+   "facades_seen": [
+    "SSE",
+    "E (73)"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "ribbed metal, vertical",
+     "col": "#8e9490"
+    },
+    "trim": {
+     "mat": "metal",
+     "col": "#c9cdca"
+    }
+   },
+   "massing": "one big plain box, a higher part towards the road",
+   "windows": "none on the street and E sides",
+   "features": [
+    "pale grey metal frame lines 5 m up, dividing the wall into big fields",
+    "white and orange letters SUPERSTORE on the road wall near the top",
+    "blue box PHARMACY and an orange box 6 x 2 m further W",
+    "row of lamps on arms on the parapet",
+    "round vent on the roof",
+    "dark spruces and maples close to the wall; big maples and lawn along the road"
+   ],
+   "roof": {
+    "form": "flat, low parapet",
+    "col": "#8b8984"
+   },
+   "source": "KartaView 1324945/12270-12283; KartaView 1279183/1690; KartaView 166913/464",
+   "imagery_date": "2017-2019",
+   "confidence": "high"
+  },
+  {
+   "osm": 71495428,
+   "x": -2242,
+   "z": 2633,
+   "storeys": 4,
+   "type": "apartments",
+   "height_m": 12,
+   "front": "W to Crystal Drive; seen mostly from Coverdale Road (S end)",
+   "facades_seen": [
+    "S",
+    "E",
+    "W"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#8d4433"
+    },
+    "trim": {
+     "mat": "siding",
+     "col": "#aeb7bd"
+    }
+   },
+   "massing": "a chain of about ten stair houses, each stepping by a few metres down to the river, four floors",
+   "windows": "white sliders 1.5 m in brick",
+   "roof": {
+    "form": "each house a flat-angled gable or monopitch, slate grey shingle",
+    "col": "#6f7578"
+   },
+   "features": [
+    "end walls and strips between the houses in pale blue-grey horizontal siding",
+    "white balconies in recessed bays",
+    "big car park on the E side"
+   ],
+   "note": "very visible from the causeway bridge",
+   "source": "KartaView 166913/476-478; KartaView 107556/258; KartaView 117533/127-134; skyscraperpage.com thread \"[Moncton] Riverview Developments\", aerial of 2021-05",
+   "imagery_date": "2017-04/05; 2021",
+   "confidence": "high"
+  },
+  {
+   "osm": 431971523,
+   "x": -2384,
+   "z": 2592,
+   "storeys": 5,
+   "type": "apartments",
+   "height_m": 16,
+   "front": "river side NE (25)",
+   "facades_seen": [
+    "NE"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "panel",
+     "col": "#a9b9c2"
+    },
+    "trim": {
+     "mat": "metal",
+     "col": "#5d676e"
+    }
+   },
+   "windows": "single windows between dark vertical strips that run through all floors, strip every 6 m",
+   "massing": "plain slab, lift house on the roof",
+   "features": [
+    "pale blue-grey, stands out from the causeway bridge"
+   ],
+   "note": "the slab could also be the nursing home 431971524 next to it; the listed 5 floors fit this one",
+   "roof": {
+    "form": "flat, low parapet",
+    "col": "#8b8984"
+   },
+   "source": "skyscraperpage.com thread \"[Moncton] Riverview Developments\", photos of 2023-08-15",
+   "imagery_date": "2023-08",
+   "confidence": "medium"
+  },
+  {
+   "osm": 431971524,
+   "x": -2520,
+   "z": 2575,
+   "name": "Lakeview Manor",
+   "storeys": 3,
+   "type": "nursing home",
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#8a6a55"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#d9d8d2"
+    }
+   },
+   "features": [
+    "white board with blue script LAKEVIEW MANOR at the drive, about (-2425,2622)"
+   ],
+   "note": "building itself not seen, only its sign",
+   "roof": {
+    "form": "flat, low parapet",
+    "col": "#8b8984"
+   },
+   "source": "KartaView 117533/142-146",
+   "imagery_date": "2017-04",
+   "confidence": "low"
+  },
+  {
+   "osm": 180421422,
+   "x": -2371,
+   "z": 2691,
+   "name": "former Kent",
+   "storeys": 1,
+   "type": "empty big store, was Kent",
+   "height_m": 6.5,
+   "front": "E (71) to the car park",
+   "facades_seen": [
+    "E",
+    "S",
+    "N far"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "ribbed metal",
+     "col": "#2f6a52"
+    },
+    "trim": {
+     "mat": "metal",
+     "col": "#2f6a52"
+    },
+    "end": {
+     "mat": "brick",
+     "col": "#b3936f"
+    }
+   },
+   "massing": "long low hall; the S end by Coverdale Road is a lower tan brick box",
+   "windows": "none",
+   "features": [
+    "green upper wall with one yellow sign field (blank it: the store closed in 2024)",
+    "tan brick wall to the road once had red letters; now plain",
+    "wire fence of the old garden yard between building and road",
+    "flagpole and double lamp by the SE corner"
+   ],
+   "note": "moved to 1200 Findlay in March 2024; for sale in 2026",
+   "roof": {
+    "form": "flat, low parapet",
+    "col": "#8b8984"
+   },
+   "source": "KartaView 107556/260-268; KartaView 166913/484; skyscraperpage.com thread \"[Moncton] Riverview Developments\", 2023-08",
+   "imagery_date": "2017-2023",
+   "confidence": "high"
+  },
+  {
+   "osm": 278751305,
+   "x": -2470,
+   "z": 2721,
+   "storeys": 2,
+   "type": "hall or day care",
+   "height_m": 8,
+   "front": "W side with a playground",
+   "facades_seen": [
+    "W"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#8a6a4e"
+    },
+    "trim": {
+     "mat": "ribbed metal",
+     "col": "#6d7274"
+    }
+   },
+   "windows": "a few dark ones low down and one strip at the corner",
+   "massing": "high blind brick box with a slightly lower part, grey ribbed metal band along the top and on one wing",
+   "features": [
+    "fenced playground with coloured toys on a concrete terrace"
+   ],
+   "note": "use of the building not known",
+   "roof": {
+    "form": "flat, low parapet",
+    "col": "#8b8984"
+   },
+   "source": "KartaView 117533/152-154",
+   "imagery_date": "2017-04",
+   "confidence": "medium"
+  },
+  {
+   "osm": 674007718,
+   "x": -2560,
+   "z": 2791,
+   "storeys": 1,
+   "type": "bar and chip shop",
+   "height_m": 5.5,
+   "name": "Dooly's, Deluxe French Fries",
+   "front": "S to Coverdale Road",
+   "facades_seen": [
+    "S",
+    "E"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "siding",
+     "col": "#dfe1de"
+    },
+    "trim": {
+     "mat": "metal",
+     "col": "#3b6fa8"
+    }
+   },
+   "roof": {
+    "form": "hip, grey shingle",
+    "col": "#6d6f70"
+   },
+   "features": [
+    "blue band under the eaves",
+    "car park on the E side"
+   ],
+   "source": "KartaView 107556/274-275",
+   "imagery_date": "2017-04",
+   "confidence": "medium"
+  },
+  {
+   "osm": 674008013,
+   "x": -2619,
+   "z": 2788,
+   "storeys": 2,
+   "type": "apartments",
+   "height_m": 6.5,
+   "front": "S",
+   "facades_seen": [
+    "S",
+    "E"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#e8e9e6"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f2f2ee"
+    }
+   },
+   "roof": {
+    "form": "gable, dark",
+    "col": "#46484a"
+   },
+   "windows": "small white sliders",
+   "source": "KartaView 107556/275-276",
+   "imagery_date": "2017-04",
+   "confidence": "medium"
+  },
+  {
+   "osm": 674007616,
+   "x": -2698,
+   "z": 2845,
+   "storeys": 1,
+   "type": "house",
+   "front": "S",
+   "cladding": {
+    "main": {
+     "mat": "clapboard",
+     "col": "#e4e6e3"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#eeeeea"
+    }
+   },
+   "roof": {
+    "form": "gable, dark grey",
+    "col": "#3c3e41"
+   },
+   "features": [
+    "two small white cottages side by side, low"
+   ],
+   "source": "KartaView 107556/279-280",
+   "imagery_date": "2017-04",
+   "confidence": "medium"
+  },
+  {
+   "osm": 674007528,
+   "x": -2952,
+   "z": 2902,
+   "name": "Old Time Meat Market",
+   "storeys": 1,
+   "type": "shop",
+   "height_m": 5.5,
+   "front": "S",
+   "facades_seen": [
+    "S",
+    "E"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#8f6b4d"
+    },
+    "trim": {
+     "mat": "metal",
+     "col": "#7a5a44"
+    }
+   },
+   "roof": {
+    "form": "hip, brown",
+    "col": "#6a5446"
+   },
+   "features": [
+    "red sign on a post by the road"
+   ],
+   "source": "KartaView 107556/285-287",
+   "imagery_date": "2017-04",
+   "confidence": "medium"
+  },
+  {
+   "osm": 638305067,
+   "x": -2979,
+   "z": 2938,
+   "storeys": 1,
+   "type": "shops",
+   "height_m": 5,
+   "front": "S",
+   "facades_seen": [
+    "S",
+    "E"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "stucco",
+     "col": "#cdbb9c"
+    },
+    "trim": {
+     "mat": "metal",
+     "col": "#3f78b5"
+    }
+   },
+   "windows": "shop glass",
+   "features": [
+    "blue sign band with white letters VOGUE OPTICAL (2017)",
+    "cream pointed gable over the W end",
+    "pylon with white tenant boards beside the signalled crossing"
+   ],
+   "roof": {
+    "form": "flat, low parapet",
+    "col": "#8b8984"
+   },
+   "source": "KartaView 107556/288",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 280670795,
+   "x": -3039,
+   "z": 2948,
+   "storeys": 1,
+   "type": "shops",
+   "height_m": 5,
+   "name": "King's Krown and others, 719",
+   "front": "S",
+   "facades_seen": [
+    "S"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "stucco",
+     "col": "#cfb489"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#9aa0a2"
+    },
+    "base": {
+     "mat": "brick",
+     "col": "#7d4434"
+    }
+   },
+   "windows": "wide white-framed shop windows over a brick sill",
+   "features": [
+    "long white awning with dark letters KINGS KROWN BARBERSHOP",
+    "grey gable roof behind",
+    "white square columns along the front"
+   ],
+   "roof": {
+    "form": "flat, low parapet",
+    "col": "#8b8984"
+   },
+   "source": "KartaView 107556/290-291; townofriverview.ca, business picture",
+   "imagery_date": "2017-04; about 2023",
+   "confidence": "high"
+  },
+  {
+   "osm": 280670798,
+   "x": -3069,
+   "z": 2958,
+   "storeys": 1,
+   "type": "restaurant",
+   "height_m": 5,
+   "name": "721 Coverdale, was Pizza Delight",
+   "front": "S",
+   "facades_seen": [
+    "S",
+    "E"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#9a6a45"
+    },
+    "trim": {
+     "mat": "stucco",
+     "col": "#c98f5a"
+    }
+   },
+   "features": [
+    "small square tower with a red cap at the corner",
+    "pylon: blue diamond 721 on a white board",
+    "flat roof with a deep brown edge"
+   ],
+   "roof": {
+    "form": "flat, low parapet",
+    "col": "#8b8984"
+   },
+   "source": "KartaView 107556/291-292",
+   "imagery_date": "2017-04",
+   "confidence": "medium"
+  },
+  {
+   "osm": 638348247,
+   "x": -3071,
+   "z": 2883,
+   "storeys": 1,
+   "type": "bowling alley",
+   "height_m": 6,
+   "name": "Holy Bowly",
+   "front": "E to Biggs Drive",
+   "facades_seen": [
+    "S",
+    "E"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "ribbed metal, vertical",
+     "col": "#2c3540"
+    },
+    "trim": {
+     "mat": "metal",
+     "col": "#1f262e"
+    }
+   },
+   "windows": "none",
+   "roof": {
+    "form": "single slope, falling to the E",
+    "col": "#9a9d9f"
+   },
+   "features": [
+    "small red, white and blue sign at the E end"
+   ],
+   "note": "new owner in 2022, colour may have changed",
+   "source": "Wikimedia Commons \"Bowling Alley (16862561849).jpg\"",
+   "imagery_date": "2009-03",
+   "confidence": "high"
+  },
+  {
+   "osm": 638307839,
+   "x": -3233,
+   "z": 2990,
+   "storeys": 4,
+   "type": "apartments",
+   "height_m": 13.5,
+   "front": "S (Coverdale Road)",
+   "facades_seen": [
+    "S",
+    "E"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#6f7678"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#eef0ee"
+    },
+    "bay": {
+     "mat": "vinyl",
+     "col": "#3f474c"
+    },
+    "light": {
+     "mat": "vinyl",
+     "col": "#a4aaa9"
+    }
+   },
+   "massing": "L of two long blocks, 4 floors; every 14 m a balcony stack under a small gable",
+   "windows": "white, almost square, 1.4 m, one per 3.5 m",
+   "roof": {
+    "form": "gable with small cross gables, near black",
+    "col": "#2d2f32"
+   },
+   "features": [
+    "dark slate bays between mid-grey fields, pale grey at the ends",
+    "white posts and railings on the balconies",
+    "W end wall: gable with one dark strip up the middle"
+   ],
+   "source": "KartaView 107556/292-299",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 673261465,
+   "x": -3267,
+   "z": 3033,
+   "storeys": 1,
+   "type": "car dealer in a cottage",
+   "name": "Kang Motors",
+   "front": "S",
+   "cladding": {
+    "main": {
+     "mat": "clapboard",
+     "col": "#e9ebe8"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#eeeeea"
+    }
+   },
+   "roof": {
+    "form": "steep gable, dark",
+    "col": "#35373a"
+   },
+   "features": [
+    "orange-red letters over a glazed porch",
+    "black and orange sign box at the road"
+   ],
+   "source": "KartaView 107556/299",
+   "imagery_date": "2017-04",
+   "confidence": "medium"
+  },
+  {
+   "osm": 673260334,
+   "x": -3298,
+   "z": 3055,
+   "storeys": 1,
+   "type": "sheds of a nursery",
+   "height_m": 5,
+   "front": "S",
+   "cladding": {
+    "main": {
+     "mat": "sheet metal",
+     "col": "#8d938f"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#eeeeea"
+    }
+   },
+   "roof": {
+    "form": "two long low gables, grey metal",
+    "col": "#9aa09c"
+   },
+   "features": [
+    "grey board fence 2 m high along the road"
+   ],
+   "source": "KartaView 107556/297-299",
+   "imagery_date": "2017-04",
+   "confidence": "medium"
+  },
+  {
+   "osm": 1151626976,
+   "x": -914,
+   "z": 2032,
+   "storeys": 5,
+   "type": "apartments",
+   "height_m": 16.5,
+   "name": "The Tides",
+   "front": "NNW (329) to Coverdale Road and the river",
+   "facades_seen": [
+    "NNW",
+    "WSW"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "flat metal panel",
+     "col": "#23262a"
+    },
+    "trim": {
+     "mat": "panel",
+     "col": "#eceeec"
+    },
+    "recess": {
+     "mat": "wood-look panel",
+     "col": "#b98d57"
+    }
+   },
+   "massing": "slab 75 x 24 m, flat roof; the two top floors run through in black; in front of the three lower floors stand nine white frames, one every 8 m, 3.5 m wide, 9.5 m high, 1.5 m proud",
+   "windows": "inside each white frame a black field with one wide window per floor and a narrow strip beside it; top floors: pairs of windows 1.5 m wide",
+   "ground_floor": "three-floor recesses between the frames with balconies and tan wood-look panels at the bottom",
+   "features": [
+    "glass balcony rails on floor 4 along the whole front",
+    "W end wall: black with two rows of small windows and one white full-height frame at the back corner",
+    "pale grey block retaining wall 2 m high along the sidewalk",
+    "wooded slope and older apartments above it"
+   ],
+   "note": "230 Coverdale Road; replaces trees seen in 2017-18 pictures",
+   "roof": {
+    "form": "flat, low parapet",
+    "col": "#8b8984"
+   },
+   "source": "skyscraperpage.com thread \"[Moncton] Riverview Developments\", photos of 2023-08-15; townofriverview.ca, two photos of 2023",
+   "imagery_date": "2023",
+   "confidence": "high"
+  },
+  {
+   "osm": 332976828,
+   "x": -794,
+   "z": 2083,
+   "storeys": 4,
+   "type": "apartments",
+   "height_m": 15,
+   "name": "Bella Casa",
+   "front": "NW to the river, on the hill above Coverdale Road",
+   "facades_seen": [
+    "NW"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#c4bfb2"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#eef0ee"
+    },
+    "gable": {
+     "mat": "vinyl",
+     "col": "#7a2f33"
+    }
+   },
+   "massing": "long block with a pitched roof; about eight gabled bays alternate dark red and pale",
+   "windows": "white, 1.4 m, in pairs",
+   "roof": {
+    "form": "gable with many cross gables, brown",
+    "col": "#6b5a50"
+   },
+   "features": [
+    "white balconies with white railings in every second bay",
+    "top edge of trees in front"
+   ],
+   "note": "208-212 Coverdale Road; two nearly equal blocks",
+   "source": "skyscraperpage.com thread \"[Moncton] Riverview Developments\", photo of 2023-08-15; KartaView 1279149/306-310",
+   "imagery_date": "2018-2023",
+   "confidence": "high"
+  },
+  {
+   "osm": 332976829,
+   "x": -722,
+   "z": 2054,
+   "storeys": 4,
+   "type": "apartments",
+   "height_m": 15,
+   "name": "Bella Casa",
+   "front": "NW to the river, on the hill above Coverdale Road",
+   "facades_seen": [
+    "NW"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#c4bfb2"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#eef0ee"
+    },
+    "gable": {
+     "mat": "vinyl",
+     "col": "#7a2f33"
+    }
+   },
+   "massing": "long block with a pitched roof; about eight gabled bays alternate dark red and pale",
+   "windows": "white, 1.4 m, in pairs",
+   "roof": {
+    "form": "gable with many cross gables, brown",
+    "col": "#6b5a50"
+   },
+   "features": [
+    "white balconies with white railings in every second bay",
+    "top edge of trees in front"
+   ],
+   "note": "208-212 Coverdale Road; two nearly equal blocks",
+   "source": "skyscraperpage.com thread \"[Moncton] Riverview Developments\", photo of 2023-08-15; KartaView 1279149/306-310",
+   "imagery_date": "2018-2023",
+   "confidence": "high"
+  },
+  {
+   "osm": 658461447,
+   "x": -1056,
+   "z": 2120,
+   "storeys": 3,
+   "type": "apartments",
+   "height_m": 10,
+   "front": "NW",
+   "facades_seen": [
+    "NW",
+    "W"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#a35a3e"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#e3d8c2"
+    }
+   },
+   "windows": "white sliders",
+   "roof": {
+    "form": "hip with small gables, brown",
+    "col": "#6a4f42"
+   },
+   "features": [
+    "recessed balconies with cream posts",
+    "stands 4 m above the road on a grass bank"
+   ],
+   "source": "KartaView 1279149/300-302; KartaView 166913/678",
+   "imagery_date": "2017-2018",
+   "confidence": "high"
+  },
+  {
+   "osm": 332979088,
+   "x": -1105,
+   "z": 2147,
+   "name": "Dairy Queen",
+   "storeys": 1,
+   "type": "fast food",
+   "height_m": 6,
+   "front": "NW, glass annex on the E side",
+   "facades_seen": [
+    "NW",
+    "E"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "stone",
+     "col": "#a08e78"
+    },
+    "trim": {
+     "mat": "metal",
+     "col": "#c02f2c"
+    }
+   },
+   "windows": "shop glass; low rounded glass annex with dark ribs",
+   "roof": {
+    "form": "hip, bright red",
+    "col": "#c23a35"
+   },
+   "features": [
+    "stone corner pier rising over the eaves",
+    "pylon: red oval above a dark board GRILL & CHILL and a black letter board, about (-1118,2110)",
+    "rose bushes, white bistro chairs"
+   ],
+   "source": "KartaView 1279149/300-302",
+   "imagery_date": "2018-08",
+   "confidence": "high"
+  },
+  {
+   "osm": 332979093,
+   "x": -1188,
+   "z": 2195,
+   "name": "Circle K",
+   "storeys": 1,
+   "type": "shop of the petrol station",
+   "height_m": 4.5,
+   "front": "NW",
+   "cladding": {
+    "main": {
+     "mat": "panel",
+     "col": "#d8d9d6"
+    },
+    "trim": {
+     "mat": "metal",
+     "col": "#2a4f9a"
+    }
+   },
+   "features": [
+    "white price pylon at the road"
+   ],
+   "roof": {
+    "form": "flat, low parapet",
+    "col": "#8b8984"
+   },
+   "source": "KartaView 1279149/298-300; KartaView 1324945/12178",
+   "imagery_date": "2018-08; 2019-01",
+   "confidence": "medium"
+  },
+  {
+   "osm": 658461449,
+   "x": -1210,
+   "z": 2189,
+   "name": "Irving",
+   "storeys": 1,
+   "type": "petrol station canopy",
+   "height_m": 5.5,
+   "front": "NW and W, corner of Pine Glen Road",
+   "cladding": {
+    "main": {
+     "mat": "metal",
+     "col": "#22409a"
+    },
+    "trim": {
+     "mat": "metal",
+     "col": "#f0f0ee"
+    }
+   },
+   "features": [
+    "royal blue canopy edge with white letters IRVING, white underside and posts",
+    "taller blue and white shop front behind"
+   ],
+   "roof": {
+    "form": "flat, low parapet",
+    "col": "#8b8984"
+   },
+   "source": "KartaView 1324945/12178; KartaView 121595/472",
+   "imagery_date": "2017-2019",
+   "confidence": "high"
+  },
+  {
+   "osm": 658461448,
+   "x": -1165,
+   "z": 2176,
+   "storeys": 1,
+   "type": "shop",
+   "height_m": 5,
+   "front": "NW",
+   "cladding": {
+    "main": {
+     "mat": "siding",
+     "col": "#e3e3de"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#2f2a28"
+    }
+   },
+   "roof": {
+    "form": "hip, dark brown",
+    "col": "#4a3a34"
+   },
+   "windows": "tall white windows with black shutters",
+   "features": [
+    "brown board fence in front",
+    "flagpole"
+   ],
+   "source": "KartaView 1279149/300",
+   "imagery_date": "2018-08",
+   "confidence": "medium"
+  },
+  {
+   "osm": 332980803,
+   "x": -1255,
+   "z": 2230,
+   "name": "Riverside Auto Glass",
+   "storeys": 1,
+   "type": "garage",
+   "height_m": 5,
+   "front": "NW, side to Pine Glen Road",
+   "facades_seen": [
+    "NW"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "painted block",
+     "col": "#e9e9e4"
+    },
+    "trim": {
+     "mat": "metal",
+     "col": "#2b56b0"
+    },
+    "accent": {
+     "mat": "metal",
+     "col": "#e0b52e"
+    }
+   },
+   "ground_floor": "four glazed overhead doors in yellow frames",
+   "features": [
+    "blue band .9 m round the flat roof with a yellow panel at the corner",
+    "red and white tyre sign on a post by Pine Glen Road"
+   ],
+   "roof": {
+    "form": "flat, low parapet",
+    "col": "#8b8984"
+   },
+   "source": "KartaView 1279149/296-298; KartaView 121595/472",
+   "imagery_date": "2017-2018",
+   "confidence": "high"
+  },
+  {
+   "osm": 658461450,
+   "x": -1279,
+   "z": 2245,
+   "storeys": 1,
+   "type": "house, shop",
+   "cladding": {
+    "main": {
+     "mat": "clapboard",
+     "col": "#7a5c48"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0f0ea"
+    }
+   },
+   "roof": {
+    "form": "steep gable",
+    "col": "#4c4642"
+   },
+   "features": [
+    "two white gabled dormers"
+   ],
+   "front": "NW",
+   "source": "KartaView 1324945/12196",
+   "imagery_date": "2019-01",
+   "confidence": "low"
+  },
+  {
+   "osm": 658461458,
+   "x": -1374,
+   "z": 2281,
+   "storeys": 1,
+   "type": "house",
+   "front": "NW",
+   "facades_seen": [
+    "NW",
+    "W"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "clapboard",
+     "col": "#e8e2d2"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#eeeeea"
+    }
+   },
+   "roof": {
+    "form": "hip, grey-brown",
+    "col": "#6f655c"
+   },
+   "features": [
+    "wooden stairs and porch with white rails on the W side",
+    "maple in front"
+   ],
+   "source": "KartaView 1279149/296",
+   "imagery_date": "2018-08",
+   "confidence": "high"
+  },
+  {
+   "osm": 124371013,
+   "x": -1406,
+   "z": 2337,
+   "name": "Homestead Restaurant",
+   "storeys": 1,
+   "type": "restaurant",
+   "height_m": 6.5,
+   "front": "NW",
+   "facades_seen": [
+    "NW",
+    "W",
+    "E"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "clapboard",
+     "col": "#6b2f2b"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#efefe9"
+    },
+    "side": {
+     "mat": "clapboard",
+     "col": "#2f4a3a"
+    }
+   },
+   "windows": "white grids in pairs",
+   "roof": {
+    "form": "steep gable, long side to the road, red ribbed metal",
+    "col": "#b5404a"
+   },
+   "features": [
+    "tall sloping red wall like a chimney at the E end",
+    "E wall dark green",
+    "blue and white name board on the W gable"
+   ],
+   "source": "KartaView 1279149/294; KartaView 166913/456; KartaView 1324945/12208",
+   "imagery_date": "2017-2019",
+   "confidence": "high"
+  },
+  {
+   "osm": 124371010,
+   "x": -1437,
+   "z": 2347,
+   "name": "Steve's Diner",
+   "storeys": 2,
+   "type": "diner in an old house",
+   "height_m": 7.5,
+   "front": "NW to Coverdale Road",
+   "facades_seen": [
+    "NW",
+    "W",
+    "E"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "clapboard",
+     "col": "#5a5b48"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#efefe9"
+    },
+    "band": {
+     "mat": "metal",
+     "col": "#8f2a2c"
+    },
+    "oval": {
+     "mat": "metal",
+     "col": "#c99a2c"
+    }
+   },
+   "massing": "two-storey house with a long one-storey diner front, flat canopy 1.5 m deep along it",
+   "windows": "big square windows edged with red neon",
+   "ground_floor": "white glazed double door up five grey-green steps at the W end",
+   "roof": {
+    "form": "gable; the diner part a low black mansard with two small white gabled dormers",
+    "col": "#2c2d30"
+   },
+   "features": [
+    "canopy band dark red with white letters SEAFOOD & SHAKES (left) and BURGERS (right)",
+    "in the middle a rounded golden board with bulbs, rising 1.2 m above the band: STEVE'S in script, DINER in red capitals",
+    "black and white check strip under and behind it",
+    "pylon at the E side of the forecourt, about (-1424,2326), 7 m: turquoise (#45b5ae) panel with STEVE'S in gold, red arch with bulbs on top, red box DINER, white letter board, foot shaped like a ribbed turquoise soda cup"
+   ],
+   "note": "one of the best-known fronts of the street",
+   "source": "KartaView 1279149/292-294; Wikimedia Commons, two photos \"Steve's Diner\"",
+   "imagery_date": "2017-12; 2018-08",
+   "confidence": "high"
+  },
+  {
+   "osm": 658461404,
+   "x": -1475,
+   "z": 2388,
+   "storeys": 1,
+   "type": "restaurant",
+   "height_m": 4.5,
+   "name": "Kwong's",
+   "front": "NW",
+   "facades_seen": [
+    "NW",
+    "W"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#7d5040"
+    },
+    "trim": {
+     "mat": "vertical boards",
+     "col": "#6f5a47"
+    }
+   },
+   "windows": "two shop windows with pictures",
+   "features": [
+    "slanted band of dark brown boards 1.2 m high round the flat roof",
+    "white sign with red letters KWONG'S on two green posts at the W end",
+    "tall pines behind"
+   ],
+   "note": "the map puts the name on the cottage next door; the brick building fits the picture",
+   "roof": {
+    "form": "flat, low parapet",
+    "col": "#8b8984"
+   },
+   "source": "KartaView 1279149/292; KartaView 121595/460",
+   "imagery_date": "2018-08",
+   "confidence": "medium"
+  },
+  {
+   "osm": 658461405,
+   "x": -1497,
+   "z": 2388,
+   "storeys": 1,
+   "type": "cottage, shop",
+   "front": "NW",
+   "cladding": {
+    "main": {
+     "mat": "clapboard",
+     "col": "#3d4850"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#eeeeea"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#3c3c3e"
+   },
+   "features": [
+    "white window frames and porch"
+   ],
+   "source": "KartaView 1324945/12216",
+   "imagery_date": "2019-01",
+   "confidence": "medium"
+  },
+  {
+   "osm": 658461406,
+   "x": -1509,
+   "z": 2394,
+   "storeys": 1,
+   "type": "bungalow, shop",
+   "front": "NW",
+   "cladding": {
+    "main": {
+     "mat": "siding",
+     "col": "#c9c5b8"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#eeeeea"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#6b665f"
+   },
+   "features": [
+    "small gabled porch with white posts"
+   ],
+   "source": "KartaView 1324945/12216",
+   "imagery_date": "2019-01",
+   "confidence": "medium"
+  },
+  {
+   "osm": 658461459,
+   "x": -1541,
+   "z": 2417,
+   "storeys": 2,
+   "type": "shop and flat",
+   "height_m": 7,
+   "front": "NW",
+   "facades_seen": [
+    "NW",
+    "W"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "clapboard",
+     "col": "#8c918d"
+    },
+    "trim": {
+     "mat": "metal",
+     "col": "#2d62ae"
+    }
+   },
+   "roof": {
+    "form": "hip, brown-grey",
+    "col": "#645a53"
+   },
+   "features": [
+    "blue shop band (Bell Aliant in 2018)",
+    "brick chimney",
+    "wooden ramp on the W side"
+   ],
+   "source": "KartaView 1279149/290; KartaView 166913/458",
+   "imagery_date": "2017-2018",
+   "confidence": "high"
+  },
+  {
+   "osm": 658461460,
+   "x": -1555,
+   "z": 2432,
+   "storeys": 2,
+   "type": "law office and gift shop, 402",
+   "height_m": 7.5,
+   "name": "402 Coverdale",
+   "front": "NW",
+   "facades_seen": [
+    "NW",
+    "W"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "clapboard",
+     "col": "#4d5659"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#eeeeea"
+    }
+   },
+   "windows": "white pairs with grids",
+   "roof": {
+    "form": "gable, black",
+    "col": "#2c2e31"
+   },
+   "features": [
+    "white name board over the porch",
+    "chimney"
+   ],
+   "source": "KartaView 1279149/290; KartaView 1324945/12219",
+   "imagery_date": "2018-2019",
+   "confidence": "high"
+  },
+  {
+   "osm": 658461461,
+   "x": -1580,
+   "z": 2441,
+   "storeys": 1,
+   "type": "house",
+   "front": "NW",
+   "cladding": {
+    "main": {
+     "mat": "clapboard",
+     "col": "#eceeec"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#26282a"
+    }
+   },
+   "roof": {
+    "form": "gable 45 degrees with a cross gable, black",
+    "col": "#26282b"
+   },
+   "features": [
+    "1 1/2 storeys, white with black window trim"
+   ],
+   "source": "KartaView 166913/458; KartaView 1324945/12219; KartaView 1279149/288",
+   "imagery_date": "2017-2019",
+   "confidence": "high"
+  },
+  {
+   "osm": 658461465,
+   "x": -1643,
+   "z": 2512,
+   "name": "Irving, Circle K, Subway",
+   "storeys": 1,
+   "type": "petrol station with shop and subs",
+   "height_m": 5,
+   "front": "NW",
+   "facades_seen": [
+    "NW",
+    "W"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#7d5a48"
+    },
+    "trim": {
+     "mat": "panel",
+     "col": "#a5432f"
+    }
+   },
+   "windows": "few",
+   "features": [
+    "long low building; fields of red-brown panel between brown brick piers",
+    "black sign SUBWAY at the W end",
+    "canopy at the E end: white with a royal blue band and red line, letters IRVING",
+    "white and blue price pylon at the road, about (-1628,2470)"
+   ],
+   "roof": {
+    "form": "flat, low parapet",
+    "col": "#8b8984"
+   },
+   "source": "KartaView 1279149/286-288; KartaView 1324945/12258-12264; KartaView 121595/450",
+   "imagery_date": "2017-2019",
+   "confidence": "high"
+  },
+  {
+   "osm": 343578998,
+   "x": -1666,
+   "z": 2538,
+   "name": "BMO",
+   "storeys": 1,
+   "type": "bank",
+   "height_m": 6,
+   "front": "NW",
+   "facades_seen": [
+    "NW",
+    "E"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "stucco",
+     "col": "#a3a19b"
+    },
+    "trim": {
+     "mat": "metal",
+     "col": "#2f7fc4"
+    }
+   },
+   "ground_floor": "glass with white double doors under the blue box",
+   "features": [
+    "bright blue box 9 m wide, 2 m high wrapped round the NW corner, white letters BMO"
+   ],
+   "roof": {
+    "form": "flat, low parapet",
+    "col": "#8b8984"
+   },
+   "source": "KartaView 1279149/286; KartaView 121595/450",
+   "imagery_date": "2017-2018",
+   "confidence": "high"
+  },
+  {
+   "osm": 123534214,
+   "x": -1694,
+   "z": 2601,
+   "storeys": 1,
+   "type": "shops, 424 Coverdale",
+   "height_m": 6.5,
+   "name": "Dollarama, CIBC, H&R Block",
+   "front": "N to the shared car park",
+   "facades_seen": [
+    "N"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#6a5a52"
+    },
+    "trim": {
+     "mat": "stucco",
+     "col": "#c6b79c"
+    }
+   },
+   "windows": "two wide glass fronts of 11 m with doors in the middle",
+   "features": [
+    "two raised parapet parts, 7.5 m, above the shop fronts",
+    "signs DOLLARAMA (green, yellow letters), CIBC, H&R BLOCK",
+    "pylon by the road, green top board DOLLARAMA on two brown posts"
+   ],
+   "roof": {
+    "form": "flat, low parapet",
+    "col": "#8b8984"
+   },
+   "source": "KartaView 121595/446-450; skyscraperpage.com thread \"[Moncton] Riverview Developments\", drawing for the 2026 conversion",
+   "imagery_date": "2017-04; 2026",
+   "confidence": "medium"
+  },
+  {
+   "osm": 185852758,
+   "x": -1762,
+   "z": 2612,
+   "storeys": 1,
+   "type": "fast food, two in one",
+   "height_m": 5,
+   "name": "Tim Hortons and Wendy's",
+   "front": "NW",
+   "facades_seen": [
+    "NW",
+    "W"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#8a4a3a"
+    },
+    "trim": {
+     "mat": "stucco",
+     "col": "#e4d6b8"
+    }
+   },
+   "features": [
+    "cream band with red script TIM HORTONS and a second time at the corner",
+    "red raised gable frame at the W end",
+    "signs on posts at the road: two ovals (white, yellow) over a red board, and a big red board WENDY'S with a letter board"
+   ],
+   "roof": {
+    "form": "flat, low parapet",
+    "col": "#8b8984"
+   },
+   "source": "KartaView 121595/438; KartaView 1279149/280-284",
+   "imagery_date": "2017-2018",
+   "confidence": "high"
+  },
+  {
+   "osm": 1295023047,
+   "x": -1827,
+   "z": 2661,
+   "storeys": 1,
+   "type": "pharmacy and post office",
+   "height_m": 6,
+   "name": "Jean Coutu, 438 Coverdale",
+   "front": "N and W to the car park",
+   "facades_seen": [
+    "N",
+    "W"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#96503d"
+    },
+    "trim": {
+     "mat": "stucco",
+     "col": "#e6dcc4"
+    }
+   },
+   "windows": "shop glass 3 m high between brick piers",
+   "features": [
+    "cream band 1.6 m high with red letters JEAN COUTU",
+    "small blue board RIVERVIEW, POSTES CANADA POST at the NW corner",
+    "pylon by the road at (-1858,2628): yellow box 6 x 2 m, white field, red letters JEAN COUTU PHARMACY, on two thick brown legs, 8 m"
+   ],
+   "roof": {
+    "form": "flat, low parapet",
+    "col": "#8b8984"
+   },
+   "source": "KartaView 121595/438-442; KartaView 1279149/278-280",
+   "imagery_date": "2017-2018",
+   "confidence": "high"
+  },
+  {
+   "osm": 180424285,
+   "x": -2169,
+   "z": 2795,
+   "name": "Shoppers Drug Mart",
+   "storeys": 1,
+   "type": "pharmacy",
+   "height_m": 6.5,
+   "front": "NW corner; signs on the N (343) and W (252) walls",
+   "facades_seen": [
+    "N",
+    "W"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "panel",
+     "col": "#c3c6ba"
+    },
+    "trim": {
+     "mat": "metal",
+     "col": "#b3272d"
+    }
+   },
+   "windows": "W wall: tall narrow dark windows, one every 6 m; N wall: shop glass",
+   "features": [
+    "red box 14 x 4 m rising over the N wall, white letters SHOPPERS DRUG MART",
+    "smaller red box on the W wall",
+    "tall red pylon on two white posts",
+    "big old elm-like trees and a row of maples E of it",
+    "black iron fence at the corner of Buckingham Avenue"
+   ],
+   "roof": {
+    "form": "flat, low parapet",
+    "col": "#8b8984"
+   },
+   "source": "KartaView 107556/254-256; KartaView 117533/121",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 330397366,
+   "x": -2290,
+   "z": 2775,
+   "name": "Canadian Tire Gas",
+   "storeys": 1,
+   "type": "petrol station",
+   "height_m": 5.5,
+   "front": "N and E",
+   "facades_seen": [
+    "N",
+    "E"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "painted block",
+     "col": "#e6e7e4"
+    },
+    "trim": {
+     "mat": "metal",
+     "col": "#c22f33"
+    }
+   },
+   "features": [
+    "white canopy with a red line along the edge",
+    "red price board"
+   ],
+   "roof": {
+    "form": "flat, low parapet",
+    "col": "#8b8984"
+   },
+   "source": "KartaView 166913/484; KartaView 107556/262-264",
+   "imagery_date": "2017",
+   "confidence": "high"
+  },
+  {
+   "osm": 330397368,
+   "x": -2256,
+   "z": 2781,
+   "name": "TD Canada Trust",
+   "storeys": 1,
+   "type": "bank",
+   "height_m": 5.5,
+   "front": "N",
+   "cladding": {
+    "main": {
+     "mat": "panel",
+     "col": "#e7e8e3"
+    },
+    "trim": {
+     "mat": "metal",
+     "col": "#1f7a45"
+    }
+   },
+   "features": [
+    "green square sign at the corner post"
+   ],
+   "roof": {
+    "form": "flat, low parapet",
+    "col": "#8b8984"
+   },
+   "source": "KartaView 107556/258-262; KartaView 117533/121",
+   "imagery_date": "2017-04",
+   "confidence": "medium"
+  },
+  {
+   "osm": 674007592,
+   "x": -2329,
+   "z": 2792,
+   "storeys": 2,
+   "type": "take-away and flats, 508",
+   "height_m": 6,
+   "name": "Eggroll King, Freddie's Pizza",
+   "front": "N",
+   "facades_seen": [
+    "N",
+    "E"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "siding",
+     "col": "#e6e8e6"
+    },
+    "trim": {
+     "mat": "metal",
+     "col": "#e3b52f"
+    }
+   },
+   "windows": "small",
+   "features": [
+    "flat box with an outside stair on the E side",
+    "yellow sign boards along the front"
+   ],
+   "roof": {
+    "form": "flat, low parapet",
+    "col": "#8b8984"
+   },
+   "source": "KartaView 107556/266",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 180422037,
+   "x": -2505,
+   "z": 2865,
+   "storeys": 1,
+   "type": "shops, 620 Coverdale",
+   "height_m": 8,
+   "name": "Coverdale Square",
+   "front": "E (72) to its car park; N end gable to the road",
+   "facades_seen": [
+    "E",
+    "N"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "siding",
+     "col": "#e3dcc4"
+    },
+    "trim": {
+     "mat": "brick",
+     "col": "#5a4a44"
+    }
+   },
+   "windows": "shop glass with black frames along the whole E side, small-paned pair in the N gable",
+   "roof": {
+    "form": "one long gable, 35 degrees, green metal",
+    "col": "#2f8f6b"
+   },
+   "features": [
+    "cross gable with a half-round louvre over the middle shop, black sign READ'S",
+    "the green roof is the first thing seen from the river side",
+    "pylon by the road at (-2460,2812): grey frame, 620 on top, eight white tenant boards"
+   ],
+   "source": "KartaView 107556/268-272; skyscraperpage.com thread \"[Moncton] Riverview Developments\", 2023-08",
+   "imagery_date": "2017-04; 2023",
+   "confidence": "high"
+  },
+  {
+   "osm": 674007994,
+   "x": -2619,
+   "z": 2882,
+   "storeys": 1,
+   "type": "shop in a brick house, 698",
+   "height_m": 6.5,
+   "front": "N",
+   "facades_seen": [
+    "N",
+    "E"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#6f4d40"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#eeeeea"
+    }
+   },
+   "windows": "white sashes, one in the gable",
+   "roof": {
+    "form": "gable, green metal",
+    "col": "#4b8a6c"
+   },
+   "features": [
+    "orange board on the wall, purple sign on a post",
+    "wooden deck on the E side"
+   ],
+   "source": "KartaView 107556/276",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 674007891,
+   "x": -2659,
+   "z": 2897,
+   "storeys": 1,
+   "type": "shops in a wooden house",
+   "height_m": 7,
+   "front": "N",
+   "facades_seen": [
+    "N",
+    "E"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "clapboard",
+     "col": "#33597a"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#eef0ee"
+    },
+    "chimney": {
+     "mat": "brick",
+     "col": "#8f4a38"
+    }
+   },
+   "windows": "white, tall, with grids",
+   "roof": {
+    "form": "several gables, brown",
+    "col": "#7a5a48"
+   },
+   "features": [
+    "big red brick chimney on the front",
+    "porch with white posts",
+    "yellow and black sign over the porch",
+    "a second gable to the W in red-brown shingle"
+   ],
+   "source": "KartaView 107556/276-279",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 280669375,
+   "x": -2694,
+   "z": 2912,
+   "name": "Unique Glass",
+   "storeys": 1,
+   "type": "workshop",
+   "height_m": 5.5,
+   "front": "N",
+   "cladding": {
+    "main": {
+     "mat": "siding",
+     "col": "#d8d6c8"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#eeeeea"
+    }
+   },
+   "roof": {
+    "form": "gable, brown-grey",
+    "col": "#7a6f66"
+   },
+   "features": [
+    "wide low gable, blue and white sign on the roof edge at the W end"
+   ],
+   "source": "KartaView 107556/279",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 674007547,
+   "x": -2740,
+   "z": 2923,
+   "storeys": 2,
+   "type": "offices",
+   "height_m": 7.5,
+   "front": "N",
+   "facades_seen": [
+    "N",
+    "E"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#8a4a3b"
+    },
+    "trim": {
+     "mat": "ribbed metal",
+     "col": "#7f90a3"
+    }
+   },
+   "windows": "white pairs upstairs, dark glass below",
+   "features": [
+    "upper floor grey-blue metal, slightly sloping top edge",
+    "blue sign on two posts"
+   ],
+   "roof": {
+    "form": "flat, low parapet",
+    "col": "#8b8984"
+   },
+   "source": "KartaView 107556/279-281",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 674007805,
+   "x": -2785,
+   "z": 2936,
+   "storeys": 1,
+   "type": "shop",
+   "height_m": 4,
+   "front": "N",
+   "cladding": {
+    "main": {
+     "mat": "siding",
+     "col": "#a9bccb"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#eeeeea"
+    }
+   },
+   "features": [
+    "flat pale blue box in front of a white 1 1/2-storey house with a black gable roof"
+   ],
+   "roof": {
+    "form": "flat, low parapet",
+    "col": "#8b8984"
+   },
+   "source": "KartaView 107556/281",
+   "imagery_date": "2017-04",
+   "confidence": "medium"
+  },
+  {
+   "osm": 674007406,
+   "x": -2803,
+   "z": 2942,
+   "storeys": 1,
+   "type": "shop in a bungalow",
+   "front": "N",
+   "cladding": {
+    "main": {
+     "mat": "clapboard",
+     "col": "#e8eae4"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#eeeeea"
+    }
+   },
+   "roof": {
+    "form": "gable, dark",
+    "col": "#34383a"
+   },
+   "features": [
+    "green sign on the gable"
+   ],
+   "source": "KartaView 107556/283",
+   "imagery_date": "2017-04",
+   "confidence": "medium"
+  },
+  {
+   "osm": 280669380,
+   "x": -2833,
+   "z": 2961,
+   "storeys": 1,
+   "type": "shops, 710",
+   "height_m": 4.5,
+   "name": "Walton's Bake Shop, Damascus Coffee",
+   "front": "N, car park in front",
+   "facades_seen": [
+    "N"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#5d4a40"
+    },
+    "trim": {
+     "mat": "metal",
+     "col": "#26304a"
+    }
+   },
+   "windows": "shop glass",
+   "features": [
+    "navy sign band along the whole front with single boards: WALTON'S BAKE SHOP in yellow"
+   ],
+   "roof": {
+    "form": "flat, low parapet",
+    "col": "#8b8984"
+   },
+   "source": "KartaView 107556/283",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 139540851,
+   "x": -2885,
+   "z": 2967,
+   "name": "Andrez Printing",
+   "storeys": 1,
+   "type": "print shop",
+   "height_m": 6,
+   "front": "N",
+   "facades_seen": [
+    "N",
+    "W"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "clapboard",
+     "col": "#c3ccd6"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#eeeeea"
+    }
+   },
+   "windows": "one white slider",
+   "roof": {
+    "form": "gable, dark",
+    "col": "#3a3f44"
+   },
+   "features": [
+    "small round window in the gable, board ANDREZ PRINTING, dark round awning over the side door"
+   ],
+   "source": "KartaView 107556/285; townofriverview.ca, business picture",
+   "imagery_date": "2017-04; about 2024",
+   "confidence": "high"
+  },
+  {
+   "osm": 139541019,
+   "x": -2881,
+   "z": 2982,
+   "name": "Dents and Stones",
+   "storeys": 1,
+   "type": "garage",
+   "height_m": 5,
+   "front": "N",
+   "cladding": {
+    "main": {
+     "mat": "siding",
+     "col": "#cfd4d6"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#eeeeea"
+    }
+   },
+   "roof": {
+    "form": "gable, black",
+    "col": "#2f3336"
+   },
+   "features": [
+    "two white overhead doors, yellow board"
+   ],
+   "source": "KartaView 107556/283-285",
+   "imagery_date": "2017-04",
+   "confidence": "medium"
+  },
+  {
+   "osm": 638300787,
+   "x": -2906,
+   "z": 3000,
+   "storeys": 3,
+   "type": "apartments",
+   "height_m": 10,
+   "front": "N and E",
+   "facades_seen": [
+    "N",
+    "E"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#c2b196"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#eceee8"
+    },
+    "base": {
+     "mat": "brick",
+     "col": "#8a5a48"
+    }
+   },
+   "windows": "small white pairs",
+   "roof": {
+    "form": "hip with small gables, brown",
+    "col": "#6b5a4e"
+   },
+   "features": [
+    "stacks of white balconies on the E side"
+   ],
+   "source": "KartaView 107556/283-286",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 638300789,
+   "x": -2867,
+   "z": 3110,
+   "storeys": 3,
+   "type": "apartments",
+   "height_m": 10,
+   "front": "N and E",
+   "facades_seen": [
+    "N",
+    "E"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#c2b196"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#eceee8"
+    },
+    "base": {
+     "mat": "brick",
+     "col": "#8a5a48"
+    }
+   },
+   "windows": "small white pairs",
+   "roof": {
+    "form": "hip with small gables, brown",
+    "col": "#6b5a4e"
+   },
+   "features": [
+    "stacks of white balconies on the E side"
+   ],
+   "source": "KartaView 107556/283-286",
+   "imagery_date": "2017-04",
+   "confidence": "medium"
+  },
+  {
+   "osm": 71663900,
+   "x": -3047,
+   "z": 3186,
+   "name": "Riverview Place",
+   "storeys": 1,
+   "type": "shopping centre",
+   "height_m": 6,
+   "front": "N (344) to the car park, 90 m S of Coverdale Road",
+   "facades_seen": [
+    "rendering from the N"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "panel",
+     "col": "#3f3f42"
+    },
+    "trim": {
+     "mat": "panel",
+     "col": "#d5d6d3"
+    },
+    "tiger": {
+     "mat": "brick",
+     "col": "#b2583a"
+    }
+   },
+   "massing": "long low row of shops, stepping back in three parts; the W end is a bigger and slightly higher block",
+   "windows": "shop glass under the band, white piers between",
+   "features": [
+    "new look: charcoal band 2 m high with vertical ribs, white below",
+    "W block: orange-red brick with a yellow board and dark letters GIANT TIGER over the entrance",
+    "CIBC at the E part until 2027",
+    "big half-empty car park, grass bank with a row of maples along Coverdale Road"
+   ],
+   "note": "rebuilding goes on (2025-27). In 2017 the bank hid the mall from the road. New separate shops along the road and flats behind are planned, not built as far as known",
+   "roof": {
+    "form": "flat, low parapet",
+    "col": "#8b8984"
+   },
+   "source": "owner's page pm-co.ca/riverview-place (rendering and tenant list)",
+   "imagery_date": "2025",
+   "confidence": "medium"
+  },
+  {
+   "osm": 139540473,
+   "x": -3102,
+   "z": 3062,
+   "storeys": 1,
+   "type": "shops, 740",
+   "height_m": 6,
+   "name": "Broadview Power Sports",
+   "front": "N",
+   "facades_seen": [
+    "NE"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "stucco",
+     "col": "#d9d6cc"
+    },
+    "trim": {
+     "mat": "brick",
+     "col": "#8a4b3c"
+    }
+   },
+   "features": [
+    "pale square corner tower with a white pyramid roof and white sign",
+    "red-brown brick low part"
+   ],
+   "roof": {
+    "form": "flat, low parapet",
+    "col": "#8b8984"
+   },
+   "source": "KartaView 107556/292",
+   "imagery_date": "2017-04",
+   "confidence": "medium"
+  },
+  {
+   "osm": 549151078,
+   "x": -3193,
+   "z": 3095,
+   "name": "Petro-Canada, Tim Hortons",
+   "storeys": 1,
+   "type": "petrol station, coffee shop",
+   "height_m": 5.5,
+   "front": "N and W",
+   "facades_seen": [
+    "N",
+    "W"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "panel",
+     "col": "#8d8a86"
+    },
+    "trim": {
+     "mat": "metal",
+     "col": "#c5282f"
+    }
+   },
+   "features": [
+    "long white canopy with a rounded bright red edge",
+    "low grey-brown shop with a red band",
+    "red and white price board on two white posts by the road at (-3180,3060)",
+    "steel lattice power mast 45 m high stands right beside it at (-3174,3060)"
+   ],
+   "roof": {
+    "form": "flat, low parapet",
+    "col": "#8b8984"
+   },
+   "source": "KartaView 107556/294-301",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 656311680,
+   "x": -3181,
+   "z": 3134,
+   "name": "Rubber Duck Car Wash",
+   "storeys": 1,
+   "type": "car wash",
+   "height_m": 5.5,
+   "front": "W to Trites Road",
+   "facades_seen": [
+    "W",
+    "S"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "panel",
+     "col": "#eceeee"
+    },
+    "trim": {
+     "mat": "metal",
+     "col": "#c0322f"
+    }
+   },
+   "windows": "two dark square windows and roller doors",
+   "roof": {
+    "form": "low gable, red ribbed metal",
+    "col": "#c23b35"
+   },
+   "features": [
+    "white in 2017 with a black and red name; new sign not seen",
+    "dark green shed with red boards behind it"
+   ],
+   "source": "KartaView 107556/304-306",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 673260575,
+   "x": -3240,
+   "z": 3166,
+   "storeys": 3,
+   "type": "apartments",
+   "height_m": 9.5,
+   "front": "E",
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#8a4a3a"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#eeeeea"
+    }
+   },
+   "windows": "white sliders, wider ones at the stairs",
+   "roof": {
+    "form": "very low hip, dark red",
+    "col": "#8f3b35"
+   },
+   "features": [
+    "deep eaves",
+    "row of tall spruces S of it"
+   ],
+   "source": "KartaView 107556/304,322",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 656311681,
+   "x": -3258,
+   "z": 3133,
+   "storeys": 3,
+   "type": "apartments",
+   "height_m": 9.5,
+   "front": "N",
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#8a4a3a"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#eeeeea"
+    }
+   },
+   "windows": "white sliders, wider ones at the stairs",
+   "roof": {
+    "form": "very low hip, dark red",
+    "col": "#8f3b35"
+   },
+   "features": [
+    "deep eaves",
+    "row of tall spruces S of it"
+   ],
+   "source": "KartaView 107556/304,322",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 673260955,
+   "x": -3187,
+   "z": 3193,
+   "storeys": 2,
+   "type": "house",
+   "front": "W",
+   "cladding": {
+    "main": {
+     "mat": "siding",
+     "col": "#e9ebe9"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#33435a"
+    }
+   },
+   "roof": {
+    "form": "flat gable",
+    "col": "#6a6a68"
+   },
+   "windows": "white with dark shutters",
+   "source": "KartaView 107556/324",
+   "imagery_date": "2017-04",
+   "confidence": "medium"
+  },
+  {
+   "osm": 674007548,
+   "x": -3179,
+   "z": 3216,
+   "storeys": 2,
+   "type": "house",
+   "front": "W",
+   "cladding": {
+    "main": {
+     "mat": "clapboard",
+     "col": "#56605f"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#eeeeea"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#3e4143"
+   },
+   "windows": "white",
+   "source": "KartaView 107556/324",
+   "imagery_date": "2017-04",
+   "confidence": "medium"
+  },
+  {
+   "osm": 674007942,
+   "x": -3155,
+   "z": 3252,
+   "storeys": 1,
+   "type": "shops, 26 Trites Road",
+   "height_m": 6.5,
+   "name": "26 Trites Road",
+   "front": "W (253) to Trites Road, one row of parking in front",
+   "facades_seen": [
+    "W"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "stucco",
+     "col": "#a58a6c"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#6a5846"
+    }
+   },
+   "windows": "shop windows with dark frames, five units",
+   "roof": {
+    "form": "steep mansard-like slope to the front, dark brown shingle",
+    "col": "#4d3f36"
+   },
+   "features": [
+    "taller gable in the middle with a green sign, two small gabled dormers each side",
+    "white name boards along the eaves",
+    "low stone-framed sign at the drive"
+   ],
+   "source": "loopnet.com listing 41532066",
+   "imagery_date": "2026 summer",
+   "confidence": "high"
+  },
+  {
+   "osm": 674007649,
+   "x": -3139,
+   "z": 3300,
+   "name": "Moncton Veterinary Urgent Care",
+   "storeys": 2,
+   "type": "veterinary clinic",
+   "height_m": 6.5,
+   "front": "W",
+   "facades_seen": [
+    "W",
+    "N"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#8f6c55"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#eeeeea"
+    }
+   },
+   "windows": "white bands",
+   "features": [
+    "blue sign over the entrance",
+    "low roof edge in brown"
+   ],
+   "roof": {
+    "form": "flat, low parapet",
+    "col": "#8b8984"
+   },
+   "source": "KartaView 107556/327",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 673261428,
+   "x": -3204,
+   "z": 3278,
+   "storeys": 3,
+   "type": "apartments",
+   "height_m": 10,
+   "front": "E",
+   "facades_seen": [
+    "E",
+    "N"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#e4e8e9"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#eeeeea"
+    }
+   },
+   "windows": "white",
+   "roof": {
+    "form": "gable with cross gables, black",
+    "col": "#2f3235"
+   },
+   "features": [
+    "stack of white balconies on slim posts at the NE corner"
+   ],
+   "source": "KartaView 107556/327-330",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 674004795,
+   "x": -3123,
+   "z": 3366,
+   "storeys": 1,
+   "type": "hall",
+   "height_m": 6,
+   "front": "W",
+   "cladding": {
+    "main": {
+     "mat": "siding",
+     "col": "#5f5148"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#eeeeea"
+    }
+   },
+   "roof": {
+    "form": "low gable, dark",
+    "col": "#3a3634"
+   },
+   "windows": "none to the N",
+   "source": "KartaView 107556/327-330",
+   "imagery_date": "2017-04",
+   "confidence": "medium"
+  },
+  {
+   "osm": 641312151,
+   "x": -2868,
+   "z": 4210,
+   "name": "Riverview Karate Studio",
+   "storeys": 2,
+   "type": "karate studio, 160-162 Trites",
+   "height_m": 6,
+   "front": "N and W, corner of Whitepine Road",
+   "facades_seen": [
+    "S",
+    "E",
+    "roof"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "vertical panel",
+     "col": "#b89b74"
+    },
+    "trim": {
+     "mat": "painted wall",
+     "col": "#eef0ee"
+    }
+   },
+   "windows": "few small ones upstairs",
+   "roof": {
+    "form": "flat, almost white",
+    "col": "#dcdcd6"
+   },
+   "features": [
+    "upper floor tan, lower floor white",
+    "turquoise strip at the street corner",
+    "gravel yard with cars; steel power mast behind it at (-2828,4201)"
+   ],
+   "source": "realtor.ca listing 30224755 (two drone pictures)",
+   "imagery_date": "2026-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 658461365,
+   "x": -1146,
+   "z": 2464,
+   "storeys": 3,
+   "type": "apartments",
+   "height_m": 8.5,
+   "front": "W to Pine Glen Road",
+   "facades_seen": [
+    "W",
+    "S"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#6e4238"
+    },
+    "trim": {
+     "mat": "panel",
+     "col": "#d9d8d0"
+    }
+   },
+   "windows": "white, 1.3 m, half-basement row at the bottom",
+   "features": [
+    "plain flat boxes of 12 x 28 m in a row",
+    "white panels between the windows of a column",
+    "thin white roof edge",
+    "open iron fire stair on one side"
+   ],
+   "roof": {
+    "form": "flat, low parapet",
+    "col": "#8b8984"
+   },
+   "source": "KartaView 121595/480; KartaView 166913/662",
+   "imagery_date": "2017-04/05",
+   "confidence": "high"
+  },
+  {
+   "osm": 658461366,
+   "x": -1153,
+   "z": 2438,
+   "storeys": 3,
+   "type": "apartments",
+   "height_m": 8.5,
+   "front": "W to Pine Glen Road",
+   "facades_seen": [
+    "W",
+    "S"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#6e4238"
+    },
+    "trim": {
+     "mat": "panel",
+     "col": "#d9d8d0"
+    }
+   },
+   "windows": "white, 1.3 m, half-basement row at the bottom",
+   "features": [
+    "plain flat boxes of 12 x 28 m in a row",
+    "white panels between the windows of a column",
+    "thin white roof edge",
+    "open iron fire stair on one side"
+   ],
+   "roof": {
+    "form": "flat, low parapet",
+    "col": "#8b8984"
+   },
+   "source": "KartaView 121595/480; KartaView 166913/662",
+   "imagery_date": "2017-04/05",
+   "confidence": "high"
+  },
+  {
+   "osm": 658461367,
+   "x": -1165,
+   "z": 2385,
+   "storeys": 3,
+   "type": "apartments",
+   "height_m": 8.5,
+   "front": "W to Pine Glen Road",
+   "facades_seen": [
+    "W",
+    "S"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#6e4238"
+    },
+    "trim": {
+     "mat": "panel",
+     "col": "#d9d8d0"
+    }
+   },
+   "windows": "white, 1.3 m, half-basement row at the bottom",
+   "features": [
+    "plain flat boxes of 12 x 28 m in a row",
+    "white panels between the windows of a column",
+    "thin white roof edge",
+    "open iron fire stair on one side"
+   ],
+   "roof": {
+    "form": "flat, low parapet",
+    "col": "#8b8984"
+   },
+   "source": "KartaView 121595/480; KartaView 166913/662",
+   "imagery_date": "2017-04/05",
+   "confidence": "high"
+  },
+  {
+   "osm": 658461368,
+   "x": -1171,
+   "z": 2359,
+   "storeys": 3,
+   "type": "apartments",
+   "height_m": 8.5,
+   "front": "W to Pine Glen Road",
+   "facades_seen": [
+    "W",
+    "S"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#6e4238"
+    },
+    "trim": {
+     "mat": "panel",
+     "col": "#d9d8d0"
+    }
+   },
+   "windows": "white, 1.3 m, half-basement row at the bottom",
+   "features": [
+    "plain flat boxes of 12 x 28 m in a row",
+    "white panels between the windows of a column",
+    "thin white roof edge",
+    "open iron fire stair on one side"
+   ],
+   "roof": {
+    "form": "flat, low parapet",
+    "col": "#8b8984"
+   },
+   "source": "KartaView 121595/480; KartaView 166913/662",
+   "imagery_date": "2017-04/05",
+   "confidence": "high"
+  },
+  {
+   "osm": 658469753,
+   "x": -1188,
+   "z": 2304,
+   "storeys": 3,
+   "type": "apartments",
+   "height_m": 8,
+   "front": "W",
+   "facades_seen": [
+    "W",
+    "S"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "siding",
+     "col": "#e5dfc9"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#eeeeea"
+    }
+   },
+   "windows": "pairs of dark sliders, lowest row half in the ground",
+   "roof": {
+    "form": "hip, brown",
+    "col": "#6d5747"
+   },
+   "source": "KartaView 121595/476; KartaView 166913/666",
+   "imagery_date": "2017",
+   "confidence": "high"
+  },
+  {
+   "osm": 658469755,
+   "x": -1234,
+   "z": 2329,
+   "storeys": 1,
+   "type": "store or workshop",
+   "height_m": 7,
+   "front": "N; the side to Pine Glen Road is blind",
+   "facades_seen": [
+    "E"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "ribbed metal",
+     "col": "#b49f80"
+    },
+    "trim": {
+     "mat": "painted wall",
+     "col": "#e8e8e2"
+    }
+   },
+   "windows": "none",
+   "features": [
+    "high tan ribbed wall over a white base .8 m",
+    "three wind-bent crab-apple trees in front"
+   ],
+   "roof": {
+    "form": "flat, low parapet",
+    "col": "#8b8984"
+   },
+   "source": "KartaView 121595/480; KartaView 166913/666",
+   "imagery_date": "2017",
+   "confidence": "medium"
+  },
+  {
+   "osm": 71495383,
+   "x": -1216,
+   "z": 2490,
+   "storeys": 1,
+   "type": "shops, 121 Pine Glen",
+   "name": "RBC, Jessy's Pizza, Five Bridges",
+   "front": "W and N car parks",
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#8a6a55"
+    },
+    "trim": {
+     "mat": "metal",
+     "col": "#b9b9b4"
+    }
+   },
+   "note": "seen only at the edge of pictures",
+   "roof": {
+    "form": "flat, low parapet",
+    "col": "#8b8984"
+   },
+   "source": "KartaView 166913/658; KartaView 121595/480 (far)",
+   "imagery_date": "2017",
+   "confidence": "low"
+  },
+  {
+   "osm": 656307617,
+   "x": -1200,
+   "z": 2584,
+   "storeys": 1,
+   "type": "shops",
+   "height_m": 6,
+   "front": "E",
+   "facades_seen": [
+    "E"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#a0604a"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#5d4636"
+    }
+   },
+   "roof": {
+    "form": "large hip that covers a walkway, brown",
+    "col": "#6e5040"
+   },
+   "features": [
+    "square brown posts along the front"
+   ],
+   "source": "KartaView 166913/658",
+   "imagery_date": "2017-05",
+   "confidence": "medium"
+  },
+  {
+   "osm": 656307599,
+   "x": -1144,
+   "z": 2756,
+   "storeys": 3,
+   "type": "apartments",
+   "height_m": 9,
+   "front": "W",
+   "facades_seen": [
+    "W",
+    "N"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#c9a877"
+    },
+    "trim": {
+     "mat": "brick",
+     "col": "#6b4634"
+    }
+   },
+   "windows": "white pairs in dark brick columns",
+   "roof": {
+    "form": "steep mansard edge with a flat top, brown",
+    "col": "#5e4a40"
+   },
+   "features": [
+    "white framed glass at the entrance"
+   ],
+   "source": "KartaView 166913/654",
+   "imagery_date": "2017-05",
+   "confidence": "high"
+  },
+  {
+   "osm": 656307600,
+   "x": -1147,
+   "z": 2730,
+   "storeys": 3,
+   "type": "apartments",
+   "height_m": 9,
+   "front": "W",
+   "facades_seen": [
+    "W",
+    "N"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#c9a877"
+    },
+    "trim": {
+     "mat": "brick",
+     "col": "#6b4634"
+    }
+   },
+   "windows": "white pairs in dark brick columns",
+   "roof": {
+    "form": "steep mansard edge with a flat top, brown",
+    "col": "#5e4a40"
+   },
+   "features": [
+    "white framed glass at the entrance"
+   ],
+   "source": "KartaView 166913/654",
+   "imagery_date": "2017-05",
+   "confidence": "high"
+  },
+  {
+   "osm": 656307616,
+   "x": -1151,
+   "z": 2665,
+   "storeys": 3,
+   "type": "apartments",
+   "height_m": 9,
+   "front": "W",
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#b8936c"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#5e4a40"
+    }
+   },
+   "features": [
+    "brown balconies on the W side"
+   ],
+   "roof": {
+    "form": "flat, low parapet",
+    "col": "#8b8984"
+   },
+   "source": "KartaView 166913/654",
+   "imagery_date": "2017-05",
+   "confidence": "medium"
+  },
+  {
+   "osm": 656307595,
+   "x": -1174,
+   "z": 2985,
+   "storeys": 3,
+   "type": "apartments",
+   "height_m": 10,
+   "front": "E",
+   "facades_seen": [
+    "E",
+    "N",
+    "S"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#8e8172"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#e8e8e2"
+    }
+   },
+   "roof": {
+    "form": "hip with white gables, grey",
+    "col": "#76736f"
+   },
+   "windows": "white",
+   "features": [
+    "white panel strips and balconies between brick",
+    "big maples in front, brown and yellow sign at the drive"
+   ],
+   "source": "KartaView 121595/503; KartaView 166913/647",
+   "imagery_date": "2017",
+   "confidence": "high"
+  },
+  {
+   "osm": 658461346,
+   "x": -1130,
+   "z": 3082,
+   "storeys": 2,
+   "type": "pair of houses",
+   "height_m": 7,
+   "front": "E",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#8e979c"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#eeeeea"
+    }
+   },
+   "windows": "white pairs",
+   "roof": {
+    "form": "gable with two front gables, dark",
+    "col": "#3f4346"
+   },
+   "source": "KartaView 121595/506",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 656307612,
+   "x": -1098,
+   "z": 3199,
+   "storeys": 3,
+   "type": "apartments",
+   "height_m": 11,
+   "front": "E to Pine Glen Road",
+   "facades_seen": [
+    "E",
+    "S"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#c9d0d3"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#eeeeea"
+    }
+   },
+   "windows": "white with dark glass, single",
+   "roof": {
+    "form": "gable, three cross gables, dark grey",
+    "col": "#4a4e52"
+   },
+   "features": [
+    "corner balconies with white crossed railings on all floors",
+    "small gabled hood over the entrance",
+    "dark red round sign on the lawn"
+   ],
+   "source": "KartaView 121595/510; KartaView 166913/642",
+   "imagery_date": "2017",
+   "confidence": "high"
+  },
+  {
+   "osm": 656307615,
+   "x": -1060,
+   "z": 3298,
+   "storeys": 1,
+   "type": "care home or clinic",
+   "height_m": 6,
+   "front": "E",
+   "facades_seen": [
+    "E",
+    "N"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#8c3d31"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#eeeeea"
+    }
+   },
+   "windows": "white with grids",
+   "roof": {
+    "form": "hip with one big front gable, black",
+    "col": "#2f3033"
+   },
+   "features": [
+    "white gable field over the entrance on white posts",
+    "spruces on the lawn"
+   ],
+   "source": "KartaView 121595/513",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 656307614,
+   "x": -1068,
+   "z": 3337,
+   "storeys": 1,
+   "type": "care home or clinic",
+   "height_m": 6,
+   "front": "E",
+   "facades_seen": [
+    "E",
+    "N"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#8c3d31"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#eeeeea"
+    }
+   },
+   "windows": "white with grids",
+   "roof": {
+    "form": "hip with one big front gable, black",
+    "col": "#2f3033"
+   },
+   "features": [
+    "white gable field over the entrance on white posts",
+    "spruces on the lawn"
+   ],
+   "source": "KartaView 121595/513",
+   "imagery_date": "2017-04",
+   "confidence": "medium"
+  },
+  {
+   "osm": 658469779,
+   "x": -992,
+   "z": 3455,
+   "storeys": 1,
+   "type": "shops and workshops",
+   "height_m": 5,
+   "front": "E",
+   "facades_seen": [
+    "E",
+    "N",
+    "S"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "siding",
+     "col": "#cdbf9f"
+    },
+    "trim": {
+     "mat": "metal",
+     "col": "#7a2e3b"
+    }
+   },
+   "roof": {
+    "form": "long low gable, maroon metal",
+    "col": "#7a3040"
+   },
+   "windows": "shop windows and one white roller door",
+   "features": [
+    "car park in front",
+    "dark sign box on a post"
+   ],
+   "source": "KartaView 121595/517; KartaView 166913/634",
+   "imagery_date": "2017",
+   "confidence": "medium"
+  },
+  {
+   "osm": 658469776,
+   "x": -938,
+   "z": 3405,
+   "storeys": 1,
+   "type": "workshop",
+   "height_m": 6,
+   "front": "W, gravel yard",
+   "facades_seen": [
+    "W",
+    "S"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "ribbed metal",
+     "col": "#5a7688"
+    },
+    "trim": {
+     "mat": "metal",
+     "col": "#dfe3e4"
+    }
+   },
+   "roof": {
+    "form": "low gable",
+    "col": "#7f8c94"
+   },
+   "features": [
+    "two halls, small white windows upstairs, trucks and white trailers in front"
+   ],
+   "source": "KartaView 166913/634",
+   "imagery_date": "2017-05",
+   "confidence": "high"
+  },
+  {
+   "osm": 278651966,
+   "x": -924,
+   "z": 3777,
+   "name": "RCMP District 11",
+   "storeys": 1,
+   "type": "police station",
+   "height_m": 5,
+   "front": "E and N",
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#7a4638"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#eeeeea"
+    }
+   },
+   "features": [
+    "low red-brown building behind a lawn with young trees, two flagpoles"
+   ],
+   "roof": {
+    "form": "flat, low parapet",
+    "col": "#8b8984"
+   },
+   "source": "KartaView 121595/525",
+   "imagery_date": "2017-04",
+   "confidence": "low"
+  },
+  {
+   "osm": 658469788,
+   "x": -673,
+   "z": 4562,
+   "name": "Riverview Animal Hospital",
+   "storeys": 1,
+   "type": "veterinary clinic",
+   "height_m": 6,
+   "front": "N and W, corner of Gunningsville Boulevard",
+   "facades_seen": [
+    "N",
+    "W"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "block",
+     "col": "#c07a50"
+    },
+    "trim": {
+     "mat": "panel",
+     "col": "#d5d2c8"
+    },
+    "tower": {
+     "mat": "metal",
+     "col": "#2e2c2b"
+    }
+   },
+   "windows": "dark, square",
+   "features": [
+    "dark square entrance tower 8 m high with a glass front",
+    "pale low wing E of it"
+   ],
+   "roof": {
+    "form": "flat, low parapet",
+    "col": "#8b8984"
+   },
+   "source": "KartaView 121588/18; 589227/4855",
+   "imagery_date": "2017",
+   "confidence": "high"
+  },
+  {
+   "osm": 1136716236,
+   "x": -648,
+   "z": 4701,
+   "name": "The Trailer Store",
+   "storeys": 1,
+   "type": "trailer dealer",
+   "height_m": 6,
+   "front": "W",
+   "facades_seen": [
+    "W",
+    "S"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "ribbed metal",
+     "col": "#8494a0"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#eeeeea"
+    }
+   },
+   "roof": {
+    "form": "two low gables, blue-grey metal",
+    "col": "#7d8d9a"
+   },
+   "features": [
+    "long rows of white trailers behind chain-link fence 2.4 m"
+   ],
+   "source": "KartaView 589227/4868-4874",
+   "imagery_date": "2017-09",
+   "confidence": "medium"
+  },
+  {
+   "osm": 672767849,
+   "x": -733,
+   "z": 4733,
+   "name": "Carstar",
+   "storeys": 1,
+   "type": "body shop",
+   "height_m": 6.5,
+   "front": "E",
+   "facades_seen": [
+    "E",
+    "S"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "siding",
+     "col": "#e6e8e6"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#eeeeea"
+    }
+   },
+   "roof": {
+    "form": "gable, end to the road, dark",
+    "col": "#4b4f52"
+   },
+   "windows": "tall doors in black frames",
+   "features": [
+    "black sign across the gable"
+   ],
+   "source": "KartaView 589227/4868-4871",
+   "imagery_date": "2017-09",
+   "confidence": "high"
+  },
+  {
+   "osm": 549151072,
+   "x": -1476,
+   "z": 3924,
+   "name": "Fast Fuel",
+   "storeys": 1,
+   "type": "petrol station canopy",
+   "height_m": 5.5,
+   "cladding": {
+    "main": {
+     "mat": "metal",
+     "col": "#1f8f4a"
+    },
+    "trim": {
+     "mat": "metal",
+     "col": "#f0f2ee"
+    }
+   },
+   "features": [
+    "bright green edge with white letters FAST FUEL, green columns, white underside",
+    "red letters of the price on the edge"
+   ],
+   "roof": {
+    "form": "flat, low parapet",
+    "col": "#8b8984"
+   },
+   "source": "KartaView 121595/556-558",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 549151070,
+   "x": -1456,
+   "z": 3915,
+   "storeys": 1,
+   "type": "shop and coffee shop",
+   "height_m": 5,
+   "name": "Needs, Tim Hortons",
+   "front": "W",
+   "cladding": {
+    "main": {
+     "mat": "stucco",
+     "col": "#d5cdb8"
+    },
+    "trim": {
+     "mat": "metal",
+     "col": "#1f8f4a"
+    }
+   },
+   "roof": {
+    "form": "flat, low parapet",
+    "col": "#8b8984"
+   },
+   "source": "KartaView 121595/554-560; KartaView 69650/72",
+   "imagery_date": "2017-04",
+   "confidence": "medium"
+  },
+  {
+   "osm": 672767833,
+   "x": -1420,
+   "z": 4131,
+   "storeys": 1,
+   "type": "shops, 1120 Findlay",
+   "height_m": 6.5,
+   "name": "Little Caesars, Sushi Sapporo, Advance Savings",
+   "front": "W (253) side to Findlay; entrances E to the car park",
+   "facades_seen": [
+    "W",
+    "N"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "stucco",
+     "col": "#c4ab86"
+    },
+    "trim": {
+     "mat": "brick",
+     "col": "#94523f"
+    }
+   },
+   "windows": "tall narrow ones with cream surrounds in the brick",
+   "features": [
+    "brick up to 3 m, tan above, thin dark cornice",
+    "parapet higher at both ends",
+    "signs on the Findlay side: orange LITTLE CAESARS, dark board, blue ADVANCE SAVINGS"
+   ],
+   "roof": {
+    "form": "flat, low parapet",
+    "col": "#8b8984"
+   },
+   "source": "KartaView 69650/72",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 658469794,
+   "x": -1264,
+   "z": 3957,
+   "storeys": 1,
+   "type": "shops, 540 Pinewood",
+   "height_m": 6,
+   "name": "540 Pinewood Road",
+   "front": "S (186) to Pinewood Road and W (276)",
+   "facades_seen": [
+    "front"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "smooth panel",
+     "col": "#eef0f0"
+    },
+    "trim": {
+     "mat": "split block",
+     "col": "#66666a"
+    }
+   },
+   "windows": "black-framed shop windows on a grey block sill .6 m",
+   "ground_floor": "glass doors in black frames under flat grey canopies 1 m deep",
+   "features": [
+    "grey block piers 2.5 m wide standing 1 m above the white wall every 20 m",
+    "one grey-brown stripe in the W part",
+    "wide concrete pavement"
+   ],
+   "roof": {
+    "form": "flat, low parapet",
+    "col": "#8b8984"
+   },
+   "source": "cushmanwakefield.com listing 540 Pinewood Road (2 photos)",
+   "imagery_date": "2026-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 139531763,
+   "x": -1306,
+   "z": 3964,
+   "name": "Dentist",
+   "storeys": 1,
+   "type": "dentist",
+   "height_m": 5.5,
+   "front": "S",
+   "cladding": {
+    "main": {
+     "mat": "stone",
+     "col": "#8a8580"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#e8e8e4"
+    }
+   },
+   "roof": {
+    "form": "hip, dark grey",
+    "col": "#4b4e50"
+   },
+   "windows": "white, large, in a corner bay",
+   "source": "KartaView 121595/360-362",
+   "imagery_date": "2017-04",
+   "confidence": "low"
+  },
+  {
+   "osm": 139532163,
+   "x": -1383,
+   "z": 3955,
+   "name": "Coverdale Veterinary Clinic",
+   "storeys": 1,
+   "type": "veterinary clinic",
+   "front": "S",
+   "cladding": {
+    "main": {
+     "mat": "siding",
+     "col": "#dcd5c2"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#eeeeea"
+    }
+   },
+   "roof": {
+    "form": "gable, brown",
+    "col": "#6a5648"
+   },
+   "source": "KartaView 121595/360-362",
+   "imagery_date": "2017-04",
+   "confidence": "low"
+  },
+  {
+   "osm": 180413577,
+   "x": -1309,
+   "z": 4098,
+   "name": "Canadian Tire",
+   "storeys": 1,
+   "type": "store",
+   "height_m": 7,
+   "front": "W (253)",
+   "facades_seen": [
+    "W, far"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "panel",
+     "col": "#cfcfca"
+    },
+    "trim": {
+     "mat": "metal",
+     "col": "#c22a2e"
+    }
+   },
+   "features": [
+    "white tower field with a red triangle over the entrance",
+    "red band"
+   ],
+   "roof": {
+    "form": "flat, low parapet",
+    "col": "#8b8984"
+   },
+   "source": "KartaView 69650/76",
+   "imagery_date": "2017-04",
+   "confidence": "low"
+  },
+  {
+   "osm": 180412791,
+   "x": -1296,
+   "z": 4286,
+   "name": "Sobeys",
+   "storeys": 1,
+   "type": "supermarket",
+   "height_m": 7,
+   "front": "W and N to the car park",
+   "cladding": {
+    "main": {
+     "mat": "stucco",
+     "col": "#b7a88e"
+    },
+    "trim": {
+     "mat": "brick",
+     "col": "#8f4a3a"
+    }
+   },
+   "features": [
+    "the neighbouring Dollarama unit was seen: red brick base with a long window band 2 m high, tan stucco above, raised part 9 m, green sign field"
+   ],
+   "roof": {
+    "form": "flat, low parapet",
+    "col": "#8b8984"
+   },
+   "source": "KartaView 69650/76; skyscraperpage.com thread \"[Moncton] Riverview Developments\", Dollarama photo of 2023",
+   "imagery_date": "2017-2023",
+   "confidence": "low"
+  },
+  {
+   "osm": 762668733,
+   "x": -1248,
+   "z": 4265,
+   "name": "NB Liquor",
+   "storeys": 1,
+   "type": "store",
+   "height_m": 7,
+   "front": "N or W to the car park",
+   "cladding": {
+    "main": {
+     "mat": "stucco",
+     "col": "#b3a48c"
+    },
+    "trim": {
+     "mat": "brick",
+     "col": "#8f4a3a"
+    }
+   },
+   "features": [
+    "red brick base and corner piers, tan above, band of windows"
+   ],
+   "note": "the photo shows a unit of the same centre, perhaps not this one",
+   "roof": {
+    "form": "flat, low parapet",
+    "col": "#8b8984"
+   },
+   "source": "skyscraperpage.com thread \"[Moncton] Riverview Developments\", photo of 2023-04-08",
+   "imagery_date": "2023-04",
+   "confidence": "low"
+  },
+  {
+   "osm": 1458138972,
+   "x": -1220,
+   "z": 4486,
+   "name": "Kent",
+   "storeys": 1,
+   "type": "building supply store",
+   "height_m": 7,
+   "front": "W (256) to the car park on Findlay Boulevard",
+   "facades_seen": [
+    "W",
+    "N",
+    "roof"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "ribbed metal",
+     "col": "#e4e7e6"
+    },
+    "trim": {
+     "mat": "metal",
+     "col": "#1f8a4f"
+    },
+    "base": {
+     "mat": "panel",
+     "col": "#8f959a"
+    }
+   },
+   "massing": "long low box 100 x 60 m; green sign box 4 m above the roof near the S end of the front",
+   "windows": "shop glass either side of the entrance",
+   "ground_floor": "open canopy along the S two thirds of the front: yellow lattice girder .8 m deep on slim posts, two orange-red door fields behind it",
+   "roof": {
+    "form": "flat, pale grey, about 25 square skylights in rows",
+    "col": "#c4c8ca"
+   },
+   "features": [
+    "thin green line round the roof edge",
+    "green box with yellow letters KENT",
+    "fenced yard with stacked goods at the N end, big dark opening in the front there",
+    "car park with black lamp posts"
+   ],
+   "source": "skyscraperpage.com thread \"[Moncton] Riverview Developments\", aerial photo of 2024-02-17",
+   "imagery_date": "2024-02",
+   "confidence": "high"
+  },
+  {
+   "osm": 123534685,
+   "x": -1050,
+   "z": 4021,
+   "name": "Downey Home Hardware",
+   "storeys": 1,
+   "type": "building supply store",
+   "height_m": 8,
+   "front": "N and E",
+   "facades_seen": [
+    "E, part"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "ribbed metal",
+     "col": "#d9dbd8"
+    },
+    "trim": {
+     "mat": "metal",
+     "col": "#c22a2e"
+    }
+   },
+   "features": [
+    "red band with white letters HOME HARDWARE and LUMBER high on the wall"
+   ],
+   "roof": {
+    "form": "flat, low parapet",
+    "col": "#8b8984"
+   },
+   "source": "skyscraperpage.com thread \"[Moncton] Riverview Developments\", photo of 2019-03-27",
+   "imagery_date": "2019-03",
+   "confidence": "medium"
+  },
+  {
+   "osm": 278732728,
+   "x": -943,
+   "z": 4032,
+   "storeys": 1,
+   "type": "shops",
+   "height_m": 7,
+   "front": "N to Pinewood Road",
+   "cladding": {
+    "main": {
+     "mat": "siding",
+     "col": "#c8bba2"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#efefe9"
+    }
+   },
+   "roof": {
+    "form": "hip, black, four gabled porches along the front",
+    "col": "#2d2e30"
+   },
+   "windows": "white grids",
+   "features": [
+    "new in 2019, finished colour not seen"
+   ],
+   "source": "skyscraperpage.com thread \"[Moncton] Riverview Developments\", photo of 2019-03-27 (shell)",
+   "imagery_date": "2019-03",
+   "confidence": "medium"
+  },
+  {
+   "osm": 1210551109,
+   "x": -1192,
+   "z": 3850,
+   "storeys": 4,
+   "type": "apartments",
+   "height_m": 14,
+   "front": "N to Whitepine Road and E",
+   "facades_seen": [
+    "E",
+    "N"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#4e5a66"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#e9ebec"
+    }
+   },
+   "windows": "white, single",
+   "roof": {
+    "form": "hip with small gables, dark",
+    "col": "#33373c"
+   },
+   "features": [
+    "black balconies in stacks at the corners"
+   ],
+   "source": "skyscraperpage.com thread \"[Moncton] Riverview Developments\", photo of 2022-10-23",
+   "imagery_date": "2022-10",
+   "confidence": "high"
+  },
+  {
+   "osm": 658469796,
+   "x": -1112,
+   "z": 3813,
+   "storeys": 2,
+   "type": "apartments",
+   "height_m": 8,
+   "front": "car park side with outside stairs",
+   "cladding": {
+    "main": {
+     "mat": "clapboard",
+     "col": "#8d2f2c"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#cfcac0"
+    }
+   },
+   "windows": "white pairs",
+   "roof": {
+    "form": "gable with four big front gables, brown",
+    "col": "#5c4a42"
+   },
+   "features": [
+    "open wooden stairs and roofed balconies under each gable"
+   ],
+   "source": "skyscraperpage.com thread \"[Moncton] Riverview Developments\", photo of 2022-10-23; KartaView 121595/537; KartaView 166913/614",
+   "imagery_date": "2017-2022",
+   "confidence": "high"
+  },
+  {
+   "osm": 658469797,
+   "x": -1102,
+   "z": 3855,
+   "storeys": 2,
+   "type": "apartments",
+   "height_m": 8,
+   "front": "car park side with outside stairs",
+   "cladding": {
+    "main": {
+     "mat": "clapboard",
+     "col": "#8d2f2c"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#cfcac0"
+    }
+   },
+   "windows": "white pairs",
+   "roof": {
+    "form": "gable with four big front gables, brown",
+    "col": "#5c4a42"
+   },
+   "features": [
+    "open wooden stairs and roofed balconies under each gable"
+   ],
+   "source": "skyscraperpage.com thread \"[Moncton] Riverview Developments\", photo of 2022-10-23; KartaView 121595/537; KartaView 166913/614",
+   "imagery_date": "2017-2022",
+   "confidence": "high"
+  },
+  {
+   "osm": 658469798,
+   "x": -1266,
+   "z": 3840,
+   "storeys": 2,
+   "type": "apartments",
+   "height_m": 8,
+   "front": "car park side",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#6d7168"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#eeeeea"
+    }
+   },
+   "windows": "white",
+   "roof": {
+    "form": "gable with front gables, dark",
+    "col": "#4a4642"
+   },
+   "features": [
+    "wooden outside stairs, same plan as the red ones"
+   ],
+   "source": "KartaView 121595/541-545",
+   "imagery_date": "2017-04",
+   "confidence": "medium"
+  },
+  {
+   "osm": 658469800,
+   "x": -1315,
+   "z": 3884,
+   "storeys": 2,
+   "type": "apartments",
+   "height_m": 8,
+   "front": "car park side",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#6d7168"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#eeeeea"
+    }
+   },
+   "windows": "white",
+   "roof": {
+    "form": "gable with front gables, dark",
+    "col": "#4a4642"
+   },
+   "features": [
+    "wooden outside stairs, same plan as the red ones"
+   ],
+   "source": "KartaView 121595/541-545",
+   "imagery_date": "2017-04",
+   "confidence": "medium"
+  },
+  {
+   "osm": 658469802,
+   "x": -1353,
+   "z": 3886,
+   "storeys": 2,
+   "type": "apartments",
+   "height_m": 8,
+   "front": "car park side",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#6d7168"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#eeeeea"
+    }
+   },
+   "windows": "white",
+   "roof": {
+    "form": "gable with front gables, dark",
+    "col": "#4a4642"
+   },
+   "features": [
+    "wooden outside stairs, same plan as the red ones"
+   ],
+   "source": "KartaView 121595/541-545",
+   "imagery_date": "2017-04",
+   "confidence": "medium"
+  },
+  {
+   "osm": 672767815,
+   "x": -1202,
+   "z": 3772,
+   "storeys": 1,
+   "type": "split-entry house",
+   "front": "S",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#a3957c"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#eeeeea"
+    }
+   },
+   "windows": "white",
+   "roof": {
+    "form": "gable, end to the road",
+    "col": "#5d534b"
+   },
+   "source": "KartaView 121595/541-545",
+   "imagery_date": "2017-04",
+   "confidence": "medium"
+  },
+  {
+   "osm": 672768161,
+   "x": -1236,
+   "z": 3782,
+   "storeys": 1,
+   "type": "split-entry house",
+   "front": "S",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#6e6a62"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#eeeeea"
+    }
+   },
+   "windows": "white",
+   "roof": {
+    "form": "gable, end to the road",
+    "col": "#5d534b"
+   },
+   "source": "KartaView 121595/541-545",
+   "imagery_date": "2017-04",
+   "confidence": "medium"
+  },
+  {
+   "osm": 672768348,
+   "x": -1316,
+   "z": 3804,
+   "storeys": 1,
+   "type": "split-entry house",
+   "front": "S",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#a5ad92"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#eeeeea"
+    }
+   },
+   "windows": "white",
+   "roof": {
+    "form": "gable, end to the road",
+    "col": "#5d534b"
+   },
+   "source": "KartaView 121595/541-545",
+   "imagery_date": "2017-04",
+   "confidence": "medium"
+  },
+  {
+   "osm": 1210554037,
+   "x": -1104,
+   "z": 4645,
+   "storeys": 4,
+   "type": "apartments",
+   "height_m": 14,
+   "name": "Trailways",
+   "front": "N (352) to Gunningsville Boulevard; car park and skating oval on the S side",
+   "facades_seen": [
+    "N",
+    "E",
+    "S"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "panel",
+     "col": "#e9eae7"
+    },
+    "trim": {
+     "mat": "panel",
+     "col": "#54504c"
+    },
+    "ochre": {
+     "mat": "panel",
+     "col": "#d1a75c"
+    },
+    "brown": {
+     "mat": "panel",
+     "col": "#6c5c52"
+    }
+   },
+   "massing": "straight slab 100 x 20 m, flat roof, the front in ten bays that step by 1 m",
+   "windows": "large, 2 x 1.6 m, white frames, two per bay and floor",
+   "features": [
+    "bays alternate white, ochre yellow and dark grey-brown",
+    "dark balconies between the bays",
+    "lowest floor dark"
+   ],
+   "roof": {
+    "form": "flat, low parapet",
+    "col": "#8b8984"
+   },
+   "source": "skyscraperpage.com thread \"[Moncton] Riverview Developments\", photos of 2022-04-13, 2023-01-26, 2024-02-17",
+   "imagery_date": "2022-2024",
+   "confidence": "high"
+  },
+  {
+   "osm": 1210651755,
+   "x": -340,
+   "z": 4541,
+   "storeys": 5,
+   "type": "apartments",
+   "height_m": 17,
+   "name": "The Jeffrey",
+   "front": "W (281) to Dickey Boulevard",
+   "facades_seen": [
+    "rendering"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "panel",
+     "col": "#dfe1e1"
+    },
+    "trim": {
+     "mat": "brick",
+     "col": "#a55b43"
+    },
+    "tower": {
+     "mat": "metal panel",
+     "col": "#2b2d30"
+    }
+   },
+   "massing": "long pale slab with two brick-red bays and a black tower part, one storey higher, at one end",
+   "features": [
+    "glazed entrance under a dark canopy at the foot of the tower, pale stone beside it",
+    "grey balconies"
+   ],
+   "note": "rendering for the Dickey Boulevard site; that it is this footprint is an inference",
+   "roof": {
+    "form": "flat, low parapet",
+    "col": "#8b8984"
+   },
+   "source": "skyscraperpage.com thread \"[Moncton] Riverview Developments\", rendering of 2022-03-31",
+   "imagery_date": "2022 rendering",
+   "confidence": "low"
+  },
+  {
+   "osm": 884165152,
+   "x": -70,
+   "z": 3969,
+   "storeys": 4,
+   "type": "apartments",
+   "height_m": 14,
+   "name": "The Kensington",
+   "front": "W (261) and E, two equal blocks",
+   "facades_seen": [
+    "W"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "panel",
+     "col": "#5b6660"
+    },
+    "trim": {
+     "mat": "panel",
+     "col": "#e3d6b8"
+    },
+    "base": {
+     "mat": "brick",
+     "col": "#a36a4b"
+    }
+   },
+   "windows": "big white-framed pairs",
+   "massing": "straight blocks 53 x 25 m with flat roofs, bays stepping by 1 m",
+   "features": [
+    "two lower floors brick, upper floors dark grey-green and cream in turn",
+    "deep balconies with black rails, thin dark roof slabs",
+    "brick-pillared drive-through porch on the link between the blocks"
+   ],
+   "roof": {
+    "form": "flat, low parapet",
+    "col": "#8b8984"
+   },
+   "source": "skyscraperpage.com thread \"[Moncton] Riverview Developments\", photos of 2022-05-14; townofriverview.ca, photo of 2022",
+   "imagery_date": "2022",
+   "confidence": "high"
+  },
+  {
+   "osm": 1151627523,
+   "x": -83,
+   "z": 3890,
+   "storeys": 4,
+   "type": "apartments",
+   "height_m": 14,
+   "name": "The Kensington",
+   "front": "W (261) and E, two equal blocks",
+   "facades_seen": [
+    "W"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "panel",
+     "col": "#5b6660"
+    },
+    "trim": {
+     "mat": "panel",
+     "col": "#e3d6b8"
+    },
+    "base": {
+     "mat": "brick",
+     "col": "#a36a4b"
+    }
+   },
+   "windows": "big white-framed pairs",
+   "massing": "straight blocks 53 x 25 m with flat roofs, bays stepping by 1 m",
+   "features": [
+    "two lower floors brick, upper floors dark grey-green and cream in turn",
+    "deep balconies with black rails, thin dark roof slabs",
+    "brick-pillared drive-through porch on the link between the blocks"
+   ],
+   "roof": {
+    "form": "flat, low parapet",
+    "col": "#8b8984"
+   },
+   "source": "skyscraperpage.com thread \"[Moncton] Riverview Developments\", photos of 2022-05-14; townofriverview.ca, photo of 2022",
+   "imagery_date": "2022",
+   "confidence": "high"
+  },
+  {
+   "osm": 1151627906,
+   "x": 1260,
+   "z": 1956,
+   "storeys": 3,
+   "type": "apartments",
+   "height_m": 12,
+   "name": "Runneymeade Estates",
+   "front": "S and W",
+   "facades_seen": [
+    "from above"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#7c8583"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#eceeee"
+    }
+   },
+   "massing": "two mirrored L-shaped blocks round one shared car park",
+   "windows": "white pairs",
+   "roof": {
+    "form": "hips and cross gables, blue-grey",
+    "col": "#5f7288"
+   },
+   "features": [
+    "white gabled bays at the corners with white balconies",
+    "low sheds with the same blue-grey roof in the car park"
+   ],
+   "note": "floors by proportion 3-4",
+   "source": "skyscraperpage.com thread \"[Moncton] Riverview Developments\", aerial of 2023-12-07 and photo of 2021-10",
+   "imagery_date": "2021-2023",
+   "confidence": "medium"
+  },
+  {
+   "osm": 1151627524,
+   "x": 1243,
+   "z": 2067,
+   "storeys": 3,
+   "type": "apartments",
+   "height_m": 12,
+   "name": "Runneymeade Estates",
+   "front": "N and W",
+   "facades_seen": [
+    "from above"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#7c8583"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#eceeee"
+    }
+   },
+   "massing": "two mirrored L-shaped blocks round one shared car park",
+   "windows": "white pairs",
+   "roof": {
+    "form": "hips and cross gables, blue-grey",
+    "col": "#5f7288"
+   },
+   "features": [
+    "white gabled bays at the corners with white balconies",
+    "low sheds with the same blue-grey roof in the car park"
+   ],
+   "note": "floors by proportion 3-4",
+   "source": "skyscraperpage.com thread \"[Moncton] Riverview Developments\", aerial of 2023-12-07 and photo of 2021-10",
+   "imagery_date": "2021-2023",
+   "confidence": "medium"
+  },
+  {
+   "osm": 673260457,
+   "x": -3846,
+   "z": 3579,
+   "storeys": 6,
+   "type": "retirement home",
+   "height_m": 20,
+   "name": "Parkland Riverview",
+   "front": "two wings meet in an inner corner that faces the lawn and drive; the plan of this footprint is a chain of wings, the smaller footprint 123419434 (V-shaped, 48 and 38 m wings) may be the one in the photo",
+   "facades_seen": [
+    "entrance side"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "panel",
+     "col": "#d3cec4"
+    },
+    "trim": {
+     "mat": "panel",
+     "col": "#e9e6df"
+    },
+    "top": {
+     "mat": "panel",
+     "col": "#c9b79d"
+    }
+   },
+   "windows": "each bay one group of three wide windows (4 x 1.5 m), pale frames; about five bays in the left wing, seven in the right",
+   "massing": "two straight six-storey wings at a right angle, a narrow curved stair front in the corner",
+   "ground_floor": "drive-through porch at the corner: white, square columns, patterned frieze",
+   "features": [
+    "double vertical ribs between the bays",
+    "top floor set off by a beige field and a pale cornice",
+    "lawn with young spruces and maples",
+    "behind: pond with stone banks, white-railed bridge, brown wooden octagonal gazebo with a two-step roof",
+    "brown brick three-storey annex"
+   ],
+   "note": "which of the two ids is the six-storey block is open: check heights and shape before building; seniors live there, keep it plain",
+   "roof": {
+    "form": "flat, low parapet",
+    "col": "#8b8984"
+   },
+   "source": "owner's page shannex.com, Parkland Riverview (2 photos)",
+   "imagery_date": "about 2015-2022",
+   "confidence": "medium"
+  },
+  {
+   "osm": 658461435,
+   "x": -585,
+   "z": 1836,
+   "storeys": 1,
+   "type": "house",
+   "front": "NW",
+   "cladding": {
+    "main": {
+     "mat": "clapboard",
+     "col": "#a9aba5"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f0f0ec"
+    }
+   },
+   "roof": {
+    "form": "gable with a round-topped window in it",
+    "col": "#8a7a6c"
+   },
+   "note": "high on the wooded bank",
+   "source": "KartaView 1279149/314",
+   "imagery_date": "2018-08",
+   "confidence": "medium"
+  },
+  {
+   "osm": 672778272,
+   "x": -530,
+   "z": 1792,
+   "storeys": 2,
+   "type": "house",
+   "front": "NW",
+   "cladding": {
+    "main": {
+     "mat": "clapboard",
+     "col": "#eceeea"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f0f0ec"
+    }
+   },
+   "roof": {
+    "form": "gable, end to the road, dark",
+    "col": "#4a4c50"
+   },
+   "windows": "sashes with black shutters",
+   "features": [
+    "red steps and porch on the W side",
+    "steep lawn in front"
+   ],
+   "source": "KartaView 1279149/316",
+   "imagery_date": "2018-08",
+   "confidence": "medium"
+  },
+  {
+   "osm": 672778685,
+   "x": -252,
+   "z": 1644,
+   "storeys": 2,
+   "type": "house",
+   "front": "NW",
+   "cladding": {
+    "main": {
+     "mat": "clapboard",
+     "col": "#d9a648"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f0f0ec"
+    }
+   },
+   "roof": {
+    "form": "low gable, dark",
+    "col": "#4a4642"
+   },
+   "windows": "white, 1 x 1.3 m",
+   "features": [
+    "green round awning on the E end wall",
+    "paved yard to the road",
+    "two billboards on the bank W of it (-300,1660)"
+   ],
+   "source": "KartaView 1279149/330-332",
+   "imagery_date": "2018-08",
+   "confidence": "high"
+  },
+  {
+   "osm": 672778415,
+   "x": -230,
+   "z": 1641,
+   "storeys": 2,
+   "type": "house",
+   "front": "NW",
+   "cladding": {
+    "main": {
+     "mat": "clapboard",
+     "col": "#edefee"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f0f0ec"
+    }
+   },
+   "roof": {
+    "form": "hip, black, red chimney",
+    "col": "#33363a"
+   },
+   "windows": "pairs of sashes with black shutters",
+   "features": [
+    "square house of the 1910s, small gabled porch"
+   ],
+   "source": "KartaView 1279149/332",
+   "imagery_date": "2018-08",
+   "confidence": "high"
+  },
+  {
+   "osm": 672778739,
+   "x": -210,
+   "z": 1629,
+   "storeys": 2,
+   "type": "house",
+   "front": "NW",
+   "cladding": {
+    "main": {
+     "mat": "siding",
+     "col": "#a4a5a3"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f0f0ec"
+    }
+   },
+   "roof": {
+    "form": "hip, brown",
+    "col": "#7a5f50"
+   },
+   "windows": "white sashes with red-brown shutters",
+   "source": "KartaView 1279149/332",
+   "imagery_date": "2018-08",
+   "confidence": "medium"
+  },
+  {
+   "osm": 674024424,
+   "x": -193,
+   "z": 1616,
+   "storeys": 2,
+   "type": "house",
+   "front": "NW",
+   "cladding": {
+    "main": {
+     "mat": "clapboard",
+     "col": "#eceded"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f0f0ec"
+    }
+   },
+   "roof": {
+    "form": "gable, dark",
+    "col": "#33363a"
+   },
+   "features": [
+    "two-storey glazed porch across the front",
+    "clipped hedge, big spruce behind"
+   ],
+   "source": "KartaView 1279149/334",
+   "imagery_date": "2018-08",
+   "confidence": "high"
+  },
+  {
+   "osm": 674024412,
+   "x": -51,
+   "z": 1583,
+   "name": "Providence Christian Church",
+   "storeys": 2,
+   "type": "church and day care",
+   "height_m": 7,
+   "front": "NW",
+   "cladding": {
+    "main": {
+     "mat": "clapboard",
+     "col": "#eceeee"
+    },
+    "trim": {
+     "mat": "metal",
+     "col": "#8b98a4"
+    }
+   },
+   "roof": {
+    "form": "almost flat",
+    "col": "#8a8c8c"
+   },
+   "windows": "few white pairs",
+   "features": [
+    "long white two-storey wing on a grey-blue basement"
+   ],
+   "note": "the picture shows a white wing joined to the red-roofed house 674024401; which is the church hall is inferred",
+   "source": "KartaView 1279149/338",
+   "imagery_date": "2018-08",
+   "confidence": "medium"
+  },
+  {
+   "osm": 674024401,
+   "x": -78,
+   "z": 1590,
+   "storeys": 2,
+   "type": "house",
+   "front": "NW",
+   "cladding": {
+    "main": {
+     "mat": "clapboard",
+     "col": "#eceeee"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f0f0ec"
+    }
+   },
+   "roof": {
+    "form": "steep cross gables, red metal",
+    "col": "#a8353c"
+   },
+   "features": [
+    "bay window with a red hood",
+    "brown board sign on two posts at the drive"
+   ],
+   "source": "KartaView 1279149/338",
+   "imagery_date": "2018-08",
+   "confidence": "medium"
+  },
+  {
+   "osm": 674024404,
+   "x": -59,
+   "z": 1554,
+   "storeys": 3,
+   "type": "house turned apartments, 101 Howard",
+   "height_m": 10,
+   "front": "NW",
+   "facades_seen": [
+    "NW",
+    "W",
+    "N"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "clapboard",
+     "col": "#9c3429"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#8b8579"
+    }
+   },
+   "windows": "white sashes, a wide band of small panes in the upper porch",
+   "roof": {
+    "form": "low hip, brown",
+    "col": "#5a4d46"
+   },
+   "features": [
+    "grey-brown corner boards and window frames",
+    "white door up a flight of concrete steps at the NW corner",
+    "the strongest colour on this part of the road"
+   ],
+   "source": "KartaView 1279149/338-340",
+   "imagery_date": "2018-08",
+   "confidence": "high"
+  },
+  {
+   "osm": 674024398,
+   "x": -6,
+   "z": 1518,
+   "storeys": 3,
+   "type": "apartments",
+   "height_m": 9.5,
+   "front": "NW",
+   "cladding": {
+    "main": {
+     "mat": "siding",
+     "col": "#4a3a38"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#eeeeea"
+    }
+   },
+   "windows": "small, white",
+   "roof": {
+    "form": "hip, dark",
+    "col": "#4c4a49"
+   },
+   "features": [
+    "wooden balconies on the N side"
+   ],
+   "source": "KartaView 1279149/340",
+   "imagery_date": "2018-08",
+   "confidence": "high"
+  },
+  {
+   "osm": 674024409,
+   "x": 28,
+   "z": 1504,
+   "storeys": 2,
+   "type": "house",
+   "front": "NW",
+   "cladding": {
+    "main": {
+     "mat": "clapboard",
+     "col": "#c7c0ac"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f0f0ec"
+    }
+   },
+   "roof": {
+    "form": "gable, end to the road, brown",
+    "col": "#7d6455"
+   },
+   "features": [
+    "red brick foundation",
+    "big round shrubs in front"
+   ],
+   "source": "KartaView 1279149/342",
+   "imagery_date": "2018-08",
+   "confidence": "high"
+  },
+  {
+   "osm": 674024420,
+   "x": 88,
+   "z": 1476,
+   "storeys": 3,
+   "type": "apartments or large house",
+   "height_m": 11,
+   "front": "NW",
+   "cladding": {
+    "main": {
+     "mat": "clapboard",
+     "col": "#b7a784"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0f0ea"
+    }
+   },
+   "roof": {
+    "form": "steep cross gables, brown",
+    "col": "#6d5a4c"
+   },
+   "windows": "tall white grids in a two-storey bay",
+   "features": [
+    "white balconies in the gables",
+    "garage door in the E part",
+    "flower beds up the slope"
+   ],
+   "source": "KartaView 1279149/344",
+   "imagery_date": "2018-08",
+   "confidence": "high"
+  },
+  {
+   "osm": 1295054160,
+   "x": 32,
+   "z": 1439,
+   "storeys": 1,
+   "type": "shelter",
+   "height_m": 4,
+   "front": "S",
+   "cladding": {
+    "main": {
+     "mat": "wood",
+     "col": "#5d4636"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#eeeeea"
+    }
+   },
+   "roof": {
+    "form": "hip, dark",
+    "col": "#3f3833"
+   },
+   "features": [
+    "small brown open pavilion with a gravel car park, spruce beside it",
+    "hanging flower basket on the pole"
+   ],
+   "source": "KartaView 1279183/1574",
+   "imagery_date": "2018-08",
+   "confidence": "medium"
+  },
+  {
+   "osm": 673021617,
+   "x": 336,
+   "z": 1405,
+   "storeys": 1,
+   "type": "house",
+   "front": "NW",
+   "cladding": {
+    "main": {
+     "mat": "clapboard",
+     "col": "#e6dba8"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f0f0ec"
+    }
+   },
+   "roof": {
+    "form": "hip and gable, dark",
+    "col": "#3d3c3c"
+   },
+   "windows": "white with black shutters",
+   "features": [
+    "white steps",
+    "old maple in front"
+   ],
+   "source": "KartaView 1279149/350",
+   "imagery_date": "2018-08",
+   "confidence": "high"
+  },
+  {
+   "osm": 673021605,
+   "x": 494,
+   "z": 1393,
+   "storeys": 3,
+   "type": "apartments",
+   "height_m": 9.5,
+   "front": "W end and N",
+   "cladding": {
+    "main": {
+     "mat": "clapboard",
+     "col": "#5d6263"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0f0ee"
+    }
+   },
+   "roof": {
+    "form": "flat with deep eaves",
+    "col": "#4a4b4c"
+   },
+   "windows": "small, square, white",
+   "features": [
+    "three floors of white-railed balconies across the W end",
+    "three garage doors in the S side of the ground floor"
+   ],
+   "source": "KartaView 1279149/354",
+   "imagery_date": "2018-08",
+   "confidence": "high"
+  },
+  {
+   "osm": 673021778,
+   "x": 595,
+   "z": 1377,
+   "storeys": 1,
+   "type": "house",
+   "front": "N",
+   "cladding": {
+    "main": {
+     "mat": "clapboard",
+     "col": "#b3a183"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f0f0ec"
+    }
+   },
+   "roof": {
+    "form": "gable, dark",
+    "col": "#33343a"
+   },
+   "features": [
+    "stands right at the sidewalk"
+   ],
+   "source": "KartaView 1279149/356",
+   "imagery_date": "2018-08",
+   "confidence": "high"
+  },
+  {
+   "osm": 673021767,
+   "x": 518,
+   "z": 1337,
+   "storeys": 2,
+   "type": "house",
+   "front": "S",
+   "cladding": {
+    "main": {
+     "mat": "clapboard",
+     "col": "#e9eae6"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f0f0ec"
+    }
+   },
+   "roof": {
+    "form": "hip, brown",
+    "col": "#7a6350"
+   },
+   "windows": "sashes with brown shutters",
+   "features": [
+    "glazed porch across the front with a brown hood",
+    "group of tall spruces W of it"
+   ],
+   "source": "KartaView 1279183/1550",
+   "imagery_date": "2018-08",
+   "confidence": "high"
+  },
+  {
+   "osm": 673021699,
+   "x": 594,
+   "z": 1328,
+   "storeys": 1,
+   "type": "house",
+   "front": "S",
+   "cladding": {
+    "main": {
+     "mat": "siding",
+     "col": "#e6e8e6"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f0f0ec"
+    }
+   },
+   "roof": {
+    "form": "low hip, grey",
+    "col": "#8a8c8b"
+   },
+   "windows": "picture window and black shutters",
+   "features": [
+    "wide brick chimney"
+   ],
+   "source": "KartaView 1279183/1545",
+   "imagery_date": "2018-08",
+   "confidence": "medium"
+  },
+  {
+   "osm": 673021684,
+   "x": 575,
+   "z": 1326,
+   "storeys": 1,
+   "type": "house",
+   "front": "S",
+   "cladding": {
+    "main": {
+     "mat": "siding",
+     "col": "#8a7362"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f0f0ec"
+    }
+   },
+   "roof": {
+    "form": "low hip, brown",
+    "col": "#5c4638"
+   },
+   "source": "KartaView 1279183/1545",
+   "imagery_date": "2018-08",
+   "confidence": "medium"
+  },
+  {
+   "osm": 332715339,
+   "x": 1148,
+   "z": 1336,
+   "name": "Woodside Terrace",
+   "storeys": 3,
+   "type": "apartments",
+   "height_m": 11,
+   "front": "S to Hillsborough Road",
+   "facades_seen": [
+    "S",
+    "E"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "clapboard",
+     "col": "#c3b190"
+    },
+    "trim": {
+     "mat": "clapboard",
+     "col": "#7e2a2d"
+    },
+    "base": {
+     "mat": "stone",
+     "col": "#5b4038"
+    }
+   },
+   "windows": "white, tall, with grids, 2 per room",
+   "roof": {
+    "form": "hip with a gable over each balcony stack, dark",
+    "col": "#474a50"
+   },
+   "features": [
+    "ground floor dark red, upper floors beige",
+    "four stacks of balconies with brown posts and white railings, dark red gable fields",
+    "close to the sidewalk"
+   ],
+   "source": "KartaView 1279183/1515",
+   "imagery_date": "2018-08",
+   "confidence": "high"
+  },
+  {
+   "osm": 332765113,
+   "x": 1117,
+   "z": 1421,
+   "name": "Petro-Canada",
+   "storeys": 1,
+   "type": "petrol station",
+   "height_m": 5.5,
+   "front": "N",
+   "cladding": {
+    "main": {
+     "mat": "panel",
+     "col": "#e3e3df"
+    },
+    "trim": {
+     "mat": "metal",
+     "col": "#c8262e"
+    }
+   },
+   "features": [
+    "white canopy with a rounded red edge, red and white columns",
+    "red price board at the W drive",
+    "yellow and white bar sign behind (WISE GUYS)"
+   ],
+   "roof": {
+    "form": "flat, low parapet",
+    "col": "#8b8984"
+   },
+   "source": "KartaView 1279149/366-368",
+   "imagery_date": "2018-08",
+   "confidence": "high"
+  },
+  {
+   "osm": 376025454,
+   "x": 1222,
+   "z": 1352,
+   "storeys": 2,
+   "type": "pair of split-entry flats",
+   "height_m": 6.5,
+   "front": "S to Hillsborough Road",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#c9ccc8"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#eeeeea"
+    }
+   },
+   "windows": "white picture window with grid and dark shutters upstairs, low wide one below",
+   "roof": {
+    "form": "gable, ridge across the street front, grey",
+    "col": "#5b5e63"
+   },
+   "features": [
+    "gabled porch on two white posts over a pair of doors, in the middle",
+    "paved forecourt for two cars"
+   ],
+   "note": "row of near-identical houses; the exact colour of each was not read, alternate pale grey, white and blue-grey",
+   "source": "KartaView 1279183/1502-1510",
+   "imagery_date": "2018-08",
+   "confidence": "medium"
+  },
+  {
+   "osm": 376025453,
+   "x": 1240,
+   "z": 1356,
+   "storeys": 2,
+   "type": "pair of split-entry flats",
+   "height_m": 6.5,
+   "front": "S to Hillsborough Road",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#e6e8e6"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#eeeeea"
+    }
+   },
+   "windows": "white picture window with grid and dark shutters upstairs, low wide one below",
+   "roof": {
+    "form": "gable, ridge across the street front, grey",
+    "col": "#5b5e63"
+   },
+   "features": [
+    "gabled porch on two white posts over a pair of doors, in the middle",
+    "paved forecourt for two cars"
+   ],
+   "note": "row of near-identical houses; the exact colour of each was not read, alternate pale grey, white and blue-grey",
+   "source": "KartaView 1279183/1502-1510",
+   "imagery_date": "2018-08",
+   "confidence": "medium"
+  },
+  {
+   "osm": 376025452,
+   "x": 1258,
+   "z": 1359,
+   "storeys": 2,
+   "type": "pair of split-entry flats",
+   "height_m": 6.5,
+   "front": "S to Hillsborough Road",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#b9c0c4"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#eeeeea"
+    }
+   },
+   "windows": "white picture window with grid and dark shutters upstairs, low wide one below",
+   "roof": {
+    "form": "gable, ridge across the street front, grey",
+    "col": "#5b5e63"
+   },
+   "features": [
+    "gabled porch on two white posts over a pair of doors, in the middle",
+    "paved forecourt for two cars"
+   ],
+   "note": "row of near-identical houses; the exact colour of each was not read, alternate pale grey, white and blue-grey",
+   "source": "KartaView 1279183/1502-1510",
+   "imagery_date": "2018-08",
+   "confidence": "medium"
+  },
+  {
+   "osm": 376025381,
+   "x": 1276,
+   "z": 1364,
+   "storeys": 2,
+   "type": "pair of split-entry flats",
+   "height_m": 6.5,
+   "front": "S to Hillsborough Road",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#c9ccc8"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#eeeeea"
+    }
+   },
+   "windows": "white picture window with grid and dark shutters upstairs, low wide one below",
+   "roof": {
+    "form": "gable, ridge across the street front, grey",
+    "col": "#5b5e63"
+   },
+   "features": [
+    "gabled porch on two white posts over a pair of doors, in the middle",
+    "paved forecourt for two cars"
+   ],
+   "note": "row of near-identical houses; the exact colour of each was not read, alternate pale grey, white and blue-grey",
+   "source": "KartaView 1279183/1502-1510",
+   "imagery_date": "2018-08",
+   "confidence": "high"
+  },
+  {
+   "osm": 376025380,
+   "x": 1295,
+   "z": 1369,
+   "storeys": 2,
+   "type": "pair of split-entry flats",
+   "height_m": 6.5,
+   "front": "S to Hillsborough Road",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#e6e8e6"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#eeeeea"
+    }
+   },
+   "windows": "white picture window with grid and dark shutters upstairs, low wide one below",
+   "roof": {
+    "form": "gable, ridge across the street front, grey",
+    "col": "#5b5e63"
+   },
+   "features": [
+    "gabled porch on two white posts over a pair of doors, in the middle",
+    "paved forecourt for two cars"
+   ],
+   "note": "row of near-identical houses; the exact colour of each was not read, alternate pale grey, white and blue-grey",
+   "source": "KartaView 1279183/1502-1510",
+   "imagery_date": "2018-08",
+   "confidence": "high"
+  },
+  {
+   "osm": 376025379,
+   "x": 1312,
+   "z": 1374,
+   "storeys": 2,
+   "type": "pair of split-entry flats",
+   "height_m": 6.5,
+   "front": "S to Hillsborough Road",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#b9c0c4"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#eeeeea"
+    }
+   },
+   "windows": "white picture window with grid and dark shutters upstairs, low wide one below",
+   "roof": {
+    "form": "gable, ridge across the street front, grey",
+    "col": "#5b5e63"
+   },
+   "features": [
+    "gabled porch on two white posts over a pair of doors, in the middle",
+    "paved forecourt for two cars"
+   ],
+   "note": "row of near-identical houses; the exact colour of each was not read, alternate pale grey, white and blue-grey",
+   "source": "KartaView 1279183/1502-1510",
+   "imagery_date": "2018-08",
+   "confidence": "medium"
+  },
+  {
+   "osm": 376025378,
+   "x": 1331,
+   "z": 1379,
+   "storeys": 2,
+   "type": "pair of split-entry flats",
+   "height_m": 6.5,
+   "front": "S to Hillsborough Road",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#c9ccc8"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#eeeeea"
+    }
+   },
+   "windows": "white picture window with grid and dark shutters upstairs, low wide one below",
+   "roof": {
+    "form": "gable, ridge across the street front, grey",
+    "col": "#5b5e63"
+   },
+   "features": [
+    "gabled porch on two white posts over a pair of doors, in the middle",
+    "paved forecourt for two cars"
+   ],
+   "note": "row of near-identical houses; the exact colour of each was not read, alternate pale grey, white and blue-grey",
+   "source": "KartaView 1279183/1502-1510",
+   "imagery_date": "2018-08",
+   "confidence": "medium"
+  },
+  {
+   "osm": 376025234,
+   "x": 1352,
+   "z": 1386,
+   "storeys": 2,
+   "type": "pair of split-entry flats",
+   "height_m": 6.5,
+   "front": "S to Hillsborough Road",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#e6e8e6"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#eeeeea"
+    }
+   },
+   "windows": "white picture window with grid and dark shutters upstairs, low wide one below",
+   "roof": {
+    "form": "gable, ridge across the street front, grey",
+    "col": "#5b5e63"
+   },
+   "features": [
+    "gabled porch on two white posts over a pair of doors, in the middle",
+    "paved forecourt for two cars"
+   ],
+   "note": "row of near-identical houses; the exact colour of each was not read, alternate pale grey, white and blue-grey",
+   "source": "KartaView 1279183/1502-1510",
+   "imagery_date": "2018-08",
+   "confidence": "medium"
+  },
+  {
+   "osm": 376025233,
+   "x": 1371,
+   "z": 1392,
+   "storeys": 2,
+   "type": "pair of split-entry flats",
+   "height_m": 6.5,
+   "front": "S to Hillsborough Road",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#b9c0c4"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#eeeeea"
+    }
+   },
+   "windows": "white picture window with grid and dark shutters upstairs, low wide one below",
+   "roof": {
+    "form": "gable, ridge across the street front, grey",
+    "col": "#5b5e63"
+   },
+   "features": [
+    "gabled porch on two white posts over a pair of doors, in the middle",
+    "paved forecourt for two cars"
+   ],
+   "note": "row of near-identical houses; the exact colour of each was not read, alternate pale grey, white and blue-grey",
+   "source": "KartaView 1279183/1502-1510",
+   "imagery_date": "2018-08",
+   "confidence": "medium"
+  },
+  {
+   "osm": 376025232,
+   "x": 1389,
+   "z": 1398,
+   "storeys": 2,
+   "type": "pair of split-entry flats",
+   "height_m": 6.5,
+   "front": "S to Hillsborough Road",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#c9ccc8"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#eeeeea"
+    }
+   },
+   "windows": "white picture window with grid and dark shutters upstairs, low wide one below",
+   "roof": {
+    "form": "gable, ridge across the street front, grey",
+    "col": "#5b5e63"
+   },
+   "features": [
+    "gabled porch on two white posts over a pair of doors, in the middle",
+    "paved forecourt for two cars"
+   ],
+   "note": "row of near-identical houses; the exact colour of each was not read, alternate pale grey, white and blue-grey",
+   "source": "KartaView 1279183/1502-1510",
+   "imagery_date": "2018-08",
+   "confidence": "medium"
+  },
+  {
+   "osm": 376025231,
+   "x": 1406,
+   "z": 1406,
+   "storeys": 2,
+   "type": "pair of split-entry flats",
+   "height_m": 6.5,
+   "front": "S to Hillsborough Road",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#e6e8e6"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#eeeeea"
+    }
+   },
+   "windows": "white picture window with grid and dark shutters upstairs, low wide one below",
+   "roof": {
+    "form": "gable, ridge across the street front, grey",
+    "col": "#5b5e63"
+   },
+   "features": [
+    "gabled porch on two white posts over a pair of doors, in the middle",
+    "paved forecourt for two cars"
+   ],
+   "note": "row of near-identical houses; the exact colour of each was not read, alternate pale grey, white and blue-grey",
+   "source": "KartaView 1279183/1502-1510",
+   "imagery_date": "2018-08",
+   "confidence": "medium"
+  },
+  {
+   "osm": 376025079,
+   "x": 1424,
+   "z": 1411,
+   "storeys": 2,
+   "type": "pair of split-entry flats",
+   "height_m": 6.5,
+   "front": "S to Hillsborough Road",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#b9c0c4"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#eeeeea"
+    }
+   },
+   "windows": "white picture window with grid and dark shutters upstairs, low wide one below",
+   "roof": {
+    "form": "gable, ridge across the street front, grey",
+    "col": "#5b5e63"
+   },
+   "features": [
+    "gabled porch on two white posts over a pair of doors, in the middle",
+    "paved forecourt for two cars"
+   ],
+   "note": "row of near-identical houses; the exact colour of each was not read, alternate pale grey, white and blue-grey",
+   "source": "KartaView 1279183/1502-1510",
+   "imagery_date": "2018-08",
+   "confidence": "medium"
+  },
+  {
+   "osm": 376025078,
+   "x": 1442,
+   "z": 1416,
+   "storeys": 2,
+   "type": "pair of split-entry flats",
+   "height_m": 6.5,
+   "front": "S to Hillsborough Road",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#c9ccc8"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#eeeeea"
+    }
+   },
+   "windows": "white picture window with grid and dark shutters upstairs, low wide one below",
+   "roof": {
+    "form": "gable, ridge across the street front, grey",
+    "col": "#5b5e63"
+   },
+   "features": [
+    "gabled porch on two white posts over a pair of doors, in the middle",
+    "paved forecourt for two cars"
+   ],
+   "note": "row of near-identical houses; the exact colour of each was not read, alternate pale grey, white and blue-grey",
+   "source": "KartaView 1279183/1502-1510",
+   "imagery_date": "2018-08",
+   "confidence": "medium"
+  },
+  {
+   "osm": 376025077,
+   "x": 1460,
+   "z": 1421,
+   "storeys": 2,
+   "type": "pair of split-entry flats",
+   "height_m": 6.5,
+   "front": "S to Hillsborough Road",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#e6e8e6"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#eeeeea"
+    }
+   },
+   "windows": "white picture window with grid and dark shutters upstairs, low wide one below",
+   "roof": {
+    "form": "gable, ridge across the street front, grey",
+    "col": "#5b5e63"
+   },
+   "features": [
+    "gabled porch on two white posts over a pair of doors, in the middle",
+    "paved forecourt for two cars"
+   ],
+   "note": "row of near-identical houses; the exact colour of each was not read, alternate pale grey, white and blue-grey",
+   "source": "KartaView 1279183/1502-1510",
+   "imagery_date": "2018-08",
+   "confidence": "high"
+  },
+  {
+   "osm": 376911208,
+   "x": 1524,
+   "z": 1431,
+   "storeys": 2,
+   "type": "house",
+   "front": "S",
+   "cladding": {
+    "main": {
+     "mat": "siding",
+     "col": "#cbbd9b"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f0f0ec"
+    }
+   },
+   "roof": {
+    "form": "hip, brown",
+    "col": "#7a5b48"
+   },
+   "features": [
+    "two-storey verandah with white posts"
+   ],
+   "source": "KartaView 1279183/1498",
+   "imagery_date": "2018-08",
+   "confidence": "medium"
+  },
+  {
+   "osm": 376911233,
+   "x": 1550,
+   "z": 1447,
+   "storeys": 2,
+   "type": "house",
+   "front": "S",
+   "cladding": {
+    "main": {
+     "mat": "clapboard",
+     "col": "#6b7366"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f0f0ec"
+    }
+   },
+   "roof": {
+    "form": "gable 45 degrees, end to the road, dark",
+    "col": "#3c4043"
+   },
+   "windows": "white sashes, two in the gable",
+   "features": [
+    "porch round two sides: brown shingle roof, white turned posts and railings",
+    "red brick chimney",
+    "best old house of the road"
+   ],
+   "source": "KartaView 1279183/1498",
+   "imagery_date": "2018-08",
+   "confidence": "high"
+  },
+  {
+   "osm": 376911225,
+   "x": 1713,
+   "z": 1538,
+   "storeys": 2,
+   "type": "house",
+   "front": "S",
+   "cladding": {
+    "main": {
+     "mat": "clapboard",
+     "col": "#ece8d8"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f0f0ec"
+    }
+   },
+   "roof": {
+    "form": "gable, ridge along the road, grey",
+    "col": "#77746e"
+   },
+   "windows": "pairs with grids",
+   "features": [
+    "porch roof along the front",
+    "white garage on the E side"
+   ],
+   "source": "KartaView 1279183/1490",
+   "imagery_date": "2018-08",
+   "confidence": "high"
+  },
+  {
+   "osm": 376911226,
+   "x": 1696,
+   "z": 1527,
+   "storeys": 1,
+   "type": "house",
+   "front": "S",
+   "cladding": {
+    "main": {
+     "mat": "siding",
+     "col": "#dcc6a0"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f0f0ec"
+    }
+   },
+   "roof": {
+    "form": "gable, brown",
+    "col": "#6b584a"
+   },
+   "features": [
+    "big brick chimney on the front"
+   ],
+   "source": "KartaView 1279183/1490",
+   "imagery_date": "2018-08",
+   "confidence": "medium"
+  },
+  {
+   "osm": 376911222,
+   "x": 1762,
+   "z": 1567,
+   "storeys": 1,
+   "type": "house",
+   "front": "S",
+   "cladding": {
+    "main": {
+     "mat": "siding",
+     "col": "#9da2a0"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f0f0ec"
+    }
+   },
+   "roof": {
+    "form": "gables, L-shaped, dark",
+    "col": "#5a4f4a"
+   },
+   "features": [
+    "corner of Riverlea Drive, amber pedestrian signal in front"
+   ],
+   "source": "KartaView 1279183/1486",
+   "imagery_date": "2018-08",
+   "confidence": "medium"
+  },
+  {
+   "osm": 376911221,
+   "x": 1773,
+   "z": 1531,
+   "storeys": 1,
+   "type": "house",
+   "front": "S",
+   "cladding": {
+    "main": {
+     "mat": "siding",
+     "col": "#e6e8e4"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f0f0ec"
+    }
+   },
+   "roof": {
+    "form": "low hip",
+    "col": "#6b6e6c"
+   },
+   "source": "KartaView 1279183/1486",
+   "imagery_date": "2018-08",
+   "confidence": "medium"
+  },
+  {
+   "osm": 376912811,
+   "x": 1800,
+   "z": 1598,
+   "storeys": 1,
+   "type": "house",
+   "front": "S",
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#b08a68"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f0f0ec"
+    }
+   },
+   "roof": {
+    "form": "low hip, grey",
+    "col": "#77756f"
+   },
+   "features": [
+    "orange lilies along the front"
+   ],
+   "source": "KartaView 1279183/1486",
+   "imagery_date": "2018-08",
+   "confidence": "medium"
+  },
+  {
+   "osm": 332972652,
+   "x": 1854,
+   "z": 1632,
+   "name": "Terry's Bake Shop",
+   "storeys": 1,
+   "type": "bakery",
+   "height_m": 5,
+   "front": "SW",
+   "facades_seen": [
+    "S",
+    "W"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "stucco",
+     "col": "#e3dcc9"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#efeee8"
+    }
+   },
+   "windows": "two shop windows, red and white blinds",
+   "roof": {
+    "form": "low hip with a small front gable, brown-grey",
+    "col": "#7d6a58"
+   },
+   "features": [
+    "white bistro chairs in front",
+    "open paved forecourt, red mail box at the road"
+   ],
+   "source": "KartaView 1279183/1482",
+   "imagery_date": "2018-08",
+   "confidence": "high"
+  },
+  {
+   "osm": 376912815,
+   "x": 1834,
+   "z": 1616,
+   "storeys": 2,
+   "type": "house",
+   "front": "S",
+   "cladding": {
+    "main": {
+     "mat": "siding",
+     "col": "#c5cbcf"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f0f0ec"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#6b6d70"
+   },
+   "source": "KartaView 1279183/1482",
+   "imagery_date": "2018-08",
+   "confidence": "medium"
+  },
+  {
+   "osm": 332972834,
+   "x": 1942,
+   "z": 1710,
+   "name": "Terris Refrigeration",
+   "storeys": 1,
+   "type": "workshop",
+   "height_m": 5,
+   "front": "SW",
+   "cladding": {
+    "main": {
+     "mat": "siding",
+     "col": "#a8aba4"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#eeeeea"
+    }
+   },
+   "features": [
+    "sign on a dark post at the drive, black board over a white letter board",
+    "mostly hidden by trees"
+   ],
+   "roof": {
+    "form": "flat, low parapet",
+    "col": "#8b8984"
+   },
+   "source": "KartaView 1279183/1478",
+   "imagery_date": "2018-08",
+   "confidence": "low"
+  },
+  {
+   "osm": 672764444,
+   "x": 1989,
+   "z": 1756,
+   "storeys": 1,
+   "type": "house",
+   "front": "SW",
+   "cladding": {
+    "main": {
+     "mat": "siding",
+     "col": "#eceeec"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f0f0ec"
+    }
+   },
+   "roof": {
+    "form": "gable, grey",
+    "col": "#6d6f72"
+   },
+   "windows": "bow window with grid",
+   "features": [
+    "white picket fence at the E side"
+   ],
+   "source": "KartaView 1279183/1474",
+   "imagery_date": "2018-08",
+   "confidence": "medium"
+  },
+  {
+   "osm": 672764544,
+   "x": 2129,
+   "z": 1887,
+   "storeys": 1,
+   "type": "house",
+   "front": "SW",
+   "cladding": {
+    "main": {
+     "mat": "siding",
+     "col": "#edefec"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f0f0ec"
+    }
+   },
+   "roof": {
+    "form": "gable, dark grey",
+    "col": "#5a5d61"
+   },
+   "features": [
+    "red brick chimney 1.8 m wide on the front",
+    "white garage with a gable E of it"
+   ],
+   "source": "KartaView 1279183/1465",
+   "imagery_date": "2018-08",
+   "confidence": "high"
+  },
+  {
+   "osm": 672764658,
+   "x": 2209,
+   "z": 1952,
+   "storeys": 1,
+   "type": "house",
+   "front": "SW",
+   "cladding": {
+    "main": {
+     "mat": "shingle",
+     "col": "#66705f"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f0f0ec"
+    }
+   },
+   "roof": {
+    "form": "gable, brown",
+    "col": "#8a6b52"
+   },
+   "features": [
+    "1 1/2 storeys, white-framed gable windows, half hidden by a maple"
+   ],
+   "source": "KartaView 1279183/1460",
+   "imagery_date": "2018-08",
+   "confidence": "medium"
+  },
+  {
+   "osm": 672764738,
+   "x": 2295,
+   "z": 2042,
+   "storeys": 1,
+   "type": "house",
+   "front": "SW",
+   "cladding": {
+    "main": {
+     "mat": "siding",
+     "col": "#e9ebea"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f0f0ec"
+    }
+   },
+   "roof": {
+    "form": "hip, pale grey",
+    "col": "#a3a5a4"
+   },
+   "features": [
+    "two spruces and a maple in front"
+   ],
+   "source": "KartaView 1279183/1455",
+   "imagery_date": "2018-08",
+   "confidence": "medium"
+  },
+  {
+   "osm": 672764992,
+   "x": 2246,
+   "z": 1993,
+   "storeys": 1,
+   "type": "house",
+   "front": "SW",
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#8c5a44"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f0f0ec"
+    }
+   },
+   "roof": {
+    "form": "hip, red-brown",
+    "col": "#8a4b38"
+   },
+   "source": "KartaView 1279183/1455",
+   "imagery_date": "2018-08",
+   "confidence": "medium"
+  },
+  {
+   "osm": 672764568,
+   "x": 2342,
+   "z": 2085,
+   "storeys": 2,
+   "type": "house",
+   "front": "SW",
+   "cladding": {
+    "main": {
+     "mat": "clapboard",
+     "col": "#2f4358"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f0f0ec"
+    }
+   },
+   "roof": {
+    "form": "gable, dark",
+    "col": "#3a3c42"
+   },
+   "windows": "white sashes",
+   "features": [
+    "small white gabled porch"
+   ],
+   "source": "KartaView 1279183/1450",
+   "imagery_date": "2018-08",
+   "confidence": "high"
+  },
+  {
+   "osm": 672764889,
+   "x": 2320,
+   "z": 2061,
+   "storeys": 1,
+   "type": "house",
+   "front": "SW",
+   "cladding": {
+    "main": {
+     "mat": "clapboard",
+     "col": "#ddd9b8"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f0f0ec"
+    }
+   },
+   "roof": {
+    "form": "gable with dormer",
+    "col": "#7b7a6e"
+   },
+   "features": [
+    "1 1/2 storeys, dark green shutters"
+   ],
+   "source": "KartaView 1279183/1450",
+   "imagery_date": "2018-08",
+   "confidence": "medium"
+  },
+  {
+   "osm": 672764504,
+   "x": 2355,
+   "z": 2106,
+   "storeys": 2,
+   "type": "house",
+   "front": "SW",
+   "cladding": {
+    "main": {
+     "mat": "clapboard",
+     "col": "#a2574a"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f0f0ec"
+    }
+   },
+   "roof": {
+    "form": "gable, end to the road",
+    "col": "#8b8a86"
+   },
+   "windows": "tall pairs, white",
+   "source": "KartaView 1279183/1450",
+   "imagery_date": "2018-08",
+   "confidence": "medium"
+  },
+  {
+   "osm": 672764723,
+   "x": 2529,
+   "z": 2272,
+   "storeys": 2,
+   "type": "house",
+   "front": "SW",
+   "cladding": {
+    "main": {
+     "mat": "shingle",
+     "col": "#dcd8b4"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f0f0ec"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#7a7568"
+   },
+   "features": [
+    "garage in the ground floor"
+   ],
+   "source": "KartaView 1279183/1440",
+   "imagery_date": "2018-08",
+   "confidence": "medium"
+  },
+  {
+   "osm": 672765000,
+   "x": 2856,
+   "z": 2597,
+   "storeys": 1,
+   "type": "house",
+   "front": "SW",
+   "cladding": {
+    "main": {
+     "mat": "siding",
+     "col": "#eceeed"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f0f0ec"
+    }
+   },
+   "roof": {
+    "form": "flat",
+    "col": "#c9c9c6"
+   },
+   "features": [
+    "long white mobile home with a small gabled front room"
+   ],
+   "source": "KartaView 1279183/1420",
+   "imagery_date": "2018-08",
+   "confidence": "medium"
+  },
+  {
+   "osm": 672764497,
+   "x": 2921,
+   "z": 2664,
+   "storeys": 1,
+   "type": "house",
+   "front": "SW",
+   "cladding": {
+    "main": {
+     "mat": "clapboard",
+     "col": "#e9e8e2"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f0f0ec"
+    }
+   },
+   "roof": {
+    "form": "gable 45 degrees, front dormer gable, grey",
+    "col": "#7c7f84"
+   },
+   "features": [
+    "1 1/2 storeys, small hood over the door",
+    "row of narrow cedars"
+   ],
+   "source": "KartaView 1279183/1415",
+   "imagery_date": "2018-08",
+   "confidence": "high"
+  },
+  {
+   "osm": 672764626,
+   "x": 1811,
+   "z": 1695,
+   "storeys": 2,
+   "type": "house",
+   "front": "NE",
+   "cladding": {
+    "main": {
+     "mat": "clapboard",
+     "col": "#9b3c33"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f0f0ec"
+    }
+   },
+   "roof": {
+    "form": "gable, end to the road",
+    "col": "#5a4e48"
+   },
+   "windows": "one white window in the gable",
+   "source": "KartaView 1279149/386",
+   "imagery_date": "2018-08",
+   "confidence": "medium"
+  },
+  {
+   "osm": 672765011,
+   "x": 1884,
+   "z": 1769,
+   "storeys": 2,
+   "type": "house",
+   "front": "NE",
+   "cladding": {
+    "main": {
+     "mat": "siding",
+     "col": "#8d949b"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f0f0ec"
+    }
+   },
+   "roof": {
+    "form": "gables, dark",
+    "col": "#4d5157"
+   },
+   "windows": "white pairs",
+   "features": [
+    "double garage with a front gable at the W side",
+    "porch with white posts",
+    "house of about 2000, 50 m back from the road"
+   ],
+   "source": "KartaView 1279149/388",
+   "imagery_date": "2018-08",
+   "confidence": "high"
+  },
+  {
+   "osm": 672764962,
+   "x": 1914,
+   "z": 1793,
+   "storeys": 1,
+   "type": "house",
+   "front": "NE",
+   "cladding": {
+    "main": {
+     "mat": "siding",
+     "col": "#e3ddcd"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f0f0ec"
+    }
+   },
+   "roof": {
+    "form": "gable, brown-grey",
+    "col": "#8a7d70"
+   },
+   "source": "KartaView 1279149/388",
+   "imagery_date": "2018-08",
+   "confidence": "medium"
+  },
+  {
+   "osm": 672764652,
+   "x": 1940,
+   "z": 1821,
+   "storeys": 2,
+   "type": "house",
+   "front": "NE",
+   "cladding": {
+    "main": {
+     "mat": "siding",
+     "col": "#e9ebeb"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f0f0ec"
+    }
+   },
+   "roof": {
+    "form": "cross gables, dark",
+    "col": "#4a4d52"
+   },
+   "windows": "white with black shutters",
+   "features": [
+    "garage wing towards the road"
+   ],
+   "source": "KartaView 1279149/390",
+   "imagery_date": "2018-08",
+   "confidence": "high"
+  },
+  {
+   "osm": 672764857,
+   "x": 2050,
+   "z": 1890,
+   "storeys": 1,
+   "type": "house",
+   "front": "NE",
+   "cladding": {
+    "main": {
+     "mat": "siding",
+     "col": "#c9c3b2"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f0f0ec"
+    }
+   },
+   "roof": {
+    "form": "gable, ridge along the road, brown-grey",
+    "col": "#6d6259"
+   },
+   "features": [
+    "front gable at the W end faced with grey-brown stone",
+    "porch with white posts",
+    "garage at the E end"
+   ],
+   "source": "KartaView 1279149/393",
+   "imagery_date": "2018-08",
+   "confidence": "high"
+  },
+  {
+   "osm": 672765054,
+   "x": 2031,
+   "z": 1908,
+   "storeys": 1,
+   "type": "house",
+   "front": "NE",
+   "cladding": {
+    "main": {
+     "mat": "siding",
+     "col": "#8f9a88"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f0f0ec"
+    }
+   },
+   "roof": {
+    "form": "gable, grey-green",
+    "col": "#7a7d72"
+   },
+   "source": "KartaView 1279149/393",
+   "imagery_date": "2018-08",
+   "confidence": "medium"
+  },
+  {
+   "osm": 672764500,
+   "x": 2128,
+   "z": 1994,
+   "storeys": 2,
+   "type": "house",
+   "front": "NE",
+   "cladding": {
+    "main": {
+     "mat": "siding",
+     "col": "#aaa698"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f0f0ec"
+    }
+   },
+   "roof": {
+    "form": "steep gables and hips, brown",
+    "col": "#7a5c4c"
+   },
+   "windows": "tall round-topped window over the door",
+   "features": [
+    "garage wing W"
+   ],
+   "source": "KartaView 1279149/396",
+   "imagery_date": "2018-08",
+   "confidence": "high"
+  },
+  {
+   "osm": 672764561,
+   "x": 2098,
+   "z": 1970,
+   "storeys": 1,
+   "type": "house",
+   "front": "NE",
+   "cladding": {
+    "main": {
+     "mat": "siding",
+     "col": "#7f8a90"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f0f0ec"
+    }
+   },
+   "roof": {
+    "form": "big gable to the road, dark",
+    "col": "#4a4e54"
+   },
+   "features": [
+    "porch with white columns across the front"
+   ],
+   "source": "KartaView 1279149/396",
+   "imagery_date": "2018-08",
+   "confidence": "medium"
+  },
+  {
+   "osm": 672764691,
+   "x": 2294,
+   "z": 2123,
+   "storeys": 2,
+   "type": "house",
+   "front": "NE",
+   "cladding": {
+    "main": {
+     "mat": "clapboard",
+     "col": "#dcb964"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f0f0ec"
+    }
+   },
+   "roof": {
+    "form": "cross gables",
+    "col": "#6d655c"
+   },
+   "windows": "white",
+   "features": [
+    "small glazed porch to the road"
+   ],
+   "source": "KartaView 1279149/402",
+   "imagery_date": "2018-08",
+   "confidence": "high"
+  },
+  {
+   "osm": 672764641,
+   "x": 2313,
+   "z": 2165,
+   "storeys": 1,
+   "type": "house",
+   "front": "NE",
+   "cladding": {
+    "main": {
+     "mat": "siding",
+     "col": "#e6e6de"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f0f0ec"
+    }
+   },
+   "roof": {
+    "form": "gable, brown",
+    "col": "#6b5a4e"
+   },
+   "features": [
+    "porch with white columns, clipped cone cedars"
+   ],
+   "source": "KartaView 1279149/402",
+   "imagery_date": "2018-08",
+   "confidence": "medium"
+  },
+  {
+   "osm": 672764603,
+   "x": 2392,
+   "z": 2222,
+   "storeys": 2,
+   "type": "house",
+   "front": "NE",
+   "cladding": {
+    "main": {
+     "mat": "siding",
+     "col": "#c9c8c2"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f0f0ec"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#6b6d6e"
+   },
+   "note": "mostly hidden by a very big maple",
+   "source": "KartaView 1279149/405",
+   "imagery_date": "2018-08",
+   "confidence": "medium"
+  },
+  {
+   "osm": 672764590,
+   "x": 2640,
+   "z": 2464,
+   "storeys": 2,
+   "type": "house",
+   "front": "NE",
+   "cladding": {
+    "main": {
+     "mat": "clapboard",
+     "col": "#eceeec"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f0f0ec"
+    }
+   },
+   "roof": {
+    "form": "steep gable with a cross gable, black, red chimney",
+    "col": "#33383f"
+   },
+   "windows": "white pairs",
+   "features": [
+    "low glazed porch to the road"
+   ],
+   "source": "KartaView 1279149/414",
+   "imagery_date": "2018-08",
+   "confidence": "high"
+  },
+  {
+   "osm": 672764503,
+   "x": 2667,
+   "z": 2488,
+   "storeys": 1,
+   "type": "house",
+   "front": "NE",
+   "cladding": {
+    "main": {
+     "mat": "siding",
+     "col": "#8c929a"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f0f0ec"
+    }
+   },
+   "roof": {
+    "form": "gable, dark",
+    "col": "#4c4f55"
+   },
+   "features": [
+    "small shop sign on the lawn"
+   ],
+   "source": "KartaView 1279149/414",
+   "imagery_date": "2018-08",
+   "confidence": "medium"
+  },
+  {
+   "osm": 674007438,
+   "x": -2272,
+   "z": 2851,
+   "storeys": 4,
+   "type": "apartments",
+   "height_m": 12,
+   "front": "E, behind the first row of houses on Buckingham Avenue",
+   "facades_seen": [
+    "E",
+    "S"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "siding",
+     "col": "#c9cdca"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#eeeeea"
+    }
+   },
+   "windows": "white pairs with dark glass",
+   "roof": {
+    "form": "hip and gables, dark",
+    "col": "#3f4245"
+   },
+   "features": [
+    "white corner balconies"
+   ],
+   "source": "KartaView 117533/114-117",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 674007965,
+   "x": -2200,
+   "z": 2906,
+   "storeys": 1,
+   "type": "house",
+   "front": "W",
+   "cladding": {
+    "main": {
+     "mat": "shingle",
+     "col": "#8fb0c8"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f0f0ec"
+    }
+   },
+   "roof": {
+    "form": "hip, grey",
+    "col": "#6d6f72"
+   },
+   "features": [
+    "bright sky-blue bungalow at the top of the slope"
+   ],
+   "source": "KartaView 117533/117",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 674007415,
+   "x": -2186,
+   "z": 2962,
+   "storeys": 2,
+   "type": "house",
+   "front": "W",
+   "cladding": {
+    "main": {
+     "mat": "siding",
+     "col": "#e2ddae"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f0f0ec"
+    }
+   },
+   "roof": {
+    "form": "low gable, brown",
+    "col": "#6a5c50"
+   },
+   "windows": "dark-framed sashes with black shutters",
+   "note": "two-storey terraces of 1970s town houses, end walls blind; the next group behind is pale blue-grey",
+   "source": "KartaView 117533/114",
+   "imagery_date": "2017-04",
+   "confidence": "medium"
+  },
+  {
+   "osm": 674007537,
+   "x": -2180,
+   "z": 2979,
+   "storeys": 2,
+   "type": "house",
+   "front": "W",
+   "cladding": {
+    "main": {
+     "mat": "siding",
+     "col": "#e2ddae"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f0f0ec"
+    }
+   },
+   "roof": {
+    "form": "low gable, brown",
+    "col": "#6a5c50"
+   },
+   "windows": "dark-framed sashes with black shutters",
+   "note": "two-storey terraces of 1970s town houses, end walls blind; the next group behind is pale blue-grey",
+   "source": "KartaView 117533/114",
+   "imagery_date": "2017-04",
+   "confidence": "medium"
+  },
+  {
+   "osm": 674007821,
+   "x": -2189,
+   "z": 2939,
+   "storeys": 2,
+   "type": "house",
+   "front": "W",
+   "cladding": {
+    "main": {
+     "mat": "siding",
+     "col": "#e2ddae"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f0f0ec"
+    }
+   },
+   "roof": {
+    "form": "low gable, brown",
+    "col": "#6a5c50"
+   },
+   "windows": "dark-framed sashes with black shutters",
+   "note": "two-storey terraces of 1970s town houses, end walls blind; the next group behind is pale blue-grey",
+   "source": "KartaView 117533/114",
+   "imagery_date": "2017-04",
+   "confidence": "medium"
+  },
+  {
+   "osm": 674004588,
+   "x": -1903,
+   "z": 3936,
+   "storeys": 1,
+   "type": "house",
+   "front": "S",
+   "cladding": {
+    "main": {
+     "mat": "siding",
+     "col": "#a7ada8"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f0f0ec"
+    }
+   },
+   "roof": {
+    "form": "hip with a small front gable, brown",
+    "col": "#75614f"
+   },
+   "features": [
+    "corner of Buckingham Avenue; wooden deck"
+   ],
+   "source": "KartaView 117533/80; KartaView 121595/332",
+   "imagery_date": "2017-04",
+   "confidence": "medium"
+  },
+  {
+   "osm": 674004650,
+   "x": -2066,
+   "z": 3353,
+   "storeys": 1,
+   "type": "house",
+   "front": "W",
+   "cladding": {
+    "main": {
+     "mat": "siding",
+     "col": "#e8eae6"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f0f0ec"
+    }
+   },
+   "roof": {
+    "form": "low hip",
+    "col": "#8a8b88"
+   },
+   "features": [
+    "brown stone panel beside the window"
+   ],
+   "source": "KartaView 117533/103",
+   "imagery_date": "2017-04",
+   "confidence": "medium"
+  },
+  {
+   "osm": 674007610,
+   "x": -2101,
+   "z": 3235,
+   "storeys": 1,
+   "type": "house",
+   "front": "W",
+   "cladding": {
+    "main": {
+     "mat": "siding",
+     "col": "#d8d5c9"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f0f0ec"
+    }
+   },
+   "roof": {
+    "form": "low hip, red-brown",
+    "col": "#6e4f45"
+   },
+   "features": [
+    "open carport with white posts"
+   ],
+   "source": "KartaView 117533/107",
+   "imagery_date": "2017-04",
+   "confidence": "low"
+  },
+  {
+   "osm": 643178503,
+   "x": -1584,
+   "z": 4792,
+   "storeys": 1,
+   "type": "house",
+   "front": "W",
+   "cladding": {
+    "main": {
+     "mat": "siding",
+     "col": "#b9b3a2"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f0f0ec"
+    }
+   },
+   "roof": {
+    "form": "gable, brown-grey",
+    "col": "#6b655d"
+   },
+   "features": [
+    "split entry, big maple in front"
+   ],
+   "source": "KartaView 69650/41",
+   "imagery_date": "2017-04",
+   "confidence": "high"
+  },
+  {
+   "osm": 627254519,
+   "x": -2088,
+   "z": 5236,
+   "storeys": 1,
+   "type": "house",
+   "front": "NW",
+   "cladding": {
+    "main": {
+     "mat": "clapboard",
+     "col": "#a23a32"
+    },
+    "trim": {
+     "mat": "vinyl",
+     "col": "#f0f0ec"
+    }
+   },
+   "roof": {
+    "form": "gable, black",
+    "col": "#2f3134"
+   },
+   "windows": "white picture windows",
+   "features": [
+    "white corner boards, bungalow at the E end of Callowhill Road"
+   ],
+   "source": "KartaView 467354/198",
+   "imagery_date": "2017-06",
+   "confidence": "high"
+  },
+  {
+   "osm": 1433895340,
+   "x": 1440,
+   "z": 2707,
+   "storeys": 1,
+   "type": "recreation complex, under construction",
+   "height_m": 11,
+   "name": "Riverview Recreation Complex",
+   "front": "W (271) to its car park and Runneymeade Road",
+   "facades_seen": [
+    "from above, W in the drawing"
+   ],
+   "cladding": {
+    "main": {
+     "mat": "vertical wood boards",
+     "col": "#8a7b6c"
+    },
+    "trim": {
+     "mat": "metal",
+     "col": "#ecece8"
+    }
+   },
+   "windows": "not read",
+   "massing": "cluster of flat-roofed boxes 8 m and 11 m high; swimming pool in the N, field house in the SE; over the W entrance the parapet slopes in one line like a wedge",
+   "roof": {
+    "form": "flat",
+    "col": "#8b8984"
+   },
+   "features": [
+    "white letters RIVERVIEW RECREATION COMPLEX at the W entrance",
+    "car park for 228 cars between the building and Runneymeade Road"
+   ],
+   "note": "footprint taken as this building because it stands where the plan puts it; cladding is the planned one, the finished building was not seen; the town says it opens in 2027",
+   "source": "skyscraperpage.com thread \"[Moncton] Riverview Developments\", aerial picture 2026-06 and architect's drawings (Acre)",
+   "imagery_date": "2026-06; drawing",
+   "confidence": "medium"
+  }
+ ],
+ "street": {
+  "general": {
+   "lamp_kinds": [
+    "TOWN LAMP: dark blue-green post about 6 m with cast base, bell lantern on a short arm, banner: Coverdale Road x -1950..-1235, both sides, every 40-50 m",
+    "HOOK LAMP: dark green pipe about 5 m, bent over at the top, bell shade: Coverdale Road x -3230..-2690, both sides, and the N end of Trites Road",
+    "BLACK LAMP: black post about 9 m, scroll arm, drop-shaped lantern; ONE arm on Findlay Boulevard S of Whitepine, at crossings and on the bridge; TWO arms (Y) along Gunningsville Boulevard",
+    "WOOD LAMP: brown wooden pole with cross-arm, wires and transformers, cobra lamp on a short arm"
+   ],
+   "signals": "grey posts with a twin-tube truss arm, amber-yellow heads; pedestrian crossings have amber heads over the road",
+   "house_shares_side_streets": {
+    "what": "1970s streets off Trites Road and Coverdale Road",
+    "counted": 15,
+    "colours": "white 7, beige 3, grey 2, blue 2, green 1",
+    "types": "bungalows and split entries",
+    "roof": "low gables",
+    "chimney": "brick",
+    "trees": "big maples, no road lines, kerb"
+   },
+   "mapillary": "nothing at all in Riverview"
+  },
+  "Coverdale Road": {
+   "confidence": "high E of x -3230; W of it not seen, except the former church 656361629 (owner's listing photo)",
+   "source": "KartaView 1279149, 1279183 (2018-08), 535897 (2017-08), 1324945 (2019-01), 107556 (2017-04), 166913 (2017-05), 121595 (2017-04)",
+   "cross_section": [
+    {
+     "x": "-420..-1200",
+     "lanes": "2 + 2, yellow centre line, white dashes, white edge line; kerbs; 50 km/h",
+     "N": "no sidewalk; lawn 8-10 m, then the riverfront trail, boulders, river; Scots pines and spruces in rows",
+     "S": "concrete sidewalk directly at the kerb; grass and wooded bank x -1000..-650",
+     "poles": "S side: brown wooden pole with cross-arm, wires and transformers, cobra lamp on a short arm; N side x -830..40: some wooden poles with hanging flower baskets"
+    },
+    {
+     "x": "-1200..-1950",
+     "lanes": "2 + 2 with a middle left-turn lane, yellow double lines and hatching",
+     "N": "sidewalk at the kerb from x -1235 W",
+     "S": "sidewalk at the kerb, then lawn",
+     "poles": "town lamps in the lawns on both sides; maples in the lawns"
+    },
+    {
+     "x": "-1950..-2160",
+     "what": "overpass over Findlay Boulevard, see there; concrete end blocks, steel tube rails; blue DOWNTOWN sign with an orange arrow on the S side at x -2120"
+    },
+    {
+     "x": "-2160..-2480",
+     "lanes": "2 + 2 + left-turn lane, bicycle symbols in the W-bound outer lane",
+     "N": "sidewalk; shorter wooden poles with cobra lamps",
+     "S": "sidewalk; main line of big wooden poles with transformers"
+    },
+    {
+     "x": "-2480..-3230",
+     "lanes": "W-bound 1 lane with bicycle lane, centre left-turn lane, E-bound 2",
+     "N": "sidewalk; smaller poles with cobra lamps, hook lamps from x -2690",
+     "S": "sidewalk; main pole line; hook lamps from x -2690; row of trees on a bank in front of the mall"
+    },
+    {
+     "x": "-3230..-9400",
+     "lanes": "not seen",
+     "advice": "No open street picture exists (KartaView and Mapillary searched along its whole length, Dec 2026). Keep the map data; do not invent landmarks. The map has 152 footprints within 45 m of the road: keep them as plain houses."
+    }
+   ],
+   "signals_x": {
+    "Pine Glen Road": -1235,
+    "Blythwood Avenue / Superstore": -1815,
+    "Buckingham Avenue": -2214,
+    "Biggs Drive": -2970,
+    "Gunningsville Boulevard": -390
+   },
+   "amber_pedestrian_signals_x": [
+    -1525,
+    -1690,
+    -2615,
+    -3200
+   ],
+   "overhead_signs": [
+    {
+     "at_x": -2090,
+     "type": "grey lattice beam on the overpass",
+     "faces": "W",
+     "panels_left_to_right": [
+      "114 SOUTH SUD / Riverview / Fundy (blue strip) / arrow down",
+      "TO VERS 106 15 and Trans-Canada shield / Moncton / arrow up-right"
+     ],
+     "conf": "high, re-read"
+    },
+    {
+     "at_x": -1890,
+     "type": "same",
+     "faces": "E",
+     "panels": [
+      "Moncton, arrow",
+      "112 Salisbury, arrow down",
+      "Boul Findlay Blvd, arrow left, 250 m"
+     ],
+     "conf": "medium"
+    },
+    {
+     "at_x": -860,
+     "type": "same",
+     "faces": "W",
+     "panels": [
+      "Ch Hillsborough Rd, Alma, Fundy",
+      "Moncton"
+     ],
+     "conf": "medium"
+    },
+    {
+     "at_x": -500,
+     "type": "BLACK lattice beam, black post on the S sidewalk, (+-20 m)",
+     "faces": "W",
+     "panels_left_to_right": [
+      "Moncton, arrow turning left",
+      "114 SOUTH SUD / Ch Hillsborough Rd / Alma / Fundy (blue strip) / arrow down"
+     ],
+     "extra": "small green H hospital sign on the post",
+     "conf": "high, re-read"
+    }
+   ],
+   "landmarks": [
+    {
+     "what": "steel sculpture",
+     "at": [
+      -425,
+      1722
+     ],
+     "side": "SW corner with Gunningsville",
+     "look": "cluster of tall upright grey steel blades with spikes, about 7 m",
+     "conf": "look high, place +-15 m"
+    },
+    {
+     "what": "town message sign",
+     "at": [
+      -400,
+      1722
+     ],
+     "look": "LED board on a base of stacked sandstone; clipped bushes on the lawn slope",
+     "conf": "look high, place +-15 m"
+    },
+    {
+     "what": "town sign",
+     "at": [
+      -1245,
+      2160
+     ],
+     "side": "N",
+     "look": "tall blue oval board on dark post, flower bed"
+    },
+    {
+     "what": "blue oval town sign",
+     "at": [
+      -2990,
+      2955
+     ],
+     "side": "NW corner of Biggs Drive",
+     "conf": "medium"
+    },
+    {
+     "what": "letters RIVERVIEW",
+     "at": [
+      -2023,
+      2868
+     ],
+     "look": "nine white free-standing capitals about 2.5 m high in one line on a planted bank between ramp and town hall, facing NNE; spruces at each end",
+     "conf": "high"
+    },
+    {
+     "what": "power mast",
+     "at": [
+      -3174,
+      3060
+     ],
+     "look": "steel lattice, about 45 m; its line crosses the road N-S"
+    }
+   ],
+   "riverfront_park": {
+    "x": "-1420..-1235, trail on to the bridge",
+    "items": [
+     "octagonal gazebo (-1335,2185): about 11 m across, white posts and railings, floor .8 m up, low roof, louvred cupola with weathervane",
+     "pergola near (-1385,2200)",
+     "car park W of it",
+     "crushed-stone trail 3 m wide with clipped hedges 1.5 m",
+     "boardwalk behind the Chocolate River Station: wooden posts, steel mesh panels",
+     "small grey-shingled gazebo and sandstone boulders near the bridge (place not exact)"
+    ],
+    "source": "townofriverview.ca, park pictures; KartaView 1279149, 1279183 (2018-08), 535897 (2017-08), 1324945 (2019-01)"
+   }
+  },
+  "Gunningsville Boulevard": {
+   "confidence": "high from Findlay to (0,3550) and from z 2600 to the bridge; the piece between with the roundabout only from above",
+   "source": "KartaView 121588 (2017-04), 589227 (2017-09), 1324945 (2019-01), 1279149/316 (2018-08)",
+   "cross_section": "1 + 1 lanes, 11-14 m between low concrete kerbs, yellow centre line; sidewalk at the E/S kerb the whole way; on the N/W side grass with an asphalt trail 3 m wide; 15-20 m of mown grass, then birch and spruce wood; no wires",
+   "lamps": "black TWO-armed lamps on the N/W side every 45-50 m, one-armed at crossings",
+   "hill": "z 2600..1720: long straight descent; grass cutting 8-10 m high on the E side at z 1780..2100, lower on the W; open view of downtown Moncton and the river: keep it free",
+   "pine_glen_crossing": "at (-745,4520): signals, concrete median islands; lattice phone mast near (-770..-1000, 4400..4500), place not exact",
+   "guardrail": "S side x -300..-200",
+   "roundabout": "at (-30,2960) with Bridgedale Boulevard, seen on the map only",
+   "crossing_with_Coverdale": "at (-390,1690), rebuilt 2018: signals, zebras, slip lanes with grass islands, sandstone boulders in the SE corner",
+   "bridge_end": {
+    "lanes": "4, no median",
+    "E_side": "sidewalk; black lamps, tall one-armed ones alternate with lower ones with two lanterns",
+    "W_side": "concrete parapet with two black steel rails",
+    "below": "rust-brown steel girders, stone-faced abutment",
+    "gantries": [
+     {
+      "at": [
+       -575,
+       1285
+      ]
+     },
+     {
+      "at": [
+       -430,
+       1590
+      ]
+     }
+    ],
+    "gantry_look": "black lattice beam; panels Ch Hillsborough Rd / Alma / Fundy and Ch Coverdale Rd / Salisbury, read by drivers coming from Moncton"
+   },
+   "winter_oval": {
+    "what": "Winter Wonderland skating oval",
+    "at": [
+     -1100,
+     4730
+    ],
+    "look": "oval with an island in the middle, S of the Trailways flats",
+    "conf": "medium place",
+    "source": "skyscraperpage.com thread \"[Moncton] Riverview Developments\", and townofriverview.ca, aerials 2023, 2026"
+   }
+  },
+  "Findlay Boulevard": {
+   "confidence": "high",
+   "source": "KartaView 121595, 69650, 108753 (2017-04), 589227 (2017-09), 1279149/270-271 (2018-08)",
+   "overpass": {
+    "at": [
+     -2095,
+     2680
+    ],
+    "deck": "dark grey concrete, two spans",
+    "piers": "two rows of two round columns",
+    "railing": "four brown-grey steel tubes between concrete end blocks",
+    "slopes": "gravel",
+    "signs_on_N_face": [
+     "Boul Findlay Blvd, arrow down",
+     "114 SOUTH SUD Riverview, Fundy, arrow"
+    ],
+    "masts": "four high grey masts with a ring of lamps in the grass of the interchange"
+   },
+   "sections": [
+    {
+     "z": "3050..3780",
+     "look": "14 m of worn asphalt, wide lanes with a yellow centre line, gravel shoulders; NO kerb, sidewalk or lamps; grey chain-link fence 1.8 m on both sides without a gap; birch, poplar and spruce wood behind"
+    },
+    {
+     "z": "3800..4600",
+     "look": "kerbs; N-bound 1, S-bound 2 lanes; sidewalk at the E kerb with black one-armed lamps every 45 m; W side grass, asphalt path 3 m wide about 6 m from the kerb, young maples, wood",
+     "medians": "concrete islands 12 x 2.5 m at Whitepine and Gunningsville with a yellow-black board"
+    }
+   ],
+   "footbridge": {
+    "line": [
+     [
+      -1899,
+      3023
+     ],
+     [
+      -1788,
+      2991
+     ]
+    ],
+    "osm_way": 133740321,
+    "look": "one slim arched pale concrete deck over the road, dark railings with tall posts, ramp on each side",
+    "conf": "high"
+   },
+   "signals_at": [
+    [
+     -1540,
+     3890,
+     "Whitepine Road"
+    ],
+    [
+     -1335,
+     4606,
+     "Gunningsville Boulevard"
+    ]
+   ],
+   "S_leg": "the S arm at Gunningsville was closed in 2017; later state not seen"
+  },
+  "Causeway Road": {
+   "confidence": "high for the old road, medium for the new bridge",
+   "source": "KartaView 107556, 1279183; skyscraperpage.com thread \"[Moncton] Riverview Developments\", pictures 2021-2023",
+   "road": "4 lanes, double yellow line; low concrete walls in 2017, w-beam rails near the new bridge; tall grey curved lamps alternating between the sides; mudflats and river",
+   "bridge": {
+    "name": "Honourable Brenda Robertson Bridge, opened Sept 2021",
+    "centre": [
+     -2292,
+     2291
+    ],
+    "look": "dark brown-black steel plate girders about 3 m deep, thin pale deck edge, dark grey steel railing, rock slopes with concrete wing walls; walkway for people and bicycles with lookouts at (-2310,2249) and (-2266,2332); trail passes under it on the Riverview bank"
+   },
+   "old_gates": "the teal gate gantry E of the road at (-2165..-2215, 2430..2520) was dismantled in June 2021 and the channel filled. Remove it if the game has it; rock fill and grass now."
+  },
+  "Hillsborough Road": {
+   "confidence": "high",
+   "source": "KartaView 1279149, 1279183 (2018-08), 535897 (2017-08), 1324945 (2019-01)",
+   "cross_section": "1 + 1 lanes with a yellow centre line, white bicycle-lane lines on both sides, turning lanes at x 2030 and x 2390..2480",
+   "sidewalks": "S side at the kerb to x 2930; N side only from about x 1150 to 2950",
+   "poles": "wooden; cobra lamps on the S poles to about x 1800, on the N poles from x 1850 (then S poles bare)",
+   "N_side_W_part": "x -340..-100 lawns with spruces and the river",
+   "overhead_sign": {
+    "at": [
+     -215,
+     1590
+    ],
+    "type": "black lattice beam",
+    "faces": "E",
+    "panels_left_to_right": [
+     "Ch Coverdale Rd / Salisbury / arrow down",
+     "Moncton / arrow up-right"
+    ],
+    "conf": "high, re-read"
+   },
+   "amber_pedestrian_signals_x": [
+    40,
+    620,
+    1440,
+    1735,
+    2620
+   ],
+   "speed_signs": "60 at x 2190, 70 at x 2900",
+   "E_end": "x 2930 sidewalk ends; x 2950..3100 w-beam rails over a brook valley",
+   "house_shares": {
+    "counted": "44 single houses with an entry, the 14 twin houses at x 1220..1460 not included",
+    "colours": "white 13, beige-tan-brown 8, cream or yellow 7, grey or blue-grey 7, green 3, red 3, brick 2, dark blue 1",
+    "storeys": "two 21, one 21, three 2"
+   }
+  },
+  "Route 114": {
+   "confidence": "high",
+   "source": "KartaView 1279149, 1279183 (2018-08), 535897 (2017-08), 1324945 (2019-01)",
+   "look": "2 lanes, yellow centre line, white edge lines, gravel shoulders, no kerbs, no lamps; pole lines on both sides; wood, fields, old white farmhouses; big maples x 3650..3850; w-beam rail at (4050,3900); field at (4150,4740)",
+   "houses": "white with dark roofs; too few read for shares"
+  },
+  "Pine Glen Road": {
+   "confidence": "high z 2200..3720; z 4550..4900 seen only during rebuilding (Sept 2017); further S not seen",
+   "source": "KartaView 121595, 166913, 589227 (2017)",
+   "cross_section": "1 + 1 lanes with turning lanes, yellow line, kerbs",
+   "W": "concrete sidewalk; wooden pole line with cobra lamps",
+   "E": "z 2700..3700: strip of herringbone red brick .8 m behind the kerb, then an asphalt path 2 m; N of z 2700 concrete sidewalk; bare poles",
+   "signals": "Coverdale Road; amber pedestrian signals at z 2510, 2660, 3020",
+   "roundabout": "Pinewood Road at (-840,3917), open since July 2022, not seen",
+   "woods": "E side about z 2820..3380 and W side about z 3540; poplars E at z 3600"
+  },
+  "Trites Road": {
+   "confidence": "high z 3060..3400; S of it not seen",
+   "source": "KartaView 107556 (2017-04)",
+   "look": "10 m, broken yellow line; E side kerb, sidewalk, poles with cobra lamps, hook lamps at the N end; W side ragged gravel edge, no kerb",
+   "W_side": "red-brick flats, a row of spruces z 3140..3230, white three-storey flats at z 3260",
+   "S_part": "No open street picture exists (KartaView and Mapillary searched along its whole length, Dec 2026). Keep the map data; do not invent landmarks."
+  },
+  "Whitepine Road": {
+   "confidence": "high E of x -2100, not seen W of it",
+   "source": "KartaView 121595 (2017-04), 166913 (2017-05)",
+   "look": "10 m, yellow centre line, bicycle symbols, kerbs, sidewalks on both sides; poles with cobra lamps on the N side W of Findlay, on the S side E of it; wood on both sides x -1750..-1570; pine wood N side W of x -1420; big maples W of Findlay",
+   "rebuilt": "x -860..-1130 had no kerbs in 2017; kerbs and sidewalks since 2025 (forum)",
+   "new_without_footprint": {
+    "name": "Pine Ridge",
+    "at": [
+     -945,
+     3690
+    ],
+    "where": "NW corner with Pine Glen Road",
+    "floors": 6,
+    "look": "flat roof; pale buff stone-look panel and tan (#a98c68) lap panel, white top storey, charcoal frame at the corner bay, black balconies, corner entrance on a grey block terrace with black rails; two more blocks behind it later",
+    "conf": "look high, place +-20 m",
+    "source": "townofriverview.ca, photo 2026; skyscraperpage.com thread \"[Moncton] Riverview Developments\", 2025-26"
+   }
+  },
+  "Pinewood Road": {
+   "confidence": "low: only crossings and single buildings seen",
+   "look": "shops with car parks W of Pine Glen Road; roundabout at Pine Glen Road since July 2022; at the E end dark charcoal bungalows with stone garage gables in front of the Kensington flats"
+  },
+  "Buckingham Avenue": {
+   "confidence": "high",
+   "source": "KartaView 117533 (2017-04), 166913 (2017-05)",
+   "look": "10 m, broken yellow centre line, white edge lines, kerbs both sides; sidewalk on the E side only; lamps on the wooden poles of the W side; big maples; runs down to the river; 3-4 lanes at Coverdale Road",
+   "houses": "1970s split entries and bungalows, white, grey, tan, light blue; pale yellow two-storey terraces E side at z 2940..2980; spruce hedge W side at z 3485"
+  },
+  "Lawson Avenue": {
+   "confidence": "high",
+   "source": "KartaView 66916, 69650 (2017-04), 467376 (2017-06)",
+   "look": "9-10 m, kerbs, no centre line in the N part, yellow line in the S; sidewalk at the W kerb; lamps on the E side; big maples every 12-15 m on both sides; power line crosses about z 4900..5100",
+   "houses": "1970s semis and two-storey flats with low roofs in beige, grey and tan on the W side in the N; bungalows further S"
+  },
+  "Pinder Road": {
+   "confidence": "high near x -1560..-1340, else not seen",
+   "source": "KartaView 69650 (2017-04)",
+   "look": "2 lanes, yellow line; wooden poles with cobra lamps S side in front of a spruce wood; grass N side; concrete median x -1430..-1370"
+  },
+  "Callowhill Road": {
+   "confidence": "medium (dark pictures)",
+   "source": "KartaView 467354 (2017-06)",
+   "look": "8-9 m, no lines, kerbs, no sidewalk; poles S side W of x -2720, N side with cobra lamps E of it",
+   "houses": "split entries of the 1980s-90s, dark green-grey, tan, grey, white; maples; wood gap x -2700..-2500"
+  },
+  "Bridgedale Boulevard": {
+   "confidence": "medium, from aerial pictures only",
+   "source": "skyscraperpage.com thread \"[Moncton] Riverview Developments\", aerials 2023-2025",
+   "look": "2 lanes through wood, no houses",
+   "roundabout": {
+    "at": [
+     1255,
+     2610
+    ],
+    "look": "brick-red concrete ring round a planted middle, splitter islands on the arms"
+   },
+   "not_known": "kerbs, lamps, paths"
+  },
+  "Runneymeade Road": {
+   "confidence": "medium for the flats and the complex, from above; the road itself not seen",
+   "look": "Coverdale Centre at the N end; new flats N of the roundabout (1151627906, 1151627524); recreation complex 1433895340 E of it; a nursing home under construction in the NE corner of the roundabout in 2026"
+  },
+  "Dickey Boulevard": {
+   "confidence": "none for the road",
+   "look": "No open street picture exists (KartaView and Mapillary searched along its whole length, Dec 2026). Keep the map data; do not invent landmarks.",
+   "building": "1210651755 from a drawing only"
+  },
+  "Turtle Creek Road": {
+   "confidence": "none",
+   "look": "No open street picture exists (KartaView and Mapillary searched along its whole length, Dec 2026). Keep the map data; do not invent landmarks."
+  },
+  "Salisbury Road": {
+   "confidence": "none",
+   "look": "No open street picture exists (KartaView and Mapillary searched along its whole length, Dec 2026). Keep the map data; do not invent landmarks."
+  },
+  "Milner Road": {
+   "map_name": "Chemin Milner Road, on the Moncton side of the causeway",
+   "confidence": "high",
+   "source": "KartaView 122613, 123831 (2017-04)",
+   "look": "8.5-9 m, no lines, kerbs; grass strip 2 m and concrete sidewalk on both sides S of z 780, W side only N of it; wooden poles with cobra lamps on the E side; big maples in the strips",
+   "houses": "small white 1950s cottages of 1 1/2 storeys and bungalows, brown or grey roofs, brick chimneys (no single entries)",
+   "special": "chain-link fence of a school field E side z 700..930; embankment with w-beam rails on both sides z 440..560; signals at both ends"
+  },
+  "new_without_footprint": [
+   {
+    "name": "1032 Cleveland Avenue",
+    "at": [
+     -1085,
+     3908
+    ],
+    "floors": 4,
+    "look": "upper floors grey vertical panel over white clapboard, black balconies, flat",
+    "conf": "look high, place medium",
+    "source": "skyscraperpage.com thread \"[Moncton] Riverview Developments\", 2026"
+   },
+   {
+    "name": "Cleveland Avenue flats, two blocks",
+    "at": [
+     -1060,
+     4350
+    ],
+    "floors": 6,
+    "look": "L-shaped, white and dark navy; the first closed in Dec 2026, the second still a frame",
+    "conf": "place +-50 m",
+    "source": "skyscraperpage.com thread \"[Moncton] Riverview Developments\", 2026"
+   },
+   {
+    "name": "398 Pine Glen Road",
+    "floors": 3,
+    "look": "grey and charcoal, black hip roof (drawing)",
+    "conf": "low, place not fixed",
+    "source": "skyscraperpage.com thread \"[Moncton] Riverview Developments\", "
+   },
+   {
+    "name": "Suffolk Street flats",
+    "where": "N of the W part of the former Kent store",
+    "floors": 6,
+    "look": "still in white wrapping in 2023; finished look not seen",
+    "conf": "low",
+    "source": "skyscraperpage.com thread \"[Moncton] Riverview Developments\", 2023"
+   },
+   {
+    "name": "cenotaph",
+    "at": [
+     -2006,
+     2935
+    ],
+    "look": "grey granite obelisk 5 m in a round paved place, two flagpoles",
+    "conf": "high",
+    "source": "townofriverview.ca, news picture"
+   },
+   {
+    "name": "propeller memorial",
+    "at": [
+     -1989,
+     3017
+    ],
+    "look": "exists, look NOT seen",
+    "conf": "low"
+   },
+   {
+    "name": "Caseley Park",
+    "at": [
+     -1981,
+     2985
+    ],
+    "look": "black iron arch gate with an oval sign, iron fence, gravel paths, pyramid cedars, maples; bandstand 12 m wide: pale single-slope roof, dark red wing walls",
+    "conf": "look high, places inside the park not exact",
+    "source": "townofriverview.ca, parks pages"
+   }
+  ]
+ }
+}
