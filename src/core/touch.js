@@ -17,6 +17,10 @@ export function createTouch(ui, press) {
   const r2 = track(legs, (e, first) => { if (first) over = false; if (boost(e)) return; let best = null, bd = 1e9; for (const b of legs.children) { const r = b.getBoundingClientRect(), d = Math.max(r.top - e.clientY, e.clientY - r.bottom, 0); if (d < bd) { bd = d; best = b.dataset.k; } } zone(best); }, () => zone(null));
   el.querySelector('nav').addEventListener('click', e => { const c = e.target.dataset.c; if (c) press(c); });
   const on = () => document.body.classList.add('touch'); if (matchMedia('(pointer:coarse)').matches) on(); addEventListener('touchstart', on, { once: true, passive: true });
+  // The page itself never zooms: a stray double tap or pinch used to leave the game enlarged with no easy way back. (The city map has its own
+  // pinch, which works on.) style.css forbids it with touch-action; iPhones need telling here as well.
+  for (const n of ['gesturestart', 'gesturechange']) document.addEventListener(n, e => e.preventDefault(), { passive: false });
+  let tap = 0; document.addEventListener('touchend', e => { const twice = e.timeStamp - tap < 350; tap = e.timeStamp; if (twice && e.cancelable && !e.target.closest?.('button,a')) e.preventDefault(); }, { passive: false });
   addEventListener('contextmenu', e => { if (document.body.classList.contains('touch')) e.preventDefault(); });
   T.release = () => { r1(); r2(); }; return T;
 }

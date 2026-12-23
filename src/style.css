@@ -1,5 +1,5 @@
 :root{--green:#0f5a41;--cream:#fbf8ec;--ink:#1f2a26;--red:#b8402c;--sign:"Avenir Next Condensed","Roboto Condensed","Arial Narrow",system-ui,sans-serif;--body:"Avenir Next","Segoe UI",system-ui,sans-serif}
-*{box-sizing:border-box}html,body{margin:0;height:100%;overflow:hidden;background:#9fb8cc;font-family:var(--body);color:var(--cream)}[hidden]{display:none!important}
+*{box-sizing:border-box}html,body{touch-action:pan-x pan-y;margin:0;height:100%;overflow:hidden;background:#9fb8cc;font-family:var(--body);color:var(--cream)}[hidden]{display:none!important}
 #view{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none}
 #hud{position:fixed;inset:0;pointer-events:none;transition:opacity .3s}#hud.off{opacity:0}
 /* street-name blade, like the ones on the corner */
