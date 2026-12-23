@@ -1,5 +1,7 @@
 # Amiens Drive
 
+> **Update, 23 December 2026.** Street photographs show both sides from Salengro Crescent to Ryan Street. 23 houses there were matched one by one and are in `tools/survey_hand/amiens.py` under STREET; they overrule the guesses. The pole line is on the WEST side from the bend up to about z -2140, then crosses to the east side near Ryan Street.
+
 17 houses recorded (10 high, 3 medium, 4 low confidence); with 3 corner houses already in other files that is 20 of 54 footprints. The south-east half comes from agent and drone photos (September-October 2026). The north end comes from a 2015 Mapillary view from the Ryan corner. The middle, about z -2070 to -1840, was not seen: use `street` in `amiens.json` there.
 
 ## What makes it recognisable

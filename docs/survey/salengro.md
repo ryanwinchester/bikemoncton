@@ -1,5 +1,7 @@
 # Salengro Crescent
 
+> **Update, 23 December 2026.** Street photographs show the west half (Amiens Drive to about x -7110). 18 houses there were matched one by one to their footprints, by driving order, the park gap, Renoir Street, and the hydrant. They are in `tools/survey_hand/salengro.py` under STREET and overrule what follows. Corrections: 672585507 is a dark two-storey with a long porch; the low bungalow meant below is 672585765 (grey). The main pole line with lamps runs on the NORTH side. The park west of the lane has a play structure with green slides, a shelter and a notice board. The east leg (x > -7110) is still unseen.
+
 I saw 5 houses, all in one 90 m stretch (x -7340 to -7250), in the October 2026 listing photos of number 29. Listing text places 2 more (46 and 121) without a picture. There are 50 footprints within 45 m, some belonging to other streets. The rest is unseen. There is no KartaView or Mapillary here, on the street or at any cross street.
 
 ## What makes it recognisable
