@@ -37,5 +37,7 @@ export const SPECIES = {
   sapling: { grow: growShrub, n: 2, h: 2.7, R: 1.05, blobs: 7, cards: 105, card: .62, leaf: 'redmaple', tint: [.8, .88, .8], low: 1, under: 1 },
   pole: { grow: growPole, n: 2, h: 7.5, R: .3, dbh: .09, tint: [1, 1, 1], low: 1, under: 1 },
   log: { grow: growLog, n: 2, h: .3, R: 2.6, tint: [.8, .95, .6], low: 1, under: 1 },
+  // the old maples of Victoria Park: high wide crown on two or three limbs, leaning towards +x (last, so that the seeds of the others stay)
+  oldmaple: B({ n: 2, h: 17, R: 6.7, base: 4.6, env: round, leaf: 'maple', cards: 1750, card: 1.4, blobs: 40, bf: .32, tint: [.84, .94, .8], dbh: 1, fork: { h: 2.2, n: 3, lean: .4, len: 5 }, lean: 2.3 }),
 };
 let id = 0; for (const [k, s] of Object.entries(SPECIES)) { s.name = k; s.id = id++; }

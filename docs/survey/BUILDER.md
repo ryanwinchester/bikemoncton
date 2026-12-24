@@ -13,3 +13,9 @@ Read first: docs/survey/ROAD-BRIEF.md ("Build" and "Working together"), docs/CON
 - Two processor cores for everybody. Screenshots go through the queue in tools/shot.mjs; batch 4-6 views a run. If the dev server on :5199 does not answer, start it: `cd /home/claude/game && (NO_HMR=1 setsid npx vite --port 5199 --strictPort >/tmp/vite.log 2>&1 &)`.
 - No logos, mascots, brand lettering, real people. No notes that tie a house to a person. Never git, never publish.
 - Finish with one line in docs/BUILD-LOG.md and a report of at most 15 lines: what is recognisable now, what was guessed, known flaws, and SIX good camera positions as tools/shot.mjs JSON.
+
+## The lock (several builders at once)
+Use `bash tools/lock.sh take <slug> && ( ...edit shared files, build, load the game once... ); bash tools/lock.sh free <slug>`; `bash tools/lock.sh who` shows the holder. `take` waits up to 100 s and then says BUSY: do something in your own files and try again. If `take` fails, NOTHING after it may run: always join with `&&`. Never remove a lock that isn't yours (no `rm -rf`, no `rmdir /tmp/build.lock`). If one has stood for more than 20 minutes, tell the coordinator. Re-read a shared file right before you edit it, and change it with small replacements, never by writing back an older copy.
+
+## Memory: one browser at a time
+All work shares 8 GB. At 18:18 two test browsers ran at once and one was killed. Every browser start goes through the queue: tools/shot.mjs does it itself, anything else needs `flock -o -w 1500 /tmp/shot.lock timeout N ...`. Close the browser at the end of the script. If your run ends with "killed" or an empty picture, it is probably this: run it again, don't look for a bug first.

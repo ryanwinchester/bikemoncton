@@ -42,13 +42,14 @@ export function growBroadleaf(S, seed) {
     blobs.push([Math.cos(a) * rr * lop, Math.min(H - br * .8, B + t * CH + (S.droopy ? -.12 * rr : 0)), Math.sin(a) * rr * lop, br]);
   }
   blobs.push([0, H - S.R * S.bf * .75, 0, S.R * S.bf * .9]);
+  if (S.lean) for (const b of blobs) b[0] += S.lean * Math.min(1.15, b[1] / H * 1.25);
   // limbs
   const att = []; blobs.forEach((b, bi) => { for (let k = 0; k < 9; k++) { const u = r() * 2 - 1, a = r() * 6.283, q = b[3] * .85 * Math.cbrt(r()), s = Math.sqrt(1 - u * u); att.push([b[0] + Math.cos(a) * s * q, b[1] + u * q * .8, b[2] + Math.sin(a) * s * q, bi]); } });
   const D = Math.max(.28, H * .033), N = [], stems = S.stems || 1, add = (x, y, z, p) => { N.push({ x, y, z, p, c: [], A: 0 }); if (p >= 0) N[p].c.push(N.length - 1); return N.length - 1; };
   const root = add(0, -.15, 0, -1);
   for (let s = 0; s < stems; s++) {
     const a = s / stems * 6.283 + r(), k = stems > 1 ? .2 : .03 + r() * .03; let id = root, x = Math.cos(a) * (stems > 1 ? .16 : 0), z = Math.sin(a) * (stems > 1 ? .16 : 0), y = 0; const top = S.fork ? S.fork.h : B * (.86 + .2 * r()) + (S.leader || 0) * CH;
-    id = add(x, 0, z, id); while (y < top) { y += D; x += Math.cos(a) * D * k + (r() - .5) * D * .09; z += Math.sin(a) * D * k + (r() - .5) * D * .09; id = add(x, y, z, id); }
+    id = add(x, 0, z, id); while (y < top) { y += D; x += (S.lean || 0) * D / H * 1.6 + Math.cos(a) * D * k + (r() - .5) * D * .09; z += Math.sin(a) * D * k + (r() - .5) * D * .09; id = add(x, y, z, id); }
     if (S.fork) for (let f = 0; f < S.fork.n; f++) { const b = f / S.fork.n * 6.283 + r() * .7, lean = S.fork.lean * (.75 + r() * .5); let q = id, X = x, Y = y, Z = z; for (let d = 0; d < S.fork.len; d += D) { const w = lean * (1 + d / S.fork.len * .5); X += Math.cos(b) * D * w + (r() - .5) * D * .15; Z += Math.sin(b) * D * w + (r() - .5) * D * .15; Y += D * Math.sqrt(Math.max(.1, 1 - w * w)); q = add(X, Y, Z, q); } }
   }
   const near = att.map(() => 0), nd = att.map(() => 1e9), alive = att.map(() => true), kill = D * 1.25; let from = 0;

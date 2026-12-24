@@ -1,0 +1,4473 @@
+{
+ "area": "centennial",
+ "coverage": {
+  "seen": 20,
+  "total": 26,
+  "years": "2014-2026; grounds mostly June to August 2026 (films) and spring 2024/2026 (aerial)",
+  "gaps": "Camp cabins and camp hall walls, washroom walls near the playground, field houses from the ground, dog park fences and gates, signs at the W gate, Hibou, Renard and Lapin trails, Jones Lake paths at eye level (only four Commons photos)."
+ },
+ "buildings": [
+  {
+   "osm": 297301148,
+   "x": -2698,
+   "z": 326,
+   "storeys": 1,
+   "type": "locomotive shelter",
+   "height_m": 6.6,
+   "front": "open on all sides; long sides face WNW and ESE, S end to St. George Boulevard",
+   "massing": "open shed 24.9 x 6.3 m, axis bearing 28",
+   "cladding": {
+    "main": {
+     "mat": "timber posts, none between",
+     "col": "#7d756a"
+    },
+    "trim": {
+     "mat": "iron fence",
+     "col": "#1d1e20"
+    }
+   },
+   "windows": "none",
+   "roof": {
+    "form": "low gable, two railed ridge vents",
+    "col": "#8d877c"
+   },
+   "features": [
+    "black steam engine 5270 with tender inside",
+    "curved post braces",
+    "black iron fence 2 m"
+   ],
+   "note": "CORRECTION of stgeorge.json: not a log pavilion with a hip roof. The full locomotive must stand in it.",
+   "source": "City of Moncton aerial photos 2024/2026 (measured, with credit); YouTube j1qYaetiQls bike tour, August 2026; YouTube PuI4t_EDhcA drone film, October 2014; YouTube r0uMEKceFp0 tour, about 2022",
+   "imagery_date": "2026-08",
+   "confidence": "high"
+  },
+  {
+   "osm": 297200305,
+   "x": -3265,
+   "z": 161,
+   "name": "Rotary Lodge",
+   "storeys": 1.5,
+   "type": "lodge",
+   "height_m": 8,
+   "front": "SW (about 210 deg), long porch side to the gravel yard and field",
+   "massing": "two linked gabled blocks (S block 21 x 18 m, N block 22 x 17 m) and a low wing at the N end",
+   "cladding": {
+    "main": {
+     "mat": "horizontal boards",
+     "col": "#3f4a43"
+    },
+    "gable": {
+     "mat": "horizontal boards",
+     "col": "#7f9387"
+    },
+    "trim": {
+     "mat": "boards",
+     "col": "#26302b"
+    }
+   },
+   "windows": "wide four-part windows with thin red-brown and pale frames right of the door",
+   "roof": {
+    "form": "steep gables, brown metal porch roof along the front",
+    "col": "#6b4a40"
+   },
+   "ground_floor": "covered porch the whole front, square posts, low rail, ramp on the W",
+   "signs": [
+    {
+     "text": "Camp Centennial",
+     "where": "by the entrance on the porch",
+     "col": "#dfe3e0"
+    }
+   ],
+   "features": [
+    "wide front gable with a round emblem (plain substitute: pale blue disc 1.1 m)",
+    "two columnar cedars 7 m left of the door, two blue spruces 7 m right"
+   ],
+   "note": "Pictures of a golden log building with a green roof belong to the Mapleton lodge, not here.",
+   "source": "lodgerentals.ca/centennial; City of Moncton aerial photos 2024/2026 (measured, with credit)",
+   "imagery_date": "2021 / 2026",
+   "confidence": "high"
+  },
+  {
+   "osm": 297200309,
+   "x": -3291,
+   "z": 226,
+   "storeys": 1,
+   "type": "camp hall",
+   "height_m": 5.5,
+   "massing": "15 x 11 m",
+   "cladding": {
+    "main": {
+     "mat": "boards",
+     "col": "#4a4238"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#6f6357"
+   },
+   "note": "walls not seen",
+   "source": "City of Moncton aerial photos 2024/2026 (measured, with credit)",
+   "imagery_date": "2026",
+   "confidence": "medium"
+  },
+  {
+   "osm": 297301149,
+   "x": -2793,
+   "z": -8,
+   "storeys": 1,
+   "type": "washrooms",
+   "height_m": 5,
+   "front": "W, to the splash pad",
+   "massing": "13 x 10 m cross gable",
+   "cladding": {
+    "main": {
+     "mat": "split concrete block",
+     "col": "#8f8f8d"
+    },
+    "accent": {
+     "mat": "darker blocks",
+     "col": "#6c6d6f"
+    },
+    "gable": {
+     "mat": "boards",
+     "col": "#e8ebec"
+    }
+   },
+   "roof": {
+    "form": "cross gable, ribbed metal",
+    "col": "#8fb3cc"
+   },
+   "signs": [
+    {
+     "text": "SuperSplash Park",
+     "where": "gable over the W entrance",
+     "col": "plain coloured letters"
+    }
+   ],
+   "source": "pickleplanetmoncton.com, photos about 2019; City of Moncton aerial photos 2024/2026 (measured, with credit)",
+   "imagery_date": "2019 / 2024",
+   "confidence": "high"
+  },
+  {
+   "osm": 297306857,
+   "x": -2831,
+   "z": -3,
+   "storeys": 1,
+   "type": "pump house",
+   "height_m": 4.5,
+   "massing": "8 x 9 m",
+   "cladding": {
+    "main": {
+     "mat": "split concrete block",
+     "col": "#8f8f8d"
+    },
+    "accent": {
+     "mat": "darker blocks",
+     "col": "#6c6d6f"
+    }
+   },
+   "roof": {
+    "form": "gable, ribbed metal",
+    "col": "#8fb3cc"
+   },
+   "source": "pickleplanetmoncton.com, photos about 2019; City of Moncton aerial photos 2024/2026 (measured, with credit)",
+   "imagery_date": "2019 / 2024",
+   "confidence": "high"
+  },
+  {
+   "osm": 297301145,
+   "x": -2898,
+   "z": -45,
+   "storeys": 1,
+   "type": "stage hall",
+   "height_m": 5.5,
+   "massing": "open, 10 x 8.6 m",
+   "cladding": {
+    "main": {
+     "mat": "timber posts",
+     "col": "#d8cfb8"
+    }
+   },
+   "roof": {
+    "form": "gable, ribbed metal",
+    "col": "#6f86bd"
+   },
+   "signs": [
+    {
+     "text": "EVENT ZONE D'ÉVÉNEMENT",
+     "where": "arched panel on two dark posts at the car park side",
+     "col": "#ffffff on purple and orange"
+    },
+    {
+     "text": "CENTENNIAL PARK / PARC CENTENNIAL",
+     "where": "white plate under it",
+     "col": "#333333"
+    }
+   ],
+   "source": "YouTube 3tMgbGRTEIY walk, 8 June 2026; City of Moncton aerial photos 2024/2026 (measured, with credit)",
+   "imagery_date": "2026",
+   "confidence": "high"
+  },
+  {
+   "osm": 297306865,
+   "x": -2922,
+   "z": -45,
+   "storeys": 1,
+   "type": "washrooms",
+   "height_m": 4,
+   "massing": "8 x 6 m",
+   "cladding": {
+    "main": {
+     "mat": "painted block",
+     "col": "#cfd2cf"
+    }
+   },
+   "roof": {
+    "form": "gable metal",
+    "col": "#93a9b5"
+   },
+   "source": "City of Moncton aerial photos 2024/2026 (measured, with credit)",
+   "imagery_date": "2026",
+   "confidence": "medium"
+  },
+  {
+   "osm": 297347980,
+   "x": -3043,
+   "z": 134,
+   "storeys": 1,
+   "type": "picnic shelter",
+   "height_m": 4.5,
+   "massing": "open, 7 x 6 m",
+   "cladding": {
+    "main": {
+     "mat": "squared timber",
+     "col": "#d1ab74"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#6f7a72"
+   },
+   "features": [
+    "round timber braces like wheel segments",
+    "black double barbecue on a post",
+    "concrete floor"
+   ],
+   "note": "The photograph of the timber inside may show 391116821 instead; both use the same pattern.",
+   "source": "pickleplanetmoncton.com, photos about 2019; City of Moncton aerial photos 2024/2026 (measured, with credit)",
+   "imagery_date": "2019 / 2026",
+   "confidence": "high"
+  },
+  {
+   "osm": 297300086,
+   "x": -2734,
+   "z": 218,
+   "storeys": 1,
+   "type": "tennis and bowls clubhouse",
+   "height_m": 6.5,
+   "front": "SE, long side to the bowling greens; door side E to the road",
+   "massing": "30 x 13 m",
+   "cladding": {
+    "main": {
+     "mat": "horizontal siding",
+     "col": "#e9ebe8"
+    }
+   },
+   "roof": {
+    "form": "hip and gable with a front gable, shingles",
+    "col": "#4c5550"
+   },
+   "features": [
+    "timber deck in front to the greens"
+   ],
+   "source": "YouTube PuI4t_EDhcA drone film, October 2014; City of Moncton aerial photos 2024/2026 (measured, with credit)",
+   "imagery_date": "2014 / 2026",
+   "confidence": "high"
+  },
+  {
+   "osm": 297300076,
+   "x": -2767,
+   "z": 228,
+   "storeys": 1,
+   "type": "garden shed",
+   "height_m": 3,
+   "cladding": {
+    "main": {
+     "mat": "siding",
+     "col": "#e9ebe8"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#4c5550"
+   },
+   "source": "YouTube PuI4t_EDhcA drone film, October 2014; City of Moncton aerial photos 2024/2026 (measured, with credit)",
+   "imagery_date": "2014 / 2026",
+   "confidence": "medium"
+  },
+  {
+   "osm": 297300083,
+   "x": -2781,
+   "z": 236,
+   "storeys": 1,
+   "type": "open bowls pavilion",
+   "height_m": 4,
+   "cladding": {
+    "main": {
+     "mat": "white posts",
+     "col": "#e9ebe8"
+    }
+   },
+   "roof": {
+    "form": "hip",
+    "col": "#4c5550"
+   },
+   "source": "YouTube PuI4t_EDhcA drone film, October 2014; City of Moncton aerial photos 2024/2026 (measured, with credit)",
+   "imagery_date": "2014 / 2026",
+   "confidence": "medium"
+  },
+  {
+   "osm": 297300075,
+   "x": -2720,
+   "z": 13,
+   "storeys": 1,
+   "type": "field house",
+   "height_m": 8,
+   "massing": "30 x 23 m, two gables side by side",
+   "cladding": {
+    "main": {
+     "mat": "metal and block",
+     "col": "#c9ccca"
+    }
+   },
+   "roof": {
+    "form": "gable metal, blue W slope, silver E slope",
+    "col": "#8aa0ad"
+   },
+   "source": "YouTube j1qYaetiQls bike tour, August 2026; City of Moncton aerial photos 2024/2026 (measured, with credit)",
+   "imagery_date": "2026",
+   "confidence": "medium"
+  },
+  {
+   "osm": 297300084,
+   "x": -2685,
+   "z": 4,
+   "storeys": 1,
+   "type": "field house 2",
+   "height_m": 8,
+   "massing": "22 x 18 m",
+   "cladding": {
+    "main": {
+     "mat": "metal",
+     "col": "#c9ccca"
+    }
+   },
+   "roof": {
+    "form": "gable metal",
+    "col": "#8aa0ad"
+   },
+   "source": "City of Moncton aerial photos 2024/2026 (measured, with credit)",
+   "imagery_date": "2026",
+   "confidence": "medium"
+  },
+  {
+   "osm": 297300073,
+   "x": -2736,
+   "z": 37,
+   "storeys": 1,
+   "type": "washrooms at the field",
+   "height_m": 4,
+   "massing": "13 x 9 m",
+   "cladding": {
+    "main": {
+     "mat": "painted block",
+     "col": "#d9d9d4"
+    }
+   },
+   "roof": {
+    "form": "gable metal",
+    "col": "#7fa6c4"
+   },
+   "source": "YouTube j1qYaetiQls bike tour, August 2026; City of Moncton aerial photos 2024/2026 (measured, with credit)",
+   "imagery_date": "2026",
+   "confidence": "medium"
+  },
+  {
+   "osm": 297301142,
+   "x": -2750,
+   "z": -44,
+   "storeys": 1.5,
+   "type": "park depot",
+   "height_m": 7,
+   "front": "W, to Centennial Park Road",
+   "massing": "35 x 20 m",
+   "cladding": {
+    "main": {
+     "mat": "metal siding",
+     "col": "#b9bcb8"
+    }
+   },
+   "roof": {
+    "form": "low gable metal, lower lean-to on the SE",
+    "col": "#8ba6b8"
+   },
+   "windows": "two white upper windows in the W gable",
+   "source": "YouTube j1qYaetiQls bike tour, August 2026; City of Moncton aerial photos 2024/2026 (measured, with credit)",
+   "imagery_date": "2026",
+   "confidence": "high"
+  },
+  {
+   "osm": 297301144,
+   "x": -2707,
+   "z": -42,
+   "storeys": 1,
+   "type": "arched store",
+   "height_m": 5,
+   "massing": "half-round arch hall 19 x 9 m",
+   "cladding": {
+    "main": {
+     "mat": "corrugated steel",
+     "col": "#b5b1a4"
+    }
+   },
+   "roof": {
+    "form": "barrel",
+    "col": "#b5b1a4"
+   },
+   "source": "City of Moncton aerial photos 2024/2026 (measured, with credit)",
+   "imagery_date": "2026",
+   "confidence": "high"
+  },
+  {
+   "osm": 297301150,
+   "x": -2711,
+   "z": 113,
+   "storeys": 1,
+   "type": "grandstand",
+   "height_m": 9,
+   "front": "E, to the turf field",
+   "massing": "covered stand 40 x 13 m",
+   "cladding": {
+    "main": {
+     "mat": "steel frame",
+     "col": "#9aa0a3"
+    }
+   },
+   "roof": {
+    "form": "mono-pitch white metal",
+    "col": "#eceeee"
+   },
+   "source": "YouTube j1qYaetiQls bike tour, August 2026; City of Moncton aerial photos 2024/2026 (measured, with credit)",
+   "imagery_date": "2026",
+   "confidence": "medium"
+  }
+ ],
+ "street": {
+  "new_buildings": [
+   {
+    "name": "pool house",
+    "at": [
+     -3057,
+     358
+    ],
+    "corners": [
+     [
+      -3067,
+      370
+     ],
+     [
+      -3070,
+      361
+     ],
+     [
+      -3051,
+      347
+     ],
+     [
+      -3045,
+      356
+     ]
+    ],
+    "year": 2020,
+    "height_m": 5.5,
+    "front": "SW end and SE side",
+    "what": "one storey, two-slope roof: high SE part with three rows of dark solar panels, lower grey metal NW part; walls white, the whole SW end wall strong blue #1f74c8; black trellis fence; triangular blue shade sail on grey posts over the gate [-3059,373]",
+    "signs": "wording not seen",
+    "conf": "high",
+    "source": "marcogroup.ca pool project photos, 2019-2020; City of Moncton aerial photos 2024/2026 (measured, with credit)"
+   },
+   {
+    "name": "pool pump building",
+    "at": [
+     -2976,
+     353
+    ],
+    "size": [
+     7,
+     6
+    ],
+    "year": 2020,
+    "height_m": 4.5,
+    "what": "light grey ribbed metal, white gable roof",
+    "conf": "high",
+    "source": "marcogroup.ca pool project photos, 2019-2020"
+   },
+   {
+    "name": "climbing tower",
+    "at": [
+     -3296.5,
+     151.5
+    ],
+    "size": [
+     4.5,
+     4.5
+    ],
+    "height_m": 11,
+    "what": "see LODGE.climbing_wall",
+    "conf": "medium",
+    "source": "experiencemoncton.ca photo; City buildings data 2022"
+   }
+  ],
+  "gone_buildings": [
+   {
+    "osm": 297185084,
+    "at": [
+     -3139,
+     -8
+    ],
+    "was": "old beach house (TreeGO office), removed"
+   },
+   {
+    "osm": 297284592,
+    "at": [
+     -3006,
+     41
+    ],
+    "was": "white canteen barn by the lake; the plaza shelter stands there now"
+   },
+   {
+    "osm": 297284593,
+    "at": [
+     -3074,
+     17
+    ],
+    "was": "blue picnic roof, removed"
+   }
+  ],
+  "levels": {
+   "source": "City of Moncton contour lines, 1 m, open data (Open Data Terms of Use); metres above sea level",
+   "note": "THE BIGGEST ERROR IN THE GAME: its ground is almost flat here (13.0-15.6 everywhere). The lake lies in a bowl 7-9 m deep.",
+   "points": [
+    [
+     "lake water",
+     null,
+     9.5
+    ],
+    [
+     "shore paths, S wall foot",
+     [
+      -2850,
+      368
+     ],
+     11
+    ],
+    [
+     "bridge",
+     [
+      -3035,
+      77
+     ],
+     11
+    ],
+    [
+     "plaza",
+     [
+      -3015,
+      48
+     ],
+     10.5
+    ],
+    [
+     "lower bowl",
+     [
+      -3140,
+      40
+     ],
+     10.5
+    ],
+    [
+     "foot of the sliding hill",
+     [
+      -3066,
+      -5
+     ],
+     12
+    ],
+    [
+     "hill, half way",
+     [
+      -3062,
+      -35
+     ],
+     15
+    ],
+    [
+     "top of the hill",
+     [
+      -3070,
+      -55
+     ],
+     17.5
+    ],
+    [
+     "ramp road half way",
+     [
+      -3003,
+      -24
+     ],
+     13.5
+    ],
+    [
+     "ramp road top / car park NW",
+     [
+      -2965,
+      -28
+     ],
+     18
+    ],
+    [
+     "car park E end",
+     [
+      -2790,
+      50
+     ],
+     19
+    ],
+    [
+     "splash pad",
+     [
+      -2815,
+      -7
+     ],
+     20
+    ],
+    [
+     "main playground",
+     [
+      -2914,
+      -77
+     ],
+     20
+    ],
+    [
+     "picnic wood E",
+     [
+      -2820,
+      80
+     ],
+     18.5
+    ],
+    [
+     "E stairs top",
+     [
+      -2854,
+      86
+     ],
+     18
+    ],
+    [
+     "E stairs foot",
+     [
+      -2872,
+      99
+     ],
+     11
+    ],
+    [
+     "Rotary picnic ground",
+     [
+      -3040,
+      170
+     ],
+     18
+    ],
+    [
+     "W stairs top",
+     [
+      -3035,
+      128
+     ],
+     17.5
+    ],
+    [
+     "wood on the W bank",
+     [
+      -2955,
+      220
+     ],
+     16
+    ],
+    [
+     "pool deck",
+     [
+      -3010,
+      335
+     ],
+     18
+    ],
+    [
+     "pool house",
+     [
+      -3057,
+      358
+     ],
+     19
+    ],
+    [
+     "W gate",
+     [
+      -3072,
+      445
+     ],
+     20.5
+    ],
+    [
+     "St. George at the weir",
+     [
+      -2850,
+      392
+     ],
+     14
+    ],
+    [
+     "jet",
+     [
+      -2764,
+      345
+     ],
+     15
+    ],
+    [
+     "lodge",
+     [
+      -3265,
+      160
+     ],
+     22.5
+    ],
+    [
+     "dog park",
+     [
+      -3240,
+      411
+     ],
+     25.5
+    ],
+    [
+     "Firebreak at the bend",
+     [
+      -2838,
+      -104
+     ],
+     25
+    ],
+    [
+     "Firebreak N",
+     [
+      -3300,
+      -303
+     ],
+     24
+    ],
+    [
+     "marsh ponds",
+     [
+      -3440,
+      -155
+     ],
+     12
+    ]
+   ]
+  },
+  "water": {
+   "lake_calm": "#3a322c dark brown mirror with blue sky (June 2026)",
+   "lake_after_rain": "#a5785f opaque red-brown (August 2026)",
+   "advice": "dark brown mirror as the normal state",
+   "creek": "#5b4632, 6-9 m wide W of the bridge, boulder bank on the outer bends"
+  },
+  "lake": {
+   "measured_from": "city 2026",
+   "island": [
+    [
+     -2947.7,
+     80.7
+    ],
+    [
+     -2936.5,
+     81.3
+    ],
+    [
+     -2924.3,
+     88.8
+    ],
+    [
+     -2910.1,
+     105
+    ],
+    [
+     -2901,
+     122.3
+    ],
+    [
+     -2894.9,
+     142.6
+    ],
+    [
+     -2888.8,
+     160.8
+    ],
+    [
+     -2882.7,
+     181
+    ],
+    [
+     -2874.6,
+     201.4
+    ],
+    [
+     -2868.5,
+     219.7
+    ],
+    [
+     -2856.5,
+     262.8
+    ],
+    [
+     -2850.7,
+     303
+    ],
+    [
+     -2862.2,
+     311.7
+    ],
+    [
+     -2870.9,
+     306
+    ],
+    [
+     -2876.6,
+     262.8
+    ],
+    [
+     -2880.9,
+     231
+    ],
+    [
+     -2888.8,
+     219.7
+    ],
+    [
+     -2892.9,
+     201.4
+    ],
+    [
+     -2896.9,
+     173
+    ],
+    [
+     -2908.1,
+     148.7
+    ],
+    [
+     -2920.3,
+     122.3
+    ],
+    [
+     -2934.5,
+     109
+    ],
+    [
+     -2948.7,
+     100
+    ]
+   ],
+   "island_what": "one long narrow island, 240 m, 10-22 m wide, 0.6 m above water, rough grass, no bridge, 12 groups of dark blue-green spruces 10-14 m",
+   "island_spruces": [
+    [
+     -2939,
+     88
+    ],
+    [
+     -2930,
+     88
+    ],
+    [
+     -2934,
+     102
+    ],
+    [
+     -2907,
+     121
+    ],
+    [
+     -2908,
+     140
+    ],
+    [
+     -2895,
+     165
+    ],
+    [
+     -2887,
+     197
+    ],
+    [
+     -2887,
+     226
+    ],
+    [
+     -2875,
+     240
+    ],
+    [
+     -2871,
+     250
+    ],
+    [
+     -2872,
+     280
+    ],
+    [
+     -2862,
+     300
+    ]
+   ],
+   "nw_fence": {
+    "what": "brown 3-rail timber fence on the lake side of Colvert, on a green vegetated wall 2 m above the water",
+    "p": [
+     [
+      -3010,
+      114
+     ],
+     [
+      -2985,
+      122
+     ],
+     [
+      -2958.8,
+      128.4
+     ],
+     [
+      -2945,
+      139
+     ]
+    ]
+   }
+  },
+  "bowl": {
+   "what": "Flat flood meadow 145 x 120 m where the old beach and S-shaped pool were (both REMOVED 2021). Grey crushed-stone loop, winter skating trail.",
+   "measured_from": "city 2024/2026",
+   "paths": [
+    {
+     "name": "outer loop",
+     "w": 3.6,
+     "surface": "fine grey crushed stone #a8a197, soft grass edge",
+     "closed": true,
+     "p": [
+      [
+       -3241,
+       -9
+      ],
+      [
+       -3238,
+       3
+      ],
+      [
+       -3229.5,
+       13.5
+      ],
+      [
+       -3217,
+       20.5
+      ],
+      [
+       -3206,
+       27
+      ],
+      [
+       -3200,
+       31
+      ],
+      [
+       -3190.6,
+       39
+      ],
+      [
+       -3186.5,
+       48
+      ],
+      [
+       -3178.8,
+       58.5
+      ],
+      [
+       -3173.5,
+       67
+      ],
+      [
+       -3163,
+       79
+      ],
+      [
+       -3151,
+       87
+      ],
+      [
+       -3139.4,
+       90.3
+      ],
+      [
+       -3127.7,
+       91.2
+      ],
+      [
+       -3116,
+       89.7
+      ],
+      [
+       -3104,
+       84.4
+      ],
+      [
+       -3097,
+       77.3
+      ],
+      [
+       -3092.4,
+       69.7
+      ],
+      [
+       -3091.2,
+       62
+      ],
+      [
+       -3091.8,
+       53.8
+      ],
+      [
+       -3093,
+       42
+      ],
+      [
+       -3096,
+       28
+      ],
+      [
+       -3099,
+       18.5
+      ],
+      [
+       -3103,
+       10.6
+      ],
+      [
+       -3108,
+       4
+      ],
+      [
+       -3115,
+       2
+      ],
+      [
+       -3128,
+       -4
+      ],
+      [
+       -3140,
+       -10.8
+      ],
+      [
+       -3148,
+       -16.4
+      ],
+      [
+       -3158.5,
+       -23
+      ],
+      [
+       -3168.7,
+       -27
+      ],
+      [
+       -3179,
+       -29.8
+      ],
+      [
+       -3189,
+       -30.4
+      ],
+      [
+       -3203,
+       -28.3
+      ],
+      [
+       -3215,
+       -26.7
+      ],
+      [
+       -3227.5,
+       -25
+      ],
+      [
+       -3235.6,
+       -22
+      ],
+      [
+       -3239.7,
+       -16.4
+      ]
+     ]
+    },
+    {
+     "name": "link W to Muskrat",
+     "w": 3,
+     "p": [
+      [
+       -3242,
+       -14
+      ],
+      [
+       -3250,
+       -18
+      ],
+      [
+       -3260,
+       -26.5
+      ]
+     ]
+    },
+    {
+     "name": "inner path N",
+     "w": 2.8,
+     "p": [
+      [
+       -3108,
+       4
+      ],
+      [
+       -3120,
+       6
+      ],
+      [
+       -3131,
+       10
+      ],
+      [
+       -3140,
+       13.6
+      ],
+      [
+       -3148,
+       17.6
+      ],
+      [
+       -3158.5,
+       19
+      ],
+      [
+       -3170.7,
+       17.6
+      ],
+      [
+       -3180.8,
+       16.6
+      ],
+      [
+       -3183.7,
+       18
+      ],
+      [
+       -3184,
+       25
+      ],
+      [
+       -3183,
+       25.6
+      ]
+     ]
+    },
+    {
+     "name": "west seat ring",
+     "w": 2.8,
+     "p": [
+      [
+       -3189.4,
+       38.5
+      ],
+      [
+       -3184.7,
+       30.3
+      ],
+      [
+       -3180.6,
+       26.2
+      ],
+      [
+       -3174.7,
+       24.6
+      ],
+      [
+       -3168.8,
+       28
+      ],
+      [
+       -3164.7,
+       35
+      ],
+      [
+       -3163,
+       44.4
+      ],
+      [
+       -3161.8,
+       56
+      ]
+     ]
+    },
+    {
+     "name": "cross path S",
+     "w": 3,
+     "p": [
+      [
+       -3178.8,
+       58.5
+      ],
+      [
+       -3161.8,
+       57.3
+      ],
+      [
+       -3151,
+       62
+      ],
+      [
+       -3139.4,
+       65.6
+      ],
+      [
+       -3127.7,
+       66.7
+      ],
+      [
+       -3116,
+       68.5
+      ],
+      [
+       -3104,
+       69
+      ],
+      [
+       -3093.6,
+       66
+      ]
+     ]
+    },
+    {
+     "name": "middle path",
+     "w": 2.8,
+     "p": [
+      [
+       -3127,
+       63.2
+      ],
+      [
+       -3133,
+       55
+      ],
+      [
+       -3135.7,
+       45.6
+      ],
+      [
+       -3134.7,
+       29
+      ],
+      [
+       -3133,
+       20.9
+      ],
+      [
+       -3131,
+       10
+      ]
+     ]
+    },
+    {
+     "name": "east seat ring",
+     "w": 2.8,
+     "p": [
+      [
+       -3124.7,
+       62.6
+      ],
+      [
+       -3118,
+       55
+      ],
+      [
+       -3110,
+       51.7
+      ],
+      [
+       -3100.6,
+       53.2
+      ],
+      [
+       -3093.6,
+       57
+      ]
+     ]
+    },
+    {
+     "name": "path to the bridge road",
+     "w": 3.5,
+     "p": [
+      [
+       -3092.4,
+       66
+      ],
+      [
+       -3080.6,
+       62.6
+      ],
+      [
+       -3070,
+       58.5
+      ],
+      [
+       -3050,
+       56
+      ],
+      [
+       -3036,
+       56
+      ]
+     ]
+    },
+    {
+     "name": "sliding hill W leg",
+     "w": 3.2,
+     "p": [
+      [
+       -3086.7,
+       -8
+      ],
+      [
+       -3084,
+       -14.6
+      ],
+      [
+       -3081,
+       -26
+      ],
+      [
+       -3076,
+       -41
+      ],
+      [
+       -3069.7,
+       -53.6
+      ],
+      [
+       -3070.3,
+       -63
+      ]
+     ]
+    },
+    {
+     "name": "sliding hill E leg",
+     "w": 3.2,
+     "p": [
+      [
+       -3069.7,
+       -53.6
+      ],
+      [
+       -3062,
+       -51.7
+      ],
+      [
+       -3053.3,
+       -42.3
+      ],
+      [
+       -3044.5,
+       -27
+      ],
+      [
+       -3038.2,
+       -14.6
+      ],
+      [
+       -3033.2,
+       -9
+      ]
+     ]
+    },
+    {
+     "name": "foot of the hill",
+     "w": 3.6,
+     "p": [
+      [
+       -3108,
+       3
+      ],
+      [
+       -3096,
+       -4.5
+      ],
+      [
+       -3086.7,
+       -7.7
+      ],
+      [
+       -3076,
+       -4
+      ],
+      [
+       -3066,
+       -0.8
+      ],
+      [
+       -3054.6,
+       -4
+      ],
+      [
+       -3044.5,
+       -8.3
+      ],
+      [
+       -3033.2,
+       -8.3
+      ],
+      [
+       -3027,
+       -4
+      ]
+     ]
+    },
+    {
+     "name": "ramp road from the car park to the bridge",
+     "w": 4.4,
+     "surface": "asphalt, worn pinkish grey #a79a93",
+     "p": [
+      [
+       -2965,
+       -31
+      ],
+      [
+       -2987.9,
+       -27.2
+      ],
+      [
+       -3003,
+       -24
+      ],
+      [
+       -3013,
+       -18.4
+      ],
+      [
+       -3022.5,
+       -7
+      ],
+      [
+       -3027.5,
+       1.8
+      ],
+      [
+       -3030,
+       19.4
+      ],
+      [
+       -3031,
+       38
+      ],
+      [
+       -3034,
+       56
+      ],
+      [
+       -3035.2,
+       69
+      ]
+     ]
+    }
+   ],
+   "seat_walls": [
+    {
+     "arc": "pale concrete block, 0.45 m high, 0.5 m thick; centre [-3164.7,42.3] r 4.2, back to the W, open to the E",
+     "pts": [
+      [
+       -3165.3,
+       38
+      ],
+      [
+       -3168.8,
+       42.3
+      ],
+      [
+       -3164.6,
+       46.5
+      ]
+     ]
+    },
+    {
+     "arc": "same; centre [-3111.2,67.3] r 4.2, back to the N, open to the S",
+     "pts": [
+      [
+       -3115.3,
+       66.4
+      ],
+      [
+       -3111.2,
+       63.2
+      ],
+      [
+       -3107,
+       67.3
+      ]
+     ]
+    }
+   ],
+   "swale": {
+    "what": "dry stream of rounded pale boulders and river stone 0.2-0.8 m, 3 m wide, shallow, #b8ab98",
+    "p": [
+     [
+      -3091.7,
+      4.3
+     ],
+     [
+      -3087.3,
+      10.6
+     ],
+     [
+      -3081,
+      16.2
+     ],
+     [
+      -3074.7,
+      24.4
+     ],
+     [
+      -3070.8,
+      34
+     ],
+     [
+      -3076,
+      43
+     ],
+     [
+      -3079.5,
+      51.5
+     ],
+     [
+      -3080.6,
+      59.5
+     ]
+    ]
+   },
+   "shelter_monoslope": {
+    "at": [
+     -3077.6,
+     65.8
+    ],
+    "size": [
+     5,
+     4
+    ],
+    "what": "single-slope roof rising to the N towards the path, light metal roof, dark posts, three benches under it"
+   },
+   "benches": {
+    "what": "tan slats #c49a6c on black metal, 1.8 m, facing into the bowl",
+    "at": [
+     [
+      -3239,
+      -21.4
+     ],
+     [
+      -3173,
+      -31.6
+     ],
+     [
+      -3208,
+      30.3
+     ],
+     [
+      -3151,
+      89
+     ],
+     [
+      -3095.6,
+      20
+     ],
+     [
+      -3089.7,
+      46.4
+     ],
+     [
+      -3066,
+      -57
+     ],
+     [
+      -3062.7,
+      -55.5
+     ],
+     [
+      -3046,
+      -31.6
+     ],
+     [
+      -3025.6,
+      10
+     ]
+    ]
+   },
+   "lamps": {
+    "what": "black pole about 5 m, coloured light in winter",
+    "at": [
+     [
+      -3241.4,
+      -19
+     ],
+     [
+      -3215.9,
+      26.3
+     ],
+     [
+      -3173,
+      71
+     ],
+     [
+      -3118,
+      91.7
+     ],
+     [
+      -3092.4,
+      28.8
+     ],
+     [
+      -3159.5,
+      34
+     ],
+     [
+      -3144.6,
+      58.5
+     ],
+     [
+      -3117.3,
+      49.5
+     ]
+    ],
+    "lantern_lamps": [
+     [
+      -3029.5,
+      49
+     ],
+     [
+      -3005.8,
+      41.8
+     ],
+     [
+      -3010,
+      -16.5
+     ],
+     [
+      -3025.9,
+      13
+     ]
+    ],
+    "hill_pole": [
+     -3028,
+     -22
+    ]
+   },
+   "picnic_tables": {
+    "what": "painted: pink #c77fa8, blue #5f86d6, yellow #e6dc5a, salmon #d98a86, mixed; mown lawn E of the swale",
+    "at": [
+     [
+      -3053,
+      -0.6
+     ],
+     [
+      -3057.8,
+      17.9
+     ],
+     [
+      -3051.4,
+      18
+     ],
+     [
+      -3062.7,
+      23.1
+     ],
+     [
+      -3055.6,
+      22.9
+     ],
+     [
+      -3043,
+      23
+     ],
+     [
+      -3051,
+      26.8
+     ],
+     [
+      -3045.5,
+      27.7
+     ],
+     [
+      -3042.7,
+      31.5
+     ],
+     [
+      -3065.5,
+      32.2
+     ],
+     [
+      -3060.6,
+      37.2
+     ]
+    ]
+   },
+   "shrub_beds": [
+    [
+     -3218,
+     -22,
+     10,
+     4
+    ],
+    [
+     -3196,
+     -25,
+     13,
+     5
+    ],
+    [
+     -3146,
+     -10,
+     24,
+     8
+    ],
+    [
+     -3172,
+     21,
+     20,
+     6
+    ],
+    [
+     -3088.5,
+     -2.4,
+     12,
+     4
+    ],
+    [
+     -3075.3,
+     16.6,
+     6,
+     7
+    ],
+    [
+     -3069.4,
+     29.4,
+     4,
+     6
+    ],
+    [
+     -3009.3,
+     -0.8,
+     16,
+     12
+    ]
+   ],
+   "planting": "N half (x -3235..-3135, z -20..30) tall unmown meadow 0.6-1 m, straw and green; the same between the middle path and the E path; the rest and the slide hill mown. 6-8 round maples 7-9 m along the swale W side ([-3085,24], [-3104.5,22.6], [-3101,34]). Willow thicket on the creek bank [-3078,68]..[-3041,67], 9-11 m, drooping, yellow-green.",
+   "hill": "mown sledding slope, triangle [-3070,-52],[-3083,-12],[-3037,-12]; top about 8 m above the bowl, forest on both sides"
+  },
+  "plaza": {
+   "measured_from": "city 2024/2026",
+   "paving": "tan-grey concrete pavers #b3a79a, square bond with darker bands",
+   "outline": [
+    [
+     -3022.1,
+     39.4
+    ],
+    [
+     -3012.5,
+     41.3
+    ],
+    [
+     -3012.5,
+     46.8
+    ],
+    [
+     -3008,
+     46.8
+    ],
+    [
+     -3003.6,
+     41
+    ],
+    [
+     -3000.3,
+     38
+    ],
+    [
+     -2996,
+     37
+    ],
+    [
+     -3004,
+     47
+    ],
+    [
+     -3006,
+     49.3
+    ],
+    [
+     -3010.5,
+     53.5
+    ],
+    [
+     -3018.8,
+     57.2
+    ],
+    [
+     -3026,
+     57.7
+    ],
+    [
+     -3030.8,
+     64
+    ],
+    [
+     -3033,
+     68.7
+    ],
+    [
+     -3034,
+     60
+    ],
+    [
+     -3031.5,
+     55
+    ],
+    [
+     -3022.5,
+     54.5
+    ],
+    [
+     -3022.5,
+     42
+    ]
+   ],
+   "shelter": {
+    "at": [
+     -3009.9,
+     40.2
+    ],
+    "size": [
+     4.9,
+     5.5
+    ],
+    "what": "four square dark grey posts 0.35 m, two-tier hip roof in dark grey standing seam metal, ceiling red-brown boards #8a4a2c, eave 2.7 m, top 5 m; 2-3 tables under it"
+   },
+   "rail": {
+    "what": "pale grey vertical-bar railing 1.07 m on a low kerb wall, along the water",
+    "p": [
+     [
+      -3006.5,
+      49.8
+     ],
+     [
+      -3010.5,
+      53.5
+     ],
+     [
+      -3018.8,
+      57.2
+     ]
+    ]
+   },
+   "benches": {
+    "what": "dark metal, back cut as bending reeds, pale slat seat",
+    "at": [
+     [
+      -3018.7,
+      40.5
+     ],
+     [
+      -3014.8,
+      40.6
+     ],
+     [
+      -3022.7,
+      44.2
+     ],
+     [
+      -3022.7,
+      49.6
+     ],
+     [
+      -3003.6,
+      41.9
+     ]
+    ]
+   },
+   "bike_rack_pad": {
+    "at": [
+     -3009.6,
+     32.4
+    ],
+    "size": [
+     7.5,
+     2.2
+    ],
+    "what": "pale concrete, 5 black hoops, black slatted bin, dark blue oval-top totem 2.2 m, slim green-white banner sign"
+   },
+   "stage_pad": {
+    "box": [
+     -3062,
+     48.2,
+     -3035,
+     54.4
+    ],
+    "what": "turf pavers: grey grid with grass"
+   },
+   "barberry_row": {
+    "what": "20 dark red barberries 0.7 m on the lake side of the promenade",
+    "from": [
+     -3003.6,
+     46.6
+    ],
+    "to": [
+     -2981.7,
+     37.6
+    ]
+   },
+   "shore": "squared pale stone blocks 0.8-1.2 m from [-3004,52] to [-2980,42]; boulders and river stone S of the plaza down to the bridge",
+   "life": "20-40 mallards rest on the grass at the willow by the water E of the paving; people feed and watch them"
+  },
+  "bridge": {
+   "measured_from": "city 2024/2026",
+   "deck": [
+    [
+     -3035.3,
+     69.3
+    ],
+    [
+     -3035.6,
+     84.3
+    ]
+   ],
+   "w": 3,
+   "what": "slate-grey steel bowstring truss #4a525c: arched top chord 1.2 m at the ends, 2 m in the middle, N-shaped diagonals, vertical bars and mesh inside, deck of grey planks laid across, slightly humped, about 1.5 m above water; four light grey granite blocks 1.5 m high at the corners with a black reed drawing (plain substitute: five thin curved strokes)",
+   "source": "Algonquin Bridge project page (15 x 3 m, Nov 2021)"
+  },
+  "ramp": {
+   "measured_from": "city 2026",
+   "what": "accessible ramp in the pines between main car park and bowl: 2.6 m asphalt, two hairpins, grey timber 3-rail fence on low timber wall along the outer edge, 6 m fall",
+   "path": [
+    [
+     -3008,
+     -15.6
+    ],
+    [
+     -3001,
+     -3.5
+    ],
+    [
+     -2998,
+     2
+    ],
+    [
+     -2992.4,
+     6.7
+    ],
+    [
+     -2987.7,
+     12.8
+    ],
+    [
+     -2981.6,
+     17.5
+    ],
+    [
+     -2972,
+     16.8
+    ],
+    [
+     -2964,
+     18.9
+    ],
+    [
+     -2962,
+     14.8
+    ],
+    [
+     -2969.4,
+     9.4
+    ],
+    [
+     -2976,
+     4.7
+    ],
+    [
+     -2973.5,
+     0.6
+    ],
+    [
+     -2968,
+     -2
+    ],
+    [
+     -2966.7,
+     -7.5
+    ],
+    [
+     -2968,
+     -13
+    ]
+   ],
+   "fence_outer": [
+    [
+     -3009,
+     -14.4
+    ],
+    [
+     -3004.6,
+     -7.5
+    ],
+    [
+     -3002.2,
+     0
+    ],
+    [
+     -2995.8,
+     6.3
+    ],
+    [
+     -2991,
+     10.7
+    ],
+    [
+     -2985,
+     18.2
+    ],
+    [
+     -2980.2,
+     19.7
+    ],
+    [
+     -2972,
+     19.9
+    ],
+    [
+     -2966.7,
+     21.9
+    ],
+    [
+     -2960.6,
+     21.2
+    ],
+    [
+     -2960.3,
+     15.5
+    ]
+   ],
+   "fence_inner": [
+    [
+     -2966,
+     17.8
+    ],
+    [
+     -2972,
+     10.4
+    ],
+    [
+     -2977.9,
+     4.7
+    ]
+   ],
+   "top_pad": {
+    "at": [
+     -2962.6,
+     -10
+    ],
+    "size": [
+     9,
+     8
+    ],
+    "what": "pale concrete, 3 round metal tables with red-brown seats"
+   }
+  },
+  "pool": {
+   "measured_from": "GeoNB 2020 and city 2026",
+   "deck": [
+    [
+     -3015,
+     298
+    ],
+    [
+     -2981,
+     345
+    ],
+    [
+     -3009,
+     361
+    ],
+    [
+     -3014,
+     367
+    ],
+    [
+     -3022,
+     366
+    ],
+    [
+     -3030,
+     350
+    ],
+    [
+     -3038,
+     337
+    ],
+    [
+     -3036,
+     329
+    ],
+    [
+     -3027,
+     323
+    ],
+    [
+     -3024,
+     317
+    ],
+    [
+     -3029,
+     312
+    ],
+    [
+     -3026,
+     305
+    ]
+   ],
+   "deck_col": "#d8d2c4",
+   "water": [
+    [
+     -3013.5,
+     302
+    ],
+    [
+     -2985,
+     342
+    ],
+    [
+     -2993,
+     348
+    ],
+    [
+     -2996,
+     343
+    ],
+    [
+     -3000,
+     342
+    ],
+    [
+     -3005,
+     344
+    ],
+    [
+     -3004,
+     347
+    ],
+    [
+     -2998,
+     347
+    ],
+    [
+     -2996,
+     351
+    ],
+    [
+     -3010,
+     360
+    ],
+    [
+     -3033,
+     332
+    ],
+    [
+     -3021,
+     324
+    ],
+    [
+     -3020,
+     319
+    ],
+    [
+     -3024,
+     314
+    ],
+    [
+     -3023,
+     307
+    ]
+   ],
+   "water_col": "#5fb4d6",
+   "depth": "zero-depth pale beach edge along the SW side, 1.5 m at the NE lane part",
+   "walls": [
+    [
+     [
+      -3023,
+      347
+     ],
+     [
+      -3004,
+      333
+     ]
+    ],
+    [
+     [
+      -3005,
+      344
+     ],
+     [
+      -2999,
+      342
+     ],
+     [
+      -2995,
+      349
+     ]
+    ]
+   ],
+   "spray": [
+    [
+     -3009,
+     352,
+     "orange-white mushroom 2.2 m"
+    ],
+    [
+     -3011,
+     350,
+     "small orange jet"
+    ]
+   ],
+   "steps": {
+    "p": [
+     [
+      -3042,
+      358
+     ],
+     [
+      -3030,
+      350
+     ]
+    ],
+    "w": 5,
+    "what": "broad concrete flights, 5 m wide with black handrails, 1.5 m fall"
+   },
+   "ramp_loop": {
+    "w": 3,
+    "p": [
+     [
+      -3042,
+      362
+     ],
+     [
+      -3036,
+      371
+     ],
+     [
+      -3030,
+      378
+     ],
+     [
+      -3022,
+      382
+     ],
+     [
+      -3015,
+      376
+     ],
+     [
+      -3013,
+      366
+     ]
+    ]
+   },
+   "round_tables": "six grey tables with tan seats and turquoise or dark blue umbrellas along the SW deck edge",
+   "rubber_strip": [
+    [
+     -3006,
+     366
+    ],
+    [
+     -2991,
+     355
+    ]
+   ],
+   "sand": [
+    -2996,
+    362
+   ],
+   "umbrellas": [
+    [
+     -2995,
+     370
+    ],
+    [
+     -2984,
+     363
+    ]
+   ],
+   "umbrella_what": "yellow-green, six parts (frames only outside the season)",
+   "lamps": "grey poles 9 m with a double flat head, every 20 m round the deck, stand on the lawn side",
+   "fence": "black 1.8 m wire fence round the whole pool ground, inside the trees",
+   "octopus_bed": {
+    "at": [
+     -3063,
+     420
+    ],
+    "r": 6,
+    "what": "dark mulch circle with spiral lines of pale stone (2019-2020; by 2026 overgrown)"
+   },
+   "approach": {
+    "paths_w": 3,
+    "p": [
+     [
+      -3050,
+      348
+     ],
+     [
+      -3054,
+      335
+     ],
+     [
+      -3053,
+      322
+     ],
+     [
+      -3045,
+      309
+     ],
+     [
+      -3031,
+      299
+     ]
+    ],
+    "branch": [
+     [
+      -3050,
+      321
+     ],
+     [
+      -3038,
+      331
+     ]
+    ]
+   }
+  },
+  "jet": {
+   "measured_from": "city 2026",
+   "centre": [
+    -2764.1,
+    344.8
+   ],
+   "nose": [
+    -2757.1,
+    348.6
+   ],
+   "tail": [
+    -2770.3,
+    340.6
+   ],
+   "nose_bearing": 121,
+   "span_over_tanks_m": 16.7,
+   "tip_tanks": [
+    [
+     -2758.9,
+     337.7
+    ],
+    [
+     -2767.5,
+     352
+    ]
+   ],
+   "what": "polished silver body and inner wings #c6cacc; outer third of the wings, both tip tanks and the whole tailplane bright red #c0232e; black nose cone with a red band behind; roundel on each wing (plain substitute: blue ring, white, red dot); fin silver with number 488; tapered pale concrete pedestal about 3.2 m; bed of flat stones and junipers; ring of 0.8 m dark posts with chain on the E and S",
+   "pavers": [
+    [
+     -2755.3,
+     341.3
+    ],
+    [
+     -2747.3,
+     339
+    ],
+    [
+     -2743.2,
+     341.8
+    ],
+    [
+     -2748.1,
+     347.6
+    ],
+    [
+     -2748.6,
+     352
+    ],
+    [
+     -2753.7,
+     353.7
+    ],
+    [
+     -2755,
+     346.7
+    ]
+   ],
+   "benches": [
+    [
+     -2748.9,
+     344.4
+    ],
+    [
+     -2749,
+     346.6
+    ]
+   ],
+   "plaque_stone": [
+    -2754.8,
+    344.7
+   ]
+  },
+  "monuments": {
+   "measured_from": "city 2026",
+   "anchor": {
+    "at": [
+     -2744.4,
+     334.2
+    ],
+    "what": "stocked ship anchor painted WHITE, about 3 m, lying tilted at the W end of the flag beds"
+   },
+   "flags": {
+    "what": "14 white poles in two groups of 7, one pole of each group 9 m, the rest 7 m; provinces and territories, plain substitutes in simple colours; juniper ground cover 0.6 m",
+    "W_group_box": [
+     -2743,
+     325,
+     -2734,
+     336
+    ],
+    "E_group_box": [
+     -2732,
+     324,
+     -2725,
+     333
+    ],
+    "front_row": [
+     [
+      -2742.8,
+      335
+     ],
+     [
+      -2740.5,
+      334.8
+     ],
+     [
+      -2737.8,
+      333.7
+     ],
+     [
+      -2734.7,
+      333.3
+     ],
+     [
+      -2730.6,
+      332.4
+     ],
+     [
+      -2727.9,
+      331.2
+     ],
+     [
+      -2725.2,
+      330.3
+     ]
+    ]
+   },
+   "marker": {
+    "at": [
+     -2733.9,
+     328.6
+    ],
+    "what": "light granite block 1.6 x 0.9 m with a dark plaque, between the two groups"
+   },
+   "tank": {
+    "at": [
+     -2720.7,
+     326.7
+    ],
+    "slab": [
+     7,
+     3.8
+    ],
+    "hull_bearing": 70,
+    "gun_bearing": 250,
+    "what": "Sherman, pale olive #7f8b6c, white ring on the turret, name CORIANO on the hull, long grey slab 0.4 m"
+   },
+   "loco_shed": {
+    "osm": 297301148,
+    "corners": [
+     [
+      -2696.5,
+      310.6
+     ],
+     [
+      -2691.1,
+      313.7
+     ],
+     [
+      -2702.8,
+      336.4
+     ],
+     [
+      -2708.2,
+      332.8
+     ]
+    ],
+    "axis_bearing": 28,
+    "vents": [
+     [
+      -2697.4,
+      317.1
+     ],
+     [
+      -2703,
+      328.1
+     ]
+    ],
+    "what": "NOT a log pavilion: open shelter 24.9 x 6.3 m over CNR steam engine 5270 with its tender. Low gable roof, grey wood shingles #8d877c, two small railed ridge vents. Grey-brown posts 0.25 m every 4 m with curved braces, black iron fence 2 m between the posts. Engine and tender black, thin white line along the tender, smokebox front dark grey with the number 5270 (plate red), wheels 1.75 m. Eave 5 m, ridge 6.6 m."
+   },
+   "annuals": {
+    "at": [
+     -2690.6,
+     324.3
+    ],
+    "r": 5,
+    "what": "half-round bed E of the shed: red, yellow, orange, white"
+   },
+   "spruces": [
+    [
+     -2750,
+     328
+    ],
+    [
+     -2752,
+     324
+    ],
+    [
+     -2746,
+     323
+    ],
+    [
+     -2726.6,
+     319.3
+    ],
+    [
+     -2720,
+     317
+    ],
+    [
+     -2712.6,
+     318.4
+    ]
+   ],
+   "path": {
+    "w": 5,
+    "surface": "asphalt",
+    "p": [
+     [
+      -2745,
+      339.5
+     ],
+     [
+      -2730,
+      335
+     ],
+     [
+      -2720,
+      332.5
+     ],
+     [
+      -2710.4,
+      329.7
+     ]
+    ]
+   },
+   "link": [
+    [
+     -2729.3,
+     337
+    ],
+    [
+     -2729,
+     345
+    ]
+   ]
+  },
+  "south_wall": {
+   "measured_from": "city 2026",
+   "what": "squared sandstone blocks #b09a78-#7a6d5c, 0.4 m high at both ends, 2.4 m from x -2835 to the corner; red-brown 3-rail timber fence on top; open grass bank above",
+   "p": [
+    [
+     -2890.4,
+     369.1
+    ],
+    [
+     -2880.7,
+     372
+    ],
+    [
+     -2861.9,
+     371.7
+    ],
+    [
+     -2853.2,
+     370.1
+    ],
+    [
+     -2833.7,
+     366.1
+    ],
+    [
+     -2820.7,
+     367.3
+    ],
+    [
+     -2801.2,
+     362.9
+    ],
+    [
+     -2805.2,
+     342.7
+    ]
+   ],
+   "weir": {
+    "at": [
+     -2815.3,
+     359.6
+    ],
+    "size": [
+     6,
+     4
+    ],
+    "what": "concrete box at the water edge with a green-grey lifting gate in a frame, grey pipe rail"
+   },
+   "link_E": [
+    [
+     -2809,
+     336
+    ],
+    [
+     -2805.5,
+     339
+    ],
+    [
+     -2783,
+     360
+    ]
+   ],
+   "st_george": {
+    "benches": [
+     [
+      -2889.7,
+      389.2
+     ],
+     [
+      -2881.1,
+      387.2
+     ]
+    ],
+    "board": [
+     -2895.2,
+     391.4
+    ]
+   }
+  },
+  "playground": {
+   "measured_from": "city 2026",
+   "rubber": [
+    [
+     -2915.1,
+     -88.6
+    ],
+    [
+     -2904.4,
+     -85.1
+    ],
+    [
+     -2905.2,
+     -77.1
+    ],
+    [
+     -2906,
+     -69.5
+    ],
+    [
+     -2910.2,
+     -64.2
+    ],
+    [
+     -2921.6,
+     -67.6
+    ],
+    [
+     -2926.2,
+     -69.5
+    ],
+    [
+     -2922.4,
+     -79.4
+    ]
+   ],
+   "rubber_col": "#5a474c",
+   "pieces": [
+    [
+     "tower 1",
+     [
+      -2912.2,
+      -82.3
+     ],
+     "six-sided, posts light grey, blue panelled roof 5.6 m with red cap, barred cage above, red panels"
+    ],
+    [
+     "tube slide",
+     [
+      -2917,
+      -83.6
+     ],
+     "red closed tube with two blue rings, from 3 m, curving W"
+    ],
+    [
+     "spiral slide",
+     [
+      -2909,
+      -79.8
+     ],
+     "red, curving SE"
+    ],
+    [
+     "blue spiral slide",
+     [
+      -2914,
+      -85
+     ],
+     "blue, N side"
+    ],
+    [
+     "tower 2",
+     [
+      -2914.7,
+      -77.5
+     ],
+     "blue roof 4.2 m, blue bubble panel"
+    ],
+    [
+     "wide double slide",
+     [
+      -2917.4,
+      -78.3
+     ],
+     "red, W side, 1.8 m"
+    ],
+    [
+     "tower 3",
+     [
+      -2914.3,
+      -74.5
+     ],
+     "blue roof 3.8 m, small red slide E"
+    ],
+    [
+     "ramp",
+     [
+      -2918,
+      -70.3
+     ],
+     "blue deck, steel rails, from the SW"
+    ],
+    [
+     "ship spinner",
+     [
+      -2919.7,
+      -73.8
+     ],
+     "blue bell-shaped disc 2.4 m with red hat"
+    ],
+    [
+     "snake climber",
+     [
+      -2909,
+      -72.2
+     ],
+     "red and blue wavy panel with steel ladder"
+    ],
+    [
+     "shade table",
+     [
+      -2912.8,
+      -66.3
+     ],
+     "round blue eight-part roof 4 m on grey posts, red seats"
+    ]
+   ],
+   "hex_shelter": {
+    "at": [
+     -2886.1,
+     -70.3
+    ],
+    "d": 5,
+    "what": "six posts, blue metal roof"
+   },
+   "stage": {
+    "at": [
+     -2898,
+     -44.7
+    ],
+    "size": [
+     10,
+     8.6
+    ],
+    "osm": 297301145,
+    "what": "open gable hall, cream timber posts, big blue ribbed roof #6f86bd, concrete floor apron to the NE"
+   },
+   "washroom_W": {
+    "at": [
+     -2927.2,
+     -49.3
+    ],
+    "size": [
+     8,
+     6
+    ],
+    "osm": 297306865,
+    "what": "pale block walls, blue-grey metal gable"
+   },
+   "flagpoles": [
+    [
+     -2915.5,
+     -50
+    ],
+    [
+     -2917.4,
+     -47.5
+    ],
+    [
+     -2919,
+     -45
+    ],
+    [
+     -2920.5,
+     -42.4
+    ]
+   ],
+   "court": {
+    "corners": [
+     [
+      -2963.6,
+      -127.5
+     ],
+     [
+      -2935.6,
+      -118.6
+     ],
+     [
+      -2943.2,
+      -84.8
+     ],
+     [
+      -2970.4,
+      -92.4
+     ]
+    ],
+    "what": "two basketball courts side by side, plain grey asphalt, white lines, 4 grey gooseneck poles with white boards at the corners and 2 lower ones; rink in winter, forest wall on the W"
+   },
+   "gone": "white-roofed canteen (-2971.3,-66) is a bare concrete slab 8.5 x 6 in spring 2026; an orange food trailer stands by it in June 2026. The small black cabin (-2986,-58) of 2024 is not visible in 2026.",
+   "tables": [
+    [
+     -2949.3,
+     -50.6
+    ],
+    [
+     -2946.2,
+     -50.4
+    ],
+    [
+     -2948,
+     -48.1
+    ],
+    [
+     -2899.9,
+     -63.5
+    ],
+    [
+     -2896.6,
+     -62.8
+    ],
+    [
+     -2893.6,
+     -59.6
+    ],
+    [
+     -2889.5,
+     -57.8
+    ]
+   ]
+  },
+  "sand_play": {
+   "measured_from": "city 2024",
+   "swing_rubber": [
+    [
+     -2875.1,
+     -47.7
+    ],
+    [
+     -2852.3,
+     -39.7
+    ],
+    [
+     -2853.7,
+     -31.5
+    ],
+    [
+     -2868.6,
+     -34.6
+    ],
+    [
+     -2879.7,
+     -38.8
+    ]
+   ],
+   "swings": [
+    {
+     "p": [
+      [
+       -2875.6,
+       -43.5
+      ],
+      [
+       -2868.7,
+       -40.9
+      ]
+     ],
+     "what": "two bays, light grey arches 2.6 m, blue beam, 4 black belts"
+    },
+    {
+     "p": [
+      [
+       -2866.9,
+       -40.2
+      ],
+      [
+       -2860,
+       -37.9
+      ]
+     ],
+     "what": "two bays, toddler seats and one grey moulded seat"
+    },
+    {
+     "p": [
+      [
+       -2857.8,
+       -37.9
+      ],
+      [
+       -2855,
+       -36.5
+      ]
+     ],
+     "what": "one low bay, all blue"
+    }
+   ],
+   "sand_1": {
+    "c": [
+     -2871.4,
+     -25.3
+    ],
+    "size": [
+     27,
+     16
+    ],
+    "bearing_long": 115,
+    "pieces": "big climber: light grey arches 2.5-3 m with blue balls, black nets, red rings and seats, blue curved ladder; red slide at the W end [-2876.7,-30]; second arch group [-2865.8,-25.3]; big maple in the middle [-2872.3,-22.5]"
+   },
+   "sand_2": {
+    "c": [
+     -2847,
+     -23
+    ],
+    "size": [
+     13,
+     14
+    ],
+    "pieces": "small tower with white arched top 3.2 m, blue panel, red double slide towards the W, black steps"
+   },
+   "fence": {
+    "what": "brown low timber rail fence with posts between lot and playground",
+    "p": [
+     [
+      [
+       -2890,
+       -20.2
+      ],
+      [
+       -2848.1,
+       1.3
+      ]
+     ],
+     [
+      [
+       -2837.8,
+       5.5
+      ],
+      [
+       -2804.3,
+       23.2
+      ]
+     ],
+     [
+      [
+       -2800,
+       25
+      ],
+      [
+       -2781,
+       34.3
+      ]
+     ]
+    ]
+   }
+  },
+  "splash": {
+   "measured_from": "city 2024",
+   "centre": [
+    -2815.4,
+    -7.1
+   ],
+   "hub_r": 4,
+   "petals": [
+    [
+     -2820.6,
+     -16
+    ],
+    [
+     -2807.5,
+     -15.5
+    ],
+    [
+     -2803.8,
+     -2.5
+    ],
+    [
+     -2822.4,
+     -4.3
+    ]
+   ],
+   "petal_what": "smooth sand-coloured concrete #d9c3a2, about 10 x 9 m each (NE largest, 12 x 13)",
+   "green_pad": [
+    [
+     -2816.4,
+     -2.9
+    ],
+    [
+     -2810.8,
+     -6.7
+    ],
+    [
+     -2807.5,
+     1.3
+    ],
+    [
+     -2812.6,
+     4.2
+    ],
+    [
+     -2819.6,
+     3.1
+    ]
+   ],
+   "green": "#3f5550",
+   "ring_road": {
+    "w": 3.4,
+    "what": "asphalt like a little street with white dashes in the middle",
+    "p": [
+     [
+      -2824.8,
+      9.7
+     ],
+     [
+      -2828,
+      2
+     ],
+     [
+      -2829.5,
+      -8
+     ],
+     [
+      -2829,
+      -16.9
+     ],
+     [
+      -2821,
+      -22
+     ],
+     [
+      -2811.7,
+      -23.4
+     ],
+     [
+      -2803.5,
+      -19.5
+     ],
+     [
+      -2800,
+      -10.9
+     ],
+     [
+      -2799.4,
+      0
+     ],
+     [
+      -2798.2,
+      11.5
+     ]
+    ]
+   },
+   "pieces": [
+    [
+     "bucket tower",
+     [
+      -2820.1,
+      -16
+     ],
+     "red four-post frame 5 m with an arched top and a big yellow tipping bucket, dark sail roof"
+    ],
+    [
+     "hoops",
+     [
+      -2808.6,
+      -21.1
+     ],
+     "yellow arches 3 m"
+    ],
+    [
+     "castle rack",
+     [
+      -2810.5,
+      -12.7
+     ],
+     "blue crown-shaped panel with yellow buckets on two posts 3.5 m"
+    ],
+    [
+     "blue umbrella jet",
+     [
+      -2823.5,
+      -5.3
+     ],
+     "2 m"
+    ],
+    [
+     "posts",
+     [
+      -2805,
+      -10
+     ],
+     "red and blue 0.8 m jets, 8 of them round the petals"
+    ]
+   ],
+   "mini_cars": {
+    "what": "little concrete vintage cars 1.6 m long on the grass round the ring",
+    "at": [
+     [
+      -2819.4,
+      -26.1,
+      "yellow"
+     ],
+     [
+      -2815.4,
+      -27.3,
+      "blue"
+     ],
+     [
+      -2822.9,
+      -24.1,
+      "red"
+     ],
+     [
+      -2825.9,
+      -22,
+      "dark green"
+     ],
+     [
+      -2828.5,
+      -19.5,
+      "dark green"
+     ],
+     [
+      -2807.7,
+      -25,
+      "yellow"
+     ],
+     [
+      -2804.3,
+      -23.5,
+      "red"
+     ],
+     [
+      -2801.7,
+      -21.6,
+      "dark green"
+     ],
+     [
+      -2799.8,
+      -18.8,
+      "red"
+     ],
+     [
+      -2840,
+      -24,
+      "blue"
+     ],
+     [
+      -2834.3,
+      -24.8,
+      "yellow"
+     ],
+     [
+      -2832.5,
+      -19.2,
+      "blue"
+     ],
+     [
+      -2842.3,
+      -18.3,
+      "red"
+     ],
+     [
+      -2854.6,
+      -27.3,
+      "blue"
+     ],
+     [
+      -2839.2,
+      -29.1,
+      "dark green"
+     ],
+     [
+      -2818.6,
+      6.5,
+      "dark green"
+     ],
+     [
+      -2811,
+      6.2,
+      "yellow"
+     ],
+     [
+      -2807.6,
+      4.6,
+      "blue"
+     ],
+     [
+      -2803.3,
+      5.2,
+      "blue"
+     ],
+     [
+      -2825.9,
+      1.1,
+      "yellow"
+     ],
+     [
+      -2829,
+      0.3,
+      "blue"
+     ],
+     [
+      -2796,
+      6.9,
+      "red"
+     ],
+     [
+      -2797.3,
+      2,
+      "blue"
+     ],
+     [
+      -2786.1,
+      13.9,
+      "yellow"
+     ]
+    ]
+   },
+   "house_E": {
+    "at": [
+     -2795,
+     -9.5
+    ],
+    "size": [
+     10,
+     13
+    ],
+    "osm": 297301149,
+    "what": "washrooms: light blue ribbed cross-gable roof #8fb3cc, grey stone-look block walls in two greys, white gable with a colourful plain sign over the W entrance"
+   },
+   "house_W": {
+    "at": [
+     -2833,
+     -9
+    ],
+    "size": [
+     8,
+     9
+    ],
+    "osm": 297306857,
+    "what": "pump house, same block and roof, gable to the N"
+   }
+  },
+  "picnic_wood": {
+   "measured_from": "city 2026",
+   "pavilion": {
+    "at": [
+     -2839.7,
+     82.2
+    ],
+    "size": [
+     6.5,
+     6
+    ],
+    "what": "eight dark posts, low light grey metal hip roof"
+   },
+   "small_shelter": [
+    -2820.5,
+    143.5
+   ],
+   "stairs": {
+    "p": [
+     [
+      -2853,
+      86
+     ],
+     [
+      -2859,
+      88.5
+     ],
+     [
+      -2864.4,
+      96.2
+     ],
+     [
+      -2870.5,
+      98.2
+     ]
+    ],
+    "balcony": [
+     -2859.7,
+     84.7
+    ],
+    "w": 2,
+    "what": "grey-brown timber, 3-rail sides, flights with landings, about 8 m down to Colvert"
+   },
+   "lane": {
+    "w": 5,
+    "surface": "red-brown crushed asphalt #8f7468",
+    "p": [
+     [
+      -2750,
+      94
+     ],
+     [
+      -2767.7,
+      87.4
+     ],
+     [
+      -2785.3,
+      81.3
+     ],
+     [
+      -2804.2,
+      79.2
+     ],
+     [
+      -2825.9,
+      72.5
+     ],
+     [
+      -2846.2,
+      67
+     ],
+     [
+      -2847.5,
+      46.8
+     ]
+    ]
+   },
+   "lane_S": [
+    [
+     -2846.2,
+     67
+    ],
+    [
+     -2840.8,
+     105
+    ],
+    [
+     -2835.3,
+     132
+    ],
+    [
+     -2828.6,
+     152.3
+    ]
+   ],
+   "tables": [
+    [
+     -2834.3,
+     49
+    ],
+    [
+     -2839,
+     58.4
+    ],
+    [
+     -2828.2,
+     57.9
+    ],
+    [
+     -2823.4,
+     65.3
+    ],
+    [
+     -2815.9,
+     63
+    ],
+    [
+     -2806.9,
+     61.7
+    ],
+    [
+     -2810.6,
+     70.4
+    ],
+    [
+     -2793.4,
+     73.2
+    ],
+    [
+     -2770.1,
+     75.6
+    ],
+    [
+     -2787.7,
+     92.2
+    ],
+    [
+     -2774.5,
+     98.9
+    ],
+    [
+     -2795,
+     98.5
+    ],
+    [
+     -2788.8,
+     102.7
+    ],
+    [
+     -2809,
+     109.4
+    ],
+    [
+     -2831.3,
+     92.5
+    ],
+    [
+     -2861,
+     45.8
+    ],
+    [
+     -2857.4,
+     54.6
+    ]
+   ],
+   "trees": "red maples, 12-16 m, 5-8 m apart, high crowns, grass below; spruce rows at [-2759.6,79.2] and [-2752,106]",
+   "red_walk": {
+    "w": 2,
+    "what": "brick-red concrete, W side of Centennial Park Road",
+    "p": [
+     [
+      -2760.2,
+      60.3
+     ],
+     [
+      -2750,
+      89.4
+     ],
+     [
+      -2740.6,
+      121.2
+     ],
+     [
+      -2731.8,
+      161.8
+     ],
+     [
+      -2711,
+      240
+     ],
+     [
+      -2693,
+      300
+     ],
+     [
+      -2683,
+      331
+     ]
+    ]
+   }
+  },
+  "rotary_ground": {
+   "measured_from": "city 2026",
+   "shelter_N": {
+    "at": [
+     -3043,
+     133.3
+    ],
+    "size": [
+     7,
+     6
+    ],
+    "osm": 297347980,
+    "what": "open timber shelter, dark green-grey roof, timber posts with braces, barbecue in front"
+   },
+   "stairs": {
+    "p": [
+     [
+      -3035,
+      107
+     ],
+     [
+      -3035.3,
+      126
+     ]
+    ],
+    "pad": [
+     -3035.5,
+     128.4
+    ],
+    "what": "timber stairs with 3-rail sides down to Colvert by the bridge, 2 m wide, about 7 m fall"
+   },
+   "shelter_S": {
+    "at": [
+     -2993.6,
+     204
+    ],
+    "size": [
+     8,
+     6
+    ],
+    "osm": 391116821,
+    "what": "green-grey metal gable, timber"
+   },
+   "tables": [
+    [
+     -3053.9,
+     146.7
+    ],
+    [
+     -3032.5,
+     159
+    ],
+    [
+     -3022.7,
+     152
+    ],
+    [
+     -3016.5,
+     158.2
+    ],
+    [
+     -3005.9,
+     151.5
+    ],
+    [
+     -3013.7,
+     135.6
+    ],
+    [
+     -2989.4,
+     155.9
+    ],
+    [
+     -3023.1,
+     184.7
+    ],
+    [
+     -3011.8,
+     184.8
+    ],
+    [
+     -3009.4,
+     196.6
+    ],
+    [
+     -3002.1,
+     202.7
+    ],
+    [
+     -2975.4,
+     181.4
+    ],
+    [
+     -3053.7,
+     196.8
+    ],
+    [
+     -2966,
+     157.5
+    ],
+    [
+     -2967.8,
+     188.3
+    ],
+    [
+     -2960.5,
+     183.1
+    ]
+   ],
+   "bin_shed": [
+    -3034.8,
+    147
+   ],
+   "lamps": [
+    [
+     -3026,
+     138.4
+    ],
+    [
+     -3052.6,
+     152.9
+    ],
+    [
+     -3037.7,
+     169.4
+    ],
+    [
+     -3020.4,
+     203
+    ],
+    [
+     -2987.7,
+     138.9
+    ]
+   ],
+   "nest_swing": {
+    "at": [
+     -2989.1,
+     169
+    ],
+    "sand_r": 4.3,
+    "what": "yellow frame, round basket seat"
+   },
+   "natural_playground": {
+    "log_edge": [
+     [
+      -2989.4,
+      184.3
+     ],
+     [
+      -2992.2,
+      187.3
+     ],
+     [
+      -2997.3,
+      188.5
+     ],
+     [
+      -2997.3,
+      192.7
+     ],
+     [
+      -2992.2,
+      198.3
+     ],
+     [
+      -2987.5,
+      196.9
+     ],
+     [
+      -2983.3,
+      198.3
+     ]
+    ],
+    "what": "pale sand inside lying logs 0.4 m; planted mound 1.5 m with a double wavy dark teal slide #1f5f66 on its W side and a grey picket fence with pointed posts on top; log stumps, boulders with a small cave",
+    "slide": [
+     -2989.4,
+     187.6
+    ],
+    "mound": [
+     -2987.5,
+     192.7
+    ],
+    "sand_E": [
+     -2980,
+     193
+    ],
+    "log_seesaw": {
+     "at": [
+      -2979,
+      197.4
+     ],
+     "len": 9
+    },
+    "drums": [
+     -2980,
+     203.9
+    ]
+   }
+  },
+  "lodge": {
+   "measured_from": "city 2026",
+   "post_row": {
+    "p": [
+     [
+      -3305.4,
+      175.1
+     ],
+     [
+      -3272.6,
+      201.8
+     ]
+    ],
+    "every": 1.8,
+    "what": "square pale posts 0.9 m"
+   },
+   "field": {
+    "c": [
+     -3292,
+     200
+    ],
+    "r": 17,
+    "what": "mown"
+   },
+   "fire_ring": [
+    -3304.9,
+    183.8
+   ],
+   "flagpole": [
+    -3277,
+    205.5
+   ],
+   "hall": {
+    "at": [
+     -3291.5,
+     225.7
+    ],
+    "size": [
+     15,
+     11
+    ],
+    "osm": 297200309,
+    "what": "brown shingle gable, dark walls"
+   },
+   "cabins": [
+    [
+     -3314.2,
+     150.2
+    ],
+    [
+     -3304.7,
+     150.8
+    ],
+    [
+     -3317.9,
+     167.8
+    ],
+    [
+     -3321.5,
+     194
+    ],
+    [
+     -3309,
+     220
+    ]
+   ],
+   "climbing_wall": {
+    "at": [
+     -3296.5,
+     151.5
+    ],
+    "size": [
+     4.5,
+     4.5
+    ],
+    "h": 11,
+    "what": "tapering tower of grey weathered boards with red, green and blue holds, steel frame on top (height by eye)"
+   }
+  },
+  "west_gate": {
+   "measured_from": "city 2026",
+   "drive": {
+    "w": 11,
+    "lanes": 3,
+    "p": [
+     [
+      -3071.8,
+      445.2
+     ],
+     [
+      -3075,
+      430
+     ],
+     [
+      -3082,
+      415.5
+     ]
+    ]
+   },
+   "lodge_lane": {
+    "w": 6,
+    "p": [
+     [
+      -3082,
+      415.5
+     ],
+     [
+      -3114,
+      391.5
+     ],
+     [
+      -3143.8,
+      365
+     ],
+     [
+      -3160,
+      344.6
+     ]
+    ]
+   },
+   "long_lot": {
+    "w": 15,
+    "p": [
+     [
+      -3091,
+      423.5
+     ],
+     [
+      -3150,
+      441
+     ],
+     [
+      -3200,
+      455
+     ],
+     [
+      -3258,
+      469
+     ]
+    ],
+    "what": "worn asphalt and gravel, maples and pines on the street side"
+   },
+   "dog_shelter": {
+    "at": [
+     -3240.4,
+     411
+    ],
+    "size": [
+     7,
+     7
+    ],
+    "what": "pale metal pyramid roof in a bare sandy clearing 45 x 30 m"
+   }
+  },
+  "wetland": {
+   "measured_from": "city 2026",
+   "what": "three marsh ponds N of the Muskrat trail, brown water, straw-coloured cattails 1.8 m between them; not on the map",
+   "ponds": [
+    [
+     [
+      -3494.3,
+      -201.5
+     ],
+     [
+      -3482,
+      -217.8
+     ],
+     [
+      -3471,
+      -215
+     ],
+     [
+      -3461.8,
+      -198.8
+     ],
+     [
+      -3479.4,
+      -184
+     ],
+     [
+      -3490,
+      -190.7
+     ]
+    ],
+    [
+     [
+      -3459,
+      -188
+     ],
+     [
+      -3446,
+      -180
+     ],
+     [
+      -3430.7,
+      -169
+     ],
+     [
+      -3441.5,
+      -148.7
+     ],
+     [
+      -3455,
+      -152.8
+     ]
+    ],
+    [
+     [
+      -3437.5,
+      -147.4
+     ],
+     [
+      -3426.6,
+      -156.9
+     ],
+     [
+      -3419.9,
+      -147.4
+     ],
+     [
+      -3425.3,
+      -138.7
+     ],
+     [
+      -3434.7,
+      -142
+     ]
+    ]
+   ],
+   "side_pond": [
+    [
+     -3268,
+     -72
+    ],
+    [
+     -3258,
+     -70
+    ],
+    [
+     -3241,
+     -45
+    ],
+    [
+     -3242,
+     -32
+    ],
+    [
+     -3256,
+     -36
+    ],
+    [
+     -3263,
+     -52
+    ]
+   ],
+   "muskrat": {
+    "w": 3.5,
+    "surface": "compacted crushed stone, grey-tan #a59a8b, raised 0.6 m",
+    "p": [
+     [
+      -3485,
+      -140
+     ],
+     [
+      -3474,
+      -140.6
+     ],
+     [
+      -3341.4,
+      -108.1
+     ],
+     [
+      -3305,
+      -105
+     ],
+     [
+      -3276,
+      -79.7
+     ],
+     [
+      -3263,
+      -33.7
+     ]
+    ]
+   },
+   "culvert": {
+    "at": [
+     -3488,
+     -136
+    ],
+    "what": "creek passes under Firebreak Road in a big pipe with stone-faced ends"
+   }
+  },
+  "trail_bridges": {
+   "measured_from": "city 2026",
+   "what": "timber decks laid across, brown 3-rail timber sides 1.1 m, flared ends, 1-1.5 m above brown water",
+   "lynx_east": {
+    "p": [
+     [
+      -3767.6,
+      -334.1
+     ],
+     [
+      -3758,
+      -344.2
+     ]
+    ],
+    "w": 2.5
+   },
+   "lynx_boardwalk": {
+    "p": [
+     [
+      -4007.2,
+      -363.9
+     ],
+     [
+      -4008.2,
+      -355.7
+     ],
+     [
+      -4005.7,
+      -346.6
+     ],
+     [
+      -4001.6,
+      -334.5
+     ]
+    ],
+    "w": 3,
+    "note": "S-curved boardwalk about 33 m over creek and wet ground, S end at about z -331"
+   },
+   "porc_epic": {
+    "p": [
+     [
+      -4166.2,
+      -337.5
+     ],
+     [
+      -4157,
+      -324.8
+     ]
+    ],
+    "w": 2.5
+   },
+   "grand_trunk": {
+    "p": [
+     [
+      -2798,
+      -134.5
+     ],
+     [
+      -2802,
+      -116.8
+     ]
+    ],
+    "w": 3,
+    "note": "over the ditch between Grand Trunk Street and Firebreak Road"
+   }
+  },
+  "jones_lake": {
+   "measured_from": "city 2026",
+   "lookout_dock": {
+    "c": [
+     -1213.5,
+     535.5
+    ],
+    "size": [
+     25,
+     5
+    ],
+    "bearing_long": 28,
+    "what": "pale deck or concrete platform along the E shore, rails on the lake side"
+   },
+   "boat_pad": {
+    "c": [
+     -1948,
+     473
+    ],
+    "size": [
+     22,
+     18
+    ],
+    "what": "pale gravel and stone pad at the N shore with a small picnic shelter"
+   },
+   "headland": {
+    "tip": [
+     -1450,
+     575
+    ],
+    "what": "grass point with a footpath, N shore"
+   },
+   "east_lawn": "mown lawn 25-45 m wide between lake path and Main Street, x -1370..-1190, stays open",
+   "spruces": [
+    [
+     -1272.5,
+     615
+    ],
+    [
+     -1266,
+     611
+    ],
+    [
+     -1257,
+     608
+    ],
+    [
+     -1249,
+     602
+    ],
+    [
+     -1308.8,
+     671.7
+    ],
+    [
+     -1306,
+     664
+    ],
+    [
+     -1295,
+     657
+    ],
+    [
+     -1320,
+     724
+    ],
+    [
+     -1326,
+     732
+    ],
+    [
+     -1334,
+     740
+    ],
+    [
+     -1343,
+     747
+    ]
+   ],
+   "shore": "wooded rim 8-20 m of willow and alder on all shores, lone willows at the E shore; water brown #5a4a33 from the air"
+  },
+  "main_car_park": {
+   "what": "two aisles, angled bays, worn pinkish-grey asphalt #b0a59d, white lines, hatched zebra walks at [-2895,-5] and [-2835,20]; wood poles with wires on the N edge, grey 12 m lamps on the S edge"
+  },
+  "courts": {
+   "tennis": "N four courts pale blue #9db4c4 with slightly deeper play areas; S four courts green #7f9a6a with grey-blue play areas #6d7f92 (2026); 3 m black fence, green strip with benches between the halves; tall floodlight poles",
+   "bowls": "two flat greens, benches with red-brown seats all round, low white edge, six lamp poles"
+  },
+  "paths": [
+   {
+    "name": "Colvert (lake loop, 950 m)",
+    "w": 3.1,
+    "surface": "smooth asphalt #a3a09d, pinkish on the E side #a99c95, no line",
+    "edge": "mown grass 0.8-1.5 m each side",
+    "ways": "map geometry is right to 2 m",
+    "stretches": [
+     [
+      "N bay, plaza to NE bend",
+      [
+       -3000,
+       36
+      ],
+      [
+       -2912,
+       43
+      ],
+      "S: lawn with single birch and maple, then boulders and water. N: steep wooded bank up to the car park. Barberry row near the plaza."
+     ],
+     [
+      "E shore",
+      [
+       -2912,
+       43
+      ],
+      [
+       -2809,
+       335
+      ],
+      "lake side: 3-6 m of alder, willow and tall flowers (yellow goldenrod, white) with a gap every 30-40 m; bank side: shrubs, maples; stairs at [-2872,98]; tan bench opposite; floodlight poles of the courts show above the trees; the spruce island runs parallel at 20-30 m."
+     ],
+     [
+      "S end",
+      [
+       -2809,
+       335
+      ],
+      [
+       -2893,
+       365
+      ],
+      "weir box and grey rail at the SE corner, then the stone wall on the S side, highest at the corner; open view N over the whole lake with the island tip in the middle."
+     ],
+     [
+      "W shore",
+      [
+       -2897,
+       358
+      ],
+      [
+       -2921,
+       182
+      ],
+      "wood side: solid maple wall 14 m, dark green, some birch; lake side low shrubs, view to island; slightly rising and falling; nearly straight."
+     ],
+     [
+      "NW bend",
+      [
+       -2926,
+       166
+      ],
+      [
+       -3015,
+       114
+      ],
+      "brown 3-rail timber fence on the lake side for 70 m, water 2 m below; big white pines and spruces on the bank; view back over the N bay to the plaza shelter."
+     ],
+     [
+      "bridge",
+      [
+       -3034,
+       102
+      ],
+      [
+       -3032,
+       43
+      ],
+      "junction with red gravel road to the W and stairs up to the Rotary ground; granite blocks, arched bridge, willows left, then the plaza."
+     ]
+    ]
+   },
+   {
+    "name": "Viceroy (Rotary side)",
+    "w": 5.5,
+    "surface": "crushed red-brown asphalt #8f7468, in shade #6b5348",
+    "what": "wide, no edging; lawns with single maples, picnic tables; dense young spruce on the W side; enters by a gate between boulders at [-3108,315]"
+   },
+   {
+    "name": "Firebreak Road",
+    "w": 7,
+    "surface": "compacted red-brown gravel #9a8377",
+    "what": "dead straight, 14 m wall of birch, maple and spruce on both sides, grass strips 2-3 m; grey swing gates at the ends"
+   },
+   {
+    "name": "Muskrat",
+    "w": 3.5,
+    "surface": "grey-tan crushed stone",
+    "what": "along the creek; marsh ponds with cattails on the N side; open sky"
+   },
+   {
+    "name": "Carcajou, Martre, Lynx, Porc-Épic, Écureuil, Hibou",
+    "w": 3.2,
+    "surface": "red-brown crushed asphalt #7a6157 with needles at the sides, no roots, smooth",
+    "what": "inside of the forest: slim straight dark trunks 0.15-0.3 m every 1.5-3 m, 15-18 m high, bare below 6-8 m, crowns closed overhead, sun flecks on the path; ground of brown needles, moss, dead branches, patches of wild sarsaparilla and fern; every 60-100 m a lighter place with young maple and birch.",
+    "mix": {
+     "red and black spruce, fir": 0.5,
+     "white pine (taller, 20 m)": 0.1,
+     "red maple": 0.2,
+     "white and grey birch": 0.12,
+     "poplar": 0.08
+    },
+    "by_place": "conifers darkest N of the marsh ponds (x -3420..-3000, z -260..-40) and along Wheeler; open leafy wood S of the creek (x -3480..-3290, z -100..60)"
+   },
+   {
+    "name": "Orignal",
+    "w": 3.5,
+    "surface": "red-brown crushed asphalt",
+    "what": "from the bridge W up to Viceroy, creek on the N side"
+   },
+   {
+    "name": "St. George path (N side)",
+    "w": 3,
+    "surface": "asphalt with faint yellow dashes E of the weir",
+    "what": "grass strip 2 m to the kerb"
+   }
+  ],
+  "views": [
+   [
+    "S wall",
+    [
+     -2850,
+     368
+    ],
+    350,
+    "whole lake, island tip with spruces in the middle, maples left, mirror water. THE picture of the park"
+   ],
+   [
+    "bridge N end",
+    [
+     -3035,
+     66
+    ],
+    175,
+    "arched slate bridge between granite blocks, dark pines behind, willows right"
+   ],
+   [
+    "ramp road, top bend",
+    [
+     -3005,
+     -22
+    ],
+    235,
+    "the bowl opens: lawn, coloured tables, loops, willows, forest rim"
+   ],
+   [
+    "NW fence",
+    [
+     -2985,
+     121
+    ],
+    343,
+    "over the N bay to the plaza shelter and the car park wood"
+   ],
+   [
+    "plaza rail",
+    [
+     -3012,
+     50
+    ],
+    105,
+    "ducks, willow, island head"
+   ],
+   [
+    "jet",
+    [
+     -2748,
+     349
+    ],
+    285,
+    "silver and red jet above the junipers"
+   ],
+   [
+    "locomotive",
+    [
+     -2690,
+     336
+    ],
+    315,
+    "black engine behind the posts, flower bed in front"
+   ],
+   [
+    "W shore midway",
+    [
+     -2921,
+     205
+    ],
+    165,
+    "long straight water, island left, St. George wall far ahead"
+   ],
+   [
+    "Lynx boardwalk, S end",
+    [
+     -4001,
+     -331
+    ],
+    345,
+    "curved deck in the wood over brown creek"
+   ],
+   [
+    "splash pad",
+    [
+     -2800,
+     12
+    ],
+    325,
+    "little road with toy cars, yellow bucket, coloured play towers behind"
+   ]
+  ],
+  "loop": {
+   "start": {
+    "at": [
+     -2857,
+     370
+    ],
+    "yaw": 75,
+    "why": "S wall, on Colvert, the lake on the left hand and the wall on the right; first bend opens the E shore"
+   },
+   "main": "Colvert anticlockwise: S wall, E shore, NE bend, plaza, bridge, NW fence, W shore, back (0.95 km)",
+   "long": "S wall > E shore > plaza > ramp road up > car park > Centennial Park Road N > Firebreak W to [-3340,-318] > Martre through the dark wood to Muskrat [-3220,-103] > lower bowl loop > bridge > Orignal/Viceroy up to the Rotary ground > W gate > St. George path to the jet > back to the weir (about 3.2 km)",
+   "forest": "from [-3548,-362] Carcajou W, back by Lynx with the boardwalk [-4006,-350] and the bridge [-3763,-339] (about 5.4 km by the City lengths: Carcajou 1.9, Lynx 3.5)"
+  },
+  "map_differences": [
+   "terrain: see levels",
+   "area 297173551 (pool), 297173546 (beach), 297284590 (basketball), fence 297185086, tree points 3010337815, 3010360346, 3010360358, 3012439366, 3012439380, 3012439358, 3012439264: gone since 2021; put the bowl paths instead",
+   "pool, pool house, pump building, W car parks beside it: missing on the map (map point 11741881258 only)",
+   "buildings 297185084, 297284592, 297284593: gone",
+   "lake 1401143: outline of the outer shore is good; the ISLAND is missing (see LAKE.island); the point trees on it are right",
+   "three marsh ponds and the pond at [-3255,-50] missing",
+   "footways 71069852, 297185090, service 297185081, 297284591, 103495376 and 103495377 are the old beach roads: replace by bowl paths and ramp road",
+   "steps 107903195 are gone; the accessible ramp is there now",
+   "bridge 303200508 is 15 m long, not 10",
+   "bridge 303200510 is a 33 m boardwalk, not 1 m",
+   "St. George landmark: jet stands 13 m too far E and points the wrong way (must be 121 deg, was about 74); tank belongs at [-2720.7,326.7] (was at x -2733); anchor at [-2744.4,334.2] and WHITE (was black at x -2720); log pavilion must become the locomotive shed",
+   "TreeGO point 3047659433: course closed in 2024 (Wikipedia, City map of 2023 still shows it). Leave the platforms out",
+   "basketball/rink court [-2953,-106] missing",
+   "Natural Playground point is 6 m too far E"
+  ],
+  "not_there": {
+   "fountain": "none seen in the lake in any source",
+   "boats": "none in 2026; the City closed the pond to recreation because of blue-green algae",
+   "disc_golf": "no trace in any source",
+   "docks": "none on the park lake",
+   "skate_plaza": "planned 2021 near the monuments, not built by spring 2026"
+  },
+  "life": "Summer afternoon: main car park two thirds full, cars also along the lane in the picnic wood; children on the splash pad 10-20 h; families at the coloured tables and shelters; walkers and cyclists on Colvert; people feeding mallards at the plaza; basketball; lawn bowlers in white; food trailer at the old canteen slab.",
+  "sources": [
+   "City of Moncton aerial photos 2024/2026 (measured, with credit)",
+   "GeoNB (Service New Brunswick) orthophoto, summer 2020",
+   "City of Moncton open data: Trails, Trees, Buildings, Contour Lines",
+   "YouTube j1qYaetiQls bike tour, August 2026",
+   "YouTube 3tMgbGRTEIY walk, 8 June 2026",
+   "YouTube Hjov2lnmGOA ride, summer 2026",
+   "YouTube dCI69ZGFXdk drone, autumn 2025",
+   "YouTube r0uMEKceFp0 tour, about 2022",
+   "YouTube PuI4t_EDhcA drone film, October 2014",
+   "algonquinbridge.com project page",
+   "marcogroup.ca pool project photos, 2019-2020",
+   "pickleplanetmoncton.com, photos about 2019",
+   "lodgerentals.ca/centennial",
+   "Wikimedia Commons, Centennial Park (Moncton) and Jones Lake",
+   "CTV and CBC reports on the jet and the pool"
+  ],
+  "caution": "Exact points of 415 City park objects are in docs/survey/parkassets.json (City agreed to their use, credit it); none of them are in this file."
+ }
+}

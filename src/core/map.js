@@ -7,6 +7,7 @@ export function createMap(ctx) {
     if (base) return base; const k = 2, w = lm.nx / k | 0, h = lm.nz / k | 0; base = document.createElement('canvas'); base.width = w; base.height = h; const x = base.getContext('2d'), d = x.createImageData(w, h);
     for (let j = 0; j < h; j++) for (let i = 0; i < w; i++) { const c = LCOL[data.landcoverGrid[j * k * lm.nx + i * k]] || LCOL[0], o = (j * w + i) * 4; d.data[o] = c[0]; d.data[o + 1] = c[1]; d.data[o + 2] = c[2]; d.data[o + 3] = 255; } x.putImageData(d, 0, 0); return base;
   }
+  const laps = data.roads.filter(r => r.lap); // the kart track of the Boardwalk
   const box = data.roads.map(r => { let a = 1e9, b = -1e9, c = 1e9, d = -1e9; for (let i = 0; i < r.p.length; i += 2) { a = Math.min(a, r.p[i]); b = Math.max(b, r.p[i]); c = Math.min(c, r.p[i + 1]); d = Math.max(d, r.p[i + 1]); } return [a, b, c, d]; });
   function draw(g, cx, cz, s, w, h, names) { // s = pixels per metre
     g.setTransform(1, 0, 0, 1, 0, 0); g.fillStyle = '#e1e4d4'; g.fillRect(0, 0, w, h); const X = x => (x - cx) * s + w / 2, Z = z => (z - cz) * s + h / 2;
@@ -16,6 +17,7 @@ export function createMap(ctx) {
     vis.sort((a, b) => a[0] - b[0]); g.lineCap = g.lineJoin = 'round';
     const path = r => { g.beginPath(); for (let i = 0; i < r.p.length; i += 2) g.lineTo(X(r.p[i]), Z(r.p[i + 1])); g.stroke(); };
     for (const pass of [0, 1]) for (const [k, r] of vis) { if (!r.car) { if (pass) { g.lineWidth = Math.max(1, 1.6 * s); g.strokeStyle = r.c === 'cycleway' ? '#2f7d5b' : '#a99f8c'; g.setLineDash([4, 3]); path(r); g.setLineDash([]); } continue; } const L = Math.max(r.w * s, k * Math.min(1, .35 + s)); g.lineWidth = pass ? L : L + 1.6; g.strokeStyle = pass ? (k >= 5 ? '#e8b45c' : k >= 4 ? '#f6dc96' : '#fffefa') : '#9d9a8d'; path(r); }
+    if (s > .25) for (const r of laps) { g.lineWidth = Math.max(1.5, r.w * s); g.strokeStyle = '#a5938a'; path(r); }
     if (names) { // one label per street name
       g.font = `600 ${s > .5 ? 12 : 11}px "Avenir Next", "Segoe UI", system-ui, sans-serif`; g.textAlign = 'center'; g.textBaseline = 'middle'; const used = [], seen = new Map();
       for (let i = vis.length - 1; i >= 0; i--) { const [k, r] = vis[i]; if (!r.name || !r.car) continue; const c = (r.p.length >> 2) * 2, a = Math.max(0, c - 2), x = X((r.p[a] + r.p[c]) / 2), y = Z((r.p[a + 1] + r.p[c + 1]) / 2); if (x < 0 || y < 0 || x > w || y > h) continue; const tw = g.measureText(r.name).width; if (k < 3 && s < .45) continue;

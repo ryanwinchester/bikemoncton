@@ -20,7 +20,11 @@ import { fixMapleton, fixMapletonGround } from './mapleton.js';
 import { fixCampus, fixCampusGround } from './campus.js';
 import { fixWest, fixWestGround } from './west.js';
 import { fixCentral } from './central.js';
-import { fixRiverview, fixRiverviewGround } from './riverview.js';
+import { fixRiverview, fixRiverviewGround } from './riverview.js'; import { fixWharf, fixWharfGround } from './wharf.js';
+import { fixDieppe, fixDieppeGround } from './dieppe.js'; import { fixCentennial, fixCentennialGround } from './centennial.js'; import { fixRiverfront, fixRiverfrontGround } from './riverfront-map.js';
+import { fixBoardwalk, fixBoardwalkGround } from './boardwalk.js'; import { fixZoo, fixZooGround } from './zoo.js';
+import { fixMagicMountain, fixMagicMountainGround } from './magicmountain.js';
+import { fixVictoria, fixVictoriaGround } from './victoria.js'; import { fixWintergreen, fixWintergreenGround } from './wintergreen.js';
 const base = import.meta.env.BASE_URL + 'data/';
 const json = n => fetch(base + n + '.json').then(r => { if (!r.ok) throw Error(n + ' ' + r.status); return r.json(); });
 async function binz(n) {
@@ -33,7 +37,7 @@ export async function loadData(onProgress = () => {}) {
   let done = 0; const tick = p => p.then(v => (onProgress(++done / 10), v));
   const [js, h, lc] = await Promise.all([Promise.all(names.map(n => tick(json(n)))), tick(binz('height')), tick(binz('landcover'))]);
   const d = Object.fromEntries(names.map((n, i) => [n, js[i]]));
-  fixRoads(d); fixHildegard(d); fixMaplehurst(d); fixMountain(d); fixLewisville(d); fixShediac(d); fixElmwood(d); fixMclaughlin(d); fixStGeorge(d); fixMillennium(d); fixChamplain(d); fixVaughan(d); fixMainWest(d); fixQueen(d); fixKillam(d); fixTwinOaks(d); fixMapleton(d); fixCampus(d); fixWest(d); fixCentral(d); fixRiverview(d); // before anything reads widths or paths
+  fixRoads(d); fixHildegard(d); fixMaplehurst(d); fixMountain(d); fixLewisville(d); fixShediac(d); fixElmwood(d); fixMclaughlin(d); fixStGeorge(d); fixMillennium(d); fixChamplain(d); fixVaughan(d); fixMainWest(d); fixQueen(d); fixKillam(d); fixTwinOaks(d); fixMapleton(d); fixCampus(d); fixWest(d); fixCentral(d); fixRiverview(d); fixBoardwalk(d); fixWharf(d); fixZoo(d); fixDieppe(d); fixRiverfront(d); fixCentennial(d); fixMagicMountain(d); fixVictoria(d); fixWintergreen(d); // before anything reads widths or paths
   const m = d.meta, H = new Int16Array(h), { nx, nz, step } = m.height;
   d.heightGrid = H;
   // raw DEM height, bilinear, metres. Terrain may refine it: gameplay code uses ctx.terrain.heightAt.
@@ -44,12 +48,12 @@ export async function loadData(onProgress = () => {}) {
     return ((H[k] * (1 - u) + H[k + 1] * u) * (1 - v) + (H[k + nx] * (1 - u) + H[k + nx + 1] * u) * v) * .01;
   };
   const L = new Uint8Array(lc), lm = m.landcover;
-  d.landcoverGrid = L; d.LC = lm.classes; fixNorthwest(d); fixWestGround(d); fixMillenniumGround(d); fixVaughanGround(d); fixRiverviewGround(d);
+  d.landcoverGrid = L; d.LC = lm.classes; fixNorthwest(d); fixWestGround(d); fixMillenniumGround(d); fixVaughanGround(d); fixRiverviewGround(d); fixWharfGround(d); fixZooGround(d); fixDieppeGround(d);
   d.landcoverAt = (x, z) => {
     const i = ((x - m.x0) / lm.step) | 0, j = ((z - m.z0) / lm.step) | 0;
     return i < 0 || j < 0 || i >= lm.nx || j >= lm.nz ? 0 : L[j * lm.nx + i];
   };
-  fixMapletonGround(d); fixCampusGround(d);
+  fixMapletonGround(d); fixCampusGround(d); fixVictoriaGround(d); fixMagicMountainGround(d); fixCentennialGround(d); fixBoardwalkGround(d); fixRiverfrontGround(d); fixWintergreenGround(d);
   // spatial hash of road segments: roadsNear(x,z) -> [{r: roadIndex, i: segment index}]
   const CELL = 50, hash = new Map(), key = (a, b) => a * 100003 + b;
   d.roads.forEach((r, ri) => {

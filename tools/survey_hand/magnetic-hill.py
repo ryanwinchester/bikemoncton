@@ -1,10 +1,7 @@
 """Hand readings of docs/survey/magnetic-hill.json."""
 LANDMARK = {1592390128: 1, 175681959: 1}
 HAND = {
-673256515: dict(house=1, H=None, w=None, g=None, sty='gable', f=2, m='board', c='5f86ad', t='f0f0ec', rc='6d7478', win=4, porch='full', chim=0, rs=1.0),
-673256402: dict(house=1, sty='gable', f=2, m='board', c='8d9296', t='f0f0ec', rc='5a5d60', win=4, chim=0),
-673256523: dict(house=1, sty='bung', f=1, m='board', c='b8322e', t='f4f4f0', rc='a8413a', win=4, chim=0, rs=.8),
-673256619: dict(H=5.6, f=2, m='board', c='6e4a38', t='ecebe4', w='six', wo=dict(bay=2.2, ww=1.1, wh=1.4, sill=.8), g=None, gs='', o={}, r=dict(k='gable', c='9c4338', seam=1, sl=.55, ea=.6), x=[['box', 0, 0, 3.4, 1.3, 3, '6e4a38', 'board']]),
+673256515: None, 673256402: None, 673256523: None, 673256619: None, # zoo buildings that once carried the colours of the Wharf Village (now core/wharf.js): plain until the zoo is surveyed
 71697423: dict(H=6, f=2, m='smooth', c='e6e4dc', t='efeee8', w='picture', wo=dict(bay=4, ww=1.9, wh=1.35, sill=.9), g=None, gs='', o={}, r=dict(k='gable', c='8b8983', sl=.3), sg=[]),
 377210608: dict(only=1, canopy='2b3f9e'),
 43347811: dict(H=4.6, f=1, m='brick', c='7a5a48', w='none', g=dict(k='glass', h=3, c='3a3532'), gs='ESN', o=dict(p=.2)),
@@ -16,15 +13,11 @@ HAND = {
 }
 B, R, W = '2b4f9e', 'c23a32', 'f2f2ee'
 OBJECTS = [
-dict(k='magnet', x=-8507, z=-5319, yaw=225, r=1.45),
-dict(k='block', x=-8501.6, z=-5313.6, yaw=225, w=8.8, h=1.9, s='MAGNETIC', c='#1f3f8f'.strip('#'), c2='6f9fd8', y=.15), dict(k='block', x=-8496.4, z=-5308.4, yaw=225, w=4.4, h=1.9, s='HILL', c='1f3f8f', c2='6f9fd8', y=0),
-*[dict(k='box', x=-8509.2+i*1.5, z=-5317.6+i*1.5, yaw=225, hl=.95, hw=.5, y=-.25, h=.42, c=c) for i, c in enumerate(['b8323a', 'e9e4dc', 'b8323a', 'c8505a', 'e9e4dc', 'b8323a', 'c8505a', 'e9e4dc', 'b8323a'])],
-dict(k='pylon', x=-8562, z=-5254, yaw=215, w=2.6, h=5, posts=2, pw=.4, pc='1f3f8f', t=.6, pn=[[1.2, 4, W, 'Magnetic Hill', '1f3f8f'], [4.1, 5.4, '2f8f8a', None, None, 1.8], [.8, 1.1, R]]),
-dict(k='pylon', x=-8529, z=-5343, yaw=350, w=3, h=3.5, posts=2, pc='1f3f8f', t=.25, pn=[[2.8, 3.5, B], [2.15, 2.7, R, 'Magnetic Hill', 'ffffff'], [1.6, 2.1, W, 'Wharf Village', '1f3f8f'], [1.05, 1.55, B, 'Magic Mountain', 'ffffff'], [.5, 1, W, 'Zoo', '1f3f8f']]),
+dict(k='magnet', x=-8502.8, z=-5316, yaw=236, r=1.45), # letters and magnet: City of Moncton aerial photograph 2026
+dict(k='block', x=-8499.2, z=-5310, yaw=244, w=6.8, h=2.5, s='MAGNETIC', c='1f3f8f', c2='6f9fd8', y=.1), dict(k='block', x=-8497.1, z=-5304.8, yaw=255, w=3.1, h=2.5, s='HILL', c='1f3f8f', c2='6f9fd8', y=.1),
+*[dict(k='box', x=-8502.2+i*.62, z=-5312.4+i*1.36, yaw=246, hl=.72, hw=.42, y=-.25, h=.42, c=c) for i, c in enumerate(['b8323a', 'e9e4dc', 'b8323a', 'c8505a', 'e9e4dc', 'b8323a'])],
 dict(k='blade', x=-8550, z=-5290, yaw=330, pn=[[R, 'Wharf Village', 'ffffff'], ['7fb0dc', 'Magic Mountain', '1f2f5f'], ['8a8f94', 'Zoo', 'ffffff'], ['1f3f8f', 'Exit', 'ffffff']]),
 dict(k='blade', x=-8538, z=-5268, yaw=330, pn=[['1f3f8f', 'Magnetic Hill', 'ffffff'], ['7fb0dc', 'Magic Mountain', '1f2f5f'], [R, 'Zoo', 'ffffff']]),
-dict(k='pylon', x=-8556, z=-5434, yaw=20, w=3.2, h=1.9, posts=2, pc='8a8274', t=.4, cap='c23a32', caph=.5, pn=[[.5, 1.9, R, 'Wharf Village', 'ffffff'], [0, .5, '8a8274']]),
-dict(k='booth', x=-8605, z=-5356, yaw=235, w=2.8, d=2.4), dict(k='booth', x=-8606, z=-5385, yaw=235, w=2.6, d=2.6),
 dict(k='fence', x=-8474, z=-5562, x2=-8412, z2=-5601, h=2.6, c='8b867c', panel='2b62b8'),
 dict(k='pylon', x=-8475, z=-5205, yaw=215, w=3.6, h=6, posts=2, pc='f0f0ec', pn=[[3.6, 6, W, 'Hotel Moncton', 'c23a32']]),
 dict(k='pylon', x=-8330, z=-5055, yaw=215, w=2.4, h=8, posts=1, pc='2b3f9e', pn=[[4.8, 8, '2b3f9e'], [3, 4.6, 'f1f1ed']]),

@@ -1,0 +1,6304 @@
+{
+ "area": "magicmountain",
+ "coverage": {
+  "seen": 22,
+  "total": 22,
+  "years": "2007-2026; positions 2020, state mainly 2020-2022 with changes looked up in 2024 and 2026",
+  "sources": [
+   "GeoNB aerial 2020 (Open Government Licence - New Brunswick)",
+   "GeoNB LiDAR building heights 2017",
+   "GeoNB contours",
+   "magicmountain.ca gallery and park map (2021-2025)",
+   "Wikimedia Commons (2007)",
+   "Flickr (2007, 2010, 2015)",
+   "KartaView 510511, 800689 (2017)",
+   "Wikipedia (years, lengths)",
+   "City of Moncton aerial 2026 (looked at only), 2024 too",
+   "City of Moncton aerial 2026, measured with permission (credit: City of Moncton)"
+  ],
+  "gaps": [
+   "no photograph of the slides from Mountain Road",
+   "exact spots of Miner's Canyon holes, water tower, mine shack, drop tower and the 8 big umbrellas (by eye)",
+   "lifeguard chairs, bins, small boards",
+   "W side of the ship since 2007",
+   "inside of buildings except the two ride halls",
+   "the 2025 LiDAR (20 points per m2, open licence) would settle every height; it is a large download and was not fetched"
+  ]
+ },
+ "buildings": [
+  {
+   "osm": 689401891,
+   "x": -8457,
+   "z": -5681,
+   "storeys": 2,
+   "type": "steamship building",
+   "height_m": 9,
+   "ground": 82.0,
+   "front": "E (bearing 69) to the fountain plaza; long axis runs 161-341 deg, bow (round end) at the N, open stern decks at the S",
+   "massing": "A make-believe white PADDLE STEAMER 52 x 15 m standing in the lazy river, which runs along both long sides. Two storeys, flat roof at 90.0, base 81.7. N third: plain curved white hull end. S quarter: two open decks under light-blue sloping awning roofs, one above the other, white railings all round. On the roof: round-fronted white wheelhouse, box, two tall funnels",
+   "cladding": {
+    "main": {
+     "mat": "clapboard",
+     "col": "#f6f6f2"
+    },
+    "base": {
+     "mat": "painted band 1.2-1.5 m high along the whole foot",
+     "col": "#1f3f9c"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f4f4f0"
+    },
+    "awnings": {
+     "mat": "metal",
+     "col": "#6fb4dc"
+    }
+   },
+   "windows": "upper floor: row of 11 near-square dark windows, 0.9 m, about 1.6 m apart, on the N half of the E side; 8 singles behind the gallery on the S half. Ground floor E: mostly blank, two dark blue doors, one wide orange-lit opening (entrance hall)",
+   "roof": {
+    "form": "flat",
+    "col": "#6d5b55",
+    "plant": "wheelhouse; box (-8461,-5687) 4 x 5 x 2.5 m; 4 square vents at (-8458,-5698)"
+   },
+   "parts": [
+    {
+     "what": "paddle wheel, E side",
+     "at": [
+      -8450.5,
+      -5694
+     ],
+     "detail": "half-round yellow arch (#f0b43c) 8 m wide, rim 0.9 m thick, crown at 88.7 (6.5 m up); inside it a half wheel of 9 dark spokes and rings on white, lower 1.5 m solid blue. Faces the plaza. THE picture of the ship"
+    },
+    {
+     "what": "paddle wheel, W side",
+     "at": [
+      -8462,
+      -5692
+     ],
+     "detail": "the same arch, brighter yellow #ffd21f, wheel dark blue on black; seen from the slide plaza"
+    },
+    {
+     "what": "wheelhouse",
+     "at": [
+      -8454,
+      -5676.5
+     ],
+     "detail": "white D-shape 6.5 x 5.5 m, round side to the S (stern), 2.6 m high on the roof, band of 5-6 upright dark windows round the curve, top at 92.5"
+    },
+    {
+     "what": "funnels",
+     "at": [
+      [
+       -8457.5,
+       -5679
+      ],
+      [
+       -8452.2,
+       -5680.5
+      ]
+     ],
+     "detail": "two black pipes 0.5 m thick, 6.4 m above the roof (tops at 96.4), each with a gold crown of points (1 m) and a gold ring; thin wires between them"
+    },
+    {
+     "what": "main entrance stair, E",
+     "at": [
+      -8447.5,
+      -5688.5
+     ],
+     "detail": "covered stair from the upper deck down to the plaza: light-blue #4f9ad2 pitched awning roof sloping 90.2 to 83.6, white sides with blue X-braces; beside it, S side, a broad ramp with 3 white-yellow rails to (-8440,-5685)"
+    },
+    {
+     "what": "galleries",
+     "detail": "two white railed decks along the S half of the E side, posts every 4 m"
+    }
+   ],
+   "features": [
+    "holds changing rooms, washrooms, lockers, canteen and the way into the water park: you go in at the plaza side and come out at the slides",
+    "white bridges over the river: (-8457.8,-5704.4)-(-8448.3,-5707.6) N; (-8445.7,-5667.5)-(-8430.7,-5672.3) SE; (-8456,-5658)-(-8462,-5654.5) SW; (-8448,-5656.5)-(-8443.5,-5647.5) S to the island; W side two at z -5680 and -5703",
+    "round board over the W stern door: canteen name (plain substitute: red oval 2 m)"
+   ],
+   "source": "magicmountain.ca gallery (drone photo 2021); GeoNB aerial 2020; GeoNB LiDAR building heights 2017",
+   "imagery_date": "2017-2021",
+   "confidence": "high"
+  },
+  {
+   "osm": 556583978,
+   "x": -8435,
+   "z": -5715,
+   "storeys": 1,
+   "type": "canteen cottage",
+   "ground": 82.3,
+   "height_m": 5.7,
+   "front": "S-SE (161 deg)",
+   "massing": "cream gable house 13 x 11 m with a broad brown roof, THREE gabled dormers in a row over the plaza front, open porch beneath with cream posts",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#f2e3ae"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f4f4f0"
+    }
+   },
+   "roof": {
+    "form": "gable + 3 dormers",
+    "col": "#6a564c"
+   },
+   "windows": "porch openings with yellow light; one round-topped pair in each dormer",
+   "features": [
+    "brown posts with curved braces"
+   ],
+   "source": "magicmountain.ca gallery (drone photo 2021); GeoNB aerial 2020; GeoNB LiDAR building heights 2017",
+   "imagery_date": "2017-2021",
+   "confidence": "high"
+  },
+  {
+   "osm": 470103835,
+   "x": -8416,
+   "z": -5724,
+   "name": "Arcade",
+   "storeys": 1,
+   "type": "arcade (TekZone)",
+   "ground": 81.9,
+   "height_m": 5.3,
+   "front": "SSE (161 deg)",
+   "massing": "long gable shed 14 x 15 m, ridge N-S",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#efe6c6"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f4f4f0"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#8d8790",
+    "mat": "ribbed metal"
+   },
+   "windows": "gable front: glazed double door in the middle, two windows, white",
+   "features": [
+    "round-edged dark board over the door with orange/green letters TEK ZONE (plain lettering)"
+   ],
+   "source": "magicmountain.ca gallery (drone photo 2021); GeoNB aerial 2020; GeoNB LiDAR building heights 2017",
+   "imagery_date": "2017-2021",
+   "confidence": "high"
+  },
+  {
+   "osm": 556583977,
+   "x": -8396,
+   "z": -5731,
+   "name": "Beavertails",
+   "storeys": 1,
+   "type": "games, treats and tickets",
+   "ground": 81.2,
+   "height_m": 5.7,
+   "front": "ENE (69 deg) to the car park and SSE to the plaza way",
+   "massing": "square house 14 x 10 m, big hip roof overhanging 2.5 m on all sides as a walk-round porch on cream square posts",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#f3e6b4"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f4f4f0"
+    },
+    "treat shop bay": {
+     "mat": "wood boards",
+     "col": "#8a5a33"
+    }
+   },
+   "roof": {
+    "form": "hip",
+    "col": "#867d88",
+    "mat": "ribbed metal"
+   },
+   "windows": "E side: brown wooden panel 6 m wide with bright red edge, three white sliding hatches; white windows either side",
+   "features": [
+    "red and white pastry-shop board 2.5 m on the eave over the hatches (plain substitute: red shape, white capitals BEAVERTAILS)",
+    "light blue board at the S corner of the eave",
+    "black barrel bins"
+   ],
+   "source": "magicmountain.ca gallery 2022; magicmountain.ca gallery (drone photo 2021); GeoNB aerial 2020; GeoNB LiDAR building heights 2017",
+   "imagery_date": "2017-2021",
+   "confidence": "high"
+  },
+  {
+   "osm": 556583976,
+   "x": -8406,
+   "z": -5742,
+   "storeys": 1,
+   "type": "ticket hut",
+   "ground": 81.7,
+   "height_m": 4.5,
+   "front": "E",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#efe6c6"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f4f4f0"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#8d8790",
+    "mat": "ribbed metal"
+   },
+   "source": "magicmountain.ca gallery (drone photo 2021); GeoNB aerial 2020; GeoNB LiDAR building heights 2017",
+   "imagery_date": "2017-2021",
+   "confidence": "medium"
+  },
+  {
+   "osm": 556583975,
+   "x": -8417,
+   "z": -5741,
+   "storeys": 1,
+   "type": "washrooms",
+   "ground": 81.9,
+   "height_m": 4.7,
+   "front": "E",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#f4f4f0"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f4f4f0"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#8d8790",
+    "mat": "ribbed metal"
+   },
+   "source": "magicmountain.ca gallery (drone photo 2021); GeoNB aerial 2020; GeoNB LiDAR building heights 2017",
+   "imagery_date": "2017-2021",
+   "confidence": "medium"
+  },
+  {
+   "osm": 689402106,
+   "x": -8439,
+   "z": -5698,
+   "storeys": 1,
+   "type": "ticket and wristband row",
+   "ground": 82.3,
+   "height_m": 4.3,
+   "front": "E (73 deg)",
+   "massing": "long low house 14.8 x 5 m; grey roof with THREE little square cupolas on the ridge and white gabled dormers between them; open counter porch below",
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#f4f4f0"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f4f4f0"
+    }
+   },
+   "roof": {
+    "form": "gable + cupolas + dormers",
+    "col": "#77767f"
+   },
+   "windows": "4 counters with warm light between white posts",
+   "features": [
+    "flower baskets"
+   ],
+   "source": "magicmountain.ca gallery (drone photo 2021); GeoNB aerial 2020; GeoNB LiDAR building heights 2017",
+   "imagery_date": "2017-2021",
+   "confidence": "high"
+  },
+  {
+   "osm": 556583983,
+   "x": -8431,
+   "z": -5665,
+   "storeys": 1,
+   "type": "picnic shelter",
+   "ground": 81.2,
+   "height_m": 5.3,
+   "massing": "open shelter 13 x 9 m, hip roof on white posts, wooden railing, picnic tables inside; stands above the golf lawn",
+   "cladding": {
+    "main": {
+     "mat": "posts",
+     "col": "#f4f4f0"
+    }
+   },
+   "roof": {
+    "form": "hip",
+    "col": "#7f7480",
+    "mat": "ribbed metal"
+   },
+   "source": "magicmountain.ca gallery (drone photo 2021); GeoNB aerial 2020; GeoNB LiDAR building heights 2017",
+   "imagery_date": "2017-2021",
+   "confidence": "high"
+  },
+  {
+   "osm": 556583973,
+   "x": -8444,
+   "z": -5758,
+   "storeys": 1,
+   "type": "ride hall: small train",
+   "ground": 85.7,
+   "height_m": 5.8,
+   "front": "SE and NE",
+   "massing": "17 x 11 m hall, half open: low walls and posts under a hip roof",
+   "cladding": {
+    "main": {
+     "mat": "horizontal siding",
+     "col": "#d6bf8a"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#efe6c6"
+    }
+   },
+   "roof": {
+    "form": "hip",
+    "col": "#7d7886",
+    "mat": "ribbed metal"
+   },
+   "features": [
+    "inside: cartoon steam train of 4 cars on a round track - black engine, yellow and white front ring, red lamp housing; painted sky walls; green hanging board RIO GRANDE",
+    "curtains tied to the posts on the E side"
+   ],
+   "source": "magicmountain.ca gallery (drone photo 2021); GeoNB aerial 2020; GeoNB LiDAR building heights 2017",
+   "imagery_date": "2017-2021",
+   "confidence": "high"
+  },
+  {
+   "osm": 556583974,
+   "x": -8418,
+   "z": -5762,
+   "storeys": 1,
+   "type": "ride hall: spinning bumper cars",
+   "ground": 85.2,
+   "height_m": 5.6,
+   "front": "NW, open side",
+   "massing": "16 x 10 m, same as the train hall; walkway with rails along the SE side",
+   "cladding": {
+    "main": {
+     "mat": "horizontal siding",
+     "col": "#d6bf8a"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#efe6c6"
+    }
+   },
+   "roof": {
+    "form": "hip",
+    "col": "#7d7886",
+    "mat": "ribbed metal"
+   },
+   "features": [
+    "black glossy floor, round cars 1.6 m with fat bumpers in red, yellow, green, blue with light rings; night-blue walls painted with planets and an orange sun",
+    "stairs (-8408.5,-5760)-(-8405.5,-5749) down to the ticket huts, 14 steps, brown rails"
+   ],
+   "source": "magicmountain.ca gallery (drone photo 2021); GeoNB aerial 2020; GeoNB LiDAR building heights 2017",
+   "imagery_date": "2017-2021",
+   "confidence": "high"
+  },
+  {
+   "osm": 689400636,
+   "x": -8437,
+   "z": -5794,
+   "name": "Carousel",
+   "storeys": 1,
+   "type": "carousel",
+   "ground": 88.0,
+   "height_m": 5.7,
+   "massing": "round, 11.5 m across; cone tent in 24 stripes to a point at 93.7, eave at 91.3 with a scalloped blue border",
+   "cladding": {
+    "main": {
+     "mat": "canvas",
+     "col": "#4c78b4"
+    },
+    "trim": {
+     "mat": "canvas, every second stripe",
+     "col": "#efe7c4"
+    }
+   },
+   "roof": {
+    "form": "cone",
+    "col": "#4c78b4 / #efe7c4 stripes"
+   },
+   "features": [
+    "teal rounding boards #1f7f8f with gold scrolls and a row of white bulbs",
+    "about 24 horses in white, black, gold and two benches, silver poles",
+    "low railing round a 13.5 m asphalt circle",
+    "2020 aerial shows grey-blue/white stripes, 2026 blue/cream"
+   ],
+   "source": "magicmountain.ca gallery (drone photo 2021); GeoNB aerial 2020; GeoNB LiDAR building heights 2017",
+   "imagery_date": "2017-2021",
+   "confidence": "high"
+  },
+  {
+   "osm": 556583972,
+   "x": -8476,
+   "z": -5755,
+   "storeys": 1,
+   "type": "FunZone store shed",
+   "ground": 85.7,
+   "height_m": 3.8,
+   "cladding": {
+    "main": {
+     "mat": "siding",
+     "col": "#e9e6da"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f4f4f0"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#6f625d"
+   },
+   "source": "magicmountain.ca gallery (drone photo 2021); GeoNB aerial 2020; GeoNB LiDAR building heights 2017",
+   "imagery_date": "2017-2021",
+   "confidence": "medium"
+  },
+  {
+   "osm": 556583971,
+   "x": -8542,
+   "z": -5843,
+   "storeys": 1,
+   "type": "maintenance hall",
+   "ground": 98.1,
+   "height_m": 8,
+   "front": "E, big door on the right of the gable end",
+   "massing": "25 x 16 m plain gable hall on the rise behind the rides, six round conifers along its S wall",
+   "cladding": {
+    "main": {
+     "mat": "ribbed metal",
+     "col": "#cdb98f"
+    },
+    "trim": {
+     "mat": "metal",
+     "col": "#efe6c6"
+    }
+   },
+   "roof": {
+    "form": "gable, low pitch",
+    "col": "#8d8580"
+   },
+   "source": "magicmountain.ca gallery (drone photo 2021); GeoNB aerial 2020; GeoNB LiDAR building heights 2017",
+   "imagery_date": "2017-2021",
+   "confidence": "high"
+  },
+  {
+   "osm": 556583970,
+   "x": -8480,
+   "z": -5710,
+   "storeys": 1,
+   "type": "octagon pavilion",
+   "ground": 81.8,
+   "height_m": 3.4,
+   "massing": "open octagon 12 m, flat-pitched brown roof on posts, NW of the ship, joined to it by a deck",
+   "cladding": {
+    "main": {
+     "mat": "posts",
+     "col": "#f4f4f0"
+    }
+   },
+   "roof": {
+    "form": "octagon pyramid",
+    "col": "#7d6a60"
+   },
+   "source": "magicmountain.ca gallery (drone photo 2021); GeoNB aerial 2020; GeoNB LiDAR building heights 2017",
+   "imagery_date": "2017-2021",
+   "confidence": "high"
+  },
+  {
+   "osm": 556583981,
+   "x": -8521,
+   "z": -5646,
+   "storeys": 1,
+   "type": "snack bar and washrooms",
+   "ground": 83.2,
+   "height_m": 6.7,
+   "front": "all sides; counters N and W",
+   "massing": "cross of four hipped wings, 16 x 21 m, ridge roofs meeting at a small white louvred cupola",
+   "cladding": {
+    "main": {
+     "mat": "clapboard",
+     "col": "#f4f4f0"
+    },
+    "N wing front": {
+     "mat": "wood boards",
+     "col": "#7a3f2d"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#3f6fc0"
+    }
+   },
+   "roof": {
+    "form": "cross hip",
+    "col": "#6b5046"
+   },
+   "features": [
+    "blue band under the eaves",
+    "pastry board (as at the gate) on the NW wing",
+    "two blue drink machines on the W side",
+    "round picnic tables S of it"
+   ],
+   "source": "magicmountain.ca gallery (tower photo, uploaded 2022); GeoNB aerial 2020; GeoNB LiDAR building heights 2017",
+   "imagery_date": "2017-2021",
+   "confidence": "high"
+  },
+  {
+   "osm": 556583980,
+   "x": -8571,
+   "z": -5561,
+   "storeys": 1,
+   "type": "wave machine house",
+   "ground": 82.3,
+   "height_m": 6.4,
+   "front": "NE (38 deg), to the pool",
+   "massing": "low 27 x 14 m house across the deep end of the wave pool, plus a grey wing 14 x 7 m behind (556583980 SW leg)",
+   "cladding": {
+    "main": {
+     "mat": "clapboard",
+     "col": "#8fc6e2"
+    },
+    "E part": {
+     "mat": "clapboard",
+     "col": "#f4f4f0"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f4f4f0"
+    }
+   },
+   "roof": {
+    "form": "gable / hip",
+    "col": "#6b554b",
+    "plant": "two silver round ventilators"
+   },
+   "features": [
+    "over the pool, centre (-8565.5,-5572.5): a half-round light blue ARCH board 9 m wide, 5.5 m high (crown at 88.3) with a big yellow half sun with dark glasses (plain substitute: yellow half disc with two dark ovals on blue)",
+    "round blue-framed portholes along the wall in 2007 pictures",
+    "yellow flags on the roof in 2007, none later"
+   ],
+   "source": "magicmountain.ca gallery (tower photo, uploaded 2022); Commons 2007; GeoNB aerial 2020; GeoNB LiDAR building heights 2017",
+   "imagery_date": "2017-2021",
+   "confidence": "high"
+  },
+  {
+   "osm": 556583979,
+   "x": -8579,
+   "z": -5580,
+   "storeys": 1,
+   "type": "first aid and family washroom",
+   "ground": 84.2,
+   "height_m": 5.0,
+   "front": "NE",
+   "cladding": {
+    "main": {
+     "mat": "clapboard",
+     "col": "#f4f4f0"
+    },
+    "door": {
+     "mat": "wood",
+     "col": "#c8202e"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f4f4f0"
+    }
+   },
+   "roof": {
+    "form": "hip",
+    "col": "#6b554b",
+    "mat": "ribbed metal"
+   },
+   "windows": "4 dark sash windows on the pool side, blue-framed",
+   "features": [
+    "white board with red letters over the wall: FIRST AID PREMIERS SOINS"
+   ],
+   "source": "magicmountain.ca gallery (drone photo 2021); GeoNB aerial 2020; GeoNB LiDAR building heights 2017",
+   "imagery_date": "2017-2021",
+   "confidence": "high"
+  },
+  {
+   "osm": 690330394,
+   "x": -8494,
+   "z": -5631,
+   "storeys": 1,
+   "type": "tube-hire hut",
+   "ground": 81.9,
+   "height_m": 5.7,
+   "massing": "6-sided hut 7 m at the W end of the island bridge, under two spruces",
+   "cladding": {
+    "main": {
+     "mat": "clapboard",
+     "col": "#f4f4f0"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#3f6fc0"
+    }
+   },
+   "roof": {
+    "form": "pyramid",
+    "col": "#6b554b"
+   },
+   "note": "map tags it as toilets; the park map shows tube hire here",
+   "source": "magicmountain.ca gallery (drone photo 2021); GeoNB aerial 2020; GeoNB LiDAR building heights 2017",
+   "imagery_date": "2017-2021",
+   "confidence": "medium"
+  },
+  {
+   "osm": 556583968,
+   "x": -8458,
+   "z": -5626,
+   "storeys": 1,
+   "type": "island gazebo S",
+   "ground": 81.7,
+   "height_m": 5.6,
+   "massing": "open octagon 8.3 m, pointed roof, eave 3 m, white posts, picnic tables",
+   "cladding": {
+    "main": {
+     "mat": "posts",
+     "col": "#f4f4f0"
+    }
+   },
+   "roof": {
+    "form": "octagon pyramid",
+    "col": "#5fa9c9",
+    "mat": "ribbed metal"
+   },
+   "source": "magicmountain.ca gallery (drone photo 2021); GeoNB aerial 2020; GeoNB LiDAR building heights 2017",
+   "imagery_date": "2017-2021",
+   "confidence": "high"
+  },
+  {
+   "osm": 556583969,
+   "x": -8442,
+   "z": -5639,
+   "storeys": 1,
+   "type": "island gazebo N",
+   "ground": 81.7,
+   "height_m": 5.8,
+   "massing": "twin of the other",
+   "cladding": {
+    "main": {
+     "mat": "posts",
+     "col": "#f4f4f0"
+    }
+   },
+   "roof": {
+    "form": "octagon pyramid",
+    "col": "#5fa9c9",
+    "mat": "ribbed metal"
+   },
+   "source": "magicmountain.ca gallery (drone photo 2021); GeoNB aerial 2020; GeoNB LiDAR building heights 2017",
+   "imagery_date": "2017-2021",
+   "confidence": "high"
+  },
+  {
+   "osm": 556583982,
+   "x": -8396,
+   "z": -5689,
+   "storeys": 1,
+   "type": "REMOVED 2020",
+   "note": "old mini-golf hut (LiDAR 5.2 m) is gone; do not draw it. The golf house below stands here",
+   "source": "GeoNB aerial 2020; magicmountain.ca gallery (drone photo 2021)",
+   "imagery_date": "2020",
+   "confidence": "high"
+  }
+ ],
+ "street": {
+  "new_buildings": [
+   {
+    "new": "golf-house",
+    "name": "golf, bumper-boat and shooting-gallery house (PROSPECTOR'S PEAK)",
+    "footprint": [
+     [
+      -8387.5,
+      -5693.2
+     ],
+     [
+      -8382.5,
+      -5697.8
+     ],
+     [
+      -8363.8,
+      -5681.0
+     ],
+     [
+      -8369.8,
+      -5673.6
+     ]
+    ],
+    "ground": 80.6,
+    "height_m": 10.3,
+    "storeys": 2,
+    "front": "SW (225 deg), to the golf plaza",
+    "massing": "Western-town house. NW half: tall block, single-pitch roof falling NE, behind a stepped FALSE FRONT on the SW side. SE half: open hall with a broad gable roof, wooden floor and tables. A deep porch roof runs along the whole SW front and round the NW end (eave 3 m, 4 m deep)",
+    "false_front": "along (-8387.5,-5693)-(-8378.5,-5684): three panels in a row, tallest at the left (NW): 5 m wide, top at 90.9 (10.3 m), pale tan #cfc7ad; middle 3.5 m wide, 8.6 m, cream #dccb9f; right 4 m wide, 8.3 m, grey-brown #7d7468; dark brown edge strips 0.3 m; gooseneck lamps over each",
+    "cladding": {
+     "main": {
+      "mat": "horizontal wood siding",
+      "col": "#5f4a38"
+     },
+     "doors": {
+      "mat": "wood",
+      "col": "#b89a68"
+     },
+     "posts": {
+      "mat": "square posts on 1 m block bases",
+      "col": "#d9c58c"
+     }
+    },
+    "roof": {
+     "form": "shed + gable + porch",
+     "col": "#1d7a5a",
+     "mat": "ribbed metal"
+    },
+    "windows": "two small green-framed windows high on the NW end; barn doors in the porch",
+    "features": [
+     "boards on the front: brown shield PROSPECTOR'S PEAK with a miner's head (plain substitute: brown oval, cream letters), small board SHOOTING GALLERY, orange-brown lozenge GOLF ZONE",
+     "NE wall to the boat pool: orange-brown boards, green awning on brackets, racks with life vests in red and blue, white board with an orange lifebelt",
+     "open hall lit warm inside, brown picnic tables, wooden railing on a stone wall"
+    ],
+    "source": "magicmountain.ca gallery 2021-10; magicmountain.ca gallery (drone photo 2021); GeoNB aerial 2020",
+    "imagery_date": "2020-2021",
+    "confidence": "high"
+   },
+   {
+    "new": "golf-kiosk",
+    "name": "golf counter and general store",
+    "footprint": [
+     [
+      -8381.4,
+      -5674.4
+     ],
+     [
+      -8375.6,
+      -5677.7
+     ],
+     [
+      -8371.8,
+      -5672.6
+     ],
+     [
+      -8376.6,
+      -5668.0
+     ]
+    ],
+    "ground": 80.2,
+    "height_m": 4.6,
+    "storeys": 1,
+    "massing": "square hut 6 m with a pyramid roof, 2 m gap to the golf house",
+    "cladding": {
+     "main": {
+      "mat": "siding",
+      "col": "#c9ad7c"
+     },
+     "trim": {
+      "mat": "wood",
+      "col": "#1d7a5a"
+     }
+    },
+    "roof": {
+     "form": "pyramid",
+     "col": "#1d7a5a"
+    },
+    "windows": "green-framed squares; sign on the eave over a counter to the W",
+    "source": "magicmountain.ca gallery 2021-10; GeoNB aerial 2020",
+    "imagery_date": "2020-2021",
+    "confidence": "high"
+   }
+  ],
+  "slides": [
+   {
+    "name": "Kamikaze",
+    "kind": "open flume, near-vertical free fall",
+    "course_xzh": [
+     [
+      -8572.2,
+      -5713.3,
+      106.5
+     ],
+     [
+      -8569.5,
+      -5711.8,
+      102.4
+     ],
+     [
+      -8567.2,
+      -5710.2,
+      98.5
+     ],
+     [
+      -8564.6,
+      -5708.5,
+      94.5
+     ],
+     [
+      -8562.3,
+      -5707.0,
+      91.0
+     ],
+     [
+      -8558.9,
+      -5705.5,
+      87.8
+     ],
+     [
+      -8554.7,
+      -5703.9,
+      86.0
+     ],
+     [
+      -8545.0,
+      -5700.3,
+      84.9
+     ],
+     [
+      -8536.1,
+      -5697.0,
+      84.4
+     ],
+     [
+      -8522.1,
+      -5691.5,
+      83.9
+     ],
+     [
+      -8513.0,
+      -5687.9,
+      83.8
+     ],
+     [
+      -8500.4,
+      -5682.8,
+      83.7
+     ]
+    ],
+    "width_m": 1.3,
+    "walls": "sides 0.6 m on the drop, 0.9 m on the run-out",
+    "colours": "ONE colour per section, yellow #f6b81c and blue #1f55b0 in turn, starting yellow at the top. Changes at x: -8569.5, -8567.2, -8564.6, -8562.3, -8558.9, -8554.7, -8550.9, -8542.2, -8536.5, -8530.0, -8521.7, -8513.1, -8504.2; last piece blue",
+    "tower": "Dark blue steel frame #1f3f8f (posts 0.25 m, X-braces), 7.5 m long (bearing 110) x 4 m wide, corners about (-8580.5,-5717.5) (-8573.2,-5714.6) (-8574.5,-5711) (-8581.8,-5713.9). Stands ON the hill crest (97). Top deck 105.4, pale beige upright-board railings #cbbf9f 1.2 m on every level, zigzag stairs inside with 3 landings, grey top shelter to 108.3. Four thin poles 2 m above the corners, small blue and yellow flags (2010 picture)",
+    "approach": "brown-red boarded ramp #a5604a from the hill path (-8589.5,-5710) up to the lower deck (-8577,-5706) at 99.2, 12.5 x 2.3 m, on tall blue trestle legs at its E end (feet at 93.8, deck 5.5 m above them); a 2 m bridge at x -8574.5 crosses OVER the ProRacer to the tower",
+    "drop": "22.8 m from mouth to run-out; the park says over 30 m counting the hill",
+    "opened": "2008 (the older beige one before it had the same line)",
+    "confidence": "high",
+    "source": "GeoNB aerial 2020; heights by camera fit on the 2021 drone photo; magicmountain.ca gallery; Flickr chaos2k 2010, eewolff 2007, jasonlorette 2007"
+   },
+   {
+    "name": "ProRacer",
+    "kind": "open flume, two lanes side by side, on mats",
+    "course_xzh": [
+     [
+      -8591.9,
+      -5715.6,
+      101.0
+     ],
+     [
+      -8587.0,
+      -5713.0,
+      99.0
+     ],
+     [
+      -8579.4,
+      -5710.3,
+      97.3
+     ],
+     [
+      -8574.1,
+      -5708.0,
+      96.6
+     ],
+     [
+      -8570.0,
+      -5706.4,
+      93.9
+     ],
+     [
+      -8566.0,
+      -5705.0,
+      92.0
+     ],
+     [
+      -8562.0,
+      -5703.4,
+      90.1
+     ],
+     [
+      -8557.5,
+      -5701.7,
+      87.0
+     ],
+     [
+      -8553.0,
+      -5700.0,
+      85.4
+     ],
+     [
+      -8543.7,
+      -5696.6,
+      84.6
+     ],
+     [
+      -8528.5,
+      -5690.6,
+      84.0
+     ],
+     [
+      -8510.3,
+      -5683.2,
+      83.8
+     ]
+    ],
+    "width_m": 2.8,
+    "walls": "sides 0.8 m, low divider between the lanes; run-out 3.6 m wide, ends in a red-orange box 4.5 m wide",
+    "colours": "orange-red #e8623f and yellow-orange #f2a83a in turn, about 5 m each; much faded, pink and cream from above on the upper part (2020)",
+    "shape": "falls to a hump at the tower (x -8574), drops, small second hump at x -8564, long drop, flat run-out 45 m. Passes under the Kamikaze ramp",
+    "start": {
+     "what": "start hut",
+     "at": [
+      -8594,
+      -5716.2
+     ],
+     "detail": "open square hut 5.8 m on blue legs 3 m high, beige railings, steep blue-grey pyramid roof #6f9fc0 with a little spike, tip 105.2; hill ground 98.0. Grey stairs at its SW side"
+    },
+    "opened": "2006",
+    "confidence": "high",
+    "source": "GeoNB aerial 2020; GeoNB LiDAR building heights 2017; heights by camera fit on the 2021 drone photo; Flickr chaos2k 2010, eewolff 2007"
+   },
+   {
+    "name": "Torpedo",
+    "kind": "closed tube from a trapdoor capsule",
+    "course_xzh": [
+     [
+      -8524.5,
+      -5703.5,
+      96.0
+     ],
+     [
+      -8523.2,
+      -5703.0,
+      92.0
+     ],
+     [
+      -8521.5,
+      -5701.5,
+      88.0
+     ],
+     [
+      -8519.5,
+      -5700.2,
+      85.8
+     ],
+     [
+      -8517.5,
+      -5699.1,
+      84.8
+     ],
+     [
+      -8512.0,
+      -5696.8,
+      84.2
+     ],
+     [
+      -8498.9,
+      -5691.5,
+      83.9
+     ]
+    ],
+    "width_m": 0.95,
+    "colours": "tube milky light green #9cc79a, almost straight down, flanges every 1.5 m; then open run-out flume purple #4a2c62 (grey inside)",
+    "confidence": "high",
+    "source": "GeoNB aerial 2020; heights by camera fit on the 2021 drone photo; magicmountain.ca gallery"
+   },
+   {
+    "name": "Turbo Tunnel",
+    "kind": "closed tube, figure of eight",
+    "course_xzh": [
+     [
+      -8524.5,
+      -5705.0,
+      95.0
+     ],
+     [
+      -8522.4,
+      -5704.0,
+      94.6
+     ],
+     [
+      -8519.0,
+      -5701.4,
+      93.0
+     ],
+     [
+      -8519.2,
+      -5698.6,
+      92.3
+     ],
+     [
+      -8521.5,
+      -5697.4,
+      91.8
+     ],
+     [
+      -8522.8,
+      -5699.5,
+      91.2
+     ],
+     [
+      -8521.0,
+      -5701.0,
+      90.6
+     ],
+     [
+      -8516.4,
+      -5701.8,
+      89.6
+     ],
+     [
+      -8513.7,
+      -5703.2,
+      88.4
+     ],
+     [
+      -8513.6,
+      -5705.3,
+      87.8
+     ],
+     [
+      -8515.4,
+      -5706.2,
+      87.3
+     ],
+     [
+      -8517.0,
+      -5704.6,
+      86.7
+     ],
+     [
+      -8516.2,
+      -5701.8,
+      86.0
+     ],
+     [
+      -8513.0,
+      -5699.1,
+      85.2
+     ],
+     [
+      -8508.0,
+      -5697.2,
+      84.6
+     ],
+     [
+      -8497.8,
+      -5693.4,
+      83.9
+     ]
+    ],
+    "width_m": 0.95,
+    "colours": "sections of 1.4 m in turn teal #1fa39a and dark purple #46295f, thick flanges; last 14 m an open turquoise flume #35c4c4",
+    "supports": "one thick grey steel post 0.5 m at (-8522.5,-5698.8), 7 m tall with twin arms holding the W loop, one at (-8515.3,-5704.3)",
+    "confidence": "high (position of each turn medium)",
+    "source": "GeoNB aerial 2020; heights by camera fit on the 2021 drone photo; magicmountain.ca gallery"
+   },
+   {
+    "name": "Tornado",
+    "kind": "closed tube for rings, wide",
+    "course_xzh": [
+     [
+      -8623.3,
+      -5695.7,
+      99.3
+     ],
+     [
+      -8618.8,
+      -5696.8,
+      98.4
+     ],
+     [
+      -8613.9,
+      -5697.0,
+      97.4
+     ],
+     [
+      -8611.2,
+      -5694.2,
+      96.8
+     ],
+     [
+      -8609.3,
+      -5688.9,
+      96.0
+     ],
+     [
+      -8606.3,
+      -5685.3,
+      95.2
+     ],
+     [
+      -8602.5,
+      -5685.8,
+      94.9
+     ],
+     [
+      -8599.4,
+      -5690.0,
+      94.6
+     ],
+     [
+      -8597.2,
+      -5694.5,
+      94.2
+     ],
+     [
+      -8593.8,
+      -5695.7,
+      93.9
+     ],
+     [
+      -8590.7,
+      -5693.8,
+      93.2
+     ],
+     [
+      -8588.1,
+      -5688.5,
+      92.2
+     ],
+     [
+      -8585.8,
+      -5682.8,
+      91.0
+     ],
+     [
+      -8583.1,
+      -5677.9,
+      90.2
+     ],
+     [
+      -8579.7,
+      -5675.4,
+      89.8
+     ],
+     [
+      -8575.2,
+      -5675.6,
+      89.5
+     ],
+     [
+      -8572.7,
+      -5679.0,
+      89.2
+     ],
+     [
+      -8574.8,
+      -5682.2,
+      88.9
+     ],
+     [
+      -8578.6,
+      -5681.8,
+      88.6
+     ],
+     [
+      -8580.5,
+      -5678.6,
+      88.2
+     ],
+     [
+      -8579.3,
+      -5674.8,
+      87.6
+     ],
+     [
+      -8575.5,
+      -5671.0,
+      86.4
+     ],
+     [
+      -8571.0,
+      -5666.9,
+      85.2
+     ],
+     [
+      -8564.9,
+      -5661.5,
+      84.2
+     ]
+    ],
+    "width_m": 1.4,
+    "colours": "blue #2443b0 all the way, flange ring every 1.3 m; at (-8575.5,-5671) the tube ends behind a curtain of water and becomes an open flume 2.4 m wide in blue and yellow bands (5 of each, 1.4 m)",
+    "opened": "2002, 120 m long (Wikipedia)",
+    "confidence": "high",
+    "source": "GeoNB aerial 2020; heights by camera fit on the 2021 drone photo; magicmountain.ca gallery; Commons 2007"
+   },
+   {
+    "name": "Loop de Loop",
+    "kind": "open flume, two full rings",
+    "course_xzh": [
+     [
+      -8625.5,
+      -5680.4,
+      98.0
+     ],
+     [
+      -8616.1,
+      -5680.7,
+      96.5
+     ],
+     [
+      -8613.9,
+      -5679.0,
+      96.1
+     ],
+     [
+      -8611.6,
+      -5675.6,
+      95.8
+     ],
+     [
+      -8609.7,
+      -5674.3,
+      95.6
+     ],
+     [
+      -8607.0,
+      -5675.6,
+      95.0
+     ],
+     [
+      -8604.8,
+      -5680.1,
+      94.3
+     ],
+     [
+      -8602.1,
+      -5683.3,
+      93.7
+     ],
+     [
+      -8599.4,
+      -5682.8,
+      93.3
+     ],
+     [
+      -8597.5,
+      -5679.4,
+      92.9
+     ],
+     [
+      -8595.6,
+      -5677.1,
+      92.5
+     ],
+     [
+      -8592.2,
+      -5676.7,
+      92.2
+     ],
+     [
+      -8590.3,
+      -5679.4,
+      92.0
+     ],
+     [
+      -8592.2,
+      -5682.4,
+      91.8
+     ],
+     [
+      -8595.6,
+      -5682.0,
+      91.5
+     ],
+     [
+      -8597.0,
+      -5679.8,
+      91.2
+     ],
+     [
+      -8596.0,
+      -5675.6,
+      90.7
+     ],
+     [
+      -8593.8,
+      -5669.9,
+      89.8
+     ],
+     [
+      -8591.5,
+      -5666.1,
+      89.2
+     ],
+     [
+      -8588.4,
+      -5664.2,
+      88.7
+     ],
+     [
+      -8585.4,
+      -5665.7,
+      88.3
+     ],
+     [
+      -8585.2,
+      -5669.1,
+      88.0
+     ],
+     [
+      -8588.1,
+      -5671.0,
+      87.8
+     ],
+     [
+      -8590.7,
+      -5669.9,
+      87.4
+     ],
+     [
+      -8591.5,
+      -5667.2,
+      87.1
+     ],
+     [
+      -8588.1,
+      -5664.0,
+      86.7
+     ],
+     [
+      -8581.2,
+      -5666.6,
+      86.0
+     ],
+     [
+      -8577.4,
+      -5664.6,
+      85.5
+     ],
+     [
+      -8568.7,
+      -5656.8,
+      84.4
+     ]
+    ],
+    "width_m": 1.1,
+    "colours": "yellow #f3c521 (repainted after 2007, when it was beige)",
+    "note": "each ring crosses over its own lower end",
+    "confidence": "high",
+    "source": "GeoNB aerial 2020; heights by camera fit on the 2021 drone photo; magicmountain.ca gallery"
+   },
+   {
+    "name": "Pipeline",
+    "kind": "closed upper half, open below",
+    "course_xzh": [
+     [
+      -8627.5,
+      -5676.7,
+      98.0
+     ],
+     [
+      -8621.8,
+      -5675.0,
+      96.4
+     ],
+     [
+      -8616.9,
+      -5676.0,
+      95.2
+     ],
+     [
+      -8614.8,
+      -5674.4,
+      94.9
+     ],
+     [
+      -8614.0,
+      -5668.8,
+      94.6
+     ],
+     [
+      -8612.7,
+      -5665.3,
+      94.4
+     ],
+     [
+      -8610.8,
+      -5664.6,
+      94.2
+     ],
+     [
+      -8605.9,
+      -5666.3,
+      93.3
+     ],
+     [
+      -8603.6,
+      -5664.6,
+      92.8
+     ],
+     [
+      -8601.0,
+      -5659.6,
+      91.8
+     ],
+     [
+      -8597.5,
+      -5657.0,
+      91.1
+     ],
+     [
+      -8594.9,
+      -5658.5,
+      90.7
+     ],
+     [
+      -8591.9,
+      -5661.9,
+      90.1
+     ],
+     [
+      -8589.7,
+      -5662.9,
+      89.6
+     ],
+     [
+      -8585.8,
+      -5660.4,
+      88.6
+     ],
+     [
+      -8582.4,
+      -5657.0,
+      88.0
+     ],
+     [
+      -8579.0,
+      -5655.1,
+      87.6
+     ],
+     [
+      -8575.2,
+      -5655.2,
+      87.2
+     ],
+     [
+      -8573.0,
+      -5658.1,
+      86.8
+     ],
+     [
+      -8575.2,
+      -5661.2,
+      86.5
+     ],
+     [
+      -8578.6,
+      -5660.8,
+      86.2
+     ],
+     [
+      -8579.9,
+      -5658.1,
+      85.8
+     ],
+     [
+      -8578.4,
+      -5655.0,
+      85.3
+     ],
+     [
+      -8575.2,
+      -5653.7,
+      84.9
+     ],
+     [
+      -8570.8,
+      -5653.0,
+      84.2
+     ]
+    ],
+    "width_m": 1.1,
+    "colours": "red #cf3a2c, faded to brick/salmon in the 2020 and 2021 aerials; tube to (-8586,-5660.5), then open flume with the ring",
+    "confidence": "high",
+    "source": "GeoNB aerial 2020; heights by camera fit on the 2021 drone photo; magicmountain.ca gallery; Commons 2007"
+   },
+   {
+    "name": "Sidewinder",
+    "kind": "open flume, one ring then S-bends",
+    "course_xzh": [
+     [
+      -8629.4,
+      -5674.7,
+      97.9
+     ],
+     [
+      -8623.7,
+      -5673.2,
+      96.8
+     ],
+     [
+      -8620.3,
+      -5670.6,
+      96.2
+     ],
+     [
+      -8618.6,
+      -5667.2,
+      95.8
+     ],
+     [
+      -8619.6,
+      -5664.6,
+      95.5
+     ],
+     [
+      -8621.8,
+      -5663.6,
+      95.3
+     ],
+     [
+      -8624.9,
+      -5666.5,
+      95.0
+     ],
+     [
+      -8621.8,
+      -5669.9,
+      94.5
+     ],
+     [
+      -8619.2,
+      -5668.7,
+      94.2
+     ],
+     [
+      -8617.4,
+      -5665.0,
+      93.9
+     ],
+     [
+      -8617.4,
+      -5660.4,
+      93.5
+     ],
+     [
+      -8614.6,
+      -5656.8,
+      93.1
+     ],
+     [
+      -8610.1,
+      -5657.2,
+      92.5
+     ],
+     [
+      -8605.5,
+      -5657.8,
+      91.9
+     ],
+     [
+      -8602.5,
+      -5655.5,
+      91.3
+     ],
+     [
+      -8601.9,
+      -5651.3,
+      90.6
+     ],
+     [
+      -8600.6,
+      -5646.0,
+      89.8
+     ],
+     [
+      -8598.3,
+      -5644.9,
+      89.4
+     ],
+     [
+      -8595.6,
+      -5646.7,
+      89.0
+     ],
+     [
+      -8593.8,
+      -5650.9,
+      88.4
+     ],
+     [
+      -8591.1,
+      -5653.6,
+      87.8
+     ],
+     [
+      -8587.3,
+      -5653.6,
+      87.3
+     ],
+     [
+      -8571.4,
+      -5649.9,
+      84.0
+     ]
+    ],
+    "width_m": 1.1,
+    "colours": "turquoise #2fb0ab, pale from above",
+    "confidence": "high",
+    "source": "GeoNB aerial 2020; heights by camera fit on the 2021 drone photo; magicmountain.ca gallery"
+   },
+   {
+    "name": "Kiddie ProRacer",
+    "kind": "short open slide, two lanes",
+    "course_xzh": [
+     [
+      -8574.1,
+      -5616.8,
+      86.2
+     ],
+     [
+      -8569.9,
+      -5616.4,
+      84.3
+     ]
+    ],
+    "width_m": 2.5,
+    "colours": "pale green #9fe0a8",
+    "confidence": "high",
+    "source": "GeoNB aerial 2020; magicmountain.ca gallery"
+   },
+   {
+    "name": "Lil Squirt",
+    "kind": "small closed tube",
+    "course_xzh": [
+     [
+      -8576.4,
+      -5620.5,
+      86.3
+     ],
+     [
+      -8573.0,
+      -5623.2,
+      85.8
+     ],
+     [
+      -8569.2,
+      -5624.5,
+      85.2
+     ],
+     [
+      -8566.5,
+      -5622.8,
+      84.7
+     ],
+     [
+      -8565.7,
+      -5620.5,
+      84.4
+     ]
+    ],
+    "width_m": 0.9,
+    "colours": "yellow #f0b41f, starts in a moulded yellow hood",
+    "confidence": "high",
+    "source": "GeoNB aerial 2020; magicmountain.ca gallery"
+   },
+   {
+    "name": "Topsy Turvy",
+    "kind": "open children flume, S-bends",
+    "course_xzh": [
+     [
+      -8583.2,
+      -5617.9,
+      87.0
+     ],
+     [
+      -8585.1,
+      -5611.4,
+      86.4
+     ],
+     [
+      -8583.2,
+      -5608.0,
+      86.1
+     ],
+     [
+      -8578.3,
+      -5612.6,
+      85.6
+     ],
+     [
+      -8575.2,
+      -5609.9,
+      85.2
+     ],
+     [
+      -8572.6,
+      -5607.3,
+      84.9
+     ],
+     [
+      -8567.6,
+      -5610.7,
+      84.4
+     ]
+    ],
+    "width_m": 1.0,
+    "colours": "navy #26325e and orange #ee6a2e in turn, 1.3 m sections",
+    "tower": "wooden platform (-8589.3,-5622.8)-(-8582,-5617.5), deck 87, grey-white railing",
+    "confidence": "high (which of the two small slides has which name: medium)",
+    "source": "GeoNB aerial 2020; magicmountain.ca gallery"
+   }
+  ],
+  "slide_towers": [
+   {
+    "what": "hilltop start deck for Sidewinder, Pipeline, Loop de Loop",
+    "at": [
+     -8632,
+     -5679
+    ],
+    "size": "8.4 x 11.3 m, long side N-S",
+    "detail": "ground 95.8, wooden deck about 1.5 m up at 97.5, white railings; over it a two-peak marquee, blue #4a7fc0 and cream #efe3b0 stripes, scalloped edge, peaks at 100.7. Grey concrete slab behind it, paved terrace (-8648..-8633, -5696..-5684)",
+    "confidence": "high"
+   },
+   {
+    "what": "hilltop start deck for Tornado",
+    "at": [
+     -8626.7,
+     -5694
+    ],
+    "size": "5.8 x 6.4 m",
+    "detail": "ground 96.4, one-peak marquee in the same stripes, peak 101.3; white railing; yellow pump pipe on the front",
+    "confidence": "high"
+   },
+   {
+    "what": "Torpedo and Turbo Tunnel tower",
+    "at": [
+     -8526.5,
+     -5703.5
+    ],
+    "size": "7 x 6 m, long side bearing 110",
+    "detail": "ORANGE square steel frame #f0791f (blue until about 2010), 4 levels, zigzag stairs outside with orange railings, top deck 94.2, rail top 95.8, base slab 86.0. On the deck stands the clear plastic capsule 0.9 m wide, 2.2 m high with a purple collar. No roof",
+    "confidence": "high"
+   }
+  ],
+  "slide_supports": "Tornado, Loop, Pipeline and Sidewinder sit 1-3.5 m above the grass on round pale grey concrete posts 0.45 m thick, one about every 5-6 m and in the middle of straight parts; twin slanted steel legs only under the yellow rings. One low concrete thrust block and white-railed pump boxes at each pool end.",
+  "pools": [
+   {
+    "name": "Wave pool",
+    "outline": "OSM 375369377",
+    "level": 82.9,
+    "detail": "Beach at the N and NE: white-cream concrete apron 6-7 m wide (OSM 469744123) running into the water with no edge. Then an 8-9 m band painted mid blue-grey #7fa9cf (1 m deep), its inner line from (-8551,-5614) via (-8531.5,-5610.5) to (-8522.5,-5597). The rest pale turquoise-blue #9fdcf5. Deep end (1.98 m) at the SW under the wave house. Both long sides: concrete deck with a line of wooden posts 1.1 m and rope, one post every 1.6 m, along (-8549,-5626)-(-8568,-5578) and (-8515,-5602)-(-8549,-5567)",
+    "edge": "blue painted wall 0.5 m above water at the deep half",
+    "lifeguards": "white high chairs: 3 on each long side (positions not seen exactly)",
+    "confidence": "high"
+   },
+   {
+    "name": "Splash pool under the slides",
+    "outline": "OSM 375369379",
+    "level": 83.6,
+    "detail": "bright blue #6cc3e6, 1.07 m deep, blue painted floor lighter at the slides; white-blue divider wall from (-8566.4,-5658.5) to (-8560.7,-5653.2) between ring slides and body slides; SE strip shallow, grey steps with rail",
+    "confidence": "high"
+   },
+   {
+    "name": "Children's pond (Puddle Jumper's Pond)",
+    "outline": "OSM 375369380",
+    "level": 83.8,
+    "detail": "blue #4f9ee6, no-step edge at N, 0.6 m deep at S. Water mushroom at (-8559.5,-5615.8): white post 0.5 m, cap 3 m wide, white with orange-red spots (blue spots in older pictures), water runs off the rim. Pink whale spout 1.2 m near (-8563,-5620). The green frog slide of older pictures is not in the 2020 aerial",
+    "confidence": "high"
+   },
+   {
+    "name": "Children's start pool",
+    "outline": "OSM 689399346",
+    "level": 86.0,
+    "detail": "small light-blue basin at the top of the green slide",
+    "confidence": "medium"
+   },
+   {
+    "name": "Whirlpool (hot tub)",
+    "outline": "OSM 469950249",
+    "level": 83.9,
+    "detail": "round, 9.7 m, white-pale blue floor, blue rim, bubbles; in the middle a white round island 2 m with a square fountain block; two entry ramps with steel rails at NE and SW; ring of paving with a brown edge out to 7 m; low wooden posts and planters S of it",
+    "confidence": "high"
+   },
+   {
+    "name": "Splash pad",
+    "outline": [
+     [
+      -8612,
+      -5601
+     ],
+     [
+      -8610,
+      -5611
+     ],
+     [
+      -8604,
+      -5617
+     ],
+     [
+      -8596,
+      -5617
+     ],
+     [
+      -8588,
+      -5611
+     ],
+     [
+      -8586,
+      -5603
+     ],
+     [
+      -8587,
+      -5593
+     ],
+     [
+      -8593,
+      -5590.5
+     ],
+     [
+      -8602,
+      -5592.5
+     ],
+     [
+      -8608,
+      -5596.5
+     ]
+    ],
+    "level": 85.5,
+    "detail": "salmon-pink concrete #dcae94 with darker swirls, in a grey deck, white loungers round the W and N rim. Pieces: tunnel of 5 dark blue hoops 2.6 m high at (-8592,-5603), one with a whale tail on top; row of spraying posts from (-8601,-5597) to (-8595,-5596); tall yellow pole with tipping bucket at (-8602,-5608); ground jets. Low curved grey wall at the SE",
+    "canopy": "orange #f0a33a and yellow #f3d36a sail roof in 6 pointed fans, curved along the W-NW rim from (-8611,-5604) to (-8600,-5616.5), 3.5 m wide, 3.5 m high (2020-2022; frame only in the spring 2026 picture)",
+    "confidence": "high"
+   },
+   {
+    "name": "Lazy river",
+    "outline": "OSM 9581526 (water) - the ring is a channel, not a lake; the island is OSM 690330273",
+    "level": 80.9,
+    "detail": "channel 3.6-4.2 m wide, 1.05 m deep, brown-green clear water #4b5a45 over dark concrete, rough grey-tan stone edges 0.5 m wide and 0.4 m above water. Runs round the island and N along BOTH sides of the ship, joining round the bow under the N end. Yellow, blue, pink and turquoise rings on it",
+    "start": "tube landing and yellow ring stacks at (-8486..-8477,-5620..-5609) on the pale paved strip W of the river; second landing (-8470..-8457,-5611..-5604); steps into the water at (-8489,-5625) and (-8476,-5613)",
+    "confidence": "high"
+   },
+   {
+    "name": "Bumper-boat pool (Blaster Boats)",
+    "outline": [
+     [
+      -8386,
+      -5704
+     ],
+     [
+      -8383,
+      -5709
+     ],
+     [
+      -8376,
+      -5712.5
+     ],
+     [
+      -8369.5,
+      -5714.5
+     ],
+     [
+      -8366,
+      -5711
+     ],
+     [
+      -8361.5,
+      -5702
+     ],
+     [
+      -8355.5,
+      -5693
+     ],
+     [
+      -8356,
+      -5689
+     ],
+     [
+      -8361.5,
+      -5685.5
+     ],
+     [
+      -8365.5,
+      -5686.5
+     ],
+     [
+      -8372,
+      -5692
+     ],
+     [
+      -8383,
+      -5700
+     ]
+    ],
+    "level": 79.6,
+    "detail": "replaces part of 97517583. Sky-blue #63b5e8, 0.86 m deep, E, S and SW rim scalloped to park boats. Two tan boulders 3 m with low fountains at (-8375.5,-5704.5) and (-8365.5,-5694). About 20 round boats 2 m: striped tube green #86c95a / blue #3a5fb0 / white with a green cockpit, moored nose-in along the SW, S and E rim. Pale concrete deck 3 m, black mesh fence 1.8 m, lime-green barrels every 6 m",
+    "confidence": "high"
+   }
+  ],
+  "rides": [
+   {
+    "name": "Wave swinger",
+    "at": [
+     -8469.5,
+     -5782
+    ],
+    "floor": 88.5,
+    "height_m": 10.2,
+    "detail": "the biggest ride: round tower 3.4 m thick in cream and pale green with painted panels and gold frames; roof disc 11.7 m across, 2.2 m deep rim of cream panels with gold scrolls, white bulbs, painted underside, red and white striped cone on top (24 stripes #b8323a / #f3e9e2). About 24 single and 8 double chairs in red, blue, yellow, teal on 4 chains. Running it rises to 12.8 m, tilts, chairs fly out to 8.5 m radius",
+    "ground": "round pale concrete floor 22 m across with a grey railing, brown ticket hut 3 m at (-8464,-5786)",
+    "confidence": "high",
+    "source": "magicmountain.ca gallery 2021-2022; GeoNB LiDAR building heights 2017"
+   },
+   {
+    "name": "Tilt-a-Whirl",
+    "at": [
+     -8480,
+     -5807.5
+    ],
+    "floor": 90.0,
+    "height_m": 4.0,
+    "detail": "round platform 12.5 m, wavy, blue and white; 7 half-round red tubs 2.2 m high with black hoods; purple-blue centre dome; blue railing with red panels and lights; steps at SE. Stands in a cut with a grey boulder slope N and W of it",
+    "confidence": "high",
+    "source": "magicmountain.ca gallery 2021-2022; GeoNB aerial 2020"
+   },
+   {
+    "name": "Sky Flyer",
+    "at": [
+     -8460,
+     -5808.5
+    ],
+    "floor": 89.0,
+    "height_m": 6,
+    "detail": "12 arms on a purple/blue/red zigzag column (1.4 m thick), red-white-blue flame-painted arms, each with a two-seat lying gondola in one bright colour (yellow, green, orange, red, blue, purple); 9.5 m across at rest; blue base box; round asphalt 14 m with steel barriers, boulder slope behind",
+    "confidence": "high",
+    "source": "magicmountain.ca gallery 2021-2022; GeoNB aerial 2020"
+   },
+   {
+    "name": "Scrambler",
+    "at": [
+     -8497.5,
+     -5780
+    ],
+    "floor": 91.0,
+    "height_m": 4.5,
+    "detail": "lime green #8fd62a centre mast and three frames, black lattice arms, 12 benches (silver with red backs) in 3 groups; round asphalt 20 m across with low fence; operator hut brown 4 m at (-8500,-5789.5)",
+    "confidence": "high",
+    "source": "magicmountain.ca gallery 2021-2022; GeoNB aerial 2020; GeoNB LiDAR building heights 2017"
+   },
+   {
+    "name": "Tree house",
+    "at": [
+     -8428,
+     -5776
+    ],
+    "floor": 87.6,
+    "height_m": 8.5,
+    "detail": "climbing tower 3 x 3 m, 5 levels, brown log and shingle look with green frame, red, yellow and blue window frames and rails, steep brown shingled gable roof (95.1 with chimney), beige spiral tube slide on the W side, half a yellow toy truck sticking out at level 2, black tyre at the top; lower wing with shingle roof; next to it a stump tower 4 m of brown bark with a green leafy top. Beige ramp fence S",
+    "confidence": "high",
+    "source": "magicmountain.ca gallery 2021-2022; GeoNB aerial 2020"
+   },
+   {
+    "name": "Jumpin' Star",
+    "at": [
+     -8471,
+     -5758
+    ],
+    "floor": 85.8,
+    "height_m": 8,
+    "detail": "small bounce tower: red and yellow lit column 1.2 m, stars up both sides, bench for 6 in blue with stars going up and down, on top a big red star 2 m with orange letters on a scroll, two floodlights; pale concrete slab 8 x 6 m with white railing",
+    "facing": "E",
+    "confidence": "high",
+    "source": "magicmountain.ca gallery 2021-2022; GeoNB aerial 2020"
+   },
+   {
+    "name": "Convoy (map: track 689400638)",
+    "at": [
+     -8472.7,
+     -5735.5
+    ],
+    "floor": 84.0,
+    "height_m": 1.9,
+    "detail": "oval track 14.5 x 8.5 m outside, long side bearing 161; dark road strip 1.7 m wide, yellow centre rail, grass inside. Five toy pick-ups 2.6 m long with roll bars and lamps: green no. 3, blue, red, yellow, orange. Grey pipe portal at the start (E side), curved white fence N",
+    "confidence": "high",
+    "source": "magicmountain.ca gallery 2021-2022; GeoNB aerial 2020"
+   },
+   {
+    "name": "Red Baron",
+    "at": [
+     -8458.5,
+     -5732
+    ],
+    "floor": 83.6,
+    "height_m": 3.2,
+    "detail": "6 biplanes 2.4 m long on arms, alternately red and white, round engine fronts with green or red lights, white centre post; 9 m across; asphalt circle 11.5 m with low fence",
+    "confidence": "high",
+    "source": "magicmountain.ca gallery 2021-2022; GeoNB aerial 2020"
+   },
+   {
+    "name": "Big Dipper (new, after 2022)",
+    "at": [
+     -8523.1,
+     -5801.7
+    ],
+    "floor": 93,
+    "height_m": 12.5,
+    "detail": "drop tower, square column 1.6 m: blue edges, orange-brown corners, two faces of 9 light dots per row (yellow-red-violet running colours), blue drum 2.1 m wide and 1.4 m high on top with bulbs and a round badge; ring of 12 orange and blue seats with black shoulder bars that also turns. Low round stone-edged platform with ORANGE bar fence 1.1 m, tan shed 5 x 8 m close behind it on the W. Boulder bed (grey, 20-40 cm) in front",
+    "shade": "5 umbrella roofs of 5 m, blue #274b9b and orange #ef7a2d segments, on white posts, NE of it about (-8520..-8511,-5813..-5807), benches of brown planks under them, dark modern lamp posts",
+    "confidence": "medium (height from one photo)",
+    "source": "magicmountain.ca gallery 2025-04 upload; City of Moncton aerial 2026 (looked at only)",
+    "measured_from": "city 2026"
+   }
+  ],
+  "golf": {
+   "note": "'Pier 36' pirate golf is GONE: rebuilt 2020-21 as four mining-town courses of 9 holes, no ship, no waterfall. Holes without an outline are placed by eye.",
+   "opened": "2021",
+   "ground": "loose grey-blue river stones 3-8 cm #8e8d8b between the holes, winding pinkish-tan stamped concrete paths 1.5 m #c9b39c, kerbs 0.2 m wide and 0.15 m high. Level 79.9 for green, orange and brown; blue about 78.4 behind a stone wall 1.3 m high",
+   "hole_kit": "each: carpet with moulded kerb, black square tee mat 0.4 m, white cup with a small flag on a white stick (red, blue or yellow), round leaning number disc on a black post 1 m in the course colour",
+   "outlines_from": "operator drone photo 2021, turned into metres with the camera fit (error about 0.5-1 m)",
+   "outlines": {
+    "P1": [
+     [
+      -8416.2,
+      -5660.1
+     ],
+     [
+      -8416.9,
+      -5662.3
+     ],
+     [
+      -8414.8,
+      -5664.7
+     ],
+     [
+      -8412.3,
+      -5667.0
+     ],
+     [
+      -8408.0,
+      -5667.9
+     ],
+     [
+      -8407.7,
+      -5666.4
+     ],
+     [
+      -8411.2,
+      -5665.5
+     ],
+     [
+      -8413.7,
+      -5662.8
+     ],
+     [
+      -8414.8,
+      -5660.5
+     ]
+    ],
+    "P2": [
+     [
+      -8420.3,
+      -5661.4
+     ],
+     [
+      -8424.4,
+      -5664.6
+     ],
+     [
+      -8424.8,
+      -5665.5
+     ],
+     [
+      -8416.7,
+      -5667.9
+     ],
+     [
+      -8416.4,
+      -5666.2
+     ],
+     [
+      -8418.6,
+      -5663.5
+     ],
+     [
+      -8420.9,
+      -5664.5
+     ],
+     [
+      -8419.3,
+      -5661.8
+     ]
+    ],
+    "P3": [
+     [
+      -8423.6,
+      -5666.9
+     ],
+     [
+      -8424.8,
+      -5669.7
+     ],
+     [
+      -8423.2,
+      -5674.1
+     ],
+     [
+      -8422.3,
+      -5673.5
+     ],
+     [
+      -8422.6,
+      -5671.0
+     ],
+     [
+      -8415.9,
+      -5670.8
+     ],
+     [
+      -8416.0,
+      -5669.6
+     ],
+     [
+      -8422.7,
+      -5669.7
+     ],
+     [
+      -8422.5,
+      -5667.0
+     ]
+    ],
+    "P4": [
+     [
+      -8421.3,
+      -5673.5
+     ],
+     [
+      -8421.6,
+      -5674.5
+     ],
+     [
+      -8415.2,
+      -5675.9
+     ],
+     [
+      -8413.2,
+      -5673.6
+     ],
+     [
+      -8413.6,
+      -5670.9
+     ],
+     [
+      -8415.8,
+      -5671.3
+     ],
+     [
+      -8416.0,
+      -5673.6
+     ],
+     [
+      -8417.8,
+      -5674.3
+     ]
+    ],
+    "P5": [
+     [
+      -8413.4,
+      -5668.5
+     ],
+     [
+      -8413.7,
+      -5669.8
+     ],
+     [
+      -8411.5,
+      -5669.9
+     ],
+     [
+      -8411.1,
+      -5676.9
+     ],
+     [
+      -8409.0,
+      -5676.7
+     ],
+     [
+      -8409.8,
+      -5669.8
+     ],
+     [
+      -8410.8,
+      -5668.7
+     ]
+    ],
+    "P6": [
+     [
+      -8407.6,
+      -5677.9
+     ],
+     [
+      -8407.9,
+      -5678.9
+     ],
+     [
+      -8405.0,
+      -5679.4
+     ],
+     [
+      -8402.1,
+      -5680.3
+     ],
+     [
+      -8399.2,
+      -5680.0
+     ],
+     [
+      -8397.9,
+      -5678.7
+     ],
+     [
+      -8398.4,
+      -5677.1
+     ],
+     [
+      -8400.2,
+      -5678.0
+     ],
+     [
+      -8402.5,
+      -5676.9
+     ],
+     [
+      -8404.4,
+      -5677.8
+     ]
+    ],
+    "P7": [
+     [
+      -8405.6,
+      -5670.5
+     ],
+     [
+      -8406.3,
+      -5671.8
+     ],
+     [
+      -8402.9,
+      -5673.7
+     ],
+     [
+      -8396.2,
+      -5675.2
+     ],
+     [
+      -8395.7,
+      -5673.6
+     ],
+     [
+      -8399.7,
+      -5672.5
+     ]
+    ],
+    "P8": [
+     [
+      -8404.5,
+      -5667.5
+     ],
+     [
+      -8405.1,
+      -5668.7
+     ],
+     [
+      -8400.4,
+      -5669.7
+     ],
+     [
+      -8397.4,
+      -5671.2
+     ],
+     [
+      -8395.5,
+      -5669.9
+     ],
+     [
+      -8396.3,
+      -5668.5
+     ],
+     [
+      -8400.9,
+      -5668.5
+     ]
+    ],
+    "P9": [
+     [
+      -8407.6,
+      -5664.1
+     ],
+     [
+      -8407.1,
+      -5665.4
+     ],
+     [
+      -8403.1,
+      -5666.1
+     ],
+     [
+      -8396.8,
+      -5667.6
+     ],
+     [
+      -8396.6,
+      -5666.2
+     ]
+    ],
+    "T1": [
+     [
+      -8419.3,
+      -5642.4
+     ],
+     [
+      -8419.3,
+      -5645.8
+     ],
+     [
+      -8416.3,
+      -5648.2
+     ],
+     [
+      -8411.8,
+      -5649.9
+     ],
+     [
+      -8411.7,
+      -5651.0
+     ],
+     [
+      -8410.0,
+      -5651.1
+     ],
+     [
+      -8410.4,
+      -5648.1
+     ],
+     [
+      -8412.4,
+      -5648.1
+     ],
+     [
+      -8415.6,
+      -5646.9
+     ],
+     [
+      -8417.6,
+      -5645.0
+     ],
+     [
+      -8417.9,
+      -5642.9
+     ]
+    ],
+    "T2": [
+     [
+      -8419.8,
+      -5646.3
+     ],
+     [
+      -8423.3,
+      -5648.8
+     ],
+     [
+      -8422.4,
+      -5652.0
+     ],
+     [
+      -8421.2,
+      -5649.6
+     ],
+     [
+      -8414.1,
+      -5652.3
+     ],
+     [
+      -8413.7,
+      -5651.7
+     ],
+     [
+      -8419.8,
+      -5649.4
+     ],
+     [
+      -8418.7,
+      -5647.3
+     ]
+    ],
+    "T3": [
+     [
+      -8418.4,
+      -5653.2
+     ],
+     [
+      -8419.6,
+      -5655.2
+     ],
+     [
+      -8421.3,
+      -5657.3
+     ],
+     [
+      -8421.5,
+      -5659.1
+     ],
+     [
+      -8419.1,
+      -5659.5
+     ],
+     [
+      -8416.0,
+      -5658.5
+     ],
+     [
+      -8414.8,
+      -5657.4
+     ],
+     [
+      -8417.9,
+      -5657.7
+     ],
+     [
+      -8415.8,
+      -5656.0
+     ],
+     [
+      -8416.1,
+      -5653.6
+     ]
+    ],
+    "T4": [
+     [
+      -8411.9,
+      -5656.1
+     ],
+     [
+      -8412.0,
+      -5658.6
+     ],
+     [
+      -8412.7,
+      -5660.3
+     ],
+     [
+      -8411.0,
+      -5660.2
+     ],
+     [
+      -8408.6,
+      -5659.8
+     ],
+     [
+      -8409.8,
+      -5656.3
+     ]
+    ],
+    "T5": [
+     [
+      -8406.6,
+      -5652.7
+     ],
+     [
+      -8409.2,
+      -5654.8
+     ],
+     [
+      -8407.9,
+      -5655.4
+     ],
+     [
+      -8405.8,
+      -5653.2
+     ]
+    ],
+    "T6": [
+     [
+      -8402.9,
+      -5652.5
+     ],
+     [
+      -8406.0,
+      -5654.6
+     ],
+     [
+      -8407.7,
+      -5656.8
+     ],
+     [
+      -8407.0,
+      -5659.4
+     ],
+     [
+      -8401.0,
+      -5659.2
+     ],
+     [
+      -8400.0,
+      -5658.1
+     ],
+     [
+      -8402.1,
+      -5655.6
+     ],
+     [
+      -8400.5,
+      -5654.5
+     ]
+    ],
+    "T7": [
+     [
+      -8405.0,
+      -5660.1
+     ],
+     [
+      -8404.7,
+      -5662.3
+     ],
+     [
+      -8402.2,
+      -5664.1
+     ],
+     [
+      -8399.4,
+      -5663.1
+     ],
+     [
+      -8396.5,
+      -5664.1
+     ],
+     [
+      -8395.4,
+      -5665.3
+     ],
+     [
+      -8394.6,
+      -5663.9
+     ],
+     [
+      -8397.8,
+      -5662.4
+     ],
+     [
+      -8398.9,
+      -5661.7
+     ]
+    ],
+    "T8": [
+     [
+      -8393.4,
+      -5657.3
+     ],
+     [
+      -8396.2,
+      -5658.4
+     ],
+     [
+      -8397.0,
+      -5660.2
+     ],
+     [
+      -8396.1,
+      -5661.8
+     ],
+     [
+      -8393.7,
+      -5663.4
+     ],
+     [
+      -8391.6,
+      -5662.3
+     ],
+     [
+      -8391.9,
+      -5659.9
+     ],
+     [
+      -8392.4,
+      -5658.0
+     ]
+    ],
+    "T9": [
+     [
+      -8408.5,
+      -5646.7
+     ],
+     [
+      -8408.5,
+      -5650.5
+     ],
+     [
+      -8403.0,
+      -5651.3
+     ],
+     [
+      -8403.6,
+      -5649.6
+     ],
+     [
+      -8405.9,
+      -5649.4
+     ],
+     [
+      -8406.5,
+      -5647.4
+     ]
+    ],
+    "T10": [
+     [
+      -8402.3,
+      -5648.5
+     ],
+     [
+      -8402.3,
+      -5651.2
+     ],
+     [
+      -8400.1,
+      -5652.0
+     ],
+     [
+      -8396.7,
+      -5651.7
+     ],
+     [
+      -8396.8,
+      -5650.7
+     ],
+     [
+      -8401.0,
+      -5650.1
+     ]
+    ],
+    "T11": [
+     [
+      -8398.1,
+      -5653.6
+     ],
+     [
+      -8399.1,
+      -5654.1
+     ],
+     [
+      -8398.2,
+      -5656.0
+     ],
+     [
+      -8396.8,
+      -5656.0
+     ],
+     [
+      -8397.4,
+      -5653.8
+     ]
+    ],
+    "M1": [
+     [
+      -8385.9,
+      -5656.1
+     ],
+     [
+      -8386.8,
+      -5657.5
+     ],
+     [
+      -8388.4,
+      -5659.1
+     ],
+     [
+      -8388.0,
+      -5660.0
+     ],
+     [
+      -8386.5,
+      -5659.9
+     ],
+     [
+      -8385.3,
+      -5658.3
+     ],
+     [
+      -8384.7,
+      -5656.5
+     ]
+    ],
+    "C1": [
+     [
+      -8350.6,
+      -5679.9
+     ],
+     [
+      -8350.6,
+      -5681.6
+     ],
+     [
+      -8356.6,
+      -5681.3
+     ],
+     [
+      -8358.6,
+      -5683.1
+     ],
+     [
+      -8359.6,
+      -5681.5
+     ],
+     [
+      -8361.9,
+      -5681.3
+     ],
+     [
+      -8362.0,
+      -5680.1
+     ],
+     [
+      -8360.2,
+      -5679.6
+     ],
+     [
+      -8358.4,
+      -5678.3
+     ],
+     [
+      -8356.7,
+      -5679.3
+     ],
+     [
+      -8356.6,
+      -5680.1
+     ]
+    ],
+    "C2": [
+     [
+      -8360.3,
+      -5672.4
+     ],
+     [
+      -8361.4,
+      -5673.6
+     ],
+     [
+      -8358.5,
+      -5676.2
+     ],
+     [
+      -8356.1,
+      -5676.6
+     ],
+     [
+      -8354.2,
+      -5677.6
+     ],
+     [
+      -8352.5,
+      -5677.5
+     ],
+     [
+      -8350.9,
+      -5677.9
+     ],
+     [
+      -8349.8,
+      -5677.2
+     ],
+     [
+      -8349.9,
+      -5675.8
+     ],
+     [
+      -8351.0,
+      -5675.3
+     ],
+     [
+      -8353.8,
+      -5675.6
+     ],
+     [
+      -8355.5,
+      -5675.2
+     ],
+     [
+      -8356.4,
+      -5674.5
+     ],
+     [
+      -8357.9,
+      -5674.5
+     ]
+    ],
+    "C3": [
+     [
+      -8364.5,
+      -5671.7
+     ],
+     [
+      -8366.2,
+      -5672.9
+     ],
+     [
+      -8366.4,
+      -5674.1
+     ],
+     [
+      -8364.8,
+      -5675.4
+     ],
+     [
+      -8364.3,
+      -5677.3
+     ],
+     [
+      -8365.5,
+      -5680.0
+     ],
+     [
+      -8363.8,
+      -5680.4
+     ],
+     [
+      -8363.2,
+      -5677.6
+     ],
+     [
+      -8362.6,
+      -5675.6
+     ],
+     [
+      -8362.4,
+      -5674.0
+     ],
+     [
+      -8363.6,
+      -5672.8
+     ]
+    ],
+    "C4": [
+     [
+      -8371.8,
+      -5669.1
+     ],
+     [
+      -8372.4,
+      -5670.8
+     ],
+     [
+      -8371.4,
+      -5672.8
+     ],
+     [
+      -8367.8,
+      -5677.1
+     ],
+     [
+      -8366.5,
+      -5676.4
+     ],
+     [
+      -8369.0,
+      -5673.6
+     ],
+     [
+      -8368.1,
+      -5672.6
+     ],
+     [
+      -8368.2,
+      -5670.6
+     ]
+    ],
+    "C5": [
+     [
+      -8368.0,
+      -5667.5
+     ],
+     [
+      -8368.7,
+      -5669.4
+     ],
+     [
+      -8367.0,
+      -5670.4
+     ],
+     [
+      -8365.5,
+      -5670.5
+     ],
+     [
+      -8364.4,
+      -5669.7
+     ],
+     [
+      -8364.7,
+      -5668.6
+     ]
+    ],
+    "C6": [
+     [
+      -8357.4,
+      -5669.7
+     ],
+     [
+      -8358.8,
+      -5671.0
+     ],
+     [
+      -8358.5,
+      -5672.3
+     ],
+     [
+      -8356.3,
+      -5672.6
+     ],
+     [
+      -8354.3,
+      -5673.7
+     ],
+     [
+      -8353.4,
+      -5672.8
+     ],
+     [
+      -8353.4,
+      -5671.2
+     ],
+     [
+      -8354.4,
+      -5670.0
+     ]
+    ],
+    "C7": [
+     [
+      -8384.1,
+      -5662.1
+     ],
+     [
+      -8383.9,
+      -5663.8
+     ],
+     [
+      -8383.2,
+      -5663.3
+     ],
+     [
+      -8382.8,
+      -5662.3
+     ]
+    ],
+    "C8": [
+     [
+      -8379.5,
+      -5663.2
+     ],
+     [
+      -8379.6,
+      -5664.5
+     ],
+     [
+      -8378.6,
+      -5664.5
+     ],
+     [
+      -8377.7,
+      -5663.8
+     ],
+     [
+      -8375.6,
+      -5664.2
+     ],
+     [
+      -8374.2,
+      -5665.2
+     ],
+     [
+      -8373.4,
+      -5664.5
+     ],
+     [
+      -8375.7,
+      -5663.7
+     ]
+    ]
+   },
+   "courses": [
+    {
+     "name": "Peak Station",
+     "holes": "P1-P9",
+     "carpet": "#5c9a3a",
+     "kerb": "pinkish brown #a98a76",
+     "where": "N part, below the stone wall",
+     "props": [
+      "railway track piece across P1 and dynamite boxes",
+      "white and red striped little station 2 m with a porch, on P7 (-8401,-5673)",
+      "round top P6 with a wooden cart bed",
+      "wooden fence between P9 and T7"
+     ]
+    },
+    {
+     "name": "Tombstone Flats",
+     "holes": "T1-T11 (some are parts of one hole)",
+     "carpet": "#f0642c",
+     "kerb": "dark slate #5b5c63",
+     "where": "middle and W",
+     "props": [
+      "grey and cream gravestones 0.8 m on and beside T7 and P9 (joke lettering, use blanks)",
+      "wooden hut 2.5 m with a tunnel at (-8404,-5656) on T6",
+      "tipped grey ore wagon 2.5 m at (-8397,-5658)",
+      "cactus figures",
+      "dark purple shrub (-8423,-5649)"
+     ]
+    },
+    {
+     "name": "Miner's Canyon",
+     "carpet": "#6e3029",
+     "kerb": "pinkish brown",
+     "where": "S edge along the road, under trees",
+     "centres": [
+      [
+       -8378,
+       -5659,
+       "long lane with round end"
+      ],
+      [
+       -8386,
+       -5658,
+       "oval, outline M1"
+      ],
+      [
+       -8391,
+       -5654,
+       "short lane"
+      ],
+      [
+       -8382,
+       -5655,
+       "S-curve"
+      ],
+      [
+       -8399,
+       -5647,
+       "diagonal lane"
+      ],
+      [
+       -8394,
+       -5647,
+       "long lane"
+      ],
+      [
+       -8388,
+       -5648,
+       "loop"
+      ],
+      [
+       -8404,
+       -5645,
+       "L with round head"
+      ],
+      [
+       -8410,
+       -5641,
+       "U-turn"
+      ],
+      [
+       -8400,
+       -5640,
+       "T"
+      ]
+     ],
+     "props": [
+      "mill at (-8414,-5636), facing NE: grey weathered two-gable mine mill, 5 m high, 4 x 4 m, blue window panes, small boards, stands on a log base (by eye)",
+      "gold nuggets stuck in the carpet, two mine carts on a rail piece",
+      "wooden trestle"
+     ],
+     "measured_from": "city 2026 (see measured_2026)"
+    },
+    {
+     "name": "Critter Ridge",
+     "holes": "C1-C8 and one more",
+     "carpet": "#1d3f9e",
+     "kerb": "pale stone #b9b0a2",
+     "where": "E corner by the crossroads",
+     "props": [
+      "stump with an animal 1 m high at (-8358,-5680.7) on C1, stumps at (-8363,-5676.7) and (-8372,-5672)",
+      "bronze beaver 0.8 m on a root pile at the corner end",
+      "brown barrel (-8348.5,-5678.3), black bench (-8349,-5679.6)"
+     ]
+    }
+   ],
+   "buildings_round_it": [
+    {
+     "what": "water tower",
+     "at": [
+      -8398.5,
+      -5684.6
+     ],
+     "detail": "dark weathered wood, 4 splayed legs with X-braces 4.2 m, plank floor 3 m, dark metal tank 2.2 m wide and 2.4 m high with flat cone lid, faded letters PROSPECTOR'S PEAK, top at about 7 m; copper pipe and a wooden water chute running NW down to the gem-panning trough (long wooden box on trestles, roofed board beside it)",
+     "measured_from": "city 2026"
+    },
+    {
+     "what": "mine entrance",
+     "at": [
+      -8399.7,
+      -5688.6
+     ],
+     "detail": "brown board shack front 4 m high leaning against the grass bank, crossed beams, boards DANGER / MINE CLOSED, black boulders at its foot, red detonator box 1.2 m in front; white steam puffs when pressed",
+     "measured_from": "city 2026"
+    },
+    {
+     "what": "stone wall",
+     "line": [
+      [
+       -8425,
+       -5669.7
+      ],
+      [
+       -8426.5,
+       -5674
+      ],
+      [
+       -8409,
+       -5679.6
+      ]
+     ],
+     "detail": "big grey blocks, 1.3 m, holds up the plaza bank; grass, mulch and purple shrubs above"
+    },
+    {
+     "what": "dark wooden railing",
+     "line": [
+      [
+       -8393.7,
+       -5677
+      ],
+      [
+       -8398.5,
+       -5683
+      ]
+     ]
+    },
+    {
+     "what": "golf plaza",
+     "detail": "tan stamped concrete S-shaped terrace between the courses and the golf house, 10-14 m wide, from (-8399,-5687) to (-8386,-5664), darker stone-shaped patches"
+    },
+    {
+     "what": "lamps",
+     "at": [
+      [
+       -8416.6,
+       -5664.7
+      ],
+      [
+       -8400.4,
+       -5676.1
+      ],
+      [
+       -8386.8,
+       -5658
+      ],
+      [
+       -8361,
+       -5675.5
+      ]
+     ],
+     "detail": "black posts 5.5 m with one flat round head"
+    },
+    {
+     "what": "fence",
+     "detail": "black mesh 1.5 m round the blue course: (-8371,-5664)-(-8348,-5680)-(-8353,-5686); along the road behind trees"
+    },
+    {
+     "what": "rock bank",
+     "at": [
+      -8352,
+      -5670
+     ],
+     "detail": "dark grey boulders 0.3-0.8 m between the blue course and the road ditch, 14 x 6 m, culvert end"
+    }
+   ],
+   "confidence": "high for shapes and colours, medium for positions, by eye for Miner's Canyon",
+   "source": "magicmountain.ca gallery 2021-10; magicmountain.ca gallery (drone photo 2021); City of Moncton aerial 2026 (looked at only)"
+  },
+  "grounds": [
+   {
+    "what": "Entrance sign",
+    "at": [
+     -8381.5,
+     -5730.5
+    ],
+    "facing": "E-SE (about 110 deg), to car park and kerb",
+    "detail": "moulded pale grey rock 4.2 m wide, 1.3 m thick, 2.5 m high, peak right of centre; letters MAGIC MOUNTAIN in two slanting lines, yellow to orange with dark edge and white rim (plain fat capitals), behind them a grey half disc 1.8 m with coloured rays. Sits in an oval lawn 7 x 10 m; in front a curved seat wall of tan blocks 0.5 m and a red-brown brick half circle (-8379,-5730.5)",
+    "confidence": "high",
+    "source": "magicmountain.ca gallery 2021-22; GeoNB aerial 2020"
+   },
+   {
+    "what": "Entrance plaza",
+    "outline": [
+     [
+      -8369,
+      -5735
+     ],
+     [
+      -8384,
+      -5747
+     ],
+     [
+      -8392,
+      -5743
+     ],
+     [
+      -8389,
+      -5726
+     ],
+     [
+      -8381,
+      -5722
+     ],
+     [
+      -8377,
+      -5718
+     ],
+     [
+      -8367,
+      -5720
+     ],
+     [
+      -8361,
+      -5722
+     ]
+    ],
+    "level": 81.3,
+    "detail": "pale concrete #cfc8b8, open to the driveway at the zebra (-8366,-5732.7); two paths in: S of the ticket house 6 m wide W to the fountain plaza through a tall brown iron gate; grey bins, seat walls, a bed of deep pink petunias at the N kerb (-8385,-5750)",
+    "confidence": "high"
+   },
+   {
+    "what": "Fountain plaza",
+    "outline": [
+     [
+      -8440,
+      -5712
+     ],
+     [
+      -8424,
+      -5716
+     ],
+     [
+      -8403,
+      -5722
+     ],
+     [
+      -8396,
+      -5717
+     ],
+     [
+      -8402,
+      -5706
+     ],
+     [
+      -8403,
+      -5692
+     ],
+     [
+      -8412,
+      -5684
+     ],
+     [
+      -8430,
+      -5678
+     ],
+     [
+      -8436,
+      -5684
+     ],
+     [
+      -8437,
+      -5704
+     ]
+    ],
+    "level": 82.0,
+    "detail": "grey-tan asphalt/concrete #aaa196. In the middle a paler paved circle 23 m across, centre (-8415.8,-5697), with 4 planted corners (small green trees, red begonias) and a ring of brown stones 7.5 m; 6 round picnic tables on it in 2020-26",
+    "fountain": "OSM 689400630: 4.5 m round basin with a low three-tier fountain until at least 2020; in the 2024 and 2026 pictures the middle is a round flower bed or lawn 7.5 m, no water. BUILD THE BED",
+    "confidence": "high"
+   },
+   {
+    "what": "Water-park deck",
+    "detail": "light grey-tan broomed concrete #c9bda9 everywhere between the pools, 5-9 m wide ways",
+    "confidence": "high"
+   },
+   {
+    "what": "Sun lawns",
+    "osm": [
+     469950250,
+     469950251,
+     556623370,
+     556623371,
+     556623372,
+     556623373
+    ],
+    "detail": "ARTIFICIAL TURF, flat dark green #3f7d5f, not grass. White plastic loungers (1.9 m, reclining) in loose double rows: about 45 on 469950250, 45 on 469950251, 220 on 556623370, 35 each on the three small ones; 550-600 in all. Most taken on a summer day",
+    "edges": "thick grey timber posts 0.3 m, 1-1.3 m high every 2.5 m round the N edges",
+    "turf_history": "relaid 2024-26, same outlines; 556623373 is a lighter green in 2026",
+    "confidence": "high"
+   },
+   {
+    "what": "Big sunshades (new)",
+    "at": [
+     [
+      -8504.1,
+      -5661.2
+     ],
+     [
+      -8499.5,
+      -5652.7
+     ],
+     [
+      -8502.1,
+      -5642
+     ],
+     [
+      -8509.5,
+      -5637.1
+     ],
+     [
+      -8512.3,
+      -5591.8
+     ],
+     [
+      -8503.7,
+      -5592.9
+     ],
+     [
+      -8507.8,
+      -5585.6
+     ],
+     [
+      -8499.3,
+      -5586.7
+     ]
+    ],
+    "detail": "round fabric umbrellas 6 m across, 3 m high, one white post, 16 segments navy #2c3f7c and yellow-cream #f3dc8a",
+    "confidence": "high that they exist, medium for spots",
+    "source": "City of Moncton aerial 2026 (looked at only)",
+    "measured_from": "city 2026"
+   },
+   {
+    "what": "Sail shades by the road",
+    "at": [
+     [
+      -8540,
+      -5561.5
+     ],
+     [
+      -8535,
+      -5565.5
+     ],
+     [
+      -8529.5,
+      -5569.5
+     ],
+     [
+      -8524.5,
+      -5573.5
+     ],
+     [
+      -8519,
+      -5577.5
+     ]
+    ],
+    "detail": "five square sails 6 m, corners pulled out, navy, yellow, navy, yellow, navy, on white-grey posts 3 m; posts stand in spring 2026 with the sails off",
+    "confidence": "high"
+   },
+   {
+    "what": "Party tents",
+    "at": [
+     {
+      "c": [
+       -8555,
+       -5678
+      ],
+      "size": "7.5 x 15 m, long side bearing 35, two peaks",
+      "ground": 84.0,
+      "top": 87.9
+     },
+     {
+      "c": [
+       -8556.5,
+       -5670.5
+      ],
+      "size": "3 x 3 m"
+     },
+     {
+      "c": [
+       -8582.4,
+       -5630.4
+      ],
+      "size": "7 x 13 m, long side bearing 10",
+      "ground": 84.9,
+      "top": 89.3
+     }
+    ],
+    "detail": "blue and cream striped marquee roofs on white poles, open sides, round tables and white chairs under them, low grey block wall on the uphill side",
+    "confidence": "high"
+   },
+   {
+    "what": "Hot-tub garden",
+    "at": [
+     -8528,
+     -5676
+    ],
+    "detail": "low wall (-8541,-5680)-(-8522,-5672) with a planted bank, dark spruce about 9 m at (-8522,-5668), white tables",
+    "confidence": "high"
+   },
+   {
+    "what": "Island in the lazy river",
+    "osm": 690330273,
+    "level": 81.7,
+    "detail": "lawn and brown bark ground, two gazebos, stone path from the W bridge (-8495,-5636)-(-8481,-5632) to (-8474,-5627); picnic tables; spruce 13-15 m at (-8463,-5632) and (-8467,-5634), maples at (-8450,-5633), (-8455,-5624); white lamp heads and posts along the S edge",
+    "confidence": "high"
+   },
+   {
+    "what": "Lawn between ship and lounge area",
+    "osm": 469784384,
+    "detail": "oval lawn 23 x 18 m with a young round tree in the middle (pale leaves), two half-moon shrub beds at its E end, 4-5 benches along the S side; round planter with a clipped 4 m bush at (-8478,-5682.8)",
+    "confidence": "high"
+   },
+   {
+    "what": "Slide hill",
+    "detail": "man-made mound of mown grass #5f8a3a. NOT in the game height data. See levels",
+    "confidence": "high"
+   },
+   {
+    "what": "Picnic meadow",
+    "at": [
+     -8548,
+     -5745
+    ],
+    "detail": "gently rising mown lawn between hill path and hedge, 25-30 white loungers and tables in 2020-21, two dark spruces 10 m at (-8545,-5731), (-8551,-5738); concrete terrace (-8536,-5735)-(-8515,-5722) with 5 picnic tables; deep-red maple 8 m at (-8501.5,-5708) beside the path",
+    "confidence": "high"
+   },
+   {
+    "what": "FunZone paths",
+    "detail": "dark grey asphalt #6f6d6a 5 m wide, no kerb",
+    "lines": [
+     [
+      [
+       -8428,
+       -5812
+      ],
+      [
+       -8449,
+       -5803
+      ],
+      [
+       -8469.5,
+       -5796
+      ],
+      [
+       -8496,
+       -5795.5
+      ],
+      [
+       -8500,
+       -5806
+      ],
+      [
+       -8497.5,
+       -5825
+      ]
+     ],
+     [
+      [
+       -8454,
+       -5793
+      ],
+      [
+       -8449.7,
+       -5782.5
+      ],
+      [
+       -8455,
+       -5772
+      ],
+      [
+       -8460.5,
+       -5760.5
+      ],
+      [
+       -8465,
+       -5753
+      ],
+      [
+       -8458,
+       -5742
+      ],
+      [
+       -8444.5,
+       -5741.5
+      ],
+      [
+       -8432.3,
+       -5744.5
+      ],
+      [
+       -8431.6,
+       -5755
+      ],
+      [
+       -8432.3,
+       -5769.7
+      ],
+      [
+       -8447,
+       -5779
+      ]
+     ],
+     [
+      [
+       -8432,
+       -5744.5
+      ],
+      [
+       -8429.3,
+       -5732.5
+      ],
+      [
+       -8429,
+       -5722
+      ]
+     ],
+     [
+      [
+       -8496,
+       -5795.5
+      ],
+      [
+       -8515,
+       -5788
+      ]
+     ]
+    ],
+    "confidence": "high"
+   },
+   {
+    "what": "FunZone beds",
+    "at": [
+     {
+      "c": [
+       -8436,
+       -5766
+      ],
+      "osm": 689401478,
+      "d": "kidney bed 7 x 3 m in a stacked tan stone wall 0.6 m, magenta and purple petunias"
+     },
+     {
+      "c": [
+       -8449,
+       -5770.5
+      ],
+      "osm": 689401480,
+      "d": "triangle with shrubs and grey stones"
+     },
+     {
+      "c": [
+       -8447,
+       -5749.5
+      ],
+      "osm": 689401343,
+      "d": "long bed under the train hall: rows of tawny ornamental grasses, white hydrangeas, dark bark"
+     },
+     {
+      "c": [
+       -8428,
+       -5739
+      ],
+      "osm": 689401344,
+      "d": "round shrub bed"
+     },
+     {
+      "c": [
+       -8460,
+       -5776
+      ],
+      "d": "hydrangea hedge along the swinger floor, 3 white balls"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "what": "Boulder slopes",
+    "at": [
+     -8480,
+     -5822
+    ],
+    "detail": "loose grey-brown boulders 0.3-0.6 m banked 3 m high in a horseshoe N and W of Tilt-a-Whirl and Sky Flyer, 8 m wide; dark conifers and alders behind",
+    "confidence": "high"
+   },
+   {
+    "what": "Hill path",
+    "osm": [
+     690331554,
+     690331555,
+     690331556
+    ],
+    "detail": "pale concrete ring 2.6 m wide, brown bollard lamps and white tyre-ring racks at the bends; N leg climbs from the slide plaza (-8499,-5700) via (-8545,-5706), (-8558,-5720), (-8588,-5732.5) to the ProRacer hut; S leg from (-8573,-5645) via (-8598,-5634) to the top terrace (-8640,-5690)",
+    "missing_in_map": "link (-8536,-5700)-(-8512,-5697)-(-8495,-5694)-(-8513,-5724)-(-8518,-5733) and the plaza at the slide ends",
+    "confidence": "high"
+   },
+   {
+    "what": "Slide-end plaza",
+    "outline": [
+     [
+      -8527,
+      -5686
+     ],
+     [
+      -8512,
+      -5702
+     ],
+     [
+      -8497,
+      -5695
+     ],
+     [
+      -8486,
+      -5691
+     ],
+     [
+      -8484,
+      -5683
+     ],
+     [
+      -8494,
+      -5684
+     ],
+     [
+      -8503,
+      -5678
+     ],
+     [
+      -8511,
+      -5682
+     ]
+    ],
+    "level": 83.5,
+    "detail": "wet concrete; metal drain grid beside the ProRacer end; white posts with rope between queues; board-and-lattice screen (-8488,-5692)-(-8486,-5682) with a hedge",
+    "confidence": "high"
+   },
+   {
+    "what": "Lamps",
+    "black_double": "FunZone and plazas: black posts 5.5 m, single flat head at the rides (-8495.7,-5792.8) (-8501.5,-5800.6) (-8465.8,-5797.5) (-8449.9,-5800.6) (-8458.1,-5766.2) (-8439.1,-5772.8) (-8447.3,-5739.3) (-8461.5,-5747) (-8434.8,-5746.9) (-8431.7,-5728); two-tier lantern with bell shades on the entrance plaza and 4 round the plaza circle, 7 m from its centre",
+    "water_park": "white globes on white-grey posts 4.5 m round the whirlpool at (-8541,-5670), (-8528,-5667), (-8537,-5661), and rough timber posts with floodlights along the turf",
+    "road": "the blue city posts, see magnetic-hill.json",
+    "confidence": "high"
+   },
+   {
+    "what": "Outer fence",
+    "detail": "black mesh 1.8 m along the car parks from (-8443,-5832) S along the driveway W kerb to (-8393,-5745), round the boat pool, and behind the trees on Magic Mountain Road; grey board fence 1.8 m from (-8574,-5524) to (-8545,-5541) by the wave house; hedge of mixed trees 6-10 m along the vineyard side (-8668,-5690)-(-8529,-5790); dark woods W of (-8668,-5690)-(-8600,-5535)",
+    "confidence": "high"
+   },
+   {
+    "what": "Trees by the entrance",
+    "detail": "three PURPLE Norway maples #3a1f2c, 12 m tall, 8-9 m wide, in a row at (-8390,-5712), (-8397,-5709), (-8383,-5714), the darkest thing on the plaza; two more in the car park island by the crossroads (-8332,-5690) and (-8326,-5694)",
+    "confidence": "high"
+   },
+   {
+    "what": "Car parks",
+    "detail": "main lot N and E of the gate, plain grey asphalt with white bays at 60 deg, no trees inside except the conifer row 606423395; driveway 7.5 m with white broken centre line; island (-8350,-5707)-(-8369,-5731), 4 m wide, concrete, with a small direction board; pale sidewalk 2 m on the W side from the crossroads to the gate",
+    "confidence": "high"
+   },
+   {
+    "what": "Magic Mountain Road side",
+    "detail": "from W to E on the N side: board fence, then grass bank with alder, birch and apple trees 6-10 m, black mesh fence, turf and white loungers just showing between trunks at (-8540..-8500), reeds in the ditch at (-8465,-5585), blue lamps every 45-50 m; from (-8425) the orange and brown golf carpets show through the trunks; open corner with the boulder bank and blue carpets at (-8350,-5670), where the golf house and pool come into view",
+    "source": "KartaView 800689 (2017-09-17) frames 1088-1099; 510511 (2017-08-02) frames 36-46; magicmountain.ca gallery (drone photo 2021)",
+    "confidence": "high"
+   }
+  ],
+  "levels": {
+   "datum": "metres above sea level as in GeoNB LiDAR. The game height map is a smooth slope: at the gate it lies 1.5-2.5 m too high, on the slide hill 6-8 m too LOW. Without the hill the skyline is wrong.",
+   "targets_xz_h": [
+    [
+     -8375,
+     -5728,
+     81.2
+    ],
+    [
+     -8396,
+     -5731,
+     81.2
+    ],
+    [
+     -8416,
+     -5725,
+     81.9
+    ],
+    [
+     -8416,
+     -5697,
+     82.0
+    ],
+    [
+     -8438,
+     -5698,
+     82.3
+    ],
+    [
+     -8450,
+     -5684,
+     81.7
+    ],
+    [
+     -8455,
+     -5630,
+     81.7
+    ],
+    [
+     -8431,
+     -5664,
+     81.5
+    ],
+    [
+     -8405,
+     -5660,
+     79.9
+    ],
+    [
+     -8375,
+     -5690,
+     80.6
+    ],
+    [
+     -8357,
+     -5677,
+     78.4
+    ],
+    [
+     -8480,
+     -5710,
+     81.8
+    ],
+    [
+     -8490,
+     -5665,
+     82.8
+    ],
+    [
+     -8505,
+     -5650,
+     83.0
+    ],
+    [
+     -8521,
+     -5646,
+     83.2
+    ],
+    [
+     -8500,
+     -5688,
+     83.5
+    ],
+    [
+     -8527,
+     -5703,
+     86.0
+    ],
+    [
+     -8534,
+     -5668,
+     83.9
+    ],
+    [
+     -8565,
+     -5654,
+     83.6
+    ],
+    [
+     -8540,
+     -5595,
+     82.9
+    ],
+    [
+     -8569,
+     -5566,
+     82.3
+    ],
+    [
+     -8579,
+     -5580,
+     84.2
+    ],
+    [
+     -8600,
+     -5603,
+     85.5
+    ],
+    [
+     -8582,
+     -5630,
+     84.9
+    ],
+    [
+     -8600,
+     -5636,
+     88.5
+    ],
+    [
+     -8600,
+     -5665,
+     90.0
+    ],
+    [
+     -8580,
+     -5688,
+     90.0
+    ],
+    [
+     -8562,
+     -5704,
+     90.0
+    ],
+    [
+     -8550,
+     -5719,
+     90.0
+    ],
+    [
+     -8513,
+     -5730,
+     90.0
+    ],
+    [
+     -8500,
+     -5750,
+     90.0
+    ],
+    [
+     -8575,
+     -5704,
+     93.8
+    ],
+    [
+     -8576,
+     -5714,
+     97.0
+    ],
+    [
+     -8594,
+     -5716,
+     98.0
+    ],
+    [
+     -8610,
+     -5712,
+     97.5
+    ],
+    [
+     -8627,
+     -5694,
+     96.4
+    ],
+    [
+     -8632,
+     -5679,
+     95.8
+    ],
+    [
+     -8642,
+     -5688,
+     96.0
+    ],
+    [
+     -8625,
+     -5615,
+     90.0
+    ],
+    [
+     -8650,
+     -5626,
+     90.0
+    ],
+    [
+     -8660,
+     -5613,
+     90.0
+    ],
+    [
+     -8437,
+     -5793,
+     87.6
+    ],
+    [
+     -8428,
+     -5776,
+     87.0
+    ],
+    [
+     -8418,
+     -5762,
+     85.2
+    ],
+    [
+     -8446,
+     -5757,
+     85.7
+    ],
+    [
+     -8478,
+     -5754,
+     85.7
+    ],
+    [
+     -8458,
+     -5732,
+     83.6
+    ],
+    [
+     -8473,
+     -5736,
+     84.0
+    ],
+    [
+     -8469,
+     -5782,
+     88.5
+    ],
+    [
+     -8460,
+     -5808,
+     89.0
+    ],
+    [
+     -8480,
+     -5807,
+     90.0
+    ],
+    [
+     -8498,
+     -5780,
+     91.0
+    ],
+    [
+     -8516,
+     -5777,
+     92.1
+    ],
+    [
+     -8524,
+     -5803,
+     93.0
+    ],
+    [
+     -8541,
+     -5844,
+     98.1
+    ]
+   ],
+   "contour_90": [
+    [
+     -8445,
+     -5842
+    ],
+    [
+     -8483,
+     -5790
+    ],
+    [
+     -8483,
+     -5775
+    ],
+    [
+     -8497,
+     -5758
+    ],
+    [
+     -8503,
+     -5743
+    ],
+    [
+     -8513,
+     -5728
+    ],
+    [
+     -8530,
+     -5723
+    ],
+    [
+     -8550,
+     -5719
+    ],
+    [
+     -8562,
+     -5705
+    ],
+    [
+     -8575,
+     -5691
+    ],
+    [
+     -8589,
+     -5683
+    ],
+    [
+     -8598,
+     -5677
+    ],
+    [
+     -8600,
+     -5665
+    ],
+    [
+     -8598,
+     -5659
+    ],
+    [
+     -8605,
+     -5648
+    ],
+    [
+     -8616,
+     -5643
+    ],
+    [
+     -8614,
+     -5631
+    ],
+    [
+     -8624,
+     -5620
+    ],
+    [
+     -8632,
+     -5623
+    ],
+    [
+     -8646,
+     -5621
+    ],
+    [
+     -8659,
+     -5633
+    ],
+    [
+     -8661,
+     -5608
+    ],
+    [
+     -8677,
+     -5599
+    ]
+   ],
+   "sure": "high for the values at buildings (LiDAR) and on the 90 m contour; medium, about 0.7 m, for pools, paths, deck and golf (photo fit or between neighbours)",
+   "steepest": "E face of the hill below the Kamikaze: from 97 at x -8573 to about 85 at x -8553 (30 deg), a cut with the two flumes in it; below the ring slides 1 in 5",
+   "source": "GeoNB building outlines with LiDAR ground heights 2017; GeoNB 10 m contours; heights by camera fit on the 2021 drone photo"
+  },
+  "walk": [
+   {
+    "from": [
+     -8331,
+     -5682
+    ],
+    "to": [
+     -8362,
+     -5734
+    ],
+    "text": "Driveway from the crossroads. Left: boat pool behind black mesh, lime barrels, green striped boats, the orange-brown golf house with its green roof; right: open car park. Ahead above the cream roofs: the Kamikaze tower on its green hill, blue and yellow."
+   },
+   {
+    "from": [
+     -8366,
+     -5733
+    ],
+    "to": [
+     -8395,
+     -5719
+    ],
+    "text": "Zebra, pale plaza, grey rock with the park name. Cream ticket house with red-edged treat counter on the right, three purple maples on the left, iron gate, then the plaza opens."
+   },
+   {
+    "from": [
+     -8396,
+     -5718
+    ],
+    "to": [
+     -8436,
+     -5690
+    ],
+    "text": "Fountain plaza. Straight ahead the white ship with the yellow half-wheel and light-blue stair roof fills the view; right the brown three-dormer canteen and the arcade gable; left down the stone wall the green and orange golf."
+   },
+   {
+    "from": [
+     -8428,
+     -5722
+    ],
+    "to": [
+     -8497,
+     -5795
+    ],
+    "text": "N out of the plaza, uphill past the round shrub bed. Left the little planes, trucks and the red star; then the path runs between the two tan halls, train hall left, bumper cars right. At the bend the swing tower and the striped carousel stand together. Then Scrambler left, boulder slope right, drop tower ahead."
+   },
+   {
+    "from": [
+     -8460,
+     -5680
+    ],
+    "to": [
+     -8500,
+     -5688
+    ],
+    "text": "Out of the ship on the W side over the river bridge: lawn with one tree left, slide ends right. Look up the two long flumes: red-orange and yellow lanes, blue and yellow strip, orange tower with the green-purple tangle."
+   },
+   {
+    "from": [
+     -8500,
+     -5688
+    ],
+    "to": [
+     -8545,
+     -5628
+    ],
+    "text": "S past the round whirlpool and under the striped tents to the snack bar; right the blue splash pool with four slides dropping in; ahead the wave pool with the sun arch at its far end."
+   },
+   {
+    "from": [
+     -8573,
+     -5645
+    ],
+    "to": [
+     -8640,
+     -5690
+    ],
+    "text": "Concrete path up the S side of the hill, 12 m climb: the turquoise and red flumes wind beside you, behind you all pools, green turf and the woods to the horizon."
+   },
+   {
+    "from": [
+     -8548,
+     -5628
+    ],
+    "to": [
+     -8588,
+     -5600
+    ],
+    "text": "Between pond (white mushroom, pink whale, little coloured slides) and wave pool to the pink splash pad with blue hoops and orange sails."
+   }
+  ],
+  "views": [
+   {
+    "n": 1,
+    "name": "Up the ProRacer and Kamikaze",
+    "at": [
+     -8506,
+     -5684
+    ],
+    "h": 1.6,
+    "yaw": 291,
+    "see": "two converging flumes, tower against the sky, hut roof left of it, green hill"
+   },
+   {
+    "n": 2,
+    "name": "Over the pools from the tower",
+    "at": [
+     -8576,
+     -5713
+    ],
+    "h": "deck 105.4 + 1.6",
+    "yaw": 165,
+    "see": "blue ring, yellow and red flumes, splash pool, wave pool with sun arch, green turf, red-roofed casino on the wooded horizon"
+   },
+   {
+    "n": 3,
+    "name": "The ship from the fountain plaza",
+    "at": [
+     -8418,
+     -5692
+    ],
+    "h": 1.6,
+    "yaw": 273,
+    "see": "yellow half-wheel, funnels, blue stair roof, ticket row with cupolas at right"
+   },
+   {
+    "n": 4,
+    "name": "The rock sign",
+    "at": [
+     -8370,
+     -5727
+    ],
+    "h": 1.6,
+    "yaw": 287,
+    "see": "sign, cream ticket house behind, purple maples left"
+   },
+   {
+    "n": 5,
+    "name": "Crossroads corner from above",
+    "at": [
+     -8290,
+     -5676
+    ],
+    "h": 25,
+    "yaw": 275,
+    "see": "the drone picture: blue golf, boat pool, golf house, ship, slides, rides"
+   },
+   {
+    "n": 6,
+    "name": "Rides on the slope",
+    "at": [
+     -8433,
+     -5768
+    ],
+    "h": 1.6,
+    "yaw": 291,
+    "see": "petunia bed, swing tower, carousel right, winery house with cupola far behind"
+   },
+   {
+    "n": 7,
+    "name": "Lazy river and ship",
+    "at": [
+     -8487,
+     -5648
+    ],
+    "h": 1.6,
+    "yaw": 35,
+    "see": "stone-edged channel with rings, white W side of the ship with the yellow wheel and both funnels (2007 classic)"
+   },
+   {
+    "n": 8,
+    "name": "Wave pool from the beach",
+    "at": [
+     -8522,
+     -5614
+    ],
+    "h": 1.6,
+    "yaw": 228,
+    "see": "cream apron, two blues, sun arch, sails left"
+   },
+   {
+    "n": 9,
+    "name": "Golf street",
+    "at": [
+     -8395,
+     -5668
+    ],
+    "h": 1.6,
+    "yaw": 15,
+    "see": "false fronts, water tower left, mine shack, striped station, green carpets"
+   },
+   {
+    "n": 10,
+    "name": "Splash pool with four slides",
+    "at": [
+     -8556,
+     -5650
+    ],
+    "h": 1.6,
+    "yaw": 290,
+    "see": "turquoise, red, yellow and blue-yellow ends in a row, spray, hill and tents on top"
+   }
+  ],
+  "skyline": {
+   "order": "from the driveway and car park (E side), left to right on the skyline: striped tents on the hill (100.7, 101.3) - blue pyramid of the ProRacer hut (105.2) - Kamikaze tower (108.3, the highest thing in the park, 27 m above the gate) with the blue-yellow strip - orange tower lower down in front (95.8) - ship funnels (96.4) before it - swing tower (98.7) - drop tower (105.5) - winery cupola (126) on the ridge behind",
+   "angles_to_tower_top": "crossroads (-8331,-5682): bearing 277, 246 m, 6.6 deg up, but the golf house (91) hides it there; car park (-8300,-5760): bearing 260, 279 m, 5 deg, clear above the cream roofs; Magic Mountain Road (-8494,-5563): bearing 331, 170 m, 10 deg, only through gaps in the roadside trees; further N on the road (-8206,-5869): bearing 247, 401 m, 3 deg, clear over the car park",
+   "mountain_road": "NOT the open skyline people remember, as far as the data goes: from Mountain Road the tower top is only 4-4.6 deg up at 365-540 m (bearing 23 to 351) and the trees along the road stand at 5-10 deg or more. Calculated, only near (-8568,-5237), looking due N up the attraction entrance, and near (-8300,-5000) is the line free. No street photo looks that way, so: keep the hill, the tower and the colours true to height and let the game trees decide. Thin the trees on the line (-8568,-5237)-(-8575,-5700) so that the blue frame with the yellow-blue strip shows above them",
+   "confidence": "medium (calculated; no photograph from Mountain Road found)"
+  },
+  "gone_or_not_there": [
+   "Pier 36 pirate golf with ship, waterfall and rocks (rebuilt 2020-21)",
+   "frog slide in the children pond",
+   "fountain basin on the plaza (bed since about 2024)",
+   "NEVER FOUND here in any source 2007-2026: Ferris wheel, roller coaster or dragon, Viking ship, Puckerbrush Kreek, a slide called Vortex, palms, sand, cabanas. The bumper boats, carousel, swings, small train and arcade do exist"
+  ],
+  "map_wrong": [
+   "height data lacks the slide hill (+6 to +8 m) and has the gate 1.5-2.5 m too high",
+   "97517583 Pier 36: now four courses, golf house, golf counter and boat pool (outlines given)",
+   "556583982 building is gone",
+   "689400630 fountain is gone; 689400629 circle stays",
+   "9581526 lazy river is a ring channel round island 690330273 and the ship, not a full lake",
+   "690330394 is the tube-hire hut",
+   "no slides at all in lines.json; 556604868 (Kamikaze), 556604869 (ProRacer hut), 470103836 (Tornado) and 689399347 steps mark the towers; the start deck at (-8632,-5679) is missing",
+   "689400638 is the toy truck track, no running track",
+   "turf areas 469950250/1 and 556623370-3 are tagged grass: draw smooth artificial turf, no tall grass",
+   "missing: all FunZone paths and rides, splash pad, slide-end plaza, entrance plaza, tents, sails, umbrellas, drop tower",
+   "1107551147 is the gate crossing"
+  ],
+  "life": {
+   "people": "busy: 200 on loungers, 60 in the wave pool, 15-20 round each other pool, queues of 10-15 on the hill terraces and stairs, ring floaters every 5 m on the river, families at the plaza tables, golfers in groups of 3-4; staff in yellow shirts with red shorts at each pool and slide end",
+   "cars": "main car park 60-70 % full, nearest rows first",
+   "motion": "wave pool works 10 min on, 10 min off; swing tower and carousel turning; steam puff at the mine; spray at the four slide ends",
+   "hours": "SplashZone to 19:00 in July-August 2026"
+  },
+  "start": {
+   "at": [
+    -8300,
+    -5700
+   ],
+   "facing": 280,
+   "on": "driveway/parking aisle asphalt by the crossroads",
+   "why": "boat pool, golf house, cream village and tower on one line; roll on to the rock sign (-8366,-5733)",
+   "inside": "a rider can go in over the zebra, round the fountain plaza and up the FunZone asphalt loop to the drop tower; the water-park deck and hill ring (2.6 m, smooth concrete) are rideable too if the game lets people in"
+  },
+  "measured_2026": {
+   "measured_from": "city 2026",
+   "credit": "City of Moncton aerial photograph 2026, used with the City's permission as reported by the owner on 23 December 2026; error about 0.3 m",
+   "golf_outlines": {
+    "G1": [
+     [
+      -8421.2,
+      -5674.7
+     ],
+     [
+      -8419.4,
+      -5674.7
+     ],
+     [
+      -8419.0,
+      -5671.8
+     ],
+     [
+      -8413.1,
+      -5671.8
+     ],
+     [
+      -8412.8,
+      -5670.4
+     ],
+     [
+      -8419.0,
+      -5670.3
+     ],
+     [
+      -8419.2,
+      -5667.9
+     ],
+     [
+      -8421.3,
+      -5667.9
+     ]
+    ],
+    "G2": [
+     [
+      -8418.2,
+      -5675.0
+     ],
+     [
+      -8411.7,
+      -5676.7
+     ],
+     [
+      -8409.9,
+      -5676.4
+     ],
+     [
+      -8409.2,
+      -5675.0
+     ],
+     [
+      -8409.4,
+      -5672.5
+     ],
+     [
+      -8410.5,
+      -5671.7
+     ],
+     [
+      -8411.7,
+      -5672.3
+     ],
+     [
+      -8411.9,
+      -5674.4
+     ],
+     [
+      -8413.9,
+      -5674.7
+     ],
+     [
+      -8418.0,
+      -5673.7
+     ]
+    ],
+    "G3": [
+     [
+      -8407.8,
+      -5677.7
+     ],
+     [
+      -8406.4,
+      -5677.7
+     ],
+     [
+      -8405.9,
+      -5676.4
+     ],
+     [
+      -8406.4,
+      -5671.7
+     ],
+     [
+      -8407.6,
+      -5669.5
+     ],
+     [
+      -8410.3,
+      -5669.2
+     ],
+     [
+      -8410.4,
+      -5670.4
+     ],
+     [
+      -8408.6,
+      -5670.7
+     ],
+     [
+      -8408.0,
+      -5672.9
+     ]
+    ],
+    "G4": [
+     [
+      -8405.4,
+      -5679.4
+     ],
+     [
+      -8402.9,
+      -5679.5
+     ],
+     [
+      -8401.3,
+      -5680.7
+     ],
+     [
+      -8399.3,
+      -5681.3
+     ],
+     [
+      -8396.6,
+      -5680.5
+     ],
+     [
+      -8395.6,
+      -5679.4
+     ],
+     [
+      -8395.9,
+      -5678.1
+     ],
+     [
+      -8397.0,
+      -5677.7
+     ],
+     [
+      -8398.5,
+      -5678.4
+     ],
+     [
+      -8400.5,
+      -5677.6
+     ],
+     [
+      -8401.7,
+      -5678.4
+     ],
+     [
+      -8405.4,
+      -5678.3
+     ]
+    ],
+    "G5": [
+     [
+      -8404.2,
+      -5673.2
+     ],
+     [
+      -8398.5,
+      -5674.7
+     ],
+     [
+      -8394.8,
+      -5675.9
+     ],
+     [
+      -8394.4,
+      -5674.8
+     ],
+     [
+      -8398.5,
+      -5672.9
+     ],
+     [
+      -8403.6,
+      -5671.4
+     ]
+    ],
+    "G6": [
+     [
+      -8403.2,
+      -5669.8
+     ],
+     [
+      -8399.7,
+      -5670.5
+     ],
+     [
+      -8397.3,
+      -5671.8
+     ],
+     [
+      -8395.4,
+      -5672.3
+     ],
+     [
+      -8394.1,
+      -5671.3
+     ],
+     [
+      -8394.6,
+      -5669.8
+     ],
+     [
+      -8396.2,
+      -5669.1
+     ],
+     [
+      -8398.5,
+      -5669.5
+     ],
+     [
+      -8402.9,
+      -5668.4
+     ]
+    ],
+    "G7": [
+     [
+      -8405.8,
+      -5665.5
+     ],
+     [
+      -8402.1,
+      -5667.0
+     ],
+     [
+      -8398.5,
+      -5667.7
+     ],
+     [
+      -8395.4,
+      -5668.5
+     ],
+     [
+      -8394.9,
+      -5667.1
+     ],
+     [
+      -8399.3,
+      -5665.8
+     ],
+     [
+      -8402.9,
+      -5664.1
+     ],
+     [
+      -8405.5,
+      -5664.2
+     ]
+    ],
+    "G8": [
+     [
+      -8414.7,
+      -5663.8
+     ],
+     [
+      -8412.3,
+      -5666.6
+     ],
+     [
+      -8409.9,
+      -5667.9
+     ],
+     [
+      -8406.0,
+      -5668.8
+     ],
+     [
+      -8405.3,
+      -5667.7
+     ],
+     [
+      -8408.4,
+      -5666.3
+     ],
+     [
+      -8410.3,
+      -5664.6
+     ],
+     [
+      -8411.1,
+      -5662.2
+     ],
+     [
+      -8413.1,
+      -5660.8
+     ],
+     [
+      -8414.7,
+      -5661.3
+     ],
+     [
+      -8415.1,
+      -5662.6
+     ]
+    ],
+    "G9": [
+     [
+      -8420.4,
+      -5666.6
+     ],
+     [
+      -8418.2,
+      -5668.1
+     ],
+     [
+      -8415.4,
+      -5668.7
+     ],
+     [
+      -8413.5,
+      -5668.5
+     ],
+     [
+      -8413.3,
+      -5667.3
+     ],
+     [
+      -8414.7,
+      -5666.3
+     ],
+     [
+      -8416.6,
+      -5665.8
+     ],
+     [
+      -8417.0,
+      -5665.0
+     ],
+     [
+      -8416.0,
+      -5663.8
+     ],
+     [
+      -8417.4,
+      -5662.1
+     ],
+     [
+      -8418.6,
+      -5662.6
+     ],
+     [
+      -8420.4,
+      -5665.4
+     ]
+    ],
+    "O1": [
+     [
+      -8418.2,
+      -5660.4
+     ],
+     [
+      -8416.2,
+      -5660.7
+     ],
+     [
+      -8412.5,
+      -5659.4
+     ],
+     [
+      -8412.5,
+      -5658.1
+     ],
+     [
+      -8415.8,
+      -5658.5
+     ],
+     [
+      -8416.5,
+      -5658.3
+     ],
+     [
+      -8415.1,
+      -5656.9
+     ],
+     [
+      -8413.3,
+      -5655.5
+     ],
+     [
+      -8413.9,
+      -5654.4
+     ],
+     [
+      -8415.4,
+      -5654.5
+     ],
+     [
+      -8417.0,
+      -5656.3
+     ],
+     [
+      -8418.2,
+      -5658.3
+     ]
+    ],
+    "O2": [
+     [
+      -8410.3,
+      -5661.1
+     ],
+     [
+      -8407.2,
+      -5660.7
+     ],
+     [
+      -8406.6,
+      -5659.5
+     ],
+     [
+      -8407.2,
+      -5657.9
+     ],
+     [
+      -8404.8,
+      -5655.2
+     ],
+     [
+      -8404.2,
+      -5654.4
+     ],
+     [
+      -8405.0,
+      -5653.7
+     ],
+     [
+      -8406.0,
+      -5654.4
+     ],
+     [
+      -8408.0,
+      -5656.9
+     ],
+     [
+      -8409.4,
+      -5657.1
+     ],
+     [
+      -8410.3,
+      -5658.3
+     ]
+    ],
+    "O3": [
+     [
+      -8405.6,
+      -5659.6
+     ],
+     [
+      -8403.2,
+      -5660.0
+     ],
+     [
+      -8398.7,
+      -5659.7
+     ],
+     [
+      -8398.2,
+      -5658.3
+     ],
+     [
+      -8398.9,
+      -5656.6
+     ],
+     [
+      -8400.3,
+      -5655.2
+     ],
+     [
+      -8400.9,
+      -5653.7
+     ],
+     [
+      -8402.5,
+      -5654.8
+     ],
+     [
+      -8403.6,
+      -5656.7
+     ],
+     [
+      -8405.6,
+      -5657.9
+     ]
+    ],
+    "O4": [
+     [
+      -8403.0,
+      -5664.0
+     ],
+     [
+      -8400.9,
+      -5664.4
+     ],
+     [
+      -8397.0,
+      -5664.2
+     ],
+     [
+      -8395.0,
+      -5665.8
+     ],
+     [
+      -8394.2,
+      -5665.0
+     ],
+     [
+      -8396.2,
+      -5662.9
+     ],
+     [
+      -8399.7,
+      -5661.4
+     ],
+     [
+      -8402.5,
+      -5660.9
+     ]
+    ],
+    "O5": [
+     [
+      -8396.0,
+      -5662.2
+     ],
+     [
+      -8394.2,
+      -5664.2
+     ],
+     [
+      -8391.8,
+      -5664.4
+     ],
+     [
+      -8390.7,
+      -5663.4
+     ],
+     [
+      -8390.9,
+      -5661.1
+     ],
+     [
+      -8392.2,
+      -5659.1
+     ],
+     [
+      -8393.8,
+      -5658.3
+     ],
+     [
+      -8395.0,
+      -5660.3
+     ],
+     [
+      -8396.2,
+      -5660.8
+     ]
+    ],
+    "O6": [
+     [
+      -8397.6,
+      -5656.1
+     ],
+     [
+      -8396.2,
+      -5657.1
+     ],
+     [
+      -8395.8,
+      -5656.1
+     ],
+     [
+      -8397.0,
+      -5654.4
+     ],
+     [
+      -8397.9,
+      -5655.0
+     ]
+    ],
+    "O7": [
+     [
+      -8400.7,
+      -5651.8
+     ],
+     [
+      -8398.9,
+      -5653.0
+     ],
+     [
+      -8396.2,
+      -5653.4
+     ],
+     [
+      -8394.8,
+      -5654.8
+     ],
+     [
+      -8394.1,
+      -5654.2
+     ],
+     [
+      -8394.4,
+      -5652.4
+     ],
+     [
+      -8396.6,
+      -5651.6
+     ],
+     [
+      -8399.2,
+      -5651.2
+     ],
+     [
+      -8400.1,
+      -5648.5
+     ],
+     [
+      -8401.3,
+      -5648.2
+     ]
+    ],
+    "O8": [
+     [
+      -8419.6,
+      -5653.2
+     ],
+     [
+      -8418.2,
+      -5653.4
+     ],
+     [
+      -8417.6,
+      -5652.0
+     ],
+     [
+      -8412.3,
+      -5654.2
+     ],
+     [
+      -8411.3,
+      -5653.2
+     ],
+     [
+      -8416.6,
+      -5650.4
+     ],
+     [
+      -8415.8,
+      -5648.5
+     ],
+     [
+      -8417.0,
+      -5647.9
+     ],
+     [
+      -8419.0,
+      -5649.6
+     ],
+     [
+      -8419.5,
+      -5651.2
+     ]
+    ],
+    "O9": [
+     [
+      -8410.3,
+      -5652.0
+     ],
+     [
+      -8408.0,
+      -5652.5
+     ],
+     [
+      -8407.0,
+      -5650.8
+     ],
+     [
+      -8407.6,
+      -5649.3
+     ],
+     [
+      -8409.4,
+      -5649.0
+     ],
+     [
+      -8412.3,
+      -5647.7
+     ],
+     [
+      -8413.9,
+      -5645.7
+     ],
+     [
+      -8414.9,
+      -5643.5
+     ],
+     [
+      -8416.0,
+      -5643.7
+     ],
+     [
+      -8415.8,
+      -5645.7
+     ],
+     [
+      -8413.9,
+      -5649.6
+     ]
+    ],
+    "O10": [
+     [
+      -8405.5,
+      -5652.2
+     ],
+     [
+      -8402.9,
+      -5652.4
+     ],
+     [
+      -8401.7,
+      -5651.4
+     ],
+     [
+      -8402.3,
+      -5650.3
+     ],
+     [
+      -8404.0,
+      -5650.0
+     ],
+     [
+      -8405.6,
+      -5647.3
+     ],
+     [
+      -8407.6,
+      -5645.1
+     ],
+     [
+      -8408.6,
+      -5645.7
+     ],
+     [
+      -8406.4,
+      -5648.5
+     ],
+     [
+      -8406.2,
+      -5650.8
+     ]
+    ],
+    "M1": [
+     [
+      -8387.5,
+      -5660.8
+     ],
+     [
+      -8388.3,
+      -5660.3
+     ],
+     [
+      -8388.1,
+      -5659.2
+     ],
+     [
+      -8386.3,
+      -5657.9
+     ],
+     [
+      -8385.2,
+      -5656.7
+     ],
+     [
+      -8384.1,
+      -5656.7
+     ],
+     [
+      -8383.7,
+      -5657.5
+     ],
+     [
+      -8384.4,
+      -5658.9
+     ],
+     [
+      -8385.9,
+      -5660.0
+     ]
+    ],
+    "M2": [
+     [
+      -8381.6,
+      -5662.2
+     ],
+     [
+      -8381.8,
+      -5661.1
+     ],
+     [
+      -8378.9,
+      -5659.5
+     ],
+     [
+      -8375.7,
+      -5657.1
+     ],
+     [
+      -8374.9,
+      -5655.9
+     ],
+     [
+      -8373.7,
+      -5655.4
+     ],
+     [
+      -8372.8,
+      -5655.9
+     ],
+     [
+      -8372.7,
+      -5657.1
+     ],
+     [
+      -8374.0,
+      -5658.7
+     ],
+     [
+      -8377.3,
+      -5660.3
+     ]
+    ],
+    "M3": [
+     [
+      -8376.9,
+      -5657.1
+     ],
+     [
+      -8376.9,
+      -5655.8
+     ],
+     [
+      -8380.8,
+      -5655.9
+     ],
+     [
+      -8381.8,
+      -5654.8
+     ],
+     [
+      -8382.4,
+      -5653.2
+     ],
+     [
+      -8383.7,
+      -5652.2
+     ],
+     [
+      -8385.3,
+      -5652.2
+     ],
+     [
+      -8386.3,
+      -5653.2
+     ],
+     [
+      -8386.3,
+      -5654.5
+     ],
+     [
+      -8385.2,
+      -5655.0
+     ],
+     [
+      -8384.8,
+      -5654.0
+     ],
+     [
+      -8384.0,
+      -5653.7
+     ],
+     [
+      -8383.4,
+      -5654.8
+     ],
+     [
+      -8383.4,
+      -5656.3
+     ],
+     [
+      -8382.4,
+      -5657.3
+     ]
+    ],
+    "M4": [
+     [
+      -8389.7,
+      -5655.6
+     ],
+     [
+      -8389.1,
+      -5654.8
+     ],
+     [
+      -8391.9,
+      -5651.8
+     ],
+     [
+      -8392.9,
+      -5652.6
+     ]
+    ],
+    "M5": [
+     [
+      -8395.0,
+      -5650.4
+     ],
+     [
+      -8395.1,
+      -5649.3
+     ],
+     [
+      -8396.6,
+      -5647.7
+     ],
+     [
+      -8398.5,
+      -5646.1
+     ],
+     [
+      -8400.9,
+      -5643.0
+     ],
+     [
+      -8401.8,
+      -5643.7
+     ],
+     [
+      -8400.3,
+      -5645.7
+     ],
+     [
+      -8398.1,
+      -5648.5
+     ],
+     [
+      -8396.6,
+      -5650.4
+     ]
+    ],
+    "M6": [
+     [
+      -8390.3,
+      -5651.8
+     ],
+     [
+      -8389.2,
+      -5650.6
+     ],
+     [
+      -8392.6,
+      -5647.4
+     ],
+     [
+      -8393.4,
+      -5646.1
+     ],
+     [
+      -8392.6,
+      -5644.9
+     ],
+     [
+      -8393.0,
+      -5643.7
+     ],
+     [
+      -8394.2,
+      -5643.5
+     ],
+     [
+      -8395.4,
+      -5644.5
+     ],
+     [
+      -8397.7,
+      -5644.3
+     ],
+     [
+      -8397.9,
+      -5645.3
+     ],
+     [
+      -8396.6,
+      -5646.5
+     ],
+     [
+      -8394.6,
+      -5646.9
+     ]
+    ],
+    "M7": [
+     [
+      -8387.1,
+      -5651.2
+     ],
+     [
+      -8385.9,
+      -5651.1
+     ],
+     [
+      -8385.5,
+      -5650.0
+     ],
+     [
+      -8387.1,
+      -5648.1
+     ],
+     [
+      -8389.9,
+      -5645.7
+     ],
+     [
+      -8390.7,
+      -5644.9
+     ],
+     [
+      -8391.7,
+      -5645.6
+     ],
+     [
+      -8391.6,
+      -5646.7
+     ],
+     [
+      -8389.9,
+      -5648.9
+     ]
+    ],
+    "M8": [
+     [
+      -8384.5,
+      -5649.6
+     ],
+     [
+      -8384.1,
+      -5648.9
+     ],
+     [
+      -8390.3,
+      -5645.2
+     ],
+     [
+      -8390.7,
+      -5645.7
+     ]
+    ],
+    "M9": [
+     [
+      -8403.6,
+      -5647.1
+     ],
+     [
+      -8401.7,
+      -5646.7
+     ],
+     [
+      -8401.0,
+      -5645.7
+     ],
+     [
+      -8401.7,
+      -5644.5
+     ],
+     [
+      -8403.9,
+      -5644.1
+     ],
+     [
+      -8404.0,
+      -5642.2
+     ],
+     [
+      -8405.2,
+      -5642.2
+     ],
+     [
+      -8405.4,
+      -5645.7
+     ],
+     [
+      -8404.8,
+      -5646.9
+     ]
+    ],
+    "M10": [
+     [
+      -8411.5,
+      -5643.0
+     ],
+     [
+      -8409.9,
+      -5643.4
+     ],
+     [
+      -8408.8,
+      -5643.0
+     ],
+     [
+      -8407.7,
+      -5641.4
+     ],
+     [
+      -8406.6,
+      -5641.4
+     ],
+     [
+      -8406.2,
+      -5640.2
+     ],
+     [
+      -8407.2,
+      -5639.4
+     ],
+     [
+      -8408.6,
+      -5639.6
+     ],
+     [
+      -8409.7,
+      -5641.4
+     ],
+     [
+      -8410.3,
+      -5641.8
+     ],
+     [
+      -8410.5,
+      -5641.1
+     ],
+     [
+      -8409.4,
+      -5639.4
+     ],
+     [
+      -8408.6,
+      -5638.2
+     ],
+     [
+      -8409.4,
+      -5637.7
+     ],
+     [
+      -8410.7,
+      -5639.0
+     ],
+     [
+      -8412.1,
+      -5641.6
+     ]
+    ],
+    "M11": [
+     [
+      -8401.3,
+      -5642.0
+     ],
+     [
+      -8400.3,
+      -5641.8
+     ],
+     [
+      -8399.9,
+      -5640.8
+     ],
+     [
+      -8400.5,
+      -5640.2
+     ],
+     [
+      -8401.8,
+      -5640.0
+     ],
+     [
+      -8402.5,
+      -5639.0
+     ],
+     [
+      -8402.0,
+      -5637.1
+     ],
+     [
+      -8402.9,
+      -5636.1
+     ],
+     [
+      -8403.9,
+      -5636.4
+     ],
+     [
+      -8403.8,
+      -5638.2
+     ],
+     [
+      -8405.0,
+      -5639.0
+     ],
+     [
+      -8405.0,
+      -5640.0
+     ],
+     [
+      -8403.2,
+      -5640.4
+     ],
+     [
+      -8402.3,
+      -5641.4
+     ]
+    ],
+    "M12": [
+     [
+      -8395.8,
+      -5642.6
+     ],
+     [
+      -8395.2,
+      -5641.6
+     ],
+     [
+      -8399.3,
+      -5638.2
+     ],
+     [
+      -8400.1,
+      -5639.4
+     ]
+    ],
+    "B1": [
+     [
+      -8358.8,
+      -5682.1
+     ],
+     [
+      -8356.8,
+      -5682.5
+     ],
+     [
+      -8356.2,
+      -5683.9
+     ],
+     [
+      -8354.9,
+      -5683.9
+     ],
+     [
+      -8354.1,
+      -5682.5
+     ],
+     [
+      -8348.2,
+      -5682.3
+     ],
+     [
+      -8348.2,
+      -5680.9
+     ],
+     [
+      -8353.8,
+      -5680.9
+     ],
+     [
+      -8354.5,
+      -5679.5
+     ],
+     [
+      -8356.0,
+      -5679.4
+     ],
+     [
+      -8356.8,
+      -5680.7
+     ],
+     [
+      -8358.8,
+      -5680.7
+     ]
+    ],
+    "B2": [
+     [
+      -8357.9,
+      -5674.8
+     ],
+     [
+      -8355.3,
+      -5676.6
+     ],
+     [
+      -8352.5,
+      -5678.1
+     ],
+     [
+      -8349.0,
+      -5678.8
+     ],
+     [
+      -8347.6,
+      -5678.0
+     ],
+     [
+      -8347.9,
+      -5676.4
+     ],
+     [
+      -8349.7,
+      -5676.6
+     ],
+     [
+      -8352.1,
+      -5676.4
+     ],
+     [
+      -8356.8,
+      -5673.6
+     ]
+    ],
+    "B3": [
+     [
+      -8355.3,
+      -5672.9
+     ],
+     [
+      -8352.5,
+      -5674.4
+     ],
+     [
+      -8350.5,
+      -5674.7
+     ],
+     [
+      -8350.3,
+      -5673.2
+     ],
+     [
+      -8352.1,
+      -5671.3
+     ],
+     [
+      -8354.5,
+      -5669.7
+     ],
+     [
+      -8358.0,
+      -5666.2
+     ],
+     [
+      -8358.8,
+      -5667.1
+     ],
+     [
+      -8355.3,
+      -5670.9
+     ]
+    ],
+    "B4": [
+     [
+      -8361.9,
+      -5681.1
+     ],
+     [
+      -8360.3,
+      -5681.1
+     ],
+     [
+      -8359.2,
+      -5677.6
+     ],
+     [
+      -8360.4,
+      -5677.2
+     ],
+     [
+      -8361.5,
+      -5679.4
+     ]
+    ],
+    "B5": [
+     [
+      -8362.3,
+      -5675.0
+     ],
+     [
+      -8360.4,
+      -5677.2
+     ],
+     [
+      -8358.8,
+      -5677.6
+     ],
+     [
+      -8359.0,
+      -5675.6
+     ],
+     [
+      -8359.3,
+      -5674.0
+     ],
+     [
+      -8361.2,
+      -5673.0
+     ],
+     [
+      -8362.5,
+      -5673.6
+     ]
+    ],
+    "B6": [
+     [
+      -8368.4,
+      -5671.7
+     ],
+     [
+      -8367.1,
+      -5673.6
+     ],
+     [
+      -8365.5,
+      -5675.2
+     ],
+     [
+      -8364.1,
+      -5677.8
+     ],
+     [
+      -8363.0,
+      -5677.2
+     ],
+     [
+      -8364.5,
+      -5674.0
+     ],
+     [
+      -8365.1,
+      -5671.5
+     ],
+     [
+      -8366.7,
+      -5670.1
+     ],
+     [
+      -8368.2,
+      -5670.3
+     ]
+    ],
+    "B7": [
+     [
+      -8368.1,
+      -5665.8
+     ],
+     [
+      -8365.9,
+      -5668.9
+     ],
+     [
+      -8363.1,
+      -5671.3
+     ],
+     [
+      -8360.4,
+      -5671.8
+     ],
+     [
+      -8358.6,
+      -5670.5
+     ],
+     [
+      -8358.8,
+      -5668.9
+     ],
+     [
+      -8360.4,
+      -5667.9
+     ],
+     [
+      -8362.2,
+      -5668.5
+     ],
+     [
+      -8363.9,
+      -5668.5
+     ],
+     [
+      -8367.1,
+      -5664.8
+     ]
+    ],
+    "B8": [
+     [
+      -8368.8,
+      -5661.7
+     ],
+     [
+      -8365.5,
+      -5663.4
+     ],
+     [
+      -8364.3,
+      -5664.2
+     ],
+     [
+      -8364.7,
+      -5666.6
+     ],
+     [
+      -8363.3,
+      -5667.9
+     ],
+     [
+      -8361.7,
+      -5667.3
+     ],
+     [
+      -8361.2,
+      -5665.4
+     ],
+     [
+      -8362.2,
+      -5663.4
+     ],
+     [
+      -8365.5,
+      -5662.1
+     ],
+     [
+      -8368.2,
+      -5660.5
+     ]
+    ],
+    "B9": [
+     [
+      -8376.1,
+      -5665.4
+     ],
+     [
+      -8374.9,
+      -5665.9
+     ],
+     [
+      -8371.8,
+      -5666.2
+     ],
+     [
+      -8370.2,
+      -5666.6
+     ],
+     [
+      -8368.8,
+      -5669.2
+     ],
+     [
+      -8367.5,
+      -5668.5
+     ],
+     [
+      -8368.8,
+      -5665.0
+     ],
+     [
+      -8370.2,
+      -5663.4
+     ],
+     [
+      -8372.2,
+      -5664.0
+     ],
+     [
+      -8374.9,
+      -5664.0
+     ]
+    ],
+    "B10": [
+     [
+      -8380.6,
+      -5664.2
+     ],
+     [
+      -8379.3,
+      -5665.0
+     ],
+     [
+      -8374.9,
+      -5662.6
+     ],
+     [
+      -8373.0,
+      -5662.2
+     ],
+     [
+      -8371.8,
+      -5660.7
+     ],
+     [
+      -8369.6,
+      -5659.2
+     ],
+     [
+      -8369.8,
+      -5657.9
+     ],
+     [
+      -8371.4,
+      -5658.7
+     ],
+     [
+      -8374.9,
+      -5659.9
+     ],
+     [
+      -8378.5,
+      -5662.2
+     ]
+    ]
+   },
+   "golf_note": "G green, O orange, M brown, B blue. Replaces golf.outlines, which the drone fit had put 1-4 m off.",
+   "mill": [
+    -8413.7,
+    -5636.1
+   ],
+   "water_tower": [
+    -8398.5,
+    -5684.6
+   ],
+   "water_chute": [
+    [
+     -8395.4,
+     -5684.3
+    ],
+    [
+     -8392.6,
+     -5677.6
+    ]
+   ],
+   "mine_front": [
+    -8399.7,
+    -5688.6
+   ],
+   "station": [
+    -8400.1,
+    -5673.6
+   ],
+   "hut_O3": [
+    -8402.1,
+    -5657.5
+   ],
+   "hut_O8": [
+    -8418.7,
+    -5650.4
+   ],
+   "ore_wagon": [
+    -8395.4,
+    -5658.7
+   ],
+   "rail_trestle": [
+    [
+     -8387.9,
+     -5661.8
+    ],
+    [
+     -8390.2,
+     -5659.1
+    ],
+    [
+     -8392.1,
+     -5655.8
+    ]
+   ],
+   "cactus": [
+    [
+     -8412.5,
+     -5645.3
+    ],
+    [
+     -8407.2,
+     -5654.4
+    ],
+    [
+     -8418.4,
+     -5655.8
+    ]
+   ],
+   "golf_lamps": [
+    [
+     -8414.3,
+     -5666.2
+    ],
+    [
+     -8398.7,
+     -5677.6
+    ],
+    [
+     -8407.6,
+     -5643.4
+    ],
+    [
+     -8383.2,
+     -5660.7
+    ],
+    [
+     -8387.1,
+     -5670.5
+    ],
+    [
+     -8358,
+     -5677.2
+    ]
+   ],
+   "drop_tower": [
+    -8523.1,
+    -5801.7
+   ],
+   "drop_tower_shed": [
+    -8528.2,
+    -5800.1
+   ],
+   "small_umbrella_posts": [
+    [
+     -8521.2,
+     -5810.7
+    ],
+    [
+     -8518.8,
+     -5812
+    ],
+    [
+     -8515.9,
+     -5812.5
+    ],
+    [
+     -8512.7,
+     -5807.5
+    ],
+    [
+     -8509.8,
+     -5808
+    ]
+   ],
+   "plank_benches": [
+    [
+     -8526.2,
+     -5812.7
+    ],
+    [
+     -8524.1,
+     -5815
+    ],
+    [
+     -8521.5,
+     -5816.7
+    ],
+    [
+     -8518.7,
+     -5817.6
+    ],
+    [
+     -8515.4,
+     -5818.1
+    ],
+    [
+     -8512.4,
+     -5818.1
+    ]
+   ],
+   "boulder_beds": [
+    [
+     [
+      -8519.2,
+      -5798.6
+     ],
+     [
+      -8516.1,
+      -5801.2
+     ],
+     [
+      -8508.9,
+      -5802.8
+     ],
+     [
+      -8505.3,
+      -5801.2
+     ],
+     [
+      -8503.9,
+      -5798.6
+     ],
+     [
+      -8507.1,
+      -5795
+     ],
+     [
+      -8513.4,
+      -5791.4
+     ],
+     [
+      -8517.4,
+      -5790
+     ],
+     [
+      -8518.8,
+      -5794.1
+     ]
+    ],
+    [
+     [
+      -8507.1,
+      -5809.2
+     ],
+     [
+      -8503.5,
+      -5809.2
+     ],
+     [
+      -8499.6,
+      -5806.5
+     ],
+     [
+      -8499.9,
+      -5803
+     ],
+     [
+      -8501.2,
+      -5800.8
+     ],
+     [
+      -8505.3,
+      -5803
+     ],
+     [
+      -8507.3,
+      -5804.8
+     ]
+    ]
+   ],
+   "big_umbrellas": [
+    [
+     -8504.1,
+     -5661.2
+    ],
+    [
+     -8499.5,
+     -5652.7
+    ],
+    [
+     -8502.1,
+     -5642
+    ],
+    [
+     -8509.5,
+     -5637.1
+    ],
+    [
+     -8512.3,
+     -5591.8
+    ],
+    [
+     -8503.7,
+     -5592.9
+    ],
+    [
+     -8507.8,
+     -5585.6
+    ],
+    [
+     -8499.3,
+     -5586.7
+    ]
+   ],
+   "sail_posts": [
+    [
+     [
+      -8543.2,
+      -5562.6
+     ],
+     [
+      -8538.5,
+      -5566.4
+     ],
+     [
+      -8533.3,
+      -5570.4
+     ],
+     [
+      -8528.1,
+      -5573.9
+     ],
+     [
+      -8523,
+      -5577.3
+     ],
+     [
+      -8518.2,
+      -5580.5
+     ]
+    ],
+    [
+     [
+      -8539.8,
+      -5557.7
+     ],
+     [
+      -8534.7,
+      -5561.1
+     ],
+     [
+      -8529.5,
+      -5564.5
+     ],
+     [
+      -8524.4,
+      -5568.1
+     ],
+     [
+      -8519.3,
+      -5571.4
+     ],
+     [
+      -8514.5,
+      -5574.6
+     ]
+    ]
+   ],
+   "swing_tower": [
+    -8469.8,
+    -5784.2
+   ],
+   "scrambler": [
+    -8496.7,
+    -5779.7
+   ],
+   "scrambler_hut": [
+    -8500.5,
+    -5790
+   ]
+  }
+ }
+}

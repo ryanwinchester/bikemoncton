@@ -1,0 +1,3620 @@
+{
+ "area": "riverfront",
+ "coverage": {
+  "seen": "Moncton side: every metre from the air, about two thirds also from the ground or a low drone. Dieppe side: air at 0.3 m for six stretches, ground photos at three places. Riverview side: air only, one stretch.",
+  "years": "aerial 2020; photos 2024 (city), 2026 and 2022 (Commons), 2019-2021 (hmdb, hikingnb), about 2010 and early 2000s where marked",
+  "gaps": "Not seen from the ground: Jones Lake end and the new causeway bridge (replaced in 2021, the aerial still shows the old road), Dieppe trail beyond x 1500 except one km post, lookout platforms and the Fox Creek tower in Dieppe, the Irish cross close up, wharf hut from the front, city hall side. Riverview trail not surveyed stretch by stretch. The City's newer aerial tiles could not be displayed, so changes after 2020 rest on dated photos only.",
+  "accuracy": "plan positions about 0.5 m, 1 m where shadows hide the foot; heights estimated from people, steps and rails; colours by eye"
+ },
+ "start": {
+  "now": {
+   "x": 560,
+   "z": -165,
+   "heading": 230,
+   "note": "on the trail, but looks away from the best view"
+  },
+  "best": {
+   "x": 588,
+   "z": -196,
+   "heading": 39,
+   "surface": "red brick plaza at the foot of the Bore Park steps",
+   "view": "brick strip runs ahead, curved timber deck and rail on the right, brown river bending left, steel lookout frame, wharf hut with orange-red roof, red-roofed Chateau Moncton on the horizon; steps and three dark sails up on the left"
+  },
+  "second": {
+   "x": 231,
+   "z": 277,
+   "heading": 222,
+   "surface": "asphalt trail",
+   "view": "Honour Garden circles and statues ahead right, marsh and river left, spruces and softball lamps beyond"
+  }
+ },
+ "stretches": [
+  {
+   "n": 1,
+   "name": "Settlers Landing and covered bridge",
+   "line": [
+    [
+     1112,
+     -531
+    ],
+    [
+     1088.6,
+     -522
+    ],
+    [
+     1042.5,
+     -503
+    ],
+    [
+     1033,
+     -492.4
+    ],
+    [
+     1015,
+     -486
+    ],
+    [
+     995,
+     -481.6
+    ]
+   ],
+   "surface": "grey weathered planks laid across the way",
+   "col": "#a89a88",
+   "width_m": 5,
+   "left_going_west": "rail, broken red-brown rock slope 4 m down to the water",
+   "right_going_west": "paver plaza with cairn and flags, then the car park of the hotel",
+   "ahead": "red roof of the Chateau close by on the right, straight boardwalk",
+   "confidence": "high"
+  },
+  {
+   "n": 2,
+   "name": "Boardwalk behind Chateau Moncton",
+   "line": [
+    [
+     995,
+     -481.6
+    ],
+    [
+     959,
+     -465
+    ],
+    [
+     924,
+     -450.6
+    ],
+    [
+     900,
+     -446
+    ],
+    [
+     878,
+     -437
+    ],
+    [
+     857.5,
+     -426
+    ],
+    [
+     844,
+     -411
+    ],
+    [
+     833.6,
+     -400
+    ],
+    [
+     818,
+     -385
+    ]
+   ],
+   "surface": "planks",
+   "col": "#a89a88",
+   "width_m": 6.2,
+   "left_going_west": "timber post and pipe rail, rock slope, river",
+   "right_going_west": "low hedge and hotel parking, open concrete columns under the hotel",
+   "lamps": "blue-grey wharf lamps every 17-19 m on the land side (positions already in points.json)",
+   "confidence": "high"
+  },
+  {
+   "n": 3,
+   "name": "Public Wharf",
+   "line": [
+    [
+     832,
+     -383
+    ],
+    [
+     797,
+     -352.5
+    ],
+    [
+     782,
+     -341
+    ]
+   ],
+   "surface": "planks, 12-18 m deep terrace",
+   "col": "#a89a88",
+   "width_m": 14,
+   "left_going_west": "river steps, rail",
+   "right_going_west": "mint green concrete slab, bench walls, pergolas, back of the shops with teal-green metal roofs",
+   "ahead": "hut on stilts with orange-red roof",
+   "confidence": "high"
+  },
+  {
+   "n": 4,
+   "name": "Wharf to the steel lookout",
+   "line": [
+    [
+     771,
+     -349
+    ],
+    [
+     757,
+     -343.5
+    ],
+    [
+     740,
+     -335
+    ],
+    [
+     730,
+     -336.6
+    ],
+    [
+     720.7,
+     -333.5
+    ],
+    [
+     709,
+     -325.4
+    ],
+    [
+     695,
+     -313
+    ],
+    [
+     681,
+     -301
+    ],
+    [
+     670.6,
+     -289.6
+    ]
+   ],
+   "surface": "brown-red brick pavers x 733-771, asphalt from x 733 west",
+   "col": "#8b8480",
+   "width_m": 3.6,
+   "left_going_west": "timber fence of two flat boards on square posts, 1.2 m, vines and sumac, then water",
+   "right_going_west": "steep green bank with maples and tall weeds",
+   "ahead": "galvanised steel frame at the bend",
+   "confidence": "high"
+  },
+  {
+   "n": 5,
+   "name": "Bore Park plaza",
+   "line": [
+    [
+     652,
+     -269
+    ],
+    [
+     644,
+     -260
+    ],
+    [
+     633,
+     -247.6
+    ],
+    [
+     619.6,
+     -232.7
+    ],
+    [
+     602.4,
+     -210.6
+    ],
+    [
+     585.7,
+     -190
+    ],
+    [
+     571,
+     -179
+    ]
+   ],
+   "surface": "red brick strip 5 m wide with pale brick bands every 5-6 m, timber deck on the river side",
+   "col": "#a5685a",
+   "band_col": "#c4a890",
+   "width_m": 5,
+   "left_going_west": "curved timber deck and rail",
+   "right_going_west": "seven seat steps, upper terrace",
+   "confidence": "high"
+  },
+  {
+   "n": 6,
+   "name": "Behind Bendview Court to the parking edge",
+   "line": [
+    [
+     571,
+     -179
+    ],
+    [
+     561,
+     -166
+    ],
+    [
+     549,
+     -152
+    ],
+    [
+     539.6,
+     -139
+    ],
+    [
+     535,
+     -127
+    ],
+    [
+     531.5,
+     -112
+    ],
+    [
+     524.5,
+     -97
+    ],
+    [
+     514,
+     -83
+    ],
+    [
+     506,
+     -66
+    ],
+    [
+     490.6,
+     -46
+    ],
+    [
+     473.5,
+     -26.6
+    ],
+    [
+     461.5,
+     -12
+    ],
+    [
+     449.5,
+     3.7
+    ],
+    [
+     439,
+     21
+    ]
+   ],
+   "surface": "smooth grey asphalt (the map says gravel)",
+   "col": "#8e8b86",
+   "width_m": 3.4,
+   "left_going_west": "grass strip 2-4 m, then a wide apron of broken stone down to the mud",
+   "right_going_west": "Treitz Haus on its lawn with roses (x 545), then grass verge, building backs and car parks of 50 to 80 Assomption, few small shrubs",
+   "ahead": "long gentle left curve, white concrete crescent at the end",
+   "confidence": "high"
+  },
+  {
+   "n": 7,
+   "name": "Concrete crescent",
+   "line": [
+    [
+     435.6,
+     27.6
+    ],
+    [
+     436.9,
+     39
+    ],
+    [
+     430.8,
+     54
+    ],
+    [
+     422,
+     62.4
+    ],
+    [
+     414.7,
+     68
+    ]
+   ],
+   "surface": "pale concrete, crescent 45 m long and up to 7.5 m wide, saw joints every 4 m",
+   "col": "#cfcac0",
+   "width_m": 7,
+   "left_going_west": "dark metal rail on the outer curve, stones, mud flat",
+   "right_going_west": "clipped dark hedge 1 m, car park",
+   "confidence": "high"
+  },
+  {
+   "n": 8,
+   "name": "Riverfront Park, main lawn",
+   "line": [
+    [
+     414.7,
+     68
+    ],
+    [
+     408.7,
+     73.7
+    ],
+    [
+     403.6,
+     77.8
+    ],
+    [
+     391.9,
+     79.2
+    ],
+    [
+     381.8,
+     82.3
+    ],
+    [
+     371.7,
+     88.8
+    ],
+    [
+     363,
+     101
+    ],
+    [
+     357,
+     108.6
+    ],
+    [
+     349.5,
+     110.8
+    ],
+    [
+     334,
+     119.6
+    ],
+    [
+     317.4,
+     131.8
+    ],
+    [
+     304,
+     144.5
+    ]
+   ],
+   "surface": "grey-brown asphalt; round brick plaza radius 6.1 m at (357.0,108.6)",
+   "col": "#9a918a",
+   "width_m": 3.4,
+   "left_going_west": "open mown lawn, stone edge, small salt pool, mud flat",
+   "right_going_west": "open lawn, brick garden walk, stage, then spruce and maple belt",
+   "ahead": "trail bends left along the spruces",
+   "confidence": "high"
+  },
+  {
+   "n": 9,
+   "name": "Spruce row to the junction",
+   "line": [
+    [
+     304,
+     144.5
+    ],
+    [
+     289,
+     158
+    ],
+    [
+     277,
+     173
+    ],
+    [
+     265,
+     188
+    ],
+    [
+     254.8,
+     201
+    ]
+   ],
+   "surface": "asphalt",
+   "col": "#9a918a",
+   "width_m": 3.4,
+   "left_going_west": "wide open lawn (keep open) with a shrub island, then marsh",
+   "right_going_west": "grass bank with a row of 8-12 m spruces on mulch and shrubs, black benches on small pads, timber-edged steps to the car park at (285,150)",
+   "ahead": "fork: trail left, link right to the lot and Assomption",
+   "confidence": "high"
+  },
+  {
+   "n": 10,
+   "name": "Honour Garden",
+   "line": [
+    [
+     251.7,
+     209
+    ],
+    [
+     250.4,
+     224
+    ],
+    [
+     250,
+     245.6
+    ],
+    [
+     244,
+     259
+    ],
+    [
+     234,
+     273.6
+    ],
+    [
+     222,
+     286.7
+    ],
+    [
+     211.5,
+     306.5
+    ],
+    [
+     206,
+     324.7
+    ]
+   ],
+   "surface": "asphalt, pinkish grey",
+   "col": "#a3958b",
+   "width_m": 2.9,
+   "left_going_west": "mown edge 2 m, wild green marsh meadow; outfall with concrete head and galvanised rail at (249,270), red-brown mud channel to the river",
+   "right_going_west": "flower teardrop, planted beds, paved walk, two circles with the bronze figures",
+   "confidence": "high"
+  },
+  {
+   "n": 11,
+   "name": "Skate park to Euston Street lot",
+   "line": [
+    [
+     201,
+     335.7
+    ],
+    [
+     194,
+     357
+    ],
+    [
+     185,
+     385
+    ],
+    [
+     174.8,
+     408
+    ],
+    [
+     166,
+     428
+    ],
+    [
+     155.7,
+     446
+    ],
+    [
+     146,
+     461
+    ],
+    [
+     127,
+     478
+    ]
+   ],
+   "surface": "asphalt, then gravel after the junction (127,478)",
+   "col": "#9a918a",
+   "width_m": 3,
+   "left_going_west": "marsh behind a thin line of shrubs",
+   "right_going_west": "three to four tall spruces and a maple, tan concrete skate park behind",
+   "confidence": "high"
+  },
+  {
+   "n": 12,
+   "name": "Tree rows and softball fields",
+   "line": [
+    [
+     127.5,
+     484
+    ],
+    [
+     112,
+     507
+    ],
+    [
+     94.7,
+     532
+    ],
+    [
+     74,
+     555
+    ],
+    [
+     46.4,
+     586
+    ],
+    [
+     19,
+     612
+    ],
+    [
+     -1,
+     624
+    ],
+    [
+     -16,
+     635
+    ],
+    [
+     -26,
+     646.5
+    ],
+    [
+     -30,
+     665
+    ],
+    [
+     -34,
+     685
+    ],
+    [
+     -39.7,
+     713
+    ],
+    [
+     -45,
+     735
+    ],
+    [
+     -54.6,
+     750.6
+    ],
+    [
+     -82,
+     779
+    ],
+    [
+     -102,
+     797
+    ],
+    [
+     -122.6,
+     813
+    ],
+    [
+     -145,
+     834
+    ],
+    [
+     -164,
+     858
+    ],
+    [
+     -191.5,
+     884
+    ],
+    [
+     -215,
+     909.5
+    ],
+    [
+     -236,
+     929
+    ],
+    [
+     -258,
+     953.6
+    ],
+    [
+     -284,
+     986
+    ],
+    [
+     -301,
+     1007
+    ],
+    [
+     -313,
+     1015
+    ],
+    [
+     -342,
+     1033
+    ],
+    [
+     -371,
+     1068
+    ],
+    [
+     -389.6,
+     1090
+    ],
+    [
+     -398,
+     1104
+    ]
+   ],
+   "surface": "crushed red-brown stone, packed, slightly crowned",
+   "col": "#a88d7a",
+   "width_m": 3.6,
+   "left_going_west": "belt of shrubs, willows and young trees 10-25 m deep, second narrow path inside it, then marsh and river",
+   "right_going_west": "mown outfields, yellow-capped fences, light masts, conifer belt x -210..-266",
+   "ahead": "Gunningsville Bridge low across the horizon",
+   "confidence": "high"
+  },
+  {
+   "n": 13,
+   "name": "To Gunningsville Bridge",
+   "line": [
+    [
+     -408,
+     1109.6
+    ],
+    [
+     -425,
+     1118.4
+    ],
+    [
+     -443.7,
+     1128
+    ],
+    [
+     -457,
+     1138.6
+    ],
+    [
+     -472.6,
+     1154
+    ],
+    [
+     -489.6,
+     1165.4
+    ],
+    [
+     -504.4,
+     1173.3
+    ],
+    [
+     -524.6,
+     1181
+    ],
+    [
+     -541.4,
+     1188
+    ],
+    [
+     -556.6,
+     1195.5
+    ],
+    [
+     -565,
+     1200.3
+    ],
+    [
+     -573.4,
+     1201
+    ]
+   ],
+   "surface": "crushed stone (the map says paving stones)",
+   "col": "#b3a99c",
+   "width_m": 3.4,
+   "left_going_west": "rough grass, shrubs, one loop path, wide marsh",
+   "right_going_west": "thicket and a dark reedy brook",
+   "ahead": "road embankment with black lanterns",
+   "confidence": "high"
+  },
+  {
+   "n": 14,
+   "name": "Under the bridge",
+   "line": [
+    [
+     -565,
+     1201
+    ],
+    [
+     -562,
+     1218
+    ],
+    [
+     -566,
+     1236
+    ],
+    [
+     -572.6,
+     1244
+    ],
+    [
+     -594,
+     1257.5
+    ],
+    [
+     -608,
+     1261
+    ],
+    [
+     -628,
+     1257
+    ],
+    [
+     -649,
+     1250
+    ],
+    [
+     -669,
+     1247
+    ],
+    [
+     -690,
+     1245
+    ]
+   ],
+   "surface": "crushed stone, light brown",
+   "col": "#b09a86",
+   "width_m": 3.2,
+   "left_going_west": "marsh",
+   "right_going_west": "embankment, then rough field",
+   "note": "passes below the first span; one black scroll lamp beside the path west of the bridge",
+   "confidence": "high"
+  },
+  {
+   "n": 15,
+   "name": "Rust-brown truss bridge",
+   "line": [
+    [
+     -690,
+     1245.5
+    ],
+    [
+     -708,
+     1256
+    ],
+    [
+     -755,
+     1294.4
+    ],
+    [
+     -766,
+     1303.5
+    ]
+   ],
+   "surface": "grey planks across",
+   "col": "#b0a898",
+   "width_m": 2.7,
+   "left_going_west": "deep red-brown gully, Riverview shore beyond",
+   "right_going_west": "gully, reeds, orange-brown girders of the road bridge upstream",
+   "confidence": "high"
+  },
+  {
+   "n": 16,
+   "name": "Marsh boardwalk",
+   "line": [
+    [
+     -766,
+     1303.5
+    ],
+    [
+     -774,
+     1304
+    ],
+    [
+     -784,
+     1297
+    ],
+    [
+     -796,
+     1286
+    ],
+    [
+     -812.5,
+     1273.5
+    ],
+    [
+     -832,
+     1264
+    ],
+    [
+     -854,
+     1260.5
+    ],
+    [
+     -872,
+     1261.4
+    ],
+    [
+     -888,
+     1265.6
+    ],
+    [
+     -904,
+     1276.5
+    ],
+    [
+     -914.6,
+     1290.5
+    ],
+    [
+     -915,
+     1304
+    ],
+    [
+     -908.6,
+     1320.6
+    ],
+    [
+     -901,
+     1339
+    ]
+   ],
+   "surface": "grey planks",
+   "col": "#a69c8c",
+   "width_m": 3,
+   "left_going_west": "salt marsh, open to the river",
+   "right_going_west": "reeds and cattails",
+   "ahead": "big S curve, the hill of the former landfill",
+   "confidence": "high"
+  },
+  {
+   "n": 17,
+   "name": "Landfill bluff to Jones Lake and the causeway",
+   "line": [
+    [
+     -901,
+     1339
+    ],
+    [
+     -899.8,
+     1341
+    ],
+    [
+     -898.5,
+     1357.5
+    ],
+    [
+     -894.7,
+     1373
+    ],
+    "then map way 167932332 to",
+    [
+     -2240,
+     1584
+    ],
+    [
+     -2299,
+     1582
+    ],
+    [
+     -2331,
+     1576.5
+    ],
+    [
+     -2406,
+     1582
+    ],
+    [
+     -2481,
+     1580
+    ],
+    [
+     -2541.6,
+     1590.5
+    ]
+   ],
+   "surface": "dark crushed stone, two wheel tracks with a grassy middle in places",
+   "col": "#7d6b60",
+   "width_m": 3,
+   "left_going_west": "slope of tall golden-green grass 6-10 m down to the marsh, far river and Riverview",
+   "right_going_west": "rough field, scattered birch and hawthorn",
+   "note": "highest part of the trail; plain wooden plank benches facing the river; a brown pond at (-2360,1705)",
+   "confidence": "medium"
+  },
+  {
+   "n": 18,
+   "name": "Dieppe, bridge to the pavilion",
+   "line": [
+    [
+     1112,
+     -531
+    ],
+    [
+     1147.5,
+     -542
+    ],
+    [
+     1183,
+     -549
+    ],
+    [
+     1215,
+     -551
+    ],
+    [
+     1253,
+     -551
+    ],
+    [
+     1278,
+     -548
+    ],
+    [
+     1300,
+     -541
+    ],
+    [
+     1342.5,
+     -538
+    ],
+    [
+     1392,
+     -526
+    ]
+   ],
+   "surface": "fine crushed stone, pale grey-brown",
+   "col": "#b5a898",
+   "width_m": 3.3,
+   "left_going_east": "lawn with spruces (1177..1217,-541..-558) and beds, Champlain Street and its shops",
+   "right_going_east": "marsh grass 15-40 m, then water",
+   "confidence": "high"
+  },
+  {
+   "n": 19,
+   "name": "Dieppe, behind the shops",
+   "line": [
+    [
+     1406,
+     -520
+    ],
+    [
+     1462.5,
+     -514
+    ],
+    [
+     1545.6,
+     -502
+    ],
+    [
+     1612,
+     -492.5
+    ],
+    [
+     1678.6,
+     -486
+    ],
+    [
+     1758,
+     -467.6
+    ]
+   ],
+   "surface": "fine crushed stone",
+   "width_m": 3.3,
+   "left_going_east": "backs of the malls, a long pond at (1562..1649,-512)",
+   "right_going_east": "marsh, river 40-60 m away",
+   "confidence": "medium"
+  },
+  {
+   "n": 20,
+   "name": "Dieppe, dyke across the marsh",
+   "line": [
+    [
+     2254,
+     -287
+    ],
+    [
+     2322,
+     -252
+    ],
+    [
+     2411,
+     -193
+    ],
+    [
+     2506,
+     -138
+    ],
+    "map way 312792887",
+    [
+     2820,
+     245
+    ],
+    [
+     2956,
+     469
+    ],
+    [
+     3017,
+     584
+    ],
+    [
+     3094,
+     732
+    ],
+    [
+     3312.5,
+     1034
+    ]
+   ],
+   "surface": "pale grey crushed stone on a straight low dyke 1.5-2 m above the marsh",
+   "col": "#bdb3a5",
+   "width_m": 3.3,
+   "left_going_east": "straight water ditch 5-6 m wide, 12-15 m from the path, clumps of willow, flat green field to the horizon",
+   "right_going_east": "lighter green marsh, bare mud pans, river far off",
+   "life": "geese, ducks",
+   "confidence": "medium"
+  },
+  {
+   "n": 21,
+   "name": "Dieppe, back gardens and woods",
+   "line": [
+    [
+     3405,
+     1069
+    ],
+    [
+     3414,
+     1122.5
+    ],
+    [
+     3461.5,
+     1230
+    ],
+    [
+     3519,
+     1332
+    ],
+    [
+     3604,
+     1420
+    ],
+    [
+     3722.5,
+     1489
+    ],
+    "map way",
+    [
+     4070,
+     1816
+    ],
+    [
+     4096,
+     1839
+    ],
+    [
+     4169,
+     1841.5
+    ],
+    [
+     4224.5,
+     1899
+    ],
+    [
+     4314,
+     2005
+    ],
+    [
+     4321,
+     2082
+    ],
+    "map way",
+    [
+     5434,
+     3207
+    ],
+    [
+     5469,
+     3233
+    ],
+    [
+     5500,
+     3241
+    ],
+    [
+     5513,
+     3261
+    ],
+    [
+     5474,
+     3300
+    ],
+    [
+     5475,
+     3333
+    ],
+    [
+     5504,
+     3371
+    ],
+    [
+     5580,
+     3381
+    ]
+   ],
+   "surface": "crushed stone",
+   "width_m": 3.2,
+   "left_going_east": "back gardens of bungalows to x 3700, then leafy woods closing in at x 4100-4290; link (4317,2005)-(4399,1978) to a paved car park at (4422,2010) on Amirault Street",
+   "right_going_east": "green marsh with mud pans, tidal creek (5468,3120)-(5676,3371) in rust-red mud",
+   "confidence": "medium"
+  }
+ ],
+ "features": [
+  {
+   "id": "bore-steps",
+   "name": "Bore Park amphitheatre",
+   "pos": {
+    "top_edge": [
+     [
+      594.8,
+      -224.1
+     ],
+     [
+      584.1,
+      -212.6
+     ],
+     [
+      570.9,
+      -200.2
+     ]
+    ],
+    "foot": [
+     [
+      608.2,
+      -226.3
+     ],
+     [
+      596.6,
+      -212.8
+     ],
+     [
+      583.9,
+      -201
+     ],
+     [
+      571.9,
+      -188.3
+     ]
+    ]
+   },
+   "what": "Seven long seat steps, each about 0.42 m high and 1 m deep, exposed-aggregate concrete front #b49a80 with brick tread #a5685a; total drop 2.9 m from the upper terrace to the brick strip. In them, at (592,-215.5), a pale platform 8 x 6 m (corners (591.8,-220.4) (597.1,-215.5) (592.8,-210.4) (587.1,-215.9)). Ordinary half-height stairs run up beside the platform and at the south end. Flank walls of tan aggregate concrete: north wall (594.8,-224.1)-(614.1,-229.1), 2.8 m at the river end; south wall (570.9,-200.2)-(571.1,-189.6). Both carry a pale blue-grey steel rail 1.1 m.",
+   "facing": "SE (130 deg), towards the river",
+   "seats": 200,
+   "source": "City of Moncton drone and ground photos, letschatmoncton.ca/riverfront-master-plan (summer, about 2024); GeoNB orthophoto 2020 (0.15 m, Open Government Licence - New Brunswick)",
+   "confidence": "high"
+  },
+  {
+   "id": "bore-deck",
+   "name": "Curved deck",
+   "pos": {
+    "outer_edge": [
+     [
+      619,
+      -233
+     ],
+     [
+      610.9,
+      -220
+     ],
+     [
+      610.6,
+      -212
+     ],
+     [
+      607.7,
+      -204.6
+     ],
+     [
+      602.1,
+      -198.1
+     ],
+     [
+      594.5,
+      -192.4
+     ],
+     [
+      586.5,
+      -188.4
+     ],
+     [
+      582.7,
+      -188.1
+     ]
+    ]
+   },
+   "what": "Planks laid towards the water, grey-beige #b5a999, level with the brick strip, on piles over the stones. Rail along the whole outer edge, see railing 'wharf'. Two blue-grey lamps at (605.7,-210.9) and (593.8,-199.5), 6 m. Black slatted bins at (605,-213.3) and (583.1,-194.7).",
+   "source": "Wikimedia Commons Petitcodiac River.jpg 2022; City of Moncton drone and ground photos, letschatmoncton.ca/riverfront-master-plan (summer, about 2024); GeoNB orthophoto 2020 (0.15 m, Open Government Licence - New Brunswick)",
+   "confidence": "high"
+  },
+  {
+   "id": "bore-terrace",
+   "name": "Upper terrace",
+   "pos": {
+    "corners": [
+     [
+      614.1,
+      -229.1
+     ],
+     [
+      614.2,
+      -236.6
+     ],
+     [
+      606.5,
+      -243.4
+     ]
+    ]
+   },
+   "what": "Asphalt and concrete terrace above the steps. White flagpole 11 m with the Canadian flag at (610.8,-230.8), taller white mast about 14 m at (608.4,-238.8).",
+   "source": "City of Moncton drone and ground photos, letschatmoncton.ca/riverfront-master-plan (summer, about 2024); GeoNB orthophoto 2020 (0.15 m, Open Government Licence - New Brunswick)",
+   "confidence": "medium"
+  },
+  {
+   "id": "bore-shelter",
+   "name": "Blue octagon shelter",
+   "pos": {
+    "x": 599,
+    "z": -234.1
+   },
+   "what": "Small octagon roof 5 m across, bright blue #2f6fb5, low pyramid, four thin pale posts, 3.2 m to the eaves.",
+   "source": "City of Moncton drone and ground photos, letschatmoncton.ca/riverfront-master-plan (summer, about 2024); GeoNB orthophoto 2020 (0.15 m, Open Government Licence - New Brunswick)",
+   "confidence": "high"
+  },
+  {
+   "id": "salter",
+   "name": "Moncton 100 Monument (Joseph Salter), Claude Roussel, 1990",
+   "pos": {
+    "plinth_tips": [
+     [
+      590.6,
+      -234
+     ],
+     [
+      573.3,
+      -214.7
+     ]
+    ],
+    "plinth_widest": [
+     [
+      578.2,
+      -229.8
+     ],
+     [
+      585.5,
+      -220.9
+     ]
+    ],
+    "statue": [
+     576.4,
+     -221.1
+    ],
+    "sails": [
+     [
+      581.5,
+      -224.8
+     ],
+     [
+      583.6,
+      -227.2
+     ],
+     [
+      585.7,
+      -229.7
+     ]
+    ]
+   },
+   "what": "Lens-shaped (ship's hull) plinth 26 x 11 m, tan exposed aggregate #c9a77a, 0.75 m high with three grooves round it. At the SW end a polished black granite wedge #26282c, 1.9 m high at its tall end falling to nothing over about 7 m, engraved in pale letters. On the tall end a green-bronze man #4f6d63 in flat cap, knee-length coat and boots, 2.2 m, one hand on the chest, looking down left. Behind the low end three leaning triangular sails, slate blue-black #3a4556 with darker blue foot #24304f and pale edge, 4.3, 3.9 and 3.5 m high, all pointing up and to the NE.",
+   "text": "JOSEPH SALTER 1816 - 1900",
+   "facing": "SE side is the one towards the steps",
+   "source": "Wikimedia Commons Moncton 100 Monument in 2026.jpg; GeoNB orthophoto 2020 (0.15 m, Open Government Licence - New Brunswick)",
+   "confidence": "high"
+  },
+  {
+   "id": "bore-trees",
+   "name": "Old trees in Bore Park",
+   "pos": {
+    "trees": [
+     [
+      548,
+      -236.8
+     ],
+     [
+      556.3,
+      -234.9
+     ],
+     [
+      561.4,
+      -239.8
+     ],
+     [
+      564.5,
+      -229.3
+     ],
+     [
+      584.7,
+      -240.5
+     ],
+     [
+      551,
+      -224.2
+     ],
+     [
+      557.6,
+      -221.5
+     ],
+     [
+      562,
+      -210.2
+     ],
+     [
+      594.4,
+      -246.2
+     ],
+     [
+      576.5,
+      -246.1
+     ]
+    ]
+   },
+   "what": "Large broad maples and oaks 14-18 m, crowns 10-14 m, dark green; small ornamental one at (565.1,-199.3). Lawn between them.",
+   "source": "City of Moncton drone and ground photos, letschatmoncton.ca/riverfront-master-plan (summer, about 2024); GeoNB orthophoto 2020 (0.15 m, Open Government Licence - New Brunswick)",
+   "confidence": "high"
+  },
+  {
+   "id": "bore-paths",
+   "name": "Paths in Bore Park",
+   "pos": {
+    "a": [
+     [
+      567.4,
+      -248
+     ],
+     [
+      571.8,
+      -241.2
+     ],
+     [
+      576.3,
+      -234.5
+     ],
+     [
+      573.6,
+      -227
+     ],
+     [
+      569.6,
+      -217.9
+     ],
+     [
+      569.9,
+      -211.3
+     ]
+    ],
+    "b": [
+     [
+      576.3,
+      -234.5
+     ],
+     [
+      588,
+      -235.9
+     ],
+     [
+      595.5,
+      -237.4
+     ],
+     [
+      603.8,
+      -237.6
+     ]
+    ],
+    "c": [
+     [
+      557.5,
+      -248.2
+     ],
+     [
+      557.6,
+      -239.9
+     ],
+     [
+      557.8,
+      -229
+     ],
+     [
+      554.6,
+      -215.8
+     ]
+    ]
+   },
+   "what": "Dark asphalt, 2.5 m. The map's paths here are 4-5 m off.",
+   "source": "GeoNB orthophoto 2020 (0.15 m, Open Government Licence - New Brunswick)",
+   "confidence": "high"
+  },
+  {
+   "id": "bore-sign",
+   "name": "Park sign at the street side",
+   "pos": {
+    "at": [
+     537.1,
+     -281.6
+    ]
+   },
+   "what": "Plain substitute: two dark grey steel posts 3.3 m apart, 3.4 m high, under a dark curved roof strip; turquoise panel #1fa3b5 on top, open wire mesh below with a white plate.",
+   "text": "BORE PARK / PARC DU MASCARET",
+   "source": "Wikimedia Commons Bore Park sign.jpg 2022",
+   "confidence": "medium",
+   "measured_from": "city park data",
+   "checked": "builder, 23 December 2026"
+  },
+  {
+   "id": "bore-edge",
+   "name": "Brick pavement and parking on the west side",
+   "pos": {
+    "line": [
+     [
+      548,
+      -240
+     ],
+     [
+      554,
+      -207
+     ],
+     [
+      562,
+      -192
+     ]
+    ]
+   },
+   "what": "Red brick pavement between the park and a drive with parallel bays; cast-iron style blue-grey lamp posts with globe lantern on stone blocks; usually a food van at (551.7,-206.8).",
+   "source": "Wikimedia Commons; GeoNB orthophoto 2020 (0.15 m, Open Government Licence - New Brunswick)",
+   "confidence": "medium"
+  },
+  {
+   "id": "lookout-frame",
+   "name": "Steel lookout frame",
+   "pos": {
+    "deck_rail": [
+     [
+      671.3,
+      -287
+     ],
+     [
+      671.3,
+      -273.5
+     ],
+     [
+      659,
+      -273.5
+     ]
+    ],
+    "frame": [
+     666.9,
+     -277.1
+    ],
+    "frame_size_m": [
+     3.7,
+     3.8
+    ],
+    "axis": "north-south"
+   },
+   "what": "Small timber deck on steel piles standing out over the bank, with wharf railing. On it an open galvanised steel frame #a9adae like a ship's bow or a signal tower: about 5 x 4 m, four platforms of beams at 2.4, 4, 5.6 (widest, jutting out to the river) and 7.4 m, a leaning beam above and a mast to 11 m. Two benches and a bin beside it.",
+   "source": "City of Moncton drone and ground photos, letschatmoncton.ca/riverfront-master-plan (summer, about 2024); GeoNB orthophoto 2020 (0.15 m, Open Government Licence - New Brunswick)",
+   "confidence": "high",
+   "measured_from": "city 2026",
+   "checked": "builder, 23 December 2026"
+  },
+  {
+   "id": "wharf-lettering",
+   "name": "Lettering in the planks",
+   "pos": {
+    "from": [
+     794.8,
+     -356.9
+    ],
+    "to": [
+     815.6,
+     -373.5
+    ]
+   },
+   "what": "Darker boards spell the words, letters 1.7 m high, read when facing the shops (from the river side).",
+   "text": "QUAI PUBLIC WHARF",
+   "source": "GeoNB orthophoto 2020 (0.15 m, Open Government Licence - New Brunswick)",
+   "confidence": "high",
+   "status": "gone: the deck has been renewed, no letters in the photos of 2024 and 2026",
+   "measured_from": "city 2026",
+   "checked": "builder, 23 December 2026"
+  },
+  {
+   "id": "wharf-steps",
+   "name": "River steps",
+   "pos": {
+    "from": [
+     796.8,
+     -354
+    ],
+    "to": [
+     821,
+     -375
+    ]
+   },
+   "what": "Three or four broad timber steps going down to the water along 32 m between the two raised ends, 3 m deep.",
+   "source": "GeoNB orthophoto 2020 (0.15 m, Open Government Licence - New Brunswick)",
+   "confidence": "medium"
+  },
+  {
+   "id": "wharf-pergolas",
+   "name": "Two pergolas",
+   "pos": {
+    "west": [
+     [
+      782.3,
+      -358
+     ],
+     [
+      787.4,
+      -361.6
+     ],
+     [
+      790.3,
+      -358.7
+     ],
+     [
+      785.2,
+      -354.6
+     ]
+    ],
+    "east": [
+     [
+      814.6,
+      -382.7
+     ],
+     [
+      817.5,
+      -384.7
+     ],
+     [
+      819.5,
+      -382.2
+     ],
+     [
+      816.6,
+      -380.6
+     ]
+    ]
+   },
+   "what": "Weathered square posts 0.2 m, 2.7 m high, double beams with slanted ends #8d8270. Between the posts painted panels 1.4 x 1.4 m; plain substitute: loose bright colour fields (blue, green, orange, red, yellow), no figure needed. Benches of dark boards on white blocks under and beside them.",
+   "source": "City of Moncton drone and ground photos, letschatmoncton.ca/riverfront-master-plan (summer, about 2024); GeoNB orthophoto 2020 (0.15 m, Open Government Licence - New Brunswick)",
+   "confidence": "high"
+  },
+  {
+   "id": "wharf-slab",
+   "name": "Mint green slab",
+   "pos": {
+    "corners": [
+     [
+      789.1,
+      -363.3
+     ],
+     [
+      811.6,
+      -381.5
+     ],
+     [
+      814.9,
+      -377.5
+     ],
+     [
+      791.5,
+      -359.3
+     ]
+    ]
+   },
+   "what": "Flat painted concrete rectangle 29 x 5 m, faded mint #9cc9b0, rusty edge strip; bench wall along the river side.",
+   "source": "City of Moncton drone and ground photos, letschatmoncton.ca/riverfront-master-plan (summer, about 2024); GeoNB orthophoto 2020 (0.15 m, Open Government Licence - New Brunswick)",
+   "confidence": "high"
+  },
+  {
+   "id": "wharf-frame",
+   "name": "Dark steel frame at the east end",
+   "pos": {
+    "corners": [
+     [
+      824.2,
+      -386.7
+     ],
+     [
+      826.8,
+      -387.9
+     ],
+     [
+      828.3,
+      -382.8
+     ],
+     [
+      825.8,
+      -381.9
+     ]
+    ]
+   },
+   "what": "Black cross-braced steel tower about 3 x 5 m and 6 m high (like a loading crane base).",
+   "source": "City of Moncton drone and ground photos, letschatmoncton.ca/riverfront-master-plan (summer, about 2024); GeoNB orthophoto 2020 (0.15 m, Open Government Licence - New Brunswick)",
+   "confidence": "medium"
+  },
+  {
+   "id": "cairn",
+   "name": "Settlers Landing plaza",
+   "pos": {
+    "plaza": [
+     [
+      1025.9,
+      -529
+     ],
+     [
+      1040.9,
+      -530.6
+     ],
+     [
+      1043.6,
+      -503.8
+     ],
+     [
+      1042.6,
+      -496.4
+     ],
+     [
+      1021.7,
+      -489.3
+     ]
+    ],
+    "cairn": [
+     1033.2,
+     -518.4
+    ]
+   },
+   "what": "Brown and red pavers in curved bands. Rough grey-brown boulder cairn 2.3 m high and 2.5 m wide with a bronze plate, ring of yellow and purple flowers; dark red upright board 2.6 m beside it; round pale stone disc 2 m set in the paving; two black benches backed by clipped yews and blue spruces. Four flagpoles, already on the map (1024-1026,-516..-508): a red-white-green one with a blue emblem, New Brunswick, Canada, a blue one (order from the left, seen from the river side).",
+   "source": "hmdb.org markers 151000/151002 (July 2019); historicplaces.ca 6003; GeoNB orthophoto 2020 (0.15 m, Open Government Licence - New Brunswick)",
+   "confidence": "high",
+   "measured_from": "city park data",
+   "checked": "builder, 23 December 2026"
+  },
+  {
+   "id": "settlers-furniture",
+   "name": "Boards and benches by the covered bridge",
+   "pos": {
+    "benches": [
+     [
+      1032.9,
+      -490.2
+     ],
+     [
+      1036.8,
+      -492.2
+     ],
+     [
+      1040.4,
+      -494.5
+     ]
+    ],
+    "map_board_by_eye": [
+     1021,
+     -489
+    ]
+   },
+   "what": "Black metal benches facing the river; trail map board between two black posts 2.1 m; low slanted reading board between the rail posts.",
+   "source": "City of Moncton drone and ground photos, letschatmoncton.ca/riverfront-master-plan (summer, about 2024); hmdb.org markers 151000/151002 (July 2019)",
+   "confidence": "high"
+  },
+  {
+   "id": "covered-bridge",
+   "name": "Red-roofed footbridge over Halls Creek",
+   "pos": {
+    "from": [
+     1042.5,
+     -503
+    ],
+    "to": [
+     1088.6,
+     -521.9
+    ]
+   },
+   "what": "One span, 50 m, whole bridge gently arched (middle 1.6 m higher than the ends). Two dark blue steel side trusses #1f4a66 with plain W diagonals, 3 m high, 3 m apart inside. Barrel roof of ribbed metal 4.6 m wide, fresh orange-red #d8492f (2024; it was faded pink in 2021), following the arch; a wide bright yellow curved band #f2d21b closes each end like an eyebrow, on slightly leaning blue posts. Inside, yellow handrail and yellow perforated panels 1.1 m high both sides. Plank floor, heavy timber kerb. Crosses open brown water with the road bridge 15 m upstream.",
+   "osm_way": 97338769,
+   "source": "City of Moncton drone and ground photos, letschatmoncton.ca/riverfront-master-plan (summer, about 2024); hikingnb.ca Dieppe Riverfront (2021); hmdb.org markers 151000/151002 (July 2019); GeoNB orthophoto 2020 (0.15 m, Open Government Licence - New Brunswick)",
+   "confidence": "high"
+  },
+  {
+   "id": "garden-walk",
+   "name": "Brick garden walk in Riverfront Park",
+   "pos": {
+    "line": [
+     [
+      321,
+      40
+     ],
+     [
+      323.2,
+      52
+     ],
+     [
+      331.3,
+      63.9
+     ],
+     [
+      338.5,
+      76.5
+     ],
+     [
+      345.8,
+      88.4
+     ],
+     [
+      354.2,
+      102.7
+     ]
+    ]
+   },
+   "what": "Pink-brown brick #b08572 laid across, 2.9 m wide, stone edging, dead straight from the crossing on Assomption to the round plaza. Beds 4-5 m deep both sides from z 57 to z 85, enclosed by a clipped green hedge 1 m (west hedge (321,59.5)-(335,84), east hedge (327,55)-(349,83)); in summer orange and yellow marigolds in front, red, pink and white cannas and annuals behind; small benches facing the walk; black bin.",
+   "source": "City of Moncton drone and ground photos, letschatmoncton.ca/riverfront-master-plan (summer, about 2024); GeoNB orthophoto 2020 (0.15 m, Open Government Licence - New Brunswick)",
+   "confidence": "high",
+   "status": "walk is pale tan in 2024 and 2026 with four bench bays; brick forecourt at the crossing",
+   "measured_from": "city 2026",
+   "checked": "builder, 23 December 2026"
+  },
+  {
+   "id": "totems",
+   "name": "Two entrance fins",
+   "pos": {
+    "by_eye": [
+     [
+      320.2,
+      46.5
+     ],
+     [
+      325.4,
+      44
+     ]
+    ]
+   },
+   "what": "Pair of flat upright boards 3.6 m high and 1.6 m wide, inner edge straight and outer edge curved, mirror images either side of the walk, facing SSE and NNW. Plain substitute: white field with bands of red, orange, violet, blue and green round the curve, white disc near the top, blue text panel at breast height.",
+   "text": "MONCTON / RIVERFRONT PARK",
+   "source": "City of Moncton drone and ground photos, letschatmoncton.ca/riverfront-master-plan (summer, about 2024)",
+   "confidence": "medium",
+   "status": "not there in the leafless photo of 2026, nor at the by-eye places in 2024 (two trees hid part of the spot); not built",
+   "measured_from": "city 2026",
+   "checked": "builder, 23 December 2026"
+  },
+  {
+   "id": "round-plaza",
+   "name": "Round plaza",
+   "pos": {
+    "x": 357,
+    "z": 108.6,
+    "r": 6.1
+   },
+   "what": "Pinkish brick circle #c08a78, with a painted or paved half ring of cream, orange, blue-grey and yellow on its river half (SE), 1.8 m wide. Bollard at (357,102.3).",
+   "source": "GeoNB orthophoto 2020 (0.15 m, Open Government Licence - New Brunswick)",
+   "confidence": "high",
+   "status": "plain brick circle in 2024 and 2026, no painted half ring",
+   "measured_from": "city 2026",
+   "checked": "builder, 23 December 2026"
+  },
+  {
+   "id": "stage",
+   "name": "Red-roofed stage",
+   "pos": {
+    "corners": [
+     [
+      292.8,
+      87.6
+     ],
+     [
+      299.9,
+      87.6
+     ],
+     [
+      299.4,
+      94
+     ],
+     [
+      292,
+      94.7
+     ]
+    ]
+   },
+   "what": "Open shelter 7.5 x 7 m used as the stage, orange-red metal hip roof #b8462f, 5.5 m high, on a low floor, open towards the lawn (E).",
+   "source": "GeoNB orthophoto 2020 (0.15 m, Open Government Licence - New Brunswick); moncton.ca event zones (stage 25 x 25 x 18 ft)",
+   "confidence": "medium"
+  },
+  {
+   "id": "gazebo",
+   "name": "Red hexagon gazebo",
+   "pos": {
+    "x": 313.5,
+    "z": 67.4
+   },
+   "what": "Hexagon roof 4.7 m across, ribbed red metal #b23a35, grey-green posts, 3.6 m high, picnic tables beside it.",
+   "source": "City of Moncton drone and ground photos, letschatmoncton.ca/riverfront-master-plan (summer, about 2024); GeoNB orthophoto 2020 (0.15 m, Open Government Licence - New Brunswick)",
+   "confidence": "high"
+  },
+  {
+   "id": "picnic",
+   "name": "Picnic tables",
+   "pos": {
+    "at": [
+     [
+      310.9,
+      61.6
+     ],
+     [
+      326.4,
+      78.3
+     ],
+     [
+      311.1,
+      98.3
+     ],
+     [
+      376.1,
+      102.5
+     ],
+     [
+      357.6,
+      88.8
+     ]
+    ]
+   },
+   "what": "Pale tables on small square concrete pads in the grass.",
+   "source": "GeoNB orthophoto 2020 (0.15 m, Open Government Licence - New Brunswick)",
+   "confidence": "high",
+   "status": "tables stand elsewhere every year",
+   "measured_from": "city 2026",
+   "checked": "builder, 23 December 2026"
+  },
+  {
+   "id": "park-lawn",
+   "name": "Lawns that stay open",
+   "pos": {
+    "areas": [
+     [
+      [
+       330,
+       40
+      ],
+      [
+       350,
+       33
+      ],
+      [
+       393,
+       68
+      ],
+      [
+       372,
+       82
+      ],
+      [
+       352,
+       86
+      ]
+     ],
+     [
+      [
+       305,
+       60
+      ],
+      [
+       335,
+       98
+      ],
+      [
+       318,
+       112
+      ],
+      [
+       300,
+       100
+      ]
+     ],
+     [
+      [
+       365,
+       100
+      ],
+      [
+       402,
+       82
+      ],
+      [
+       385,
+       108
+      ],
+      [
+       352,
+       140
+      ],
+      [
+       335,
+       125
+      ]
+     ],
+     [
+      [
+       300,
+       152
+      ],
+      [
+       345,
+       150
+      ],
+      [
+       330,
+       175
+      ],
+      [
+       262,
+       215
+      ]
+     ]
+    ]
+   },
+   "what": "Mown grass, slightly dry. Trees only at the edges.",
+   "source": "GeoNB orthophoto 2020 (0.15 m, Open Government Licence - New Brunswick)",
+   "confidence": "high"
+  },
+  {
+   "id": "park-trees",
+   "name": "Trees in Riverfront Park",
+   "pos": {
+    "maples": [
+     [
+      316.7,
+      48.4
+     ],
+     [
+      323.5,
+      44.4
+     ],
+     [
+      339.2,
+      84.9
+     ],
+     [
+      340.3,
+      88.2
+     ],
+     [
+      359.4,
+      94.5
+     ],
+     [
+      368,
+      98.8
+     ],
+     [
+      346.3,
+      102.5
+     ],
+     [
+      344.1,
+      107.5
+     ],
+     [
+      346,
+      115.9
+     ]
+    ],
+    "east_belt": [
+     [
+      349.6,
+      30.8
+     ],
+     [
+      362.6,
+      46.1
+     ],
+     [
+      370.8,
+      52.9
+     ],
+     [
+      382.4,
+      58.2
+     ],
+     [
+      393.8,
+      67.6
+     ]
+    ],
+    "west_belt": [
+     [
+      297.4,
+      78.1
+     ],
+     [
+      300.4,
+      83.6
+     ],
+     [
+      298,
+      98.1
+     ],
+     [
+      307.8,
+      110
+     ],
+     [
+      320.6,
+      113.8
+     ]
+    ],
+    "spruces": [
+     [
+      280,
+      152.3
+     ],
+     [
+      271.4,
+      165.4
+     ],
+     [
+      264.5,
+      172.8
+     ],
+     [
+      256.9,
+      180.9
+     ],
+     [
+      243.1,
+      202.3
+     ]
+    ]
+   },
+   "what": "Round maples 7-9 m; belts dense and mixed 8-12 m; spruces 9-13 m in mulch with shrubs at the foot.",
+   "source": "GeoNB orthophoto 2020 (0.15 m, Open Government Licence - New Brunswick); Wikimedia Commons",
+   "confidence": "high"
+  },
+  {
+   "id": "irish",
+   "name": "Irish Families Memorial",
+   "pos": {
+    "x": 329.8,
+    "z": 134.9,
+    "r": 4.7,
+    "path_from": [
+     323.5,
+     128
+    ]
+   },
+   "what": "Round pale gravel or paver circle. In the middle a light grey granite Celtic cross, 3.6 m with its base (sources say 3 m and 12 ft), knotwork. Four upright grey granite slabs about 1.7 m around it, four lower tablets, two stone benches (slab on two blocks).",
+   "source": "historicplaces.ca 6045; newirelandnb.ca; Wikimedia Commons 2013 photo (far view); GeoNB orthophoto 2020 (0.15 m, Open Government Licence - New Brunswick)",
+   "confidence": "medium"
+  },
+  {
+   "id": "honour-circles",
+   "name": "Honour Garden circles",
+   "pos": {
+    "large": {
+     "x": 193.5,
+     "z": 308.6,
+     "r": 8.5
+    },
+    "small": {
+     "x": 184.4,
+     "z": 311.3,
+     "r": 5.7
+    }
+   },
+   "what": "Two overlapping circles: broad smooth cream concrete ring #dcc3a0 1.6 m wide, inside it fine pale grey gravel #c4c3c0. The small one lies on top. Curved backless black benches: two at the N of the large ring (191.1,303.1) (193.6,302.6), four in an arc at the E (198.1,305.4)-(198.8,310.4), two at the S (191.4,313.8) (193.6,314). Arc hedge of tall feather grass, wheat-gold #c9a95a, 1.3 m, along (204,302.6) (205.4,308.5) (203.3,315.1) (198.6,319.1) (191.9,320.4) (186.2,318). Black lamps with bell head 4 m at (182.9,302.3) (176.9,311.8) (187.5,315.3).",
+   "source": "City of Moncton drone and ground photos, letschatmoncton.ca/riverfront-master-plan (summer, about 2024); mynewbrunswick.ca RCMP Monument gallery; GeoNB orthophoto 2020 (0.15 m, Open Government Licence - New Brunswick)",
+   "confidence": "high"
+  },
+  {
+   "id": "honour-figures",
+   "name": "Three bronze figures, Morgan MacDonald, 2016",
+   "pos": {
+    "plinth": {
+     "x": 184.9,
+     "z": 311.8,
+     "r": 2.6
+    },
+    "figures": [
+     [
+      183.8,
+      311.9
+     ],
+     [
+      185.2,
+      310.5
+     ],
+     [
+      185.5,
+      312.4
+     ]
+    ]
+   },
+   "what": "Low cream concrete disc 0.2 m high. Three life-size standing men in dark brown bronze #4a3a30 on irregular bronze bases 1.1 m wide, backs to each other, looking outward: one towards W in a vest, bare head bowed, cap in hand, half a step forward; one towards N-NE in a tunic, riding breeches, high boots and broad flat-brimmed hat; one towards SE in short sleeves with belt pouches. Flat black-bronze maple leaves about 0.6 m lie all round the edge of the disc, about 12. Keep them general figures: no faces, no names on them; the owner's city treats this as a place of mourning, so no stalls, music or gags here.",
+   "source": "mynewbrunswick.ca RCMP Monument gallery; City of Moncton drone and ground photos, letschatmoncton.ca/riverfront-master-plan (summer, about 2024); CBC 2016 (circle, facing outward)",
+   "confidence": "high"
+  },
+  {
+   "id": "honour-walk",
+   "name": "Honour walk",
+   "pos": {
+    "line": [
+     [
+      198.6,
+      300.8
+     ],
+     [
+      208.5,
+      287.7
+     ],
+     [
+      218.4,
+      272.9
+     ],
+     [
+      226.5,
+      262.7
+     ]
+    ],
+    "width_m": 5.1
+   },
+   "what": "Pale grey concrete pavers #b9b6b0 in fields split by white bands every 8 m, in three of them slanting dark stripes at (208,289.8) (214.5,280.7) (224.4,267.2). A row of small dark backless benches along its NW edge from (206.9,285.6) to (216.7,273.3).",
+   "source": "City of Moncton drone and ground photos, letschatmoncton.ca/riverfront-master-plan (summer, about 2024); GeoNB orthophoto 2020 (0.15 m, Open Government Licence - New Brunswick)",
+   "confidence": "high"
+  },
+  {
+   "id": "honour-garden",
+   "name": "Flower teardrop",
+   "pos": {
+    "x": 235.3,
+    "z": 249.5,
+    "outline": [
+     [
+      226.2,
+      245.1
+     ],
+     [
+      234.6,
+      241.6
+     ],
+     [
+      242.8,
+      247.2
+     ],
+     [
+      245.1,
+      255.5
+     ],
+     [
+      241.7,
+      258.8
+     ],
+     [
+      233.5,
+      255.3
+     ]
+    ],
+    "outer_arc": [
+     [
+      227,
+      244.4
+     ],
+     [
+      234.5,
+      241
+     ],
+     [
+      243.2,
+      248
+     ],
+     [
+      244.3,
+      253.5
+     ],
+     [
+      243,
+      258.2
+     ]
+    ],
+    "round_bed": [
+     232.8,
+     252.3,
+     2.3
+    ],
+    "stone": [
+     231.9,
+     251
+    ],
+    "upright_slabs": [
+     [
+      227.2,
+      253.9
+     ],
+     [
+      233.3,
+      258.4
+     ]
+    ]
+   },
+   "what": "Beds in curved rows, yellow, orange, white and violet, grass between; tan stone pillar about 2.5 m near the middle; gold feather grass along the NW side; juniper and heather beds between the walk and the trail.",
+   "source": "City of Moncton drone and ground photos, letschatmoncton.ca/riverfront-master-plan (summer, about 2024); GeoNB orthophoto 2020 (0.15 m, Open Government Licence - New Brunswick)",
+   "confidence": "high",
+   "status": "kerbed beds in curved rows on dark asphalt",
+   "measured_from": "city 2026",
+   "checked": "builder, 23 December 2026"
+  },
+  {
+   "id": "honour-paths",
+   "name": "Small paths",
+   "pos": {
+    "loop": [
+     [
+      203.4,
+      290.5
+     ],
+     [
+      193.4,
+      293.2
+     ],
+     [
+      184.9,
+      298
+     ],
+     [
+      180.3,
+      302.1
+     ],
+     [
+      178,
+      308.7
+     ]
+    ],
+    "links": [
+     [
+      228.2,
+      269.3
+     ],
+     [
+      214.3,
+      293.2
+     ]
+    ]
+   },
+   "what": "Dark asphalt 2-2.5 m.",
+   "source": "GeoNB orthophoto 2020 (0.15 m, Open Government Licence - New Brunswick)",
+   "confidence": "high"
+  },
+  {
+   "id": "honour-trees",
+   "name": "Trees round the garden",
+   "pos": {
+    "spruces": [
+     [
+      180.3,
+      291.2
+     ],
+     [
+      176.6,
+      296.6
+     ],
+     [
+      172.9,
+      302.7
+     ],
+     [
+      211.1,
+      271.3
+     ]
+    ],
+    "young": [
+     [
+      184.8,
+      285.9
+     ],
+     [
+      195,
+      267
+     ],
+     [
+      190.9,
+      271.5
+     ],
+     [
+      205.4,
+      278.4
+     ],
+     [
+      199.5,
+      286.7
+     ],
+     [
+      193.8,
+      294.9
+     ],
+     [
+      215.3,
+      290.2
+     ],
+     [
+      175.8,
+      317.4
+     ],
+     [
+      161.9,
+      320
+     ]
+    ]
+   },
+   "what": "Spruces 7-9 m; young deciduous trees 4-6 m in dark mulch rings, watering bags on some.",
+   "source": "City of Moncton drone and ground photos, letschatmoncton.ca/riverfront-master-plan (summer, about 2024); GeoNB orthophoto 2020 (0.15 m, Open Government Licence - New Brunswick)",
+   "confidence": "high"
+  },
+  {
+   "id": "banner-poles",
+   "name": "Four slim coloured banner poles",
+   "pos": {
+    "at": [
+     [
+      211.9,
+      228.8
+     ],
+     [
+      207.5,
+      234.1
+     ],
+     [
+      214.2,
+      230.8
+     ],
+     [
+      209.8,
+      236.1
+     ],
+     [
+      205.3,
+      232.1
+     ],
+     [
+      209.6,
+      226.9
+     ]
+    ]
+   },
+   "what": "Six thin poles 5 m with narrow banners: two red, two green, two blue",
+   "source": "City of Moncton drone and ground photos, letschatmoncton.ca/riverfront-master-plan (summer, about 2024)",
+   "confidence": "medium",
+   "count": 6,
+   "measured_from": "city park data",
+   "checked": "builder, 23 December 2026"
+  },
+  {
+   "id": "skatepark",
+   "name": "Skate park",
+   "pos": {
+    "outline": [
+     [
+      151.6,
+      364.6
+     ],
+     [
+      157.5,
+      363.9
+     ],
+     [
+      164.9,
+      367.4
+     ],
+     [
+      178.2,
+      370.2
+     ],
+     [
+      173.7,
+      383.4
+     ],
+     [
+      165.4,
+      382.4
+     ],
+     [
+      161,
+      393.1
+     ],
+     [
+      157.5,
+      401.4
+     ],
+     [
+      159.7,
+      413.1
+     ],
+     [
+      156.9,
+      426.4
+     ],
+     [
+      147.6,
+      432.9
+     ],
+     [
+      137.7,
+      431
+     ],
+     [
+      129.5,
+      422.5
+     ],
+     [
+      127.2,
+      413.2
+     ],
+     [
+      134.8,
+      407.6
+     ],
+     [
+      141.6,
+      403.5
+     ],
+     [
+      144,
+      386.1
+     ],
+     [
+      150.6,
+      371.2
+     ]
+    ],
+    "pyramids": [
+     [
+      147.9,
+      405.7
+     ],
+     [
+      138,
+      417
+     ]
+    ],
+    "south_banks": [
+     144.4,
+     427.8
+    ],
+    "rail": [
+     147.9,
+     417.5
+    ],
+    "masts": [
+     [
+      158.5,
+      397
+     ],
+     [
+      165.9,
+      381.8
+     ]
+    ]
+   },
+   "what": "Smooth tan concrete #cdb194. Flat floor with two hipped pyramids 0.9 m high and 4-5 m wide with dark coping, two long low ledges 0.45 m with blue-grey painted top, long banks 1.1 m along the river side and the S end, upper deck behind them with a wall seat. Everything painted over with big coloured lettering; plain substitute: soft-edged shapes in white, orange, turquoise, violet, red, yellow, no readable words. Two dark brown floodlight masts 11 m with three and two square lamps, one near (157,398), one near (161,384).",
+   "source": "City of Moncton drone and ground photos, letschatmoncton.ca/riverfront-master-plan (summer, about 2024); GeoNB orthophoto 2020 (0.15 m, Open Government Licence - New Brunswick)",
+   "confidence": "high",
+   "measured_from": "city 2026",
+   "checked": "builder, 23 December 2026"
+  },
+  {
+   "id": "skate-shelter",
+   "name": "Shelter at the skate park",
+   "pos": {
+    "corners": [
+     [
+      136,
+      392.6
+     ],
+     [
+      141.5,
+      392.7
+     ],
+     [
+      141.3,
+      400.2
+     ],
+     [
+      135,
+      399.2
+     ]
+    ]
+   },
+   "what": "Red ribbed metal hip roof #b52a33, heavy dark timber posts on pale footings, 3.8 m high, black benches inside, bushes and yellow flowers in front.",
+   "source": "City of Moncton drone and ground photos, letschatmoncton.ca/riverfront-master-plan (summer, about 2024); GeoNB orthophoto 2020 (0.15 m, Open Government Licence - New Brunswick)",
+   "confidence": "high"
+  },
+  {
+   "id": "skate-trees",
+   "name": "Trees at the skate park",
+   "pos": {
+    "spruces": [
+     [
+      169.8,
+      386
+     ],
+     [
+      174.2,
+      389.4
+     ],
+     [
+      178.4,
+      393.6
+     ]
+    ],
+    "maple": [
+     181.6,
+     374
+    ]
+   },
+   "what": "Three tall spruces 14-15 m close together between skate park and trail, one full maple 13 m beside them.",
+   "source": "City of Moncton drone and ground photos, letschatmoncton.ca/riverfront-master-plan (summer, about 2024); GeoNB orthophoto 2020 (0.15 m, Open Government Licence - New Brunswick)",
+   "confidence": "medium",
+   "measured_from": "city 2026",
+   "checked": "builder, 23 December 2026"
+  },
+  {
+   "id": "softball",
+   "name": "Hal Betts softball complex",
+   "pos": {
+    "home_plates": [
+     [
+      -120.3,
+      610.3
+     ],
+     [
+      -211.2,
+      708
+     ]
+    ],
+    "light_poles": [
+     [
+      -140.9,
+      615.7
+     ],
+     [
+      -104.6,
+      609.3
+     ],
+     [
+      -70.8,
+      634.2
+     ],
+     [
+      -64.4,
+      697.2
+     ],
+     [
+      -232.1,
+      712.5
+     ],
+     [
+      -162,
+      731.2
+     ],
+     [
+      -155.9,
+      794.7
+     ],
+     [
+      -240.5,
+      809.1
+     ],
+     [
+      -196.1,
+      705.8
+     ]
+    ]
+   },
+   "what": "Seen from the trail as mown outfields with a red-brown warning track inside a mesh fence 1.8 m with bright yellow cap, tan infields at the far corner, sky-blue flat dugout roofs, dark blue scoreboards on posts at the outfield fence, small red-roofed huts, galvanised light masts 18-20 m with a bar of six lamps. A gravel ring path runs round each field.",
+   "source": "City of Moncton drone and ground photos, letschatmoncton.ca/riverfront-master-plan (summer, about 2024); GeoNB orthophoto 2020 (0.15 m, Open Government Licence - New Brunswick)",
+   "confidence": "high"
+  },
+  {
+   "id": "trail-benches-west",
+   "name": "Benches along the gravel trail",
+   "pos": {
+    "at": [
+     [
+      113.8,
+      501.1
+     ],
+     [
+      145.9,
+      538.4
+     ],
+     [
+      -37,
+      688.1
+     ],
+     [
+      30,
+      675.6
+     ],
+     [
+      -26.6,
+      765.7
+     ],
+     [
+      -91.7,
+      809
+     ],
+     [
+      -136.7,
+      824.1
+     ],
+     [
+      -172,
+      889.9
+     ],
+     [
+      -236.5,
+      926.2
+     ],
+     [
+      -467.3,
+      1144.2
+     ],
+     [
+      -415.9,
+      1111.5
+     ]
+    ]
+   },
+   "what": "Pale seats on small pads, read from the air only.",
+   "source": "GeoNB orthophoto 2020 (0.15 m, Open Government Licence - New Brunswick)",
+   "confidence": "medium"
+  },
+  {
+   "id": "brook-bridge",
+   "name": "Little timber bridge",
+   "pos": {
+    "from": [
+     -494.5,
+     1167
+    ],
+    "to": [
+     -504.6,
+     1173
+    ]
+   },
+   "what": "12 m, planks, dark brown timber rails 1.1 m, over a dark reedy brook.",
+   "source": "GeoNB orthophoto 2020 (0.15 m, Open Government Licence - New Brunswick); hikingnb.ca Riverfront Trail album (about 2010, early spring)",
+   "confidence": "high"
+  },
+  {
+   "id": "stone-seats",
+   "name": "White stone blocks",
+   "pos": {
+    "at": [
+     [
+      -529.3,
+      1204.4
+     ],
+     [
+      -523.4,
+      1216.7
+     ],
+     [
+      -546.9,
+      1249.2
+     ],
+     [
+      -573.5,
+      1167.6
+     ]
+    ]
+   },
+   "what": "Rough pale limestone blocks about 2 x 0.8 x 0.6 m as seats along the loop path (map way 107905940).",
+   "source": "hikingnb.ca Riverfront Trail album (about 2010, early spring); GeoNB orthophoto 2020 (0.15 m, Open Government Licence - New Brunswick)",
+   "confidence": "high"
+  },
+  {
+   "id": "bridge-ramp",
+   "name": "Ramp to Gunningsville Bridge",
+   "pos": {
+    "line": [
+     [
+      -580,
+      1197.5
+     ],
+     [
+      -594.5,
+      1178.8
+     ],
+     [
+      -604.3,
+      1166.9
+     ],
+     [
+      -611,
+      1168.4
+     ]
+    ]
+   },
+   "what": "Stamped tan concrete #c9bba4 with a brick-coloured border, 4 m, rising about 3 m to the bridge pavement. At the top a curved landing with a black ornamental iron fence 1.1 m (square posts with ball tops, scrolls under the top rail) and a long black iron bench with a row of rings in its back: the classic view over the marsh to the round white telephone tower and Assomption Place.",
+   "source": "hikingnb.ca Riverfront Trail album (about 2010, early spring); GeoNB orthophoto 2020 (0.15 m, Open Government Licence - New Brunswick)",
+   "confidence": "high"
+  },
+  {
+   "id": "scroll-lamp",
+   "name": "Black scroll lamp",
+   "pos": {
+    "by_eye": [
+     -622,
+     1254
+    ]
+   },
+   "what": "Black fluted post 5 m with a three-pronged top, one lantern hanging from a scroll arm, beside the gravel path west of the road bridge. More of the same on the bridge.",
+   "placed": "by eye",
+   "source": "hikingnb.ca Riverfront Trail album (about 2010, early spring)",
+   "confidence": "medium"
+  },
+  {
+   "id": "truss",
+   "name": "Rust-brown truss footbridge",
+   "pos": {
+    "from": [
+     -708.3,
+     1256.3
+    ],
+    "to": [
+     -754.9,
+     1294.4
+    ]
+   },
+   "what": "Single prefabricated bridge 60 m over the tidal creek below Jonathan Creek, weathering steel #5e3226. Bowed: deck middle about 1.8 m above its ends, top chord curved too, 2.5 m above the deck in the middle and falling at the ends. Square tubes, V-shaped web members, handrail with five thin rails up to 1.2 m. Plank floor 2.7 m. Two pale steel bents under it at about one quarter and three quarters. Approaches with grey timber rails, boulders at both ends.",
+   "osm_way": 107905931,
+   "source": "City of Moncton drone and ground photos, letschatmoncton.ca/riverfront-master-plan (summer, about 2024); hikingnb.ca Riverfront Trail album (about 2010, early spring); GeoNB orthophoto 2020 (0.15 m, Open Government Licence - New Brunswick)",
+   "confidence": "high"
+  },
+  {
+   "id": "boardwalk",
+   "name": "Marsh boardwalk",
+   "pos": {
+    "length_m": 270
+   },
+   "what": "Grey planks 3 m wide on posts, 0.8-1.2 m above the grass. Rails of square posts every 2.4 m with a flat cap board and one middle board, slanting struts outside every second post on both sides. Lookout bay on the north side at (-888,1265.5), 5 x 3 m, with a plank bench facing back along the curve.",
+   "osm_ways": [
+    98571939,
+    98571941
+   ],
+   "source": "City of Moncton drone and ground photos, letschatmoncton.ca/riverfront-master-plan (summer, about 2024); hikingnb.ca Riverfront Trail album (about 2010, early spring); GeoNB orthophoto 2020 (0.15 m, Open Government Licence - New Brunswick)",
+   "confidence": "high"
+  },
+  {
+   "id": "dieppe-pavilion",
+   "name": "Red folded-roof pavilion",
+   "pos": {
+    "x": 1276.3,
+    "z": -558.3
+   },
+   "what": "About 5 m across, folded star-like roof of ribbed dark red metal #9b1f33 with black ribs and a black spike, 4.3 m high plus spike 0.9 m; round pale concrete pillars with black collars; two big flat grey concrete panels 2.6 x 2 m between them; concrete floor; flower beds with orange and white perennials, young trees.",
+   "osm": 1304713099,
+   "source": "Wikimedia Commons Riverfront Trail Greater Moncton.jpg (early 2000s); GeoNB orthophoto 2020 (0.15 m, Open Government Licence - New Brunswick)",
+   "confidence": "medium"
+  },
+  {
+   "id": "dieppe-lookout",
+   "name": "Small deck opposite",
+   "pos": {
+    "corners": [
+     [
+      1295,
+      -537.9
+     ],
+     [
+      1304.2,
+      -537.7
+     ],
+     [
+      1304.1,
+      -530.7
+     ],
+     [
+      1294.8,
+      -530.9
+     ]
+    ]
+   },
+   "what": "Square platform 9 x 7 m at the marsh edge south of the trail; rail not visible from the air. Memorial stone in an arc bed at (1257.3,-563.8); bench (1259.6,-546.2).",
+   "source": "GeoNB orthophoto 2020 (0.15 m, Open Government Licence - New Brunswick)",
+   "confidence": "medium"
+  },
+  {
+   "id": "km-posts",
+   "name": "Kilometre posts",
+   "pos": {
+    "rule": "one every km on the Dieppe side, right-hand edge; km 8 confirmed but not its place"
+   },
+   "what": "Black square post 1.5 m; on one side a bright green plate #7cbf3f 0.5 x 0.45 m with white 'km' and a big number, black strip below; on the other a narrow black plate with a red, yellow and blue stripe.",
+   "text": "km 8 / sentier RIVERAIN - RIVERFRONT trail",
+   "source": "hikingnb.ca Dieppe Riverfront (2021)",
+   "confidence": "medium"
+  }
+ ],
+ "railings": {
+  "wharf": "covered bridge to Bore Park deck: square timber posts 0.2 m, 1.15 m high, every 2 m, weathered grey #8f8a7e, with a saw cut ring near the top; three (deck) or four galvanised pipes 45 mm between them; heavy timber kerb beam 0.3 m at the foot; wire mesh infill in some bays",
+  "fence": "Bore Park to the wharf and at the ends of the deck: same posts, two flat boards instead of pipes",
+  "terrace": "pale blue-grey steel, 1.1 m, on top of the flank walls",
+  "outfall": "plain galvanised two-rail at (249,270)"
+ },
+ "lamps": {
+  "wharf": "blue-grey steel #5f7784, 6 m round post with thicker 1.2 m foot and white collar, two flat parallel arms and a quarter-circle brace, hanging caged lantern with a wide disc shade. Boardwalk, wharf, Bore Park, trail beside the wharf.",
+  "honour": "black, 4 m, bell head",
+  "bridge": "black scroll lantern"
+ },
+ "boards": "Trail map boards: two round-capped black posts 2.1 m, black head strip with white words, pale map panel, row of round white symbols below. Seen at Treitz Haus (about (556,-163), by eye) and at the covered bridge. Text: RIVERFRONT park / parc RIVERAIN",
+ "river": {
+  "name": "Petitcodiac River",
+  "tide_to_show": "about two thirds in, as on the 2024 photos: water reaches the foot of the stone slopes in town, mud banks still show at the marsh side and in the creeks",
+  "water_col": {
+   "sunny": "#b5703f",
+   "aerial": "#a98a76",
+   "shade_or_low_sun": "#b7988f"
+  },
+  "look": "opaque, no see-through at all, small ripples, long smooth streaks in the current, pale sky sheen at flat angles; never blue",
+  "level": "about 3 m below the Bore Park deck, 3.5-4 m below the trail in town, 1-1.5 m below the marsh turf",
+  "mud": {
+   "col": "#8d5a42",
+   "wet": "#a67c66",
+   "look": "smooth steep banks cut by branching gullies every 5-15 m, glossy, scalloped upper edge under the turf"
+  },
+  "width_m": {
+   "wharf": 215,
+   "bore_park": "190-280 (bend)",
+   "riverfront_park": 185,
+   "gunningsville": 134
+  },
+  "west_edge": [
+   [
+    956,
+    -437
+   ],
+   [
+    924,
+    -420.5
+   ],
+   [
+    902,
+    -409
+   ],
+   [
+    882,
+    -398
+   ],
+   [
+    857,
+    -389
+   ],
+   [
+    833,
+    -376
+   ],
+   [
+    814,
+    -362
+   ],
+   [
+    794,
+    -347
+   ],
+   [
+    780,
+    -328
+   ],
+   [
+    767,
+    -323
+   ],
+   [
+    752,
+    -307
+   ],
+   [
+    730,
+    -302
+   ],
+   [
+    708,
+    -293
+   ],
+   [
+    688,
+    -277
+   ],
+   [
+    667,
+    -259
+   ],
+   [
+    643.6,
+    -238
+   ],
+   [
+    601,
+    -181
+   ],
+   [
+    589,
+    -153
+   ],
+   [
+    565,
+    -120
+   ],
+   [
+    553,
+    -98.5
+   ],
+   [
+    545.7,
+    -75
+   ],
+   [
+    539,
+    -65
+   ],
+   [
+    519,
+    -42
+   ],
+   [
+    500,
+    -23
+   ],
+   [
+    484.5,
+    2
+   ],
+   [
+    472,
+    28
+   ],
+   [
+    454,
+    55
+   ],
+   [
+    435,
+    83
+   ],
+   [
+    421,
+    106
+   ],
+   [
+    407,
+    134
+   ],
+   [
+    396,
+    161
+   ],
+   [
+    383,
+    194
+   ],
+   [
+    374,
+    220
+   ],
+   [
+    362,
+    255
+   ],
+   [
+    351,
+    313
+   ]
+  ],
+  "gunningsville_edges": {
+   "north": [
+    [
+     48,
+     972
+    ],
+    [
+     -113,
+     1094
+    ],
+    [
+     -257,
+     1207.5
+    ],
+    [
+     -411,
+     1379
+    ],
+    [
+     -479,
+     1436
+    ],
+    [
+     -598,
+     1525
+    ]
+   ],
+   "south": [
+    [
+     43,
+     1181
+    ],
+    [
+     -134.5,
+     1310
+    ],
+    [
+     -245,
+     1399
+    ],
+    [
+     -364,
+     1505
+    ],
+    [
+     -407,
+     1571
+    ]
+   ]
+  },
+  "opposite_turf_edge": [
+   [
+    1149,
+    -311
+   ],
+   [
+    946,
+    -207
+   ],
+   [
+    777,
+    -94
+   ],
+   [
+    679,
+    -4
+   ],
+   [
+    615,
+    94
+   ],
+   [
+    594,
+    260
+   ]
+  ],
+  "halls_creek": "35-45 m wide at the covered bridge at this tide",
+  "jonathan_creek": {
+   "water": [
+    [
+     -783.6,
+     1193
+    ],
+    [
+     -762.7,
+     1230
+    ],
+    [
+     -740,
+     1257
+    ],
+    [
+     -737,
+     1272
+    ],
+    [
+     -715.7,
+     1293
+    ],
+    [
+     -689.4,
+     1308.4
+    ],
+    [
+     -678,
+     1324.4
+    ]
+   ],
+   "banks_w": [
+    [
+     -817,
+     1207
+    ],
+    [
+     -793,
+     1243
+    ],
+    [
+     -768.6,
+     1271.6
+    ],
+    [
+     -749,
+     1294
+    ],
+    [
+     -726,
+     1322.6
+    ]
+   ],
+   "banks_e": [
+    [
+     -763.6,
+     1193
+    ],
+    [
+     -739,
+     1230.6
+    ],
+    [
+     -718,
+     1256
+    ],
+    [
+     -695,
+     1278
+    ],
+    [
+     -669,
+     1299
+    ],
+    [
+     -656,
+     1324
+    ]
+   ],
+   "look": "4-5 m deep gully, 45 m wide between the turf edges, 8-15 m of water in it, the most dramatic mud on the trail"
+  },
+  "banks": {
+   "town": "x 390-780: loose broken stone 0.3-1.2 m, red-brown and grey #8b6a58 / #9a918a, 5-12 m deep, weeds and yellow flowers (tansy, goldenrod) in the upper third, no wall or sheet piling anywhere",
+   "marsh": "turf edge, then mud"
+  }
+ },
+ "marsh": {
+  "where": "river side of the trail from x 340 west to the causeway, both shores; Dieppe from x 1100 east",
+  "cols": {
+   "salt_grass": "#6d9a3c",
+   "lush": "#4f8038",
+   "reeds": "#8ca07c",
+   "dark_wet": "#3c5a34"
+  },
+  "look": "flat, knee to waist high, combed into swirls, big patches of different green; stands of grey-green reeds 2 m; hardly a tree. Trees only on the higher edge beside the trail.",
+  "town_edge": [
+   [
+    380,
+    132
+   ],
+   [
+    369,
+    160
+   ],
+   [
+    355,
+    193
+   ],
+   [
+    339,
+    224
+   ],
+   [
+    332,
+    254
+   ],
+   [
+    324,
+    267
+   ],
+   [
+    306,
+    323
+   ],
+   [
+    293,
+    348
+   ],
+   [
+    282,
+    387
+   ],
+   [
+    273,
+    431
+   ],
+   [
+    269,
+    444
+   ]
+  ],
+  "path_across": "worn earth track from the outfall (252,290) over (275,314) to (296,327); skip it for riding"
+ },
+ "buildings": [
+  {
+   "osm": 297830218,
+   "x": 545,
+   "z": -172,
+   "name": "Treitz Haus",
+   "address": "10 Bendview Court",
+   "storeys": 2,
+   "type": "museum house, visitor centre in summer",
+   "front": "SE (150 deg), long side, towards the river; the trail passes 8 m in front",
+   "height_m": 8.5,
+   "wall_height_m": 5.4,
+   "size_m": [
+    16,
+    8.5
+   ],
+   "massing": "plain long box with a medium gable roof, ridge along the long side; stands on a small grass rise about 1 m above the trail, fieldstone foundation",
+   "cladding": {
+    "front": {
+     "mat": "wide horizontal clapboard, weathered",
+     "col": "#c9c4bd"
+    },
+    "NE_gable": {
+     "mat": "cedar shingles, same washed-out white-grey",
+     "col": "#c6c0b8"
+    },
+    "trim": {
+     "mat": "flat wood boards",
+     "col": "#bdb7ae"
+    }
+   },
+   "roof": {
+    "form": "gable about 35 deg, hardly any overhang",
+    "col": "#6b6257",
+    "note": "wood roof per the heritage register, colour not seen"
+   },
+   "chimneys": "three plain red-brown brick chimneys on the ridge",
+   "windows": "white many-paned sash windows (about 9 over 6 downstairs, 6 over 6 upstairs), narrow and tall, 1 x 1.7 m; five to six across the upper front, lower ones in line with them; the NE gable has one window per floor, right of its middle",
+   "entrances": "two brick-red #a63a2a doors on the front with a row of small panes above, at about 0.35 and 0.65 of the front; each with a small grey timber landing, three or four steps and a simple rail",
+   "signs": [
+    {
+     "text": "RIVERFRONT park / parc RIVERAIN",
+     "where": "map board in front of the NE corner",
+     "col": "#ffffff on #2a2a2c"
+    }
+   ],
+   "features": [
+    "pink and white shrub roses, lavender and tall shrubs at the NE corner",
+    "young oak 8 m in front of the SW half"
+   ],
+   "recognise": [
+    "two red doors",
+    "pale grey, long and plain, no porch",
+    "three chimneys"
+   ],
+   "note": "Moncton's oldest building (about 1769). Modelled nowhere yet; the task note placing it on Mountain Road is wrong.",
+   "source": "City of Moncton drone and ground photos, letschatmoncton.ca/riverfront-master-plan (summer, about 2024); historicplaces.ca 4868",
+   "imagery_date": "2024",
+   "confidence": "high (SW gable and back not seen)"
+  },
+  {
+   "osm": null,
+   "x": 776.3,
+   "z": -344.4,
+   "name": "wharf hut",
+   "missing_on_map": true,
+   "corners": [
+    [
+     772.1,
+     -345.7
+    ],
+    [
+     776.7,
+     -348.9
+    ],
+    [
+     780.4,
+     -343.4
+    ],
+    [
+     775.7,
+     -339.8
+    ]
+   ],
+   "storeys": 1,
+   "height_m": 6.5,
+   "massing": "small square building 5.6 x 6.6 m on steel and timber posts, half over the bank, floor level with the wharf",
+   "cladding": {
+    "main": {
+     "mat": "horizontal siding",
+     "col": "#7f8a8c"
+    },
+    "trim": {
+     "col": "#e8e6e0"
+    }
+   },
+   "roof": {
+    "form": "steep hip or crossed gable with a small white cupola",
+    "col": "#df5a30"
+   },
+   "windows": "two white-framed windows towards the river",
+   "source": "City of Moncton drone and ground photos, letschatmoncton.ca/riverfront-master-plan (summer, about 2024) (from the west, at a distance); GeoNB orthophoto 2020 (0.15 m, Open Government Licence - New Brunswick)",
+   "confidence": "medium"
+  }
+ ],
+ "seen_from_trail": "Already surveyed elsewhere: Chateau Moncton 97338330 (landmark), Rodd 97912549, shops 126010090/091/093 (main), 321476683-686, 167711311, 321476903 (assomption, downtown-side). From the river side 80 Assomption is a flat dark roof, 70 has a thin blue roof edge, 60 a long low white metal roof, 54 a flat-roofed block with a terrace to the trail.",
+ "map_differences": [
+  "way 1024615532 and 167712531 (435,21)-(724,-335): tagged gravel, really asphalt; at (571..620,-179..-233) it is red brick",
+  "way 167712528 boardwalk (733,-334)-(1042,-503): width 1.5 -> 6 m, wharf terrace 12-18 m; it is not a bridge but a deck on the bank",
+  "ways 98571140, 108696405, 108696416 (-573,1204)-(-407,1110): tagged paving stones, really crushed stone; only the footbridge (-494,1167)-(-505,1173) is timber",
+  "way 167712530 (241,265)-(251,210): tagged gravel, really asphalt",
+  "ways 573743211, 573743216 honour walk: 1.8 -> 5.1 m, concrete pavers; circles, benches, hedge and beds missing",
+  "way 35942424 garden walk: 1.8 -> 2.9 m, brick; beds, hedges, fins, round plaza missing",
+  "way 97338769: plain bridge in the game, needs its red roof, blue trusses and yellow rails",
+  "way 107905931: needs the bowed rust-brown truss between (-708,1256) and (-755,1294)",
+  "concrete crescent (436,28)-(415,68) lies 7-10 m outside way 531869567",
+  "Bore Park paths 665074788, 665074695, 297830224 are 4-5 m off; steps, plaza, deck, terrace walls missing",
+  "river polygon 1564184 against the aerial (2020, fairly high water): agrees within 10 m from Bore Park to x 480; west of that the map's water comes too far in towards the Moncton lawns, by 20 m at (435,83), 50 m at (396,161) and 80 m at (362,255), where there is really mud flat and marsh; on the Riverview side below Gunningsville Bridge by 35-55 m, while the north bank there lies 25-40 m outside it",
+  "missing: wharf hut, stage, gazebo, skate shelter, both pergolas, steel frames, sails, statues, cairn",
+  "point 850418304 (568.6,-181.4) 'observation tower' does not exist there: it is the steel frame at (666.7,-279.2)",
+  "point 3017359860 Salter statue: move from (582.8,-224.7) to (576.4,-221.1); shelter 3017359381 matches",
+  "point 5509521384 RCMP memorial matches (184.9,311.8)",
+  "point 850418208 (355,26) 'storage tank': none seen",
+  "the V of flags mentioned in the task was not found in any picture; the four flags at Settlers Landing stand in a straight row",
+  "area 1576177696 'Gateway towers' (-114..118, 458..630): building site by the map (November 2026), just N of the trail, not across it; look unknown",
+  "wood landcover must be kept off the listed lawns and the marsh"
+ ],
+ "dated_changes": [
+  "Trail closed between Downing and Steadman streets from 21 August 2026 for a collapsed storm outfall (moncton.ca). Keep it open in the game.",
+  "Causeway replaced by a 240 m, four-lane bridge with a 3 m walkway and two lookouts, opened September 2021 (globalnews.ca, renewcanada.net).",
+  "Riverfront Master Plan (November 2025) is a long-term plan; nothing of it was found as built. No splash pad was found."
+ ],
+ "life": [
+  "walkers, joggers with dogs, cyclists on the asphalt all along",
+  "people sitting on the Bore Park steps, a small crowd at the rail when the bore comes",
+  "skaters, scooters and small bikes at the skate park",
+  "lunch on picnic tables near the gazebo",
+  "softball in the evening",
+  "Canada geese on the Dieppe gravel and the lawns, ducks in the ditch, gulls on the mud",
+  "no boats"
+ ],
+ "views": [
+  {
+   "name": "River bend from the south terrace",
+   "x": 568,
+   "z": -192,
+   "yaw": 42,
+   "see": "brick strip, curved deck, wharf, Chateau"
+  },
+  {
+   "name": "Steps and sails from the deck",
+   "x": 606,
+   "z": -207,
+   "yaw": 305,
+   "see": "steps, sails, big trees"
+  },
+  {
+   "name": "Salter statue",
+   "x": 588,
+   "z": -214,
+   "yaw": 302,
+   "see": "granite wedge, man, three sails"
+  },
+  {
+   "name": "Steel frame",
+   "x": 692,
+   "z": -311,
+   "yaw": 223,
+   "see": "asphalt, board fence, frame"
+  },
+  {
+   "name": "Trail to the wharf",
+   "x": 676,
+   "z": -296,
+   "yaw": 58,
+   "see": "frame right, teal roofs, hut, Chateau"
+  },
+  {
+   "name": "Wharf lamps",
+   "x": 784,
+   "z": -350,
+   "yaw": 50,
+   "see": "pergola with panels, row of lamps, rail, Chateau"
+  },
+  {
+   "name": "Covered bridge front",
+   "x": 1030,
+   "z": -498,
+   "yaw": 70,
+   "see": "yellow bow, red roof, creek"
+  },
+  {
+   "name": "Settlers cairn",
+   "x": 1036,
+   "z": -503,
+   "yaw": 358,
+   "see": "cairn, flags, spruces"
+  },
+  {
+   "name": "Garden walk to the street",
+   "x": 352,
+   "z": 99,
+   "yaw": 330,
+   "see": "flowers, fins, telephone tower"
+  },
+  {
+   "name": "Round plaza to the river",
+   "x": 346,
+   "z": 89,
+   "yaw": 150,
+   "see": "brick circle, lawn, river"
+  },
+  {
+   "name": "Spruce bend",
+   "x": 235,
+   "z": 232,
+   "yaw": 42,
+   "see": "spruces left, lawn, Irish cross far right"
+  },
+  {
+   "name": "Bronze figures",
+   "x": 178,
+   "z": 318,
+   "yaw": 45,
+   "see": "figures, benches, walk, Chateau far off"
+  },
+  {
+   "name": "Skate park",
+   "x": 127,
+   "z": 425,
+   "yaw": 55,
+   "see": "shelter, pyramid, masts, spruces"
+  },
+  {
+   "name": "Bridge landing",
+   "x": -608,
+   "z": 1168,
+   "yaw": 50,
+   "see": "iron fence, marsh, skyline"
+  },
+  {
+   "name": "On the truss bridge",
+   "x": -752,
+   "z": 1292,
+   "yaw": 51,
+   "see": "rust-brown lattice both sides, gully"
+  },
+  {
+   "name": "Boardwalk bay",
+   "x": -888,
+   "z": 1264,
+   "yaw": 90,
+   "see": "curving rails, truss, road bridge"
+  },
+  {
+   "name": "Dyke in Dieppe",
+   "x": 2960,
+   "z": 476,
+   "yaw": 150,
+   "see": "straight path, ditch, endless marsh"
+  }
+ ],
+ "sources": [
+  "GeoNB orthophoto 2020 (0.15 m, Open Government Licence - New Brunswick)",
+  "City of Moncton drone and ground photos, letschatmoncton.ca/riverfront-master-plan (summer, about 2024)",
+  "Wikimedia Commons: Moncton 100 Monument in 2026, Petitcodiac River, Riverfront Trail 1, Bore Park sign (2022), Riverfront Trail downtown Moncton (2013), Riverfront Trail Greater Moncton",
+  "mynewbrunswick.ca RCMP Monument gallery",
+  "hmdb.org markers 151000/151002 (July 2019)",
+  "hikingnb.ca Dieppe Riverfront (2021)",
+  "hikingnb.ca Riverfront Trail album (about 2010, early spring)",
+  "historicplaces.ca 4868, 6003, 6045, 6512; newirelandnb.ca; moncton.ca (park page, event zones, trail closure); CBC, Global, CTV news pages",
+  "City of Moncton aerial photographs 2024 and 2026",
+  "City of Moncton park data (ParkAssets_gdb, Trees), read 23 December 2026"
+ ],
+ "changes_2020_2026": {
+  "source": "City of Moncton aerial 2026 (used with the City's agreement)",
+  "list": [
+   "wharf hut on stilts still there in 2024, gone in 2026, bare new deck in its place",
+   "wharf deck renewed, lettering gone",
+   "railing in front of the river steps",
+   "trail from the wharf to x 735 is a plank walk now",
+   "trail between Bore Park and the crescent runs 1-3 m further towards the river than measured in 2020",
+   "two maples at the Assomption entrance (316.7,48.4) (323.5,46) gone by 2026",
+   "building site with crane north of the trail, x -110..120, z 470..640",
+   "storm outfall opens into a tidal inlet about 20 x 25 m at (262,268)",
+   "causeway road bridge and Jones Lake end: trail as measured, gravel; new roundabout-like junction at (-2590,1590)"
+  ],
+  "not_covered": "Dieppe and Riverview"
+ },
+ "trail_line_2026": [
+  [
+   566.4,
+   -172
+  ],
+  [
+   561.4,
+   -165.4
+  ],
+  [
+   550,
+   -152.3
+  ],
+  [
+   541.6,
+   -139.5
+  ],
+  [
+   537.2,
+   -128
+  ],
+  [
+   532.9,
+   -110.5
+  ],
+  [
+   529,
+   -100
+  ],
+  [
+   522.8,
+   -90
+  ],
+  [
+   515.4,
+   -80
+  ],
+  [
+   508.2,
+   -70
+  ],
+  [
+   502,
+   -60
+  ],
+  [
+   495.6,
+   -50
+  ],
+  [
+   488.6,
+   -40
+  ],
+  [
+   480.2,
+   -30
+  ],
+  [
+   474.2,
+   -23
+  ],
+  [
+   462.8,
+   -9
+  ],
+  [
+   451.4,
+   4
+  ],
+  [
+   438,
+   22
+  ],
+  [
+   434.2,
+   31
+  ],
+  [
+   433,
+   41
+  ],
+  [
+   428.6,
+   50.5
+  ],
+  [
+   421.6,
+   60.4
+  ],
+  [
+   412.6,
+   69.2
+  ]
+ ]
+}

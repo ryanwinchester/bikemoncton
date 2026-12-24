@@ -45,7 +45,7 @@ function bezier(a, b, r) { // smooth turn from {x,z,dx,dz} to {x,z,dx,dz}
 }
 
 export function parkingSide(r) { // 0 none, 1 = right of point order, -1 = left. Shared by lanes and parked cars.
-  if (r.bridge || r.tunnel || r.junction || /^Ryan Street/.test(r.name || '')) return 0; /* no kerbside parking where the edge strip is a cycle lane */ if (r.c !== 'residential' && !(r.c === 'tertiary' && r.w > 8)) return 0; if (r.w < 7.5 || (r.one && r.l > 1)) return 0; return hash(r.id | 0) < .5 ? 1 : -1;
+  if (r.pkb || r.bridge || r.tunnel || r.junction || /^Ryan Street/.test(r.name || '')) return 0; /* no kerbside parking where the edge strip is a cycle lane */ if (r.c !== 'residential' && !(r.c === 'tertiary' && r.w > 8)) return 0; if (r.w < 7.5 || (r.one && r.l > 1)) return 0; return hash(r.id | 0) < .5 ? 1 : -1;
 }
 
 export function buildGraph(data) {

@@ -1,0 +1,3567 @@
+{
+ "area": "victoria",
+ "coverage": {
+  "seen": 29,
+  "corrected": 4,
+  "years": "2004-2026, mostly 2015-2026",
+  "gaps": "park interior known from about 20 photographs and the aerials, no walk-through; Park Street and the S half of Weldon and Cameron have no street pictures; see victoria.md"
+ },
+ "buildings": [
+  {
+   "osm": 565847121,
+   "x": -944,
+   "z": -403,
+   "storeys": 2.5,
+   "type": "house",
+   "street": "Cameron Street",
+   "front": "E",
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#6d4a3a"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    },
+    "corners": {
+     "mat": "stone",
+     "col": "#e6e2d6"
+    },
+    "eaves": {
+     "mat": "wood",
+     "col": "#2f5a44"
+    }
+   },
+   "roof": {
+    "form": "low pyramid with two pointed gables to the street and a pale hipped dormer between them",
+    "col": "#a5483a"
+   },
+   "features": [
+    "R. N. WYSE RESIDENCE, 1915, number 204-206: symmetrical, two 2-storey angled bays, each under a gable with a fanlight in the attic",
+    "very white stone corners, window heads and bands",
+    "glazed white entry porch in the middle, 28-pane door, balcony with white balusters on top, green steps",
+    "dark green eaves and gable edges",
+    "two tall brick chimneys, one at each end",
+    "two clipped cone cedars 3 m beside the steps"
+   ],
+   "height_m": 10.5,
+   "windows": "large single panes in the bays, pale blinds",
+   "source": "historicplaces.ca 4001 (photo about 2004); City of Moncton event photo from the air (moncton.ca, Acoustica, Victoria Park), summer evening, undated",
+   "imagery_date": "2004; roof still red 2024",
+   "confidence": "high"
+  },
+  {
+   "osm": 565847117,
+   "x": -961,
+   "z": -472,
+   "storeys": 2.5,
+   "type": "house",
+   "street": "Cameron Street",
+   "front": "E",
+   "cladding": {
+    "main": {
+     "mat": "stone",
+     "col": "#7c6a5c"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "pyramid, hipped dormer with two windows, white gable with fanlight over the bay",
+    "col": "#8e3b38"
+   },
+   "features": [
+    "BERRY RESIDENCE, 1919, number 224: rock-faced brown sandstone in regular courses",
+    "white quoins, bands and window frames; looped leaded upper lights",
+    "two-storey angled bay on the left (S), on the right (N) glazed ground-floor porch of stone and a white sunroom above it",
+    "white panel door between side lights, reddish steps",
+    "tall stone chimney on the S side",
+    "purple-leaved tree at the S corner"
+   ],
+   "height_m": 10,
+   "source": "historicplaces.ca 5607 (photo about 2005)",
+   "imagery_date": "2005; roof still red 2024",
+   "confidence": "high"
+  },
+  {
+   "osm": 565847113,
+   "x": -976,
+   "z": -516,
+   "storeys": 2.5,
+   "type": "house",
+   "street": "Cameron Street",
+   "front": "E",
+   "cladding": {
+    "main": {
+     "mat": "stucco",
+     "col": "#a08a5e"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    },
+    "edges": {
+     "mat": "wood",
+     "col": "#23483f"
+    }
+   },
+   "roof": {
+    "form": "big front gable, ridge E-W",
+    "col": "#55585a"
+   },
+   "features": [
+    "TAN STUCCO, dark green trim: two-storey porch across the front with flat arches, upper floor glazed in dark green frames",
+    "dark green gable edge and brackets, paired attic windows",
+    "at the S side a low dark green wing with a white balustraded roof deck and white stairs",
+    "white stair rails to the front door"
+   ],
+   "height_m": 10,
+   "source": "Mapillary, Cameron Street southbound, 2019-06-23",
+   "imagery_date": "2019-06-23",
+   "confidence": "high"
+  },
+  {
+   "osm": 565847115,
+   "x": -968,
+   "z": -501,
+   "storeys": 2.5,
+   "type": "house",
+   "street": "Cameron Street",
+   "front": "E",
+   "cladding": {
+    "main": {
+     "mat": "clapboard",
+     "col": "#efefec"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "hip, brown metal tile",
+    "col": "#5d4b44"
+   },
+   "features": [
+    "WHITE COLONIAL with black shutters",
+    "long dormer with three small windows",
+    "shallow bowed bay on the first floor over the entry porch, which has its own brown hipped roof on white columns",
+    "side door with small brown roof on the N wall",
+    "big light-green bush by the steps, flag on a short staff"
+   ],
+   "height_m": 9.5,
+   "source": "Mapillary, Cameron Street southbound, 2019-06-23",
+   "imagery_date": "2019-06-23",
+   "confidence": "high"
+  },
+  {
+   "osm": 565847116,
+   "x": -967,
+   "z": -490,
+   "storeys": 2,
+   "type": "house",
+   "street": "Cameron Street",
+   "front": "E",
+   "cladding": {
+    "main": {
+     "mat": "clapboard",
+     "col": "#6f7d8c"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "hip",
+    "col": "#a3a9ad"
+   },
+   "features": [
+    "blue-grey, white corner boards",
+    "one-storey white verandah with columns and rail across the front",
+    "pale side wall towards the N"
+   ],
+   "source": "Mapillary, Cameron Street southbound, 2019-06-23",
+   "imagery_date": "2019-06-23",
+   "confidence": "medium"
+  },
+  {
+   "osm": 565847112,
+   "x": -980,
+   "z": -530,
+   "storeys": 1.5,
+   "type": "house",
+   "street": "Cameron Street",
+   "front": "E",
+   "cladding": {
+    "main": {
+     "mat": "clapboard",
+     "col": "#cfc4b2"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "hip",
+    "col": "#3d4042"
+   },
+   "features": [
+    "small, set back, pale beige-pink",
+    "open white corner porch with solid clapboard rail",
+    "blue spruce 8 m on the S side"
+   ],
+   "source": "Mapillary, Cameron Street southbound, 2019-06-23",
+   "imagery_date": "2019-06-23",
+   "confidence": "medium"
+  },
+  {
+   "osm": 565847111,
+   "x": -981,
+   "z": -548,
+   "storeys": 2.5,
+   "type": "house",
+   "street": "Cameron Street",
+   "front": "E",
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#7a3b30"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "steep pyramid with gabled and shed dormers",
+    "col": "#b7b2a9"
+   },
+   "features": [
+    "red brick, pale grey roof",
+    "full-width white porch: square posts on brick piers, small pediment over the steps (S half), glazed with white panels in the N half",
+    "white shed dormer",
+    "number on the post looks like 254"
+   ],
+   "height_m": 10,
+   "source": "Mapillary, Cameron Street southbound, 2019-06-23",
+   "imagery_date": "2019-06-23",
+   "confidence": "high"
+  },
+  {
+   "osm": 565847110,
+   "x": -988,
+   "z": -560,
+   "storeys": 2.5,
+   "type": "house",
+   "street": "Cameron Street",
+   "front": "E",
+   "cladding": {
+    "main": {
+     "mat": "clapboard",
+     "col": "#4b5865"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "hip with hipped dormers N and E",
+    "col": "#4c5056"
+   },
+   "features": [
+    "SLATE BLUE with cream trim",
+    "glazed ground-floor porch across the front, every window with a row of small panes on top",
+    "black iron rail at the steps, grey paving stones to the kerb"
+   ],
+   "height_m": 9.5,
+   "source": "Mapillary, Cameron Street southbound, 2019-06-23",
+   "imagery_date": "2019-06-23",
+   "confidence": "high"
+  },
+  {
+   "osm": 565847108,
+   "x": -992,
+   "z": -577,
+   "storeys": 2,
+   "type": "house",
+   "street": "Cameron Street",
+   "front": "E",
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#5e2d26"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "low hip, very wide white eaves following the round corner",
+    "col": "#50545a"
+   },
+   "features": [
+    "DARK RED BRICK with a ROUND NE CORNER: bowed white window of five tall lights on both floors",
+    "broad outside chimney on the street front, S of the round bay",
+    "black stone steps, lilac bush in front"
+   ],
+   "height_m": 8.5,
+   "source": "Mapillary, Cameron Street southbound, 2019-06-23; GeoNB orthophoto (Service New Brunswick, Open Government Licence - New Brunswick), summer, taken after June 2018",
+   "imagery_date": "2019-06-23",
+   "confidence": "high"
+  },
+  {
+   "osm": 565847106,
+   "x": -998,
+   "z": -593,
+   "storeys": 2,
+   "type": "house",
+   "street": "Cameron Street",
+   "front": "E",
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#80603f"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "hip",
+    "col": "#6f4b45"
+   },
+   "features": [
+    "tan-brown brick, brown roof, white eaves",
+    "white columned entry",
+    "clipped dark hedge 1.2 m along the front, tall cedars at the N corner"
+   ],
+   "height_m": 8.5,
+   "source": "Mapillary, Cameron Street southbound, 2019-06-23",
+   "imagery_date": "2019-06-23",
+   "confidence": "high"
+  },
+  {
+   "osm": 565847104,
+   "x": -1000,
+   "z": -607,
+   "storeys": 2,
+   "type": "house",
+   "street": "Cameron Street",
+   "front": "E",
+   "cladding": {
+    "main": {
+     "mat": "clapboard",
+     "col": "#e9e9e4"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "hip",
+    "col": "#4a5158"
+   },
+   "features": [
+    "white, half hidden by a dark spruce",
+    "low flat wing behind"
+   ],
+   "source": "KartaView 122613/616-617; GeoNB orthophoto (Service New Brunswick, Open Government Licence - New Brunswick), summer, taken after June 2018",
+   "imagery_date": "2017-04-18",
+   "confidence": "medium"
+  },
+  {
+   "osm": 565847120,
+   "x": -949,
+   "z": -427,
+   "storeys": 2.5,
+   "type": "house",
+   "street": "Cameron Street",
+   "front": "E",
+   "cladding": {
+    "main": {
+     "mat": "clapboard",
+     "col": "#eceeee"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "hip with dormers",
+    "col": "#454a50"
+   },
+   "features": [
+    "tall white house with grey shutters",
+    "columned entry on the street side"
+   ],
+   "height_m": 10,
+   "source": "City of Moncton event photo from the air (moncton.ca, Acoustica, Victoria Park), summer evening, undated",
+   "imagery_date": "undated, after 2018",
+   "confidence": "medium"
+  },
+  {
+   "osm": 565847122,
+   "x": -937,
+   "z": -386,
+   "storeys": 2.5,
+   "type": "house",
+   "street": "Cameron Street",
+   "front": "E",
+   "cladding": {
+    "main": {
+     "mat": "clapboard",
+     "col": "#8d8b7b"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "hip with a hipped double-window dormer",
+    "col": "#4b4f55"
+   },
+   "features": [
+    "taupe with white trim",
+    "glazed porch on the left part, small white columned entry hood right of it"
+   ],
+   "height_m": 9,
+   "source": "City of Moncton event photo from the air (moncton.ca, Acoustica, Victoria Park), summer evening, undated",
+   "imagery_date": "undated, after 2018",
+   "confidence": "high"
+  },
+  {
+   "osm": 565847123,
+   "x": -937,
+   "z": -371,
+   "storeys": 2.5,
+   "type": "house",
+   "street": "Cameron Street",
+   "front": "E",
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#5a3a31"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "hip",
+    "col": "#43474e"
+   },
+   "features": [
+    "dark red-brown brick, corner of Park Street, half hidden by street maples",
+    "white-roofed porch on the E front"
+   ],
+   "height_m": 9,
+   "source": "City of Moncton event photo from the air (moncton.ca, Acoustica, Victoria Park), summer evening, undated; GeoNB orthophoto (Service New Brunswick, Open Government Licence - New Brunswick), summer, taken after June 2018",
+   "imagery_date": "undated, after 2018",
+   "confidence": "medium"
+  },
+  {
+   "osm": 565847132,
+   "x": -811,
+   "z": -369,
+   "storeys": 2,
+   "type": "house",
+   "street": "Park Street",
+   "front": "N",
+   "cladding": {
+    "main": {
+     "mat": "clapboard",
+     "col": "#d8a53f"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "cross hip",
+    "col": "#7d9a84"
+   },
+   "features": [
+    "MUSTARD YELLOW, white windows, green-grey roof",
+    "small gabled hood with white brackets over a white door, short yellow stair with dark red base",
+    "pale concrete foundation, corner of Weldon Street"
+   ],
+   "height_m": 7.5,
+   "source": "mynewbrunswick.ca Victoria Park gallery, about May 2017; GeoNB orthophoto (Service New Brunswick, Open Government Licence - New Brunswick), summer, taken after June 2018",
+   "imagery_date": "2017-05",
+   "confidence": "high"
+  },
+  {
+   "osm": 565847133,
+   "x": -828,
+   "z": -362,
+   "storeys": 2,
+   "type": "house",
+   "street": "Park Street",
+   "front": "N",
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#b3562f"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "hip with front gable",
+    "col": "#4c5258"
+   },
+   "features": [
+    "ORANGE-RED, maroon shutters, white sashes",
+    "small dark hood over the door"
+   ],
+   "height_m": 7.5,
+   "source": "mynewbrunswick.ca Victoria Park gallery, about May 2017",
+   "imagery_date": "2017-05",
+   "confidence": "high"
+  },
+  {
+   "osm": 565847134,
+   "x": -842,
+   "z": -360,
+   "storeys": 2.5,
+   "type": "house",
+   "street": "Park Street",
+   "front": "N",
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#8c6748"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "hip with small hipped dormer",
+    "col": "#5a675f"
+   },
+   "features": [
+    "brown brick, green window frames, cream bands",
+    "cream glazed sunporch across most of the front, entrance with teal wooden steps at the W end"
+   ],
+   "height_m": 9,
+   "source": "mynewbrunswick.ca Victoria Park gallery, about May 2017; City of Moncton event photo from the air (moncton.ca, Acoustica, Victoria Park), summer evening, undated",
+   "imagery_date": "2017-05 and later",
+   "confidence": "high"
+  },
+  {
+   "osm": 565847135,
+   "x": -853,
+   "z": -353,
+   "storeys": 2.5,
+   "type": "semi-detached",
+   "street": "Park Street",
+   "front": "N",
+   "cladding": {
+    "main": {
+     "mat": "shingle",
+     "col": "#5c5854"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "broad hip with a wide dormer",
+    "col": "#8d9397"
+   },
+   "features": [
+    "WIDE DOUBLE HOUSE: two-storey open porch across the whole front, four white doors in the middle, rails with thin balusters, broad centre stair, lattice below",
+    "white with navy trim in 2017, dark brown-grey since"
+   ],
+   "height_m": 9,
+   "source": "City of Moncton event photo from the air (moncton.ca, Acoustica, Victoria Park), summer evening, undated; mynewbrunswick.ca Victoria Park gallery, about May 2017",
+   "imagery_date": "2017-05; newer picture undated",
+   "confidence": "high"
+  },
+  {
+   "osm": 565847136,
+   "x": -867,
+   "z": -349,
+   "storeys": 2,
+   "type": "house",
+   "street": "Park Street",
+   "front": "N",
+   "cladding": {
+    "main": {
+     "mat": "clapboard",
+     "col": "#b7c199"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "hip with front dormer",
+    "col": "#474b4f"
+   },
+   "features": [
+    "PALE GREEN",
+    "white dormer window, small porch roof"
+   ],
+   "height_m": 8,
+   "source": "City of Moncton event photo from the air (moncton.ca, Acoustica, Victoria Park), summer evening, undated",
+   "imagery_date": "undated, after 2018",
+   "confidence": "high"
+  },
+  {
+   "osm": 565847137,
+   "x": -881,
+   "z": -346,
+   "storeys": 2,
+   "type": "house",
+   "street": "Park Street",
+   "front": "N",
+   "cladding": {
+    "main": {
+     "mat": "clapboard",
+     "col": "#dcdcd6"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "hip with a white gable to the park",
+    "col": "#6d5343"
+   },
+   "features": [
+    "white, brown roof (grey-green in the GeoNB picture, brown since)",
+    "red brick chimney on the E side",
+    "glazed one-storey sunroom with its own brown roof at the Cameron Street corner"
+   ],
+   "height_m": 8.5,
+   "source": "City of Moncton event photo from the air (moncton.ca, Acoustica, Victoria Park), summer evening, undated",
+   "imagery_date": "undated, after 2020",
+   "confidence": "high"
+  },
+  {
+   "osm": 565847155,
+   "x": -732,
+   "z": -396,
+   "storeys": 2.5,
+   "type": "semi-detached",
+   "street": "Park Street",
+   "front": "N",
+   "cladding": {
+    "main": {
+     "mat": "clapboard",
+     "col": "#5f2b2a"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "hip with a hipped triple-window dormer",
+    "col": "#4a4a4c"
+   },
+   "features": [
+    "number 140-142, side-by-side double house",
+    "full-width cream porch on six square posts, E half screened, two PALE BLUE doors in the middle, broad stair",
+    "white windows with wide cream frames"
+   ],
+   "height_m": 9,
+   "source": "rew.ca listing 140-142 Park Street",
+   "imagery_date": "2026",
+   "confidence": "high"
+  },
+  {
+   "osm": 566443922,
+   "x": -855,
+   "z": -649,
+   "storeys": 1.5,
+   "type": "house",
+   "street": "Weldon Street",
+   "front": "W",
+   "cladding": {
+    "main": {
+     "mat": "clapboard",
+     "col": "#ecece8"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "side gable sweeping down over the porch, broad gabled dormer with three windows",
+    "col": "#a9adb0"
+   },
+   "features": [
+    "WHITE BUNGALOW with a long low roof",
+    "recessed porch on red-grey brick piers",
+    "two round clipped hedges 1.4 m in front"
+   ],
+   "height_m": 7,
+   "source": "Mapillary, John Street eastbound, 2019-06-13",
+   "imagery_date": "2019-06-13",
+   "confidence": "high"
+  },
+  {
+   "osm": 566443921,
+   "x": -848,
+   "z": -637,
+   "storeys": 2,
+   "type": "house",
+   "street": "Weldon Street",
+   "front": "W",
+   "cladding": {
+    "main": {
+     "mat": "clapboard",
+     "col": "#cfc9b4"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "gable, N slope pale grey, S slope dark",
+    "col": "#6b6f74"
+   },
+   "features": [
+    "cream",
+    "open porch with white posts and white stair"
+   ],
+   "source": "Mapillary, John Street eastbound, 2019-06-13; GeoNB orthophoto (Service New Brunswick, Open Government Licence - New Brunswick), summer, taken after June 2018",
+   "imagery_date": "2019-06-13",
+   "confidence": "low"
+  },
+  {
+   "osm": 566441168,
+   "x": -831,
+   "z": -591,
+   "storeys": 2.5,
+   "type": "house",
+   "street": "Weldon Street",
+   "front": "W",
+   "cladding": {
+    "main": {
+     "mat": "clapboard",
+     "col": "#8f8d89"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "hip with gabled dormers on three sides",
+    "col": "#5c6068"
+   },
+   "features": [
+    "LIGHT GREY corner house behind the gun: white trim, high white foundation",
+    "glazed white sunporch on the Weldon side, windows with small upper panes",
+    "long wall on Williams Street, at its E end a lower wing with two white garage doors",
+    "red hydrant and orange marker at the corner"
+   ],
+   "height_m": 9.5,
+   "source": "mynewbrunswick.ca Victoria Park gallery, about May 2017; GeoNB orthophoto (Service New Brunswick, Open Government Licence - New Brunswick), summer, taken after June 2018",
+   "imagery_date": "2017-05",
+   "confidence": "high"
+  },
+  {
+   "osm": 566441167,
+   "x": -834,
+   "z": -581,
+   "storeys": 2.5,
+   "type": "house",
+   "street": "Weldon Street",
+   "front": "W",
+   "cladding": {
+    "main": {
+     "mat": "clapboard",
+     "col": "#d9d2b4"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "pyramid",
+    "col": "#8a7257"
+   },
+   "features": [
+    "cream, brown roof, stout red brick chimney"
+   ],
+   "height_m": 9.5,
+   "source": "mynewbrunswick.ca Victoria Park gallery, about May 2017; GeoNB orthophoto (Service New Brunswick, Open Government Licence - New Brunswick), summer, taken after June 2018",
+   "imagery_date": "2017-05",
+   "confidence": "high"
+  },
+  {
+   "osm": 566441188,
+   "x": -833,
+   "z": -571,
+   "storeys": 2,
+   "type": "house",
+   "street": "Weldon Street",
+   "front": "W",
+   "cladding": {
+    "main": {
+     "mat": "clapboard",
+     "col": "#8b9389"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "hip",
+    "col": "#6f8a80"
+   },
+   "features": [
+    "white upper floor over grey-green",
+    "new raw-wood landing and stair"
+   ],
+   "source": "mynewbrunswick.ca Victoria Park gallery, about May 2017; GeoNB orthophoto (Service New Brunswick, Open Government Licence - New Brunswick), summer, taken after June 2018",
+   "imagery_date": "2017-05",
+   "confidence": "medium"
+  },
+  {
+   "osm": 566441189,
+   "x": -830,
+   "z": -560,
+   "storeys": 2,
+   "type": "house",
+   "street": "Weldon Street",
+   "front": "W",
+   "cladding": {
+    "main": {
+     "mat": "clapboard",
+     "col": "#c3cad2"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "hip",
+    "col": "#4d5258"
+   },
+   "features": [
+    "pale blue-grey, white corner boards",
+    "oxblood-red round-headed door and dark red stair"
+   ],
+   "source": "mynewbrunswick.ca Victoria Park gallery, about May 2017",
+   "imagery_date": "2017-05",
+   "confidence": "medium"
+  },
+  {
+   "osm": 566441192,
+   "x": -823,
+   "z": -550,
+   "storeys": 2,
+   "type": "house",
+   "street": "Weldon Street",
+   "front": "W",
+   "cladding": {
+    "main": {
+     "mat": "clapboard",
+     "col": "#bfcad6"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efea"
+    }
+   },
+   "roof": {
+    "form": "hip",
+    "col": "#4a4f56"
+   },
+   "features": [
+    "open white verandah across the front, solid pale blue rail, YELLOW DOOR, red chairs",
+    "corner of Brydges Street"
+   ],
+   "source": "mynewbrunswick.ca Victoria Park gallery, about May 2017",
+   "imagery_date": "2017-05",
+   "confidence": "medium"
+  },
+  {
+   "osm": 321617570,
+   "x": -728,
+   "z": -456,
+   "name": "Edith Cavell School",
+   "storeys": 2,
+   "type": "school",
+   "street": "Park Street",
+   "front": "S",
+   "cladding": {
+    "main": {
+     "mat": "brick",
+     "col": "#a4482f"
+    },
+    "trim": {
+     "mat": "stone",
+     "col": "#c9b79c"
+    }
+   },
+   "roof": {
+    "form": "flat, thin pale edge",
+    "col": "#9a9894"
+   },
+   "features": [
+    "EDITH CAVELL SCHOOL, opened 1989: long orange-red brick wings, a buff stone band under the roof",
+    "entrance in a deep recess in the middle of the Park Street front: brick beam with cream capitals EDITH CAVELL over dark glass doors",
+    "two black flagpoles right of the entrance (Canada, New Brunswick)",
+    "lawn, one bare birch-like tree left and one round tree right"
+   ],
+   "height_m": 8,
+   "windows": "groups of two or three squarish dark sashes, 1.2 m, under buff stone heads, both floors in line",
+   "source": "edithcavell.nbed.ca, start page photo; tantramarlandownersassociation.blogspot.com (history)",
+   "imagery_date": "spring, undated",
+   "confidence": "high"
+  }
+ ],
+ "street": {},
+ "grounds": {
+  "orientation": "Everything in the park is turned with the streets: the long axis runs from bearing 344 (John Street) to 164 (Park Street), the cross axis 74 / 254. Compass words below mean this turned grid (N = towards John Street).",
+  "credits": "Measured in: City of Moncton aerial photo 2026 (permission reported by the owner, credit the City) and GeoNB. The two agree within 0.3 m.",
+  "size": "about 100 m x 281 m, 2.8 ha; reads as flat, the only relief is the planted bank of the amphitheatre (about 2 m)",
+  "whole_picture": "From N to S: open lawn with single trees and the cenotaph in a ring; a paved garden circle with stone-edged rock beds and a timber pergola; an oval lawn in deep shade; the black tiered fountain in a ring of paving; the amphitheatre on the E, and the great round lawn, kept completely open; flower beds and three memorials towards Park Street. One straight walk ties John Street, cenotaph, pergola and fountain together.",
+  "not_here": [
+   "no bandstand or gazebo (the roofed one on the 1915 postcard is gone; the amphitheatre is what the register calls bandstand)",
+   "no playground, no splash pad, no washroom or service building in the park; both mapped playgrounds are in the school yard across Weldon Street",
+   "no fence and no hedge along any of the four streets",
+   "no elm could be confirmed; the start list text \"Old elms\" should become \"Old maples\""
+  ],
+  "paths": [
+   {
+    "map_ids": [
+     97789865
+    ],
+    "name": "John Street walk",
+    "from": [
+     -932,
+     -651.7
+    ],
+    "to": [
+     -922.5,
+     -619
+    ],
+    "width_m": 2.7,
+    "surface": "old asphalt, dark grey #77767a, cracked, ragged grass edges, no kerb",
+    "left_right": "lawn with dandelions both sides, crosses the ring path; lamp on the E side; ahead the cenotaph dead on axis, benches left and right of it, flags of Canada (left) and the United Kingdom (right)",
+    "confidence": "high"
+   },
+   {
+    "map_ids": [
+     97789858,
+     97789861
+    ],
+    "name": "ring N of the cenotaph",
+    "width_m": 2.2,
+    "surface": "grey asphalt #9a9c9d",
+    "note": "half circle from the NW walk over the John Street walk to the gun; its last piece runs on NE under the trees to the Weldon/John corner",
+    "confidence": "high"
+   },
+   {
+    "map_ids": [
+     97789856,
+     97789848
+    ],
+    "name": "NW walk",
+    "from": [
+     -976.6,
+     -638.2
+    ],
+    "to": [
+     -926,
+     -606
+    ],
+    "width_m": 2.2,
+    "surface": "older tan-pinkish asphalt #ab9d91",
+    "left_right": "under big maples at the corner, then lawn",
+    "confidence": "high"
+   },
+   {
+    "map_ids": [
+     97789873
+    ],
+    "name": "cenotaph circle",
+    "centre": [
+     -918.6,
+     -609.3
+    ],
+    "radius_m": 7,
+    "surface": "dark grey asphalt, FULL DISC (the map only has a thin ring)",
+    "confidence": "high"
+   },
+   {
+    "map_ids": [
+     97789864
+    ],
+    "name": "main walk, cenotaph to garden circle",
+    "from": [
+     -915.5,
+     -600
+    ],
+    "to": [
+     -910,
+     -581
+    ],
+    "width_m": 4.2,
+    "surface": "grey asphalt #979a9b",
+    "confidence": "high"
+   },
+   {
+    "name": "garden circle",
+    "centre": [
+     -907.8,
+     -574.8
+    ],
+    "radius_m": 7,
+    "surface": "grey asphalt, FULL DISC, missing in the map",
+    "edging": "two low curved walls (see garden.walls)",
+    "confidence": "high"
+   },
+   {
+    "map_ids": [
+     97789864
+    ],
+    "name": "main walk through the pergola and the beds, over the oval to the fountain",
+    "from": [
+     -905,
+     -566
+    ],
+    "to": [
+     -888,
+     -501
+    ],
+    "width_m": "3.6 between the beds, 4.3 over the oval",
+    "surface": "grey-brown asphalt",
+    "left_right": "rock beds and the great dark maple overhead, then lawn with deep shade; ahead the fountain",
+    "confidence": "high"
+   },
+   {
+    "map_ids": [
+     97789867
+    ],
+    "name": "long diagonal to Weldon Street",
+    "from": [
+     -912.8,
+     -596.7
+    ],
+    "to": [
+     -853,
+     -550.6
+    ],
+    "width_m": 2.3,
+    "surface": "tan-pinkish asphalt #ab9d91",
+    "confidence": "high"
+   },
+   {
+    "map_ids": [
+     97789862,
+     97789866,
+     97789855,
+     97789871
+    ],
+    "name": "garden side paths (W and E) and the arc N to Weldon",
+    "width_m": 2.1,
+    "surface": "pale grey asphalt #a7abab",
+    "confidence": "high"
+   },
+   {
+    "map_ids": [
+     97789850,
+     97789869,
+     97789857
+    ],
+    "name": "oval S of the garden and the long arc to Weldon / W path",
+    "width_m": 2.1,
+    "surface": "pale grey asphalt; the E half of the inner oval (97789857 E of the main walk) is worn and half grown over",
+    "confidence": "high"
+   },
+   {
+    "map_ids": [
+     97789870
+    ],
+    "name": "fountain circle",
+    "centre": [
+     -884.9,
+     -495.3
+    ],
+    "radius_m": 7.8,
+    "surface": "concrete pavers in rings, FULL DISC (the map only has a thin ring): from the basin outwards dark grey border course #6c6a70 (0.5 m), buff band #cbbda6 (0.9 m), dark border course, grey-rose field #a79c9b, buff border at the rim",
+    "confidence": "high"
+   },
+   {
+    "map_ids": [
+     97789851
+    ],
+    "name": "W walk, fountain to Cameron",
+    "width_m": 2.6,
+    "surface": "grey asphalt",
+    "confidence": "high"
+   },
+   {
+    "map_ids": [
+     97789863
+    ],
+    "name": "E walk, fountain to Weldon",
+    "width_m": 2.7,
+    "surface": "pale grey asphalt",
+    "left_right": "planted bank of the amphitheatre on the S side",
+    "confidence": "high"
+   },
+   {
+    "map_ids": [
+     552237554
+    ],
+    "name": "fountain to great lawn",
+    "width_m": "4, widening at both ends",
+    "surface": "grey asphalt",
+    "confidence": "high"
+   },
+   {
+    "map_ids": [
+     97789852
+    ],
+    "name": "ring round the great lawn",
+    "centre": [
+     -868.7,
+     -440.0
+    ],
+    "inner_radius_m": 33.3,
+    "outer_radius_m": 36.2,
+    "surface": "smooth grey asphalt #9da0a1, no kerb",
+    "note": "checked by overlay: a true circle except in the NE, where it widens into the stage, and in the NW (x -897..-885, z -455..-467), where the path runs up to 1.5 m inside it",
+    "confidence": "high"
+   },
+   {
+    "map_ids": [
+     97789868
+    ],
+    "name": "SE walk to the Weldon/Park corner, avenue of flagpoles",
+    "width_m": 3,
+    "surface": "asphalt",
+    "confidence": "high"
+   },
+   {
+    "map_ids": [
+     552237555
+    ],
+    "name": "S walk to Park Street, between the two beds",
+    "width_m": 2.5,
+    "surface": "asphalt",
+    "confidence": "high"
+   },
+   {
+    "map_ids": [
+     97789853
+    ],
+    "name": "SW walk",
+    "width_m": 2.4,
+    "surface": "asphalt; open lawn both sides, one maple at the Park Street end",
+    "confidence": "high"
+   },
+   {
+    "map_ids": [
+     97789859,
+     97789872
+    ],
+    "name": "W and E stubs",
+    "width_m": 3,
+    "surface": "asphalt; the W one meets a paved gap in the Cameron Street verge",
+    "confidence": "high"
+   }
+  ],
+  "cenotaph": {
+   "x": -918.7,
+   "z": -609.3,
+   "front_faces": "bearing 344, towards John Street; from the fountain and the garden you see the soldier from behind",
+   "bed": "square 5.0 x 5.0 m, turned 16 degrees with the streets, flush concrete kerb 0.25 m wide and 0.12 m high #b9ad92, filled with blue-grey stone chips #8f97a0",
+   "posts": "8 square black posts 0.12 m, 0.9 m high with flat caps, at the corners and the middles of the sides, one drooping black chain between them",
+   "base": "pale grey granite #c9c8c4: slab about 2.9 x 2.5 m, 0.25 m high with a hollow-curved corner piece at each end, and a course above it with raised battle names in small panels (Lens, Ypres, Festubert, Givenchy, St. Eloi, Sanctuary Wood, The Somme, Courcelette, Vimy Ridge, Hill 70)",
+   "block": "granite block 1.45 m wide, 1.2 m deep, 2.35 m high, smooth on four sides, top left rough and broken like a rock, higher on the E side",
+   "front": "raised Celtic-style cross 1.7 m high with a wreath at the crossing, on a small block with three lines: In / Flander's / Fields; above the cross three short lines: erected by the Lieut. Col. S. Boyd Anderson chapter I.O.D.E., Nov. 11 1922",
+   "other_sides": "close lines of names, back headed \"killed or died of wounds, from Moncton and parish of Moncton, in the Great World War\"; model as fine grey text texture, no readable names",
+   "figure": "bronze soldier, about 2.0 m, warm golden brown #7d5a30 with dark folds #4a3520: standing on the rock, head bowed, bare-headed, long belted greatcoat flaring below the knee, both forearms resting on his helmet, which lies on the butt of the reversed rifle in front of him",
+   "total_height_m": 4.7,
+   "tablets": "three dark polished granite open books, 1.0 x 0.7 m, tilted 35 degrees on rough grey granite wedges, 0.75 m high: middle of the W, S and E sides, reading side outwards",
+   "flagpoles": [
+    {
+     "x": -910.6,
+     "z": -610.8,
+     "flag": "Canada",
+     "measured_from": "city 2026"
+    },
+    {
+     "x": -927.5,
+     "z": -604.1,
+     "flag": "United Kingdom",
+     "measured_from": "city 2026"
+    }
+   ],
+   "flagpole": "plain aluminium pole, about 8 m, small conical base",
+   "source": "Wikimedia Commons, Victoria square moncton.JPG, 2015-06-10; mynewbrunswick.ca Victoria Park gallery, about May 2017; veterans.gc.ca memorial 3086; GeoNB orthophoto (Service New Brunswick, Open Government Licence - New Brunswick), summer, taken after June 2018; City of Moncton aerial photo 2026 (spring; 2024 and 2022 for comparison)",
+   "imagery_date": "2015-06, 2017-05",
+   "confidence": "high (heights by proportion)"
+  },
+  "gun": {
+   "x": -902.9,
+   "z": -622.7,
+   "muzzle_bearing": 344,
+   "what": "25-pounder field gun of the Second World War, given by the 8th Field Battery R.C.A. (Overseas) Association (the map calls it WW1)",
+   "plinth": "concrete slab 6.6 x 2.3 m, 0.2 m high, long side along bearing 344",
+   "gun": "length 5.5 m; barrel raised about 35 degrees, tip 2.4 m high, bright grey muzzle brake with two holes; flat upright shield 1.8 m wide with sloping top corners; two black rubber-tyred wheels 1.1 m; round spoked firing platform under it; box trail with spade to the S",
+   "colour": "olive grey #6b6a55, small red over blue square with white 43 on the shield",
+   "stone": "low rough black granite wedge with a polished open book, 1.5 x 1.0 m, 0.35 m high, on the N end of the plinth",
+   "posts": "8 thin round black posts 0.9 m with chain round the edge",
+   "source": "mynewbrunswick.ca Victoria Park gallery, about May 2017; Wikimedia Commons, Victoria square moncton.JPG, 2015-06-10; Flickr 5887651041 (2011); City of Moncton aerial photo 2026 (spring; 2024 and 2022 for comparison)",
+   "imagery_date": "2017-05",
+   "confidence": "high"
+  },
+  "small_stone": {
+   "x": -904.7,
+   "z": -610.4,
+   "what": "upright grey granite block about 1 m high and 0.9 m wide on a paler base, 6 m E of the Canadian flagpole; wording not readable",
+   "confidence": "medium"
+  },
+  "garden": {
+   "walls": [
+    {
+     "name": "W",
+     "line": [
+      [
+       -913.2,
+       -580.9
+      ],
+      [
+       -914.7,
+       -579.0
+      ],
+      [
+       -915.7,
+       -576.9
+      ],
+      [
+       -916.4,
+       -574.4
+      ],
+      [
+       -916.8,
+       -572.3
+      ]
+     ]
+    },
+    {
+     "name": "E",
+     "line": [
+      [
+       -908.2,
+       -583.0
+      ],
+      [
+       -906.9,
+       -581.3
+      ],
+      [
+       -904.4,
+       -580.7
+      ],
+      [
+       -902.3,
+       -579.0
+      ],
+      [
+       -901.1,
+       -577.5
+      ],
+      [
+       -899.2,
+       -578.2
+      ]
+     ]
+    }
+   ],
+   "wall": "low dry-laid edging of pale stone, 0.35 m high, with a planted strip 1 m wide behind it (grasses, low red and green shrubs), one bench in front of each",
+   "pergola": {
+    "x": -904.9,
+    "z": -564,
+    "measured_from": "city 2024",
+    "across": "the walk, beams at bearing 68 to 74",
+    "size": "beams 6.9 m long, opening 5.2 m, 2.6 m deep, 2.8 m high",
+    "look": "heavy dark brown weathered timber #4a3a2c, two pairs of square posts 0.2 m with short diagonal braces, double lintel, 7 cross rafters with cut ends sticking out",
+    "source": "Commons, A Walk In The Park (23285161604), 2015-12; City of Moncton aerial photo 2024",
+    "confidence": "high, height medium"
+   },
+   "bed_W": [
+    [
+     -919.5,
+     -564.1
+    ],
+    [
+     -919.0,
+     -566.8
+    ],
+    [
+     -917.0,
+     -568.1
+    ],
+    [
+     -914.5,
+     -568.4
+    ],
+    [
+     -912.0,
+     -567.0
+    ],
+    [
+     -909.0,
+     -565.8
+    ],
+    [
+     -908.0,
+     -564.1
+    ],
+    [
+     -907.1,
+     -561.8
+    ],
+    [
+     -906.1,
+     -558.4
+    ],
+    [
+     -903.1,
+     -546.2
+    ],
+    [
+     -901.5,
+     -540.6
+    ],
+    [
+     -903.1,
+     -539.9
+    ],
+    [
+     -904.6,
+     -540.3
+    ],
+    [
+     -906.5,
+     -543.1
+    ],
+    [
+     -909.7,
+     -548.1
+    ],
+    [
+     -913.1,
+     -552.5
+    ],
+    [
+     -916.6,
+     -558.8
+    ]
+   ],
+   "bed_E": [
+    [
+     -900.6,
+     -569.8
+    ],
+    [
+     -899.7,
+     -571.9
+    ],
+    [
+     -897.7,
+     -573.5
+    ],
+    [
+     -895.6,
+     -573.9
+    ],
+    [
+     -893.5,
+     -573.1
+    ],
+    [
+     -892.2,
+     -571.0
+    ],
+    [
+     -891.8,
+     -566.8
+    ],
+    [
+     -891.7,
+     -562.6
+    ],
+    [
+     -891.7,
+     -554.4
+    ],
+    [
+     -892.7,
+     -546.2
+    ],
+    [
+     -894.6,
+     -542.8
+    ],
+    [
+     -895.8,
+     -543.1
+    ],
+    [
+     -898.0,
+     -548.1
+    ],
+    [
+     -903.1,
+     -561.3
+    ]
+   ],
+   "planting": "edging of pale stones; at the N ends rock garden: boulders 0.5-1.2 m, white and grey, dwarf conifers, hosta, yellow and white perennials; middle: rounded evergreen shrubs up to 1.5 m, one weeping conifer; S tips: red-brown mulch with dark red bedding plants #8a2f2a, white flowers just N of them and a clipped ball shrub in each tip",
+   "confidence": "high"
+  },
+  "red_bed": {
+   "outline": [
+    [
+     -948.9,
+     -581.9
+    ],
+    [
+     -946.4,
+     -583.2
+    ],
+    [
+     -944.2,
+     -583.8
+    ],
+    [
+     -942.3,
+     -582.2
+    ],
+    [
+     -940.7,
+     -579.1
+    ],
+    [
+     -939.5,
+     -574.7
+    ],
+    [
+     -938.5,
+     -569.7
+    ],
+    [
+     -937.6,
+     -564.6
+    ],
+    [
+     -935.8,
+     -559.4
+    ],
+    [
+     -932.9,
+     -556.3
+    ],
+    [
+     -931.1,
+     -553.2
+    ],
+    [
+     -930.6,
+     -550.3
+    ],
+    [
+     -932.3,
+     -549.1
+    ],
+    [
+     -935.5,
+     -549.3
+    ],
+    [
+     -938.0,
+     -551.0
+    ],
+    [
+     -939.2,
+     -555.0
+    ],
+    [
+     -941.4,
+     -562.6
+    ],
+    [
+     -947.3,
+     -572.8
+    ],
+    [
+     -949.8,
+     -579.1
+    ]
+   ],
+   "what": "long bone-shaped island bed along Cameron Street: clipped dark red barberry hedge down the middle, 1.6 m wide and 0.8 m high #6f2a26, brown mulch, one big round green shrub (1.5 m high, 4 m across) at each end, edging of pale stone setts",
+   "source": "GeoNB orthophoto (Service New Brunswick, Open Government Licence - New Brunswick), summer, taken after June 2018; Mapillary, Cameron Street southbound, 2019-06-23",
+   "confidence": "high"
+  },
+  "fountain": {
+   "x": -884.9,
+   "z": -495.3,
+   "built": 2018,
+   "basin": "round, 6.0 m outside, wall 0.6 m high of smooth pale concrete #b9b4a6, coping of light grey rock-faced granite #c3c4c4, 0.45 m wide and 0.18 m thick, overhanging; shallow water, brownish #8b7d5c",
+   "plinth": "rough grey granite drum 1.0 m across, just above the water",
+   "fountain": "black cast iron, gloss #17181c: bulbous fluted foot, big shallow bowl 1.8 m across at 1.3 m above the water with a beaded rim, stem, bowl 0.8 m, bowl 0.55 m, pointed finial; top 3.3 m above the paving",
+   "water": "curtain of single drops from every rim, small bubbling jet on top",
+   "on_axis": "the main walk leads N from it straight to the cenotaph (119 m away)",
+   "source": "photo by a forum member, Flickr 28348349997, July 2018; GeoNB orthophoto (Service New Brunswick, Open Government Licence - New Brunswick), summer, taken after June 2018; City of Moncton aerial photo 2026 (spring; 2024 and 2022 for comparison)",
+   "imagery_date": "2018-07",
+   "confidence": "high (sizes by proportion)"
+  },
+  "amphitheatre": {
+   "arc_centre": [
+    -855.1,
+    -472.8
+   ],
+   "outer_radius_m": 16.4,
+   "outer_edge": [
+    [
+     -863.3,
+     -487.4
+    ],
+    [
+     -859.5,
+     -488.3
+    ],
+    [
+     -855.3,
+     -488.8
+    ],
+    [
+     -851.5,
+     -488.8
+    ],
+    [
+     -848.2,
+     -488.0
+    ],
+    [
+     -844.8,
+     -485.9
+    ],
+    [
+     -842.3,
+     -483.0
+    ],
+    [
+     -840.4,
+     -479.9
+    ],
+    [
+     -839.3,
+     -477.6
+    ]
+   ],
+   "middle_band_centre_line": [
+    [
+     -859.7,
+     -485.3
+    ],
+    [
+     -856.5,
+     -485.9
+    ],
+    [
+     -852.8,
+     -485.5
+    ],
+    [
+     -849.0,
+     -483.9
+    ],
+    [
+     -846.1,
+     -481.3
+    ],
+    [
+     -843.8,
+     -478.0
+    ]
+   ],
+   "lower_band_centre_line": [
+    [
+     -858.2,
+     -482.2
+    ],
+    [
+     -855.3,
+     -482.8
+    ],
+    [
+     -852.3,
+     -482.4
+    ],
+    [
+     -849.4,
+     -480.9
+    ],
+    [
+     -847.3,
+     -479.0
+    ],
+    [
+     -845.8,
+     -476.9
+    ]
+   ],
+   "front_edge": [
+    [
+     -857.5,
+     -479.2
+    ],
+    [
+     -854.9,
+     -479.4
+    ],
+    [
+     -852.8,
+     -478.8
+    ],
+    [
+     -850.7,
+     -477.3
+    ],
+    [
+     -848.8,
+     -475.8
+    ]
+   ],
+   "form": "quarter fan cut into a planted bank, opening to the SSW: from the back a walkway of concrete 1.2 m wide, then grass strip, concrete bench band 1.3 m, grass, concrete band, grass, front kerb; every level about 0.45 m lower, the back walkway 1.6 m above the stage",
+   "stairs": "a straight flight 1.9 m wide down each side (three times three steps)",
+   "landing": {
+    "outline": [
+     [
+      -850.0,
+      -488.9
+     ],
+     [
+      -848.8,
+      -492.8
+     ],
+     [
+      -845.4,
+      -491.4
+     ],
+     [
+      -847.1,
+      -487.4
+     ]
+    ],
+    "what": "concrete platform behind the top level, 0.5 m higher, four steps down, light grey pipe railings both sides"
+   },
+   "wing_walls": [
+    [
+     [
+      -859.1,
+      -478.6
+     ],
+     [
+      -861.6,
+      -475.9
+     ],
+     [
+      -863.1,
+      -476.4
+     ]
+    ],
+    [
+     [
+      -839.3,
+      -477.6
+     ],
+     [
+      -847.9,
+      -474.3
+     ],
+     [
+      -848.3,
+      -473.2
+     ],
+     [
+      -848.2,
+      -470.6
+     ],
+     [
+      -846.9,
+      -469.7
+     ]
+    ]
+   ],
+   "lawn_wall": [
+    [
+     -875.5,
+     -469.4
+    ],
+    [
+     -875.7,
+     -471.4
+    ],
+    [
+     -874.3,
+     -472.5
+    ],
+    [
+     -868.7,
+     -472.9
+    ],
+    [
+     -864.0,
+     -472.5
+    ],
+    [
+     -863.0,
+     -472.0
+    ],
+    [
+     -862.4,
+     -469.8
+    ],
+    [
+     -860.7,
+     -467.1
+    ],
+    [
+     -857.4,
+     -465.2
+    ],
+    [
+     -854.9,
+     -464.8
+    ],
+    [
+     -852.3,
+     -465.6
+    ],
+    [
+     -850.3,
+     -466.7
+    ],
+    [
+     -849.0,
+     -466.2
+    ],
+    [
+     -846.5,
+     -463.9
+    ],
+    [
+     -843.8,
+     -461.5
+    ],
+    [
+     -841.5,
+     -457.9
+    ],
+    [
+     -842.9,
+     -456.3
+    ]
+   ],
+   "lawn_wall_look": "seat wall 0.45 m high and 0.4 m wide between path and great lawn, wavy: bulges out round the stage",
+   "concrete": "warm pinkish tan #c2ab95 with rust-brown streaks on the faces; the lawn wall greyer",
+   "stage": {
+    "centre": [
+     -855.3,
+     -472.3
+    ],
+    "radius_m": 7.1,
+    "surface": "asphalt, level with the path, no roof"
+   },
+   "bank": {
+    "outline": [
+     [
+      -873.1,
+      -493.8
+     ],
+     [
+      -873.4,
+      -487.5
+     ],
+     [
+      -869.6,
+      -480.5
+     ],
+     [
+      -865.5,
+      -476.8
+     ],
+     [
+      -863.3,
+      -476.5
+     ],
+     [
+      -859.2,
+      -478.7
+     ],
+     [
+      -863.0,
+      -487.5
+     ],
+     [
+      -851.1,
+      -489.3
+     ],
+     [
+      -845.7,
+      -487.1
+     ],
+     [
+      -839.7,
+      -477.7
+     ],
+     [
+      -847.3,
+      -474.2
+     ],
+     [
+      -848.2,
+      -470.5
+     ],
+     [
+      -841.0,
+      -471.1
+     ],
+     [
+      -832.9,
+      -474.9
+     ],
+     [
+      -833.6,
+      -481.8
+     ],
+     [
+      -837.2,
+      -492.5
+     ],
+     [
+      -843.2,
+      -496.3
+     ],
+     [
+      -848.5,
+      -499.7
+     ],
+     [
+      -861.1,
+      -499.1
+     ],
+     [
+      -869.9,
+      -496.3
+     ]
+    ],
+    "planting": "dense waist-high rugosa roses with pink flowers and dark green shrubs, a few small round trees 3 m; at both front corners tall tan ornamental grass (1.3 m) and orange-yellow and red daylilies"
+   },
+   "seats": 100,
+   "source": "City of Moncton event photo from the air (moncton.ca, Acoustica, Victoria Park), summer evening, undated; mynewbrunswick.ca Victoria Park gallery, about May 2017; GeoNB orthophoto (Service New Brunswick, Open Government Licence - New Brunswick), summer, taken after June 2018; moncton.ca event zones",
+   "confidence": "high (levels by proportion)"
+  },
+  "great_lawn": {
+   "centre": [
+    -868.6,
+    -439.8
+   ],
+   "radius_m": 33.3,
+   "look": "mown, slightly dry yellow-green #8a9450 in summer, NO tree, nothing on it, keep it open",
+   "confidence": "high"
+  },
+  "park_street_beds": [
+   {
+    "name": "W",
+    "outline": [
+     [
+      -874.1,
+      -403.3
+     ],
+     [
+      -869.1,
+      -401.4
+     ],
+     [
+      -864.7,
+      -397.7
+     ],
+     [
+      -860.6,
+      -394.8
+     ],
+     [
+      -856.5,
+      -390.4
+     ],
+     [
+      -858.7,
+      -388.5
+     ],
+     [
+      -862.1,
+      -389.8
+     ],
+     [
+      -866.6,
+      -391.7
+     ],
+     [
+      -871.6,
+      -394.2
+     ],
+     [
+      -874.7,
+      -398.6
+     ]
+    ],
+    "planting": "from the path side: rows of daylily or hosta clumps, 3-4 purple rhododendrons 1.2 m, white-flowering spirea 1 m along the street side, dark mulch, round clipped shrubs at the ends"
+   },
+   {
+    "name": "E",
+    "outline": [
+     [
+      -844.3,
+      -410.6
+     ],
+     [
+      -842.7,
+      -409.9
+     ],
+     [
+      -842.7,
+      -404.3
+     ],
+     [
+      -845.2,
+      -397.3
+     ],
+     [
+      -849.3,
+      -391.4
+     ],
+     [
+      -850.6,
+      -392.3
+     ],
+     [
+      -849.6,
+      -396.1
+     ],
+     [
+      -847.4,
+      -403.6
+     ],
+     [
+      -845.5,
+      -409.3
+     ]
+    ],
+    "planting": "the same, narrower; one long line of pale plume grass or spirea in summer"
+   }
+  ],
+  "memorials": [
+   {
+    "name": "Moncton Fire Department",
+    "x": -860.1,
+    "z": -398.7,
+    "front_faces": "bearing 42, to the S walk",
+    "pad": "concrete 4.5 x 1.9 m",
+    "look": "upright pale grey granite pillar 0.75 m wide, 2.0 m high, with two polished black wings with sloping tops (1.5 m falling to 1.25 m; left 0.9 m wide, right 1.7 m wide with an engraved ladder scene) on a long curved grey base; text in English and French, short name list",
+    "confidence": "high"
+   },
+   {
+    "name": "Moncton Police Force",
+    "x": -852.8,
+    "z": -401.6,
+    "front_faces": "about bearing 290, to the S walk",
+    "pad": "concrete 2.2 x 3.0 m",
+    "look": "two polished black granite slabs, each 0.9 m wide and 1.7 m high, joined like an open book on a V-shaped grey granite base; maple leaf corners, officer's head engraved top left, text in English and French",
+    "confidence": "high"
+   },
+   {
+    "name": "Park donors, 1921",
+    "x": -829.9,
+    "z": -398.2,
+    "front_faces": "bearing 164, to Park Street",
+    "look": "light grey granite seat: stepped slab 2.6 x 1.8 m, block 1.7 m wide and 1.5 m high with a slightly pointed top, small seat ledge between two arms that carry square urns; brown bronze plaque 1.1 x 0.5 m: erected by the city, December 1921, to the men who gave the park",
+    "note": "in the shade of the maple beside it",
+    "confidence": "high for the look, medium for the facing"
+   }
+  ],
+  "flagpoles": {
+   "SE_walk": [
+    [
+     -822.2,
+     -410.5
+    ],
+    [
+     -819.7,
+     -408.7
+    ],
+    [
+     -817.5,
+     -406.9
+    ],
+    [
+     -814.6,
+     -405.3
+    ],
+    [
+     -824.4,
+     -406.2
+    ],
+    [
+     -822.1,
+     -404.5
+    ],
+    [
+     -819.5,
+     -402.6
+    ],
+    [
+     -817,
+     -400.9
+    ]
+   ],
+   "E_entrance": [
+    [
+     -829.1,
+     -461.3
+    ],
+    [
+     -832,
+     -460.2
+    ],
+    [
+     -830.7,
+     -456.1
+    ],
+    [
+     -827.9,
+     -457
+    ]
+   ],
+   "measured_from": "city 2026",
+   "look": "white poles, about 7 m: two rows of four, one on each side of the SE walk, and two on each side of the E entrance opposite the school columns",
+   "flags": "not legible; Canada and New Brunswick alternating is a guess",
+   "confidence": "high for the poles, low for the flags"
+  },
+  "bike_rack": {
+   "x": -877.7,
+   "z": -482.9,
+   "pad": "concrete 2.0 x 3.2 m",
+   "look": "three or four low black hoops",
+   "confidence": "medium"
+  },
+  "post_on_pad": {
+   "x": -926.3,
+   "z": -490.7,
+   "measured_from": "city 2026",
+   "look": "thin dark post about 1.2 m on a concrete pad 1.2 x 1.8 m, E edge of the W path; purpose unknown",
+   "confidence": "low"
+  },
+  "street_side_frames": {
+   "positions": [
+    [
+     -916.5,
+     -653.8
+    ],
+    [
+     -969.3,
+     -638
+    ]
+   ],
+   "measured_from": "city 2026",
+   "look": "light two-legged frame about 2.4 m wide beside the John Street sidewalk, perhaps for banners; not there in June 2019",
+   "confidence": "low: leave out if in doubt"
+  },
+  "lamps": {
+   "look": "black, slim fluted round post with a stepped foot on a pale concrete block, 4.3 m, ONE urn-shaped lantern on top: black cap with small finial, four ribs, clear-to-warm glass",
+   "positions": [
+    [
+     -921,
+     -625.8
+    ],
+    [
+     -918.4,
+     -596.6
+    ],
+    [
+     -886.6,
+     -576.8
+    ],
+    [
+     -928.3,
+     -568.3
+    ],
+    [
+     -895.7,
+     -621.3
+    ],
+    [
+     -916.8,
+     -524
+    ],
+    [
+     -873.8,
+     -537
+    ],
+    [
+     -892.1,
+     -508.7
+    ],
+    [
+     -868,
+     -497.1
+    ],
+    [
+     -900.7,
+     -487
+    ],
+    [
+     -875.5,
+     -477.8
+    ],
+    [
+     -882.7,
+     -475.6
+    ],
+    [
+     -895.6,
+     -462.8
+    ],
+    [
+     -899.7,
+     -456.7
+    ],
+    [
+     -860.8,
+     -479
+    ],
+    [
+     -847,
+     -473.5
+    ],
+    [
+     -834.9,
+     -460.4
+    ],
+    [
+     -833,
+     -453
+    ],
+    [
+     -905.6,
+     -433.3
+    ],
+    [
+     -903.6,
+     -426.2
+    ],
+    [
+     -886.4,
+     -406.3
+    ],
+    [
+     -880,
+     -403.8
+    ],
+    [
+     -860.8,
+     -401.9
+    ],
+    [
+     -853.9,
+     -404.7
+    ],
+    [
+     -838.8,
+     -415
+    ],
+    [
+     -834.6,
+     -421.4
+    ]
+   ],
+   "measured_from": "city 2026",
+   "confidence": "high"
+  },
+  "benches": {
+   "look": "black steel, 1.8 m, seat and back of thin horizontal slats, curved hoop arms, on a pale concrete pad; round the fountain a second kind with an arched back and upright slats",
+   "positions": [
+    {
+     "x": -915.3,
+     "z": -617.6,
+     "looks": "SSW, at the cenotaph"
+    },
+    {
+     "x": -927.9,
+     "z": -579.9,
+     "looks": "E, over the W path"
+    },
+    {
+     "x": -909.0,
+     "z": -522.2,
+     "looks": "S, over the oval path"
+    },
+    {
+     "x": -867.0,
+     "z": -562.0,
+     "looks": "NE, over the diagonal"
+    },
+    {
+     "x": -904.7,
+     "z": -486.4,
+     "looks": "N, over the W walk"
+    },
+    {
+     "x": -906.3,
+     "z": -467.6,
+     "looks": "SW, over the path"
+    },
+    {
+     "x": -889.5,
+     "z": -469.0,
+     "looks": "SE, over the great lawn"
+    },
+    {
+     "x": -876.9,
+     "z": -491.2,
+     "looks": "W, at the fountain"
+    },
+    {
+     "x": -869.0,
+     "z": -501.8,
+     "looks": "S, over the E walk"
+    },
+    {
+     "x": -838.8,
+     "z": -462.6,
+     "looks": "SW, over the great lawn"
+    },
+    {
+     "x": -903.4,
+     "z": -445.8,
+     "looks": "E, over the great lawn"
+    },
+    {
+     "x": -898.1,
+     "z": -417.5,
+     "looks": "NE, over the great lawn"
+    },
+    {
+     "x": -831.7,
+     "z": -437.2,
+     "looks": "W, over the great lawn"
+    },
+    {
+     "x": -830.6,
+     "z": -415.6,
+     "looks": "SW, over the SE walk"
+    },
+    {
+     "x": -888.4,
+     "z": -387.6,
+     "looks": "W, over the SW walk"
+    },
+    {
+     "x": -926.6,
+     "z": -613.2,
+     "looks": "ESE, at the cenotaph",
+     "measured_from": "city 2026"
+    },
+    {
+     "x": -904.8,
+     "z": -580.5,
+     "looks": "SW, from the E garden wall",
+     "measured_from": "city 2026"
+    },
+    {
+     "x": -915.8,
+     "z": -575.5,
+     "looks": "E, from the W garden wall",
+     "measured_from": "city 2026"
+    },
+    {
+     "x": -888.2,
+     "z": -558.5,
+     "looks": "W, over the E garden path",
+     "measured_from": "city 2026"
+    },
+    {
+     "x": -912.5,
+     "z": -545,
+     "looks": "E, over the W garden path",
+     "measured_from": "city 2026"
+    }
+   ],
+   "confidence": "high"
+  },
+  "bins": {
+   "look": "black: round slatted tub 1.0 m with a flared rim, or big square box with a lid at the John/Weldon corner; each on a small concrete pad",
+   "positions": [
+    {
+     "x": -911.8,
+     "z": -600.0
+    },
+    {
+     "x": -922.3,
+     "z": -571.6
+    },
+    {
+     "x": -901.5,
+     "z": -535.5
+    },
+    {
+     "x": -856.0,
+     "z": -551.9
+    },
+    {
+     "x": -925.2,
+     "z": -485.3
+    },
+    {
+     "x": -870.0,
+     "z": -477.2
+    },
+    {
+     "x": -887.4,
+     "z": -409.1
+    },
+    {
+     "x": -812.7,
+     "z": -403.5
+    },
+    {
+     "x": -896.4,
+     "z": -377.7
+    },
+    {
+     "x": -889.3,
+     "z": -659.7,
+     "measured_from": "city 2026"
+    },
+    {
+     "x": -885.4,
+     "z": -508.2,
+     "measured_from": "city 2026"
+    }
+   ],
+   "confidence": "high"
+  },
+  "edges": {
+   "John Street (N)": "concrete kerb, 1.5 m grass verge, concrete sidewalk 1.8 m, then lawn; tall wooden poles with crossarm, transformer and cobra lamp in the verge at (-934,-652), (-887.3,-664.2) and (-975,-641.2); yellow shared-lane sign with blue disc; no parking on this side",
+   "Weldon Street (E)": "kerb, 1.6 m verge, 1.8 m sidewalk of square concrete slabs, lawn; parallel parking; old maples reach over the kerb N of the diagonal; low bare wooden poles beside the park sidewalk at (-866.9,-604.4) and (-843.1,-524.3); tall poles with lamps and transformers on the far side at (-853.7,-608.4), (-843.3,-572.2), (-826.7,-517.6), (-819.6,-493.3), (-816.3,-483.2), (-805.3,-445.3), (-795.1,-410.8)",
+   "Park Street (S)": "kerb, 2.0 m verge, 1.7 m sidewalk, lawn; hardly a tree; wooden poles on the S side only, at (-880,-363.3), (-861.8,-368.4) and (-829.5,-378)",
+   "Cameron Street (W)": "kerb 0.15 m, 1.5 m verge, 1.5 m sidewalk; N of z -505 huge maples in the lawn right behind it, S of that open; no poles; parallel parking on both sides; wooden poles with cobra lamps on the W side"
+  },
+  "roads": {
+   "kerb_to_kerb_m": {
+    "John": 12,
+    "Weldon": 11,
+    "Cameron": 11,
+    "Park": 9.4
+   },
+   "game_has_m": {
+    "John": 7,
+    "others": 8.4
+   },
+   "surface": "Cameron and Weldon: pinkish-brown grey asphalt #8d8580, cracked, darker patches, no centre line; Park Street brown-grey; John Street darker grey, one unbroken yellow line",
+   "zebras": [
+    {
+     "at": [
+      -979,
+      -645
+     ],
+     "over": "John, E side of Cameron, worn"
+    },
+    {
+     "at": [
+      -871,
+      -677
+     ],
+     "over": "John, E side of Weldon, with walking-man signal boxes on mast arms"
+    },
+    {
+     "at": [
+      -816.5,
+      -462
+     ],
+     "over": "Weldon, in front of the Edith Cavell columns"
+    },
+    {
+     "at": [
+      -904,
+      -367.5
+     ],
+     "over": "Cameron, N side of Park"
+    },
+    {
+     "at": [
+      -798.5,
+      -398.5
+     ],
+     "over": "Weldon, N side of Park"
+    }
+   ],
+   "confidence": "high (good to 0.4 m)"
+  },
+  "school_yard": {
+   "columns": {
+    "x": -803.3,
+    "z": -465.7,
+    "measured_from": "city 2026",
+    "street_face": [
+     [
+      -806.3,
+      -470.1
+     ],
+     [
+      -803.9,
+      -460.4
+     ]
+    ],
+    "front_faces": "bearing 256, to Weldon Street and the park",
+    "look": "the saved entrance of the 1920 Edith Cavell School: six round tan sandstone columns #c8ae86 with Ionic scrolls, 6.3 m high: four in the front row in two close pairs with a wide gap in the middle, one more behind each end; plain entablature 1.1 m with cornice, going round the corners, EDITH CAVELL in gold capitals #c9a23a over the middle; 10 m wide, 3.6 m deep, 7.4 m high; black iron double gate with a dipping top edge in the gap; wide concrete forecourt to the kerb; one dark spruce 9 m at each end; black tube fence 1.2 m along the yard",
+    "source": "mynewbrunswick.ca Victoria Park gallery, about May 2017; City of Moncton aerial photo 2026 (spring; 2024 and 2022 for comparison)",
+    "confidence": "high, height medium"
+   },
+   "playground_N": {
+    "map_id": 565847166,
+    "centre": [
+     -790.5,
+     -455
+    ],
+    "look": "octagon 11.5 x 14.5 m of pale fibre with a low kerb: dark towers on red posts, straight beige slide to the E, stepping pods, net and arch climbers",
+    "confidence": "medium"
+   },
+   "playground_S": {
+    "map_id": 565847165,
+    "centre": [
+     -781,
+     -420.7
+    ],
+    "look": "square 13 m: two linked towers with beige pyramid roofs, brown decks, one curly and one straight beige slide, one red slide, pod climber",
+    "confidence": "medium"
+   },
+   "yard": "pale grey asphalt with painted games, two or three basketball posts; soccer field with thin dry grass N of it, wire fence; row of small round trees along Weldon",
+   "street_trees": [
+    [
+     -819,
+     -508
+    ],
+    [
+     -817,
+     -500.7
+    ],
+    [
+     -814.6,
+     -493
+    ],
+    [
+     -811.7,
+     -486
+    ],
+    [
+     -800.6,
+     -443.8
+    ],
+    [
+     -798,
+     -436.2
+    ],
+    [
+     -796.2,
+     -428
+    ],
+    [
+     -793.3,
+     -420.8
+    ]
+   ]
+  },
+  "trees": {
+   "measured_from": "trunks city 2026, crowns GeoNB, heights from shadows in both",
+   "gone": "The two big maples of the SW corner (GeoNB: about (-900,-401) and (-899,-390.5)) and one tree at (-915,-479) (a pale torn stump in 2026) are gone in the City picture of 2026: leave them out. The SW corner is open lawn now.",
+   "note": "Trunk positions good to 1 m, crowns to 1.5 m, heights to 15 percent; two marked \"GeoNB only\" may be gone. Kinds: maples from leaf and bark in photographs, the exact species mostly open; the rest by look. Trunks of the old ones 0.8-1.1 m, often two or three stems, dark grey furrowed bark.",
+   "list": [
+    {
+     "x": -938.8,
+     "z": -637.1,
+     "crown_m": 8,
+     "height_m": 13,
+     "kind": "maple",
+     "note": "lawn W of the John Street walk, egg-shaped crown"
+    },
+    {
+     "x": -917.5,
+     "z": -642.4,
+     "crown_m": 8.5,
+     "height_m": 13.5,
+     "kind": "maple",
+     "note": "lawn E of the walk, near John Street"
+    },
+    {
+     "x": -953.4,
+     "z": -638,
+     "crown_m": 5,
+     "height_m": 8.5,
+     "kind": "young maple",
+     "note": "near John Street"
+    },
+    {
+     "x": -952.5,
+     "z": -621.3,
+     "crown_m": 8,
+     "height_m": 12.5,
+     "kind": "maple",
+     "note": "N of the NW walk"
+    },
+    {
+     "x": -931.5,
+     "z": -613.8,
+     "crown_m": 11,
+     "height_m": 13,
+     "kind": "maple",
+     "note": "inside the W half of the ring round the cenotaph, wide and low"
+    },
+    {
+     "x": -928.1,
+     "z": -651.2,
+     "crown_m": 2.5,
+     "height_m": 1.5,
+     "kind": "shrub",
+     "note": "round, at the E side of the John Street entrance; not seen in 2026"
+    },
+    {
+     "x": -899.2,
+     "z": -637.5,
+     "crown_m": 8.8,
+     "height_m": 14,
+     "kind": "maple",
+     "note": "lawn NE of the ring"
+    },
+    {
+     "x": -916.3,
+     "z": -625.3,
+     "crown_m": 3,
+     "height_m": 3.5,
+     "kind": "bird cherry or lilac",
+     "note": "white-flowering bush in a mulch ring, inside the ring"
+    },
+    {
+     "x": -909.9,
+     "z": -618.8,
+     "crown_m": 2.5,
+     "height_m": 2,
+     "kind": "small red-leaved bush",
+     "note": "inside the ring, E part"
+    },
+    {
+     "x": -896.7,
+     "z": -617.8,
+     "crown_m": 9.5,
+     "height_m": 16,
+     "kind": "maple",
+     "note": "beside the gun, crown hangs over it"
+    },
+    {
+     "x": -890.5,
+     "z": -651.5,
+     "crown_m": 15,
+     "height_m": 18,
+     "kind": "maple (old)",
+     "note": "NE corner, giant, trunk 1 m in a mulch ring, crown over the sidewalk"
+    },
+    {
+     "x": -894.5,
+     "z": -650.5,
+     "crown_m": 6,
+     "height_m": 14,
+     "kind": "pine",
+     "note": "dark, close beside the giant in the NE corner"
+    },
+    {
+     "x": -882.8,
+     "z": -638.6,
+     "crown_m": 12,
+     "height_m": 16,
+     "kind": "maple (old)",
+     "note": "Weldon side"
+    },
+    {
+     "x": -877.8,
+     "z": -631.1,
+     "crown_m": 12,
+     "height_m": 16,
+     "kind": "maple (old)",
+     "note": "Weldon side, leans over the sidewalk"
+    },
+    {
+     "x": -874.3,
+     "z": -623.5,
+     "crown_m": 13,
+     "height_m": 17,
+     "kind": "maple (old)",
+     "note": "Weldon side"
+    },
+    {
+     "x": -879.7,
+     "z": -617.2,
+     "crown_m": 12,
+     "height_m": 18,
+     "kind": "maple (old)",
+     "note": "Weldon side, E of the gun"
+    },
+    {
+     "x": -970.5,
+     "z": -631.7,
+     "crown_m": 13,
+     "height_m": 17,
+     "kind": "maple (old)",
+     "note": "NW corner"
+    },
+    {
+     "x": -959.8,
+     "z": -624,
+     "crown_m": 12,
+     "height_m": 16,
+     "kind": "maple (old)",
+     "note": "NW corner, over the NW walk"
+    },
+    {
+     "x": -969.9,
+     "z": -621,
+     "crown_m": 12,
+     "height_m": 17,
+     "kind": "maple (old)",
+     "note": "Cameron side"
+    },
+    {
+     "x": -962.7,
+     "z": -608,
+     "crown_m": 12.5,
+     "height_m": 17,
+     "kind": "maple (old)",
+     "note": "Cameron side"
+    },
+    {
+     "x": -965.3,
+     "z": -601,
+     "crown_m": 10,
+     "height_m": 15,
+     "kind": "maple (old)",
+     "note": "Cameron side, right behind the sidewalk"
+    },
+    {
+     "x": -944.6,
+     "z": -606,
+     "crown_m": 7.9,
+     "height_m": 11.5,
+     "kind": "maple",
+     "note": "S of the NW walk"
+    },
+    {
+     "x": -956.8,
+     "z": -587.3,
+     "crown_m": 13,
+     "height_m": 17,
+     "kind": "maple (old)",
+     "note": "Cameron side, N of the red bed, leaning"
+    },
+    {
+     "x": -949.8,
+     "z": -599,
+     "crown_m": 5.5,
+     "height_m": 10,
+     "kind": "spruce",
+     "note": "dark evergreen, W lawn"
+    },
+    {
+     "x": -929.4,
+     "z": -598.9,
+     "crown_m": 14,
+     "height_m": 16,
+     "kind": "maple (old)",
+     "note": "SW of the cenotaph, thick low limbs"
+    },
+    {
+     "x": -930,
+     "z": -586,
+     "crown_m": 12.5,
+     "height_m": 18,
+     "kind": "maple (old)",
+     "note": "W of the W garden path"
+    },
+    {
+     "x": -921.2,
+     "z": -592.5,
+     "crown_m": 5.2,
+     "height_m": 6.5,
+     "kind": "purple-leaved plum or maple",
+     "note": "dark purple ball #3c2530, W of the main walk"
+    },
+    {
+     "x": -930.3,
+     "z": -574.4,
+     "crown_m": 1.8,
+     "height_m": 3,
+     "kind": "sapling",
+     "note": "mulch ring, W lawn"
+    },
+    {
+     "x": -956.8,
+     "z": -571,
+     "crown_m": 14,
+     "height_m": 17,
+     "kind": "maple (old)",
+     "note": "Cameron side, W of the red bed"
+    },
+    {
+     "x": -953.4,
+     "z": -566.5,
+     "crown_m": 13,
+     "height_m": 17,
+     "kind": "maple (old)",
+     "note": "Cameron side, twin stems"
+    },
+    {
+     "x": -891,
+     "z": -613.3,
+     "crown_m": 3,
+     "height_m": 4.5,
+     "kind": "spruce",
+     "note": "small dark evergreen"
+    },
+    {
+     "x": -895.8,
+     "z": -603,
+     "crown_m": 11.5,
+     "height_m": 12.5,
+     "kind": "maple",
+     "note": "E of the cenotaph, twin crown"
+    },
+    {
+     "x": -908.1,
+     "z": -606.8,
+     "crown_m": 7,
+     "height_m": 8,
+     "kind": "crab apple or cherry",
+     "note": "crooked trunk, next to the Canadian flagpole"
+    },
+    {
+     "x": -899.9,
+     "z": -594.8,
+     "crown_m": 7.5,
+     "height_m": 6,
+     "kind": "crab apple",
+     "note": "N edge of the diagonal, low light-green crown"
+    },
+    {
+     "x": -884.4,
+     "z": -608.2,
+     "crown_m": 5,
+     "height_m": 4,
+     "kind": "crab apple",
+     "note": "low open crown, seen in GeoNB only"
+    },
+    {
+     "x": -886.4,
+     "z": -596.7,
+     "crown_m": 5.5,
+     "height_m": 4.5,
+     "kind": "crab apple",
+     "note": "greyish leaf, seen in GeoNB only"
+    },
+    {
+     "x": -889.2,
+     "z": -589,
+     "crown_m": 1.6,
+     "height_m": 3,
+     "kind": "sapling",
+     "note": "mulch ring, N of the diagonal"
+    },
+    {
+     "x": -877.6,
+     "z": -580.8,
+     "crown_m": 5.3,
+     "height_m": 6,
+     "kind": "purple-leaved plum or maple",
+     "note": "dark purple ball, E of the diagonal"
+    },
+    {
+     "x": -871,
+     "z": -597.3,
+     "crown_m": 14,
+     "height_m": 17,
+     "kind": "maple (old)",
+     "note": "Weldon side"
+    },
+    {
+     "x": -869.1,
+     "z": -589.2,
+     "crown_m": 14,
+     "height_m": 17,
+     "kind": "maple (old)",
+     "note": "Weldon side, the crowns of the two make the largest canopy on the E edge"
+    },
+    {
+     "x": -863.7,
+     "z": -575,
+     "crown_m": 14.5,
+     "height_m": 16,
+     "kind": "maple (old)",
+     "note": "Weldon side, thick limbs from low down"
+    },
+    {
+     "x": -883.3,
+     "z": -571.4,
+     "crown_m": 7.5,
+     "height_m": 8,
+     "kind": "maple, light green",
+     "note": "E of the gate garden"
+    },
+    {
+     "x": -902.8,
+     "z": -585.7,
+     "crown_m": 5,
+     "height_m": 5,
+     "kind": "crab apple",
+     "note": "greyish leaf, behind the E garden wall"
+    },
+    {
+     "x": -861.5,
+     "z": -567.5,
+     "crown_m": 1.5,
+     "height_m": 2.5,
+     "kind": "sapling",
+     "note": "by the Weldon sidewalk"
+    },
+    {
+     "x": -873,
+     "z": -563.4,
+     "crown_m": 12,
+     "height_m": 15,
+     "kind": "maple",
+     "note": "S edge of the diagonal"
+    },
+    {
+     "x": -867.6,
+     "z": -555.5,
+     "crown_m": 6.5,
+     "height_m": 11,
+     "kind": "pine",
+     "note": "bushy evergreen S of the diagonal"
+    },
+    {
+     "x": -897,
+     "z": -555.6,
+     "crown_m": 14,
+     "height_m": 17,
+     "kind": "Norway maple (big)",
+     "note": "stands IN the E half of the gate garden: densest, darkest crown of the park; yellow-green in May"
+    },
+    {
+     "x": -948.5,
+     "z": -554.4,
+     "crown_m": 16,
+     "height_m": 18,
+     "kind": "maple (old)",
+     "note": "Cameron side: the giant with two leaning stems, trunk over 1 m"
+    },
+    {
+     "x": -944.6,
+     "z": -542.8,
+     "crown_m": 13,
+     "height_m": 17,
+     "kind": "maple (old)",
+     "note": "Cameron side"
+    },
+    {
+     "x": -940.5,
+     "z": -531.8,
+     "crown_m": 14,
+     "height_m": 17,
+     "kind": "maple (old)",
+     "note": "Cameron side"
+    },
+    {
+     "x": -939.2,
+     "z": -523.6,
+     "crown_m": 13,
+     "height_m": 16,
+     "kind": "maple (old)",
+     "note": "Cameron side"
+    },
+    {
+     "x": -936.9,
+     "z": -509.8,
+     "crown_m": 8,
+     "height_m": 13,
+     "kind": "maple",
+     "note": "Cameron side"
+    },
+    {
+     "x": -930.8,
+     "z": -540.6,
+     "crown_m": 9,
+     "height_m": 12.5,
+     "kind": "maple",
+     "note": "S of the red bed"
+    },
+    {
+     "x": -916,
+     "z": -548.4,
+     "crown_m": 12,
+     "height_m": 18,
+     "kind": "maple",
+     "note": "W of the garden, sparse grey-green"
+    },
+    {
+     "x": -912.8,
+     "z": -535.2,
+     "crown_m": 15,
+     "height_m": 20,
+     "kind": "maple (old)",
+     "note": "NW of the oval, one of the tallest"
+    },
+    {
+     "x": -927.9,
+     "z": -520.8,
+     "crown_m": 10,
+     "height_m": 12.5,
+     "kind": "maple",
+     "note": "W wood"
+    },
+    {
+     "x": -921.6,
+     "z": -513.8,
+     "crown_m": 14,
+     "height_m": 17,
+     "kind": "maple (old)",
+     "note": "W wood, sparse grey-green"
+    },
+    {
+     "x": -922.2,
+     "z": -527.4,
+     "crown_m": 1.6,
+     "height_m": 2.5,
+     "kind": "sapling",
+     "note": "by the oval path"
+    },
+    {
+     "x": -904.5,
+     "z": -528.5,
+     "crown_m": 3.6,
+     "height_m": 3.5,
+     "kind": "crab apple",
+     "note": "alone in the W half of the oval lawn"
+    },
+    {
+     "x": -910.1,
+     "z": -514,
+     "crown_m": 8.5,
+     "height_m": 12,
+     "kind": "maple",
+     "note": "S edge of the oval"
+    },
+    {
+     "x": -901.5,
+     "z": -512.6,
+     "crown_m": 6,
+     "height_m": 6,
+     "kind": "crab apple",
+     "note": "S of the oval"
+    },
+    {
+     "x": -884.6,
+     "z": -546,
+     "crown_m": 10,
+     "height_m": 14,
+     "kind": "maple",
+     "note": "E of the garden tip"
+    },
+    {
+     "x": -886.6,
+     "z": -526.4,
+     "crown_m": 11,
+     "height_m": 17,
+     "kind": "maple (tall)",
+     "note": "E side of the main walk, big dark crown over it"
+    },
+    {
+     "x": -880.6,
+     "z": -539.2,
+     "crown_m": 4.5,
+     "height_m": 5,
+     "kind": "purple-leaved plum",
+     "note": "N edge of the E half oval"
+    },
+    {
+     "x": -874.9,
+     "z": -528.8,
+     "crown_m": 7.5,
+     "height_m": 10.5,
+     "kind": "maple, light green",
+     "note": "E half oval"
+    },
+    {
+     "x": -875.3,
+     "z": -515.5,
+     "crown_m": 5.5,
+     "height_m": 10,
+     "kind": "spruce",
+     "note": "conical"
+    },
+    {
+     "x": -854.3,
+     "z": -513,
+     "crown_m": 4.8,
+     "height_m": 9,
+     "kind": "spruce",
+     "note": "conical"
+    },
+    {
+     "x": -864.2,
+     "z": -518.7,
+     "crown_m": 8.5,
+     "height_m": 10.5,
+     "kind": "maple",
+     "note": "E half oval"
+    },
+    {
+     "x": -864.9,
+     "z": -505.8,
+     "crown_m": 12,
+     "height_m": 16,
+     "kind": "maple",
+     "note": "N of the E walk, broad"
+    },
+    {
+     "x": -852.2,
+     "z": -521.2,
+     "crown_m": 5.6,
+     "height_m": 11.5,
+     "kind": "linden",
+     "note": "slim, round top, by the arc path"
+    },
+    {
+     "x": -848.9,
+     "z": -511.1,
+     "crown_m": 3,
+     "height_m": 3,
+     "kind": "purple-leaved shrub tree",
+     "note": "dark ball"
+    },
+    {
+     "x": -855.7,
+     "z": -534.2,
+     "crown_m": 1.6,
+     "height_m": 2.2,
+     "kind": "small spruce",
+     "note": "open lawn"
+    },
+    {
+     "x": -854.1,
+     "z": -541.4,
+     "crown_m": 1.3,
+     "height_m": 2.5,
+     "kind": "sapling",
+     "note": "open lawn towards Weldon"
+    },
+    {
+     "x": -864.5,
+     "z": -542.4,
+     "crown_m": 1.8,
+     "height_m": 2.5,
+     "kind": "sapling",
+     "note": "open lawn towards Weldon"
+    },
+    {
+     "x": -859,
+     "z": -527.5,
+     "crown_m": 2.8,
+     "height_m": 4,
+     "kind": "young tree",
+     "note": "by the arc path"
+    },
+    {
+     "x": -883.4,
+     "z": -505,
+     "crown_m": 9.1,
+     "height_m": 13,
+     "kind": "Norway maple",
+     "note": "NE of the fountain, leaning trunk 0.6 m; yellow-green in May"
+    },
+    {
+     "x": -894.2,
+     "z": -496.6,
+     "crown_m": 15,
+     "height_m": 20,
+     "kind": "silver maple or elm (oldest)",
+     "note": "W of the fountain: pale grey trunk over 1 m, wide open crown over the W walk and the paving; last tree to leaf"
+    },
+    {
+     "x": -874,
+     "z": -503.2,
+     "crown_m": 7,
+     "height_m": 12,
+     "kind": "maple, narrow dark crown",
+     "note": "NE of the fountain"
+    },
+    {
+     "x": -920,
+     "z": -494,
+     "crown_m": 6.5,
+     "height_m": 13,
+     "kind": "spruce",
+     "note": "broad and dark, by the W path"
+    },
+    {
+     "x": -905,
+     "z": -504.8,
+     "crown_m": 7.5,
+     "height_m": 13,
+     "kind": "pine",
+     "note": "bushy yellow-green evergreen in the wood W of the main walk"
+    },
+    {
+     "x": -901.7,
+     "z": -494.7,
+     "crown_m": 8,
+     "height_m": 12,
+     "kind": "maple, leaning",
+     "note": "N of the W walk"
+    },
+    {
+     "x": -911,
+     "z": -496.5,
+     "crown_m": 9.5,
+     "height_m": 12,
+     "kind": "maple, light green",
+     "note": "N of the W walk"
+    },
+    {
+     "x": -921.5,
+     "z": -505.7,
+     "crown_m": 8,
+     "height_m": 10,
+     "kind": "maple",
+     "note": "W path"
+    },
+    {
+     "x": -904.3,
+     "z": -478.2,
+     "crown_m": 2.5,
+     "height_m": 3,
+     "kind": "sapling",
+     "note": "SW triangle"
+    },
+    {
+     "x": -908.1,
+     "z": -472.1,
+     "crown_m": 2,
+     "height_m": 2.5,
+     "kind": "sapling",
+     "note": "SW triangle"
+    },
+    {
+     "x": -897.2,
+     "z": -467.8,
+     "crown_m": 4.6,
+     "height_m": 5,
+     "kind": "crab apple",
+     "note": "SW triangle, two stems"
+    },
+    {
+     "x": -922,
+     "z": -471,
+     "crown_m": 4,
+     "height_m": 4,
+     "kind": "crab apple",
+     "note": "W edge"
+    },
+    {
+     "x": -921,
+     "z": -457.8,
+     "crown_m": 9,
+     "height_m": 11,
+     "kind": "maple, sparse",
+     "note": "by the Cameron sidewalk"
+    },
+    {
+     "x": -833.8,
+     "z": -467.6,
+     "crown_m": 12.5,
+     "height_m": 12,
+     "kind": "maple (dense)",
+     "note": "E of the stage, by the Weldon entrance"
+    },
+    {
+     "x": -912.7,
+     "z": -438,
+     "crown_m": 6.5,
+     "height_m": 10.5,
+     "kind": "pine",
+     "note": "bushy evergreen beside the Cameron sidewalk"
+    },
+    {
+     "x": -907.8,
+     "z": -437,
+     "crown_m": 3,
+     "height_m": 3.5,
+     "kind": "sapling",
+     "note": "W of the lawn ring"
+    },
+    {
+     "x": -907.1,
+     "z": -446.8,
+     "crown_m": 2.2,
+     "height_m": 3,
+     "kind": "sapling",
+     "note": "W of the lawn ring"
+    },
+    {
+     "x": -903.5,
+     "z": -454.8,
+     "crown_m": 2.5,
+     "height_m": 3,
+     "kind": "sapling",
+     "note": "W of the lawn ring"
+    },
+    {
+     "x": -905,
+     "z": -413.5,
+     "crown_m": 3,
+     "height_m": 3.5,
+     "kind": "sapling",
+     "note": "SW"
+    },
+    {
+     "x": -895.2,
+     "z": -408.7,
+     "crown_m": 2.4,
+     "height_m": 3,
+     "kind": "sapling",
+     "note": "mulch ring, SW"
+    },
+    {
+     "x": -890.4,
+     "z": -406.4,
+     "crown_m": 1.5,
+     "height_m": 2,
+     "kind": "small spruce",
+     "note": "SW"
+    },
+    {
+     "x": -883.5,
+     "z": -391.5,
+     "crown_m": 1.5,
+     "height_m": 2.5,
+     "kind": "sapling",
+     "note": "new mulch ring"
+    },
+    {
+     "x": -874.4,
+     "z": -383.8,
+     "crown_m": 1.8,
+     "height_m": 2.5,
+     "kind": "sapling",
+     "note": "new mulch ring"
+    },
+    {
+     "x": -889.4,
+     "z": -380.2,
+     "crown_m": 9,
+     "height_m": 11,
+     "kind": "maple",
+     "note": "by Park Street, over the SW walk"
+    },
+    {
+     "x": -858.3,
+     "z": -387.6,
+     "crown_m": 4.2,
+     "height_m": 6,
+     "kind": "small round tree",
+     "note": "E end of the W bed"
+    },
+    {
+     "x": -830.3,
+     "z": -451.6,
+     "crown_m": 6.6,
+     "height_m": 8.5,
+     "kind": "maple (young)",
+     "note": "E of the lawn ring"
+    },
+    {
+     "x": -828.8,
+     "z": -442.7,
+     "crown_m": 5.6,
+     "height_m": 7.5,
+     "kind": "maple (young)",
+     "note": "E of the lawn ring"
+    },
+    {
+     "x": -825,
+     "z": -437.8,
+     "crown_m": 8,
+     "height_m": 11,
+     "kind": "maple",
+     "note": "Weldon side"
+    },
+    {
+     "x": -819.8,
+     "z": -426.8,
+     "crown_m": 13,
+     "height_m": 15.5,
+     "kind": "maple (old)",
+     "note": "Weldon side, over the sidewalk"
+    },
+    {
+     "x": -827.1,
+     "z": -418.4,
+     "crown_m": 8.2,
+     "height_m": 10.5,
+     "kind": "maple, sparse",
+     "note": "N of the SE walk"
+    },
+    {
+     "x": -832.5,
+     "z": -424.2,
+     "crown_m": 4,
+     "height_m": 3.5,
+     "kind": "crab apple",
+     "note": "E of the lawn ring"
+    },
+    {
+     "x": -840.8,
+     "z": -412.3,
+     "crown_m": 3.6,
+     "height_m": 4,
+     "kind": "crab apple",
+     "note": "fork of the SE walk"
+    },
+    {
+     "x": -833.9,
+     "z": -406.3,
+     "crown_m": 7.9,
+     "height_m": 11,
+     "kind": "maple (young)",
+     "note": "S of the SE walk"
+    },
+    {
+     "x": -825.4,
+     "z": -400,
+     "crown_m": 10,
+     "height_m": 13,
+     "kind": "maple",
+     "note": "shades the 1921 seat"
+    }
+   ]
+  },
+  "summer_use": "Tuesday evening concerts: band on the stage under a blue 3 x 3 m tent, people on the terraces, on the lawn wall and on folding chairs; families and dogs on the great lawn; children on small bikes on the ring; chalk drawings on the W part of the ring; craft fair in summer; parked cars nose to tail along Cameron and Park; pigeons at the cenotaph",
+  "photo_spots": [
+   {
+    "n": 1,
+    "x": -929.5,
+    "z": -646,
+    "yaw": 164,
+    "view": "BEST: down the John Street walk to the cenotaph, flags left and right, lamp on the left, dark trees behind"
+   },
+   {
+    "n": 2,
+    "x": -882.6,
+    "z": -486.2,
+    "yaw": 344,
+    "view": "BEST: over the fountain up the straight walk, cenotaph small at the end, maple on the right"
+   },
+   {
+    "n": 3,
+    "x": -848.5,
+    "z": -490.5,
+    "yaw": 202,
+    "view": "BEST: from the platform (eye about 3.8 m over the stage) across terraces, stage and great lawn to the Park Street houses"
+   },
+   {
+    "n": 4,
+    "x": -870,
+    "z": -406.5,
+    "yaw": 11,
+    "view": "BEST: over the great lawn to the terraces, bank and tree tops"
+   },
+   {
+    "n": 5,
+    "x": -909.5,
+    "z": -580,
+    "yaw": 164,
+    "view": "BEST: garden circle, pergola between the rock beds, fountain beyond"
+   },
+   {
+    "n": 6,
+    "x": -972,
+    "z": -590,
+    "yaw": 164,
+    "view": "BEST: Cameron Street under the great maples, red bed on the left, brick and clapboard houses on the right"
+   },
+   {
+    "n": 7,
+    "x": -912,
+    "z": -628.5,
+    "yaw": 125,
+    "view": "the gun with the grey corner house behind"
+   },
+   {
+    "n": 8,
+    "x": -826,
+    "z": -457.5,
+    "yaw": 110,
+    "view": "the Edith Cavell columns over the zebra"
+   },
+   {
+    "n": 9,
+    "x": -853,
+    "z": -388,
+    "yaw": 344,
+    "view": "S walk: fire memorial left, police memorial right, great lawn ahead"
+   },
+   {
+    "n": 10,
+    "x": -811,
+    "z": -399.5,
+    "yaw": 303,
+    "view": "flagpole avenue towards the ring"
+   },
+   {
+    "n": 11,
+    "x": -917,
+    "z": -597,
+    "yaw": 350,
+    "view": "back of the soldier, books, flag, John Street houses"
+   }
+  ],
+  "start": {
+   "x": -931.5,
+   "z": -650.5,
+   "yaw": 164,
+   "note": "on the asphalt walk just inside the John Street sidewalk, view 1 ahead; rideable straight on through the pergola to the fountain"
+  },
+  "map_errors": [
+   "cenotaph and fountain circles are drawn as thin rings (97789873, 97789870): both are solid paved discs",
+   "garden circle at (-907.8,-574.8) is missing",
+   "1041754545 is the FOUNTAIN basin outline (centre about 1 m S of the real one), not a second green",
+   "9590491958 is a Second World War gun, not WW1; the point lies 2.4 m W of the middle of the plinth",
+   "the point of the cenotaph is right within 0.7 m",
+   "665103472, -73, -74, -75, -77, -79, -81 are the stairs and terraces of the amphitheatre: replace them by the model",
+   "walls, beds, pergola, memorials, flagpoles, lamps, benches, trees: none in the map",
+   "streets are 1 to 5 m too narrow (see roads)",
+   "the two playgrounds belong to the school yard",
+   "the columns on Weldon Street are not in the map"
+  ],
+  "roofs_only": {
+   "note": "faces not seen, roof from GeoNB",
+   "list": [
+    {
+     "osm": 565847118,
+     "roof": "wide pyramid 15 x 14 m, tan #b9a684, four small dormers"
+    },
+    {
+     "osm": 565847119,
+     "roof": "brown #6b564c, hip and gable, white deck and stair on the street front"
+    },
+    {
+     "osm": 566443918,
+     "roof": "dark grey #4f555c with several gables, set diagonally to the Williams Street corner"
+    }
+   ]
+  },
+  "shares_seen": {
+   "n": 28,
+   "storeys": {
+    "1.5": 0.07,
+    "2": 0.43,
+    "2.5": 0.5
+   },
+   "walls": {
+    "brick or stone": 0.29,
+    "clapboard or shingle": 0.68,
+    "stucco": 0.04
+   },
+   "roof": {
+    "hip or pyramid": 0.89
+   }
+  }
+ },
+ "corrections": [
+  {
+   "osm": 575994969,
+   "in": "central.json",
+   "was": "dark slate-blue siding throughout",
+   "now": "W two thirds of the John Street front ORANGE-RED BRICK #9a4a34 with white sashes and grey stone base; E third and Weldon side charcoal clapboard #3f434c with cream corner boards; two-storey porch at the SE corner with dark stone-faced columns, black rails, cream fascia, red-brown doors; brown-grey hip roof with small hipped dormer and brick chimney at the top; blue and white sign board on two posts at the corner",
+   "source": "Wikimedia Commons, Victoria square moncton.JPG, 2015-06-10; KartaView 122613/615; Mapillary, John Street eastbound, 2019-06-13",
+   "confidence": "high"
+  },
+  {
+   "osm": 575994970,
+   "in": "central.json",
+   "was": "curved porch across the front",
+   "now": "small square glazed entry porch with an arched hood at the E end, faceted corner bay; walls very pale grey-white",
+   "source": "Mapillary, John Street eastbound, 2019-06-13; KartaView 122613/616",
+   "confidence": "high"
+  },
+  {
+   "osm": 575994972,
+   "in": "central.json",
+   "was": "red-brown brick",
+   "now": "brown-tan brick #7a5a42 with DARK shutters, glazed white porch with small upper panes, two white doors with oval glass, white dormer box",
+   "source": "Mapillary, John Street eastbound, 2019-06-13; Wikimedia Commons, Victoria square moncton.JPG, 2015-06-10",
+   "confidence": "high"
+  },
+  {
+   "osm": 565847103,
+   "in": "central.json",
+   "was": "tan two-storey porch",
+   "now": "confirmed: orange-brown brick, cream two-storey porch on John Street, wide white stair and porch also on the Cameron side",
+   "source": "Mapillary, Cameron Street southbound, 2019-06-23; KartaView 122613/617",
+   "confidence": "high"
+  },
+  {
+   "street": "John Street",
+   "in": "central.json",
+   "was": "about 9.5 m between kerbs",
+   "now": "12 m between kerbs beside the park",
+   "source": "GeoNB orthophoto (Service New Brunswick, Open Government Licence - New Brunswick), summer, taken after June 2018",
+   "confidence": "high"
+  }
+ ]
+}

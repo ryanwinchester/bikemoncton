@@ -83,7 +83,7 @@ export function createSigns(ctx, G) {
   }
   const bladeAt = new Set();
   for (const k of G.signs) {
-    if (k.soft && !k.mapped) continue; const s = stopAt(k), rx = -s.dz, rz = s.dx, q = push(s.x + rx * (k.r.w / 2 + 1), s.z + rz * (k.r.w / 2 + 1), rx - s.dx * .4, rz - s.dz * .4, .7, 5); if (!q) continue; const names = []; if (k.r.name) names.push([k.r.name, s.dx, s.dz]); const n = k.to; let first = !bladeAt.has(n.id); for (const o of n.out.concat(n.in)) if (o.r.name && o.r.name !== k.r.name && !names.some(a => a[0] === o.r.name)) names.push([o.r.name, Math.sin(o.h0), -Math.cos(o.h0)]);
+    if (k.soft && !k.mapped || k.r.nosign) continue; const s = stopAt(k), rx = -s.dz, rz = s.dx, q = push(s.x + rx * (k.r.w / 2 + 1), s.z + rz * (k.r.w / 2 + 1), rx - s.dx * .4, rz - s.dz * .4, .7, 5); if (!q) continue; const names = []; if (k.r.name) names.push([k.r.name, s.dx, s.dz]); const n = k.to; let first = !bladeAt.has(n.id); for (const o of n.out.concat(n.in)) if (o.r.name && o.r.name !== k.r.name && !names.some(a => a[0] === o.r.name)) names.push([o.r.name, Math.sin(o.h0), -Math.cos(o.h0)]);
     if (first && names.length > 1) bladeAt.add(n.id); else first = false; put(q[0], q[1], { type: 'sign', face: k.ctl === 2 ? 'stop' : 'yield', dx: s.dx, dz: s.dz, names: first ? names.slice(0, 2) : null }); poles.push(q);
   }
   for (const k of G.links) {

@@ -1,0 +1,3594 @@
+{
+ "area": "zoo",
+ "coverage": {
+  "seen": 44,
+  "total": 45,
+  "years": "aerials 2020 and 2026; videos Sep 2025, Apr, Aug and Oct 2026; photos 2021-2025",
+  "gaps": [
+   "The official map of December 2024 was not opened: my permission request for www5.moncton.ca timed out. Its small printed copy on a totem (April 2026) and the 2023 map were used.",
+   "Whether the Madagascar house has opened",
+   "Which farm animals stand in the E farm paddock, where the storks, foxes and owls are exactly",
+   "Service buildings seen from above only",
+   "Lamps counted nowhere"
+  ],
+  "credit": "Aerial photographs: City of Moncton (2026), used for measuring; Service New Brunswick / GeoNB, Open Government Licence - New Brunswick"
+ },
+ "buildings": [
+  {
+   "osm": 555872140,
+   "x": -8299,
+   "z": -5599,
+   "name": "Magnetic Hill Zoo",
+   "storeys": 1,
+   "type": "zoo gate house: admissions, gift shop, washrooms",
+   "height_m": 6.6,
+   "cladding": {
+    "main": {
+     "mat": "vinyl lap siding",
+     "col": "#a9a79c"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f2f1ec"
+    }
+   },
+   "roof": {
+    "form": "low cross gables, ridge E-W with two N gables and one S gable",
+    "col": "#5d6a5c",
+    "mat": "shingle"
+   },
+   "front": "N, facing the car park at (-8303,-5620)",
+   "facades_seen": [
+    "N",
+    "S"
+   ],
+   "massing": "26 x 24 m, one storey, eaves 2.6 m. N side: at its W part an open truss porch (white bargeboards, dark blue-grey beam and king post, two grey posts), then a recessed wall with a small gable over the glazed doors, then the long plain E wing",
+   "windows": "small white 2x3-pane sliders beside the doors; ticket windows left and right of the middle gable under dark blue-grey fascia boards",
+   "ground_floor": "EXIT porch at the left (E) end as seen from the car park, blue doors; ticket windows at the middle and right",
+   "signs": [
+    {
+     "text": "EXIT - SORTIE",
+     "where": "over the porch opening",
+     "col": "white on dark grey"
+    },
+    {
+     "text": "TICKETS / BILLETTERIE",
+     "where": "middle fascia"
+    },
+    {
+     "text": "TICKET HOLDERS / DETENTEURS DE BILLETS",
+     "where": "right fascia"
+    }
+   ],
+   "note": "The map runs a tunnel (702283910) through it: that is the visitor walk, in by the N doors, through the shop, out by a double door on the S side to the deck. For a rider keep an open way: use the paved strip at the W side of the building, (-8313,-5611) to (-8314,-5597), which leads straight onto the deck.",
+   "source": "modernmississauga.com photo (summer 2025); YouTube AtZ7Y5FNVUo (15 Sep 2025); YouTube l19ASKWeMWs (17 Apr 2026); City of Moncton aerial 2026 + GeoNB LiDAR outline 2017",
+   "imagery_date": "2026",
+   "confidence": "high"
+  },
+  {
+   "osm": 673256341,
+   "x": -8397,
+   "z": -5412,
+   "name": "Ecodome - Reptiles",
+   "storeys": 1,
+   "type": "Ecodome, reptile house",
+   "height_m": 6.2,
+   "cladding": {
+    "main": {
+     "mat": "fieldstone, random grey blocks with light joints",
+     "col": "#85858a"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#4a78b5"
+    }
+   },
+   "roof": {
+    "form": "broad low gable to the W front, many-sided hipped roof behind, 6 skylights",
+    "col": "#7d8887",
+    "mat": "shingle"
+   },
+   "front": "SW, towards the junction at (-8408,-5402)",
+   "facades_seen": [
+    "SW"
+   ],
+   "massing": "front block 8 m wide with a gable, 18 m deep octagon-like hall behind it",
+   "windows": "none in the front",
+   "entrances": "two single blue doors (#4f7fbe) at the left and right ends of the gable wall, green over-door boards ENTRANCE / ENTREE and EXIT",
+   "signs": [
+    {
+     "text": "ECODOME",
+     "where": "middle of the gable, cream lozenge board 3.2 x 0.8 m with letters in green, blue, yellow and orange, two round animal pictures above it"
+    }
+   ],
+   "features": [
+    "big grey boulder in the bed before the wall",
+    "small tree at the left corner",
+    "white and yellow A-frame board on the paving"
+   ],
+   "source": "YouTube l19ASKWeMWs (17 Apr 2026); YouTube AtZ7Y5FNVUo (15 Sep 2025); City of Moncton aerial 2026 + GeoNB LiDAR outline 2017",
+   "imagery_date": "2026",
+   "confidence": "high"
+  },
+  {
+   "osm": 673256371,
+   "x": -8360,
+   "z": -5373,
+   "name": "Guinea Pigs",
+   "storeys": 1,
+   "type": "guinea pig world / covered walk-through (white barn)",
+   "height_m": 8.9,
+   "cladding": {
+    "main": {
+     "mat": "board",
+     "col": "#f1f1ee"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#b5272c"
+    }
+   },
+   "roof": {
+    "form": "gable along NE-SW with two square cupolas on the ridge and a small gabled annexe at the W end",
+    "col": "#a9adae",
+    "mat": "standing seam"
+   },
+   "front": "NW, to the path",
+   "facades_seen": [
+    "N",
+    "W"
+   ],
+   "massing": "15 x 8 m, gable walls red board above, walls below white (they were wrapped in white sheeting in April 2026 for the winter; in summer 2025 the long side was open with a rail)",
+   "features": [
+    "cupolas red with a round white window and light grey roofs",
+    "ramp along the inside with brown timber rails, pine boards, yellow and blue playhouses, model railway behind glass"
+   ],
+   "source": "YouTube l19ASKWeMWs (17 Apr 2026); YouTube AtZ7Y5FNVUo (15 Sep 2025); City of Moncton aerial 2026 + GeoNB LiDAR outline 2017",
+   "imagery_date": "2026",
+   "confidence": "high"
+  },
+  {
+   "osm": 673256487,
+   "x": -8330,
+   "z": -5440,
+   "storeys": 2,
+   "type": "big red gambrel barn",
+   "height_m": 8.1,
+   "cladding": {
+    "main": {
+     "mat": "board",
+     "col": "#9d2430"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f3f2ee"
+    }
+   },
+   "roof": {
+    "form": "gambrel along NW-SE with two dormers on the SW slope",
+    "col": "#a7acae",
+    "mat": "standing seam"
+   },
+   "front": "NW gable, to the wide path at (-8345,-5445)",
+   "facades_seen": [
+    "NW",
+    "W"
+   ],
+   "massing": "13 x 20 m, steep lower slopes come down to 3 m",
+   "windows": "dormers with white frames, red cheeks",
+   "entrances": "NW gable: double sliding doors with white X cross boards on red",
+   "features": [
+    "white lower wall on the SW side",
+    "TV aerial on the ridge (2026)",
+    "behind it in summer the turtle pond with flowers"
+   ],
+   "note": "The one building everybody remembers in the middle of the zoo.",
+   "source": "YouTube l19ASKWeMWs (17 Apr 2026); YouTube WkS3yxdO9PA (26 Oct 2026); City of Moncton aerial 2026 + GeoNB LiDAR outline 2017",
+   "imagery_date": "2026",
+   "confidence": "high"
+  },
+  {
+   "osm": 673256811,
+   "x": -8426,
+   "z": -5437,
+   "storeys": 1,
+   "type": "pony and horse barn",
+   "height_m": 6.7,
+   "cladding": {
+    "main": {
+     "mat": "board, vertical",
+     "col": "#9a968b"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f0efe9"
+    }
+   },
+   "roof": {
+    "form": "gable along NE-SW, lower lean-to on the SE side",
+    "col": "#6d5a50",
+    "mat": "ribbed metal"
+   },
+   "front": "SE, to the plaza at (-8415,-5425)",
+   "facades_seen": [
+    "SE",
+    "E"
+   ],
+   "windows": "two small white-framed windows, white loft door in the gable",
+   "features": [
+    "open timber shelter with a brown roof and a round white horse sign in front, at (-8413,-5434)"
+   ],
+   "source": "YouTube l19ASKWeMWs (17 Apr 2026); City of Moncton aerial 2026 + GeoNB LiDAR outline 2017",
+   "imagery_date": "2026",
+   "confidence": "high"
+  },
+  {
+   "osm": 673256697,
+   "x": -8429,
+   "z": -5420,
+   "storeys": 1,
+   "type": "washrooms",
+   "height_m": 5.1,
+   "cladding": {
+    "main": {
+     "mat": "board",
+     "col": "#8b8f86"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f2f1ec"
+    }
+   },
+   "roof": {
+    "form": "pyramid / low hip",
+    "col": "#75695f",
+    "mat": "shingle"
+   },
+   "front": "SE, short walk to the plaza at (-8425,-5414)",
+   "facades_seen": [
+    "E"
+   ],
+   "source": "YouTube l19ASKWeMWs (17 Apr 2026); City of Moncton aerial 2026 + GeoNB LiDAR outline 2017",
+   "imagery_date": "2026",
+   "confidence": "medium"
+  },
+  {
+   "osm": 673256619,
+   "x": -8480,
+   "z": -5445,
+   "storeys": 1,
+   "type": "Amur tiger house",
+   "height_m": 5.6,
+   "cladding": {
+    "main": {
+     "mat": "ribbed metal",
+     "col": "#8f9596"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#24262a"
+    }
+   },
+   "roof": {
+    "form": "low gable along NE-SW, small lean-to at the N corner",
+    "col": "#d6dadb",
+    "mat": "ribbed metal"
+   },
+   "front": "none; the tigers come out on the SE side",
+   "facades_seen": [
+    "roof"
+   ],
+   "note": "Dressed with Wharf Village colours now (magnetic-hill.py). Wrong, it stands inside the zoo.",
+   "source": "City of Moncton aerial 2026 + GeoNB LiDAR outline 2017; City of Moncton aerial 2026 + GeoNB LiDAR outline 2017",
+   "imagery_date": "2026",
+   "confidence": "medium"
+  },
+  {
+   "osm": 673256402,
+   "x": -8549,
+   "z": -5491,
+   "storeys": 1,
+   "type": "zoo service building (animal care)",
+   "height_m": 7.0,
+   "cladding": {
+    "main": {
+     "mat": "vinyl",
+     "col": "#a9a79c"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f2f1ec"
+    }
+   },
+   "roof": {
+    "form": "two crossing gables",
+    "col": "#6a716c",
+    "mat": "shingle"
+   },
+   "facades_seen": [
+    "roof"
+   ],
+   "note": "Behind the timber fence, not open to visitors. Dressed with Wharf Village colours now: wrong.",
+   "source": "City of Moncton aerial 2026 + GeoNB LiDAR outline 2017; City of Moncton aerial 2026 + GeoNB LiDAR outline 2017",
+   "imagery_date": "2026",
+   "confidence": "low"
+  },
+  {
+   "osm": 673256515,
+   "x": -8543,
+   "z": -5465,
+   "storeys": 1,
+   "type": "service shed",
+   "height_m": 4.6,
+   "cladding": {
+    "main": {
+     "mat": "ribbed metal",
+     "col": "#8c9088"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f2f1ec"
+    }
+   },
+   "roof": {
+    "form": "gable",
+    "col": "#5f6864"
+   },
+   "facades_seen": [
+    "roof"
+   ],
+   "note": "Dressed as a blue village shop now: wrong.",
+   "source": "City of Moncton aerial 2026 + GeoNB LiDAR outline 2017; City of Moncton aerial 2026 + GeoNB LiDAR outline 2017",
+   "imagery_date": "2026",
+   "confidence": "low"
+  },
+  {
+   "osm": 673256523,
+   "x": -8528,
+   "z": -5518,
+   "storeys": 1,
+   "type": "service hall",
+   "height_m": 5.1,
+   "cladding": {
+    "main": {
+     "mat": "ribbed metal",
+     "col": "#b9bcba"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f2f1ec"
+    }
+   },
+   "roof": {
+    "form": "low gable along NW-SE",
+    "col": "#c4c9c9",
+    "mat": "ribbed metal"
+   },
+   "facades_seen": [
+    "roof"
+   ],
+   "note": "17 x 13 m, gravel yard round it. Dressed as a village shop now: wrong.",
+   "source": "City of Moncton aerial 2026 + GeoNB LiDAR outline 2017; City of Moncton aerial 2026 + GeoNB LiDAR outline 2017",
+   "imagery_date": "2026",
+   "confidence": "medium"
+  },
+  {
+   "osm": 185844209,
+   "x": -8257,
+   "z": -5534,
+   "storeys": 1,
+   "type": "Education Centre Imaginarium with washrooms",
+   "height_m": 7.7,
+   "cladding": {
+    "main": {
+     "mat": "vinyl lap siding",
+     "col": "#b3aa98"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f2f1ec"
+    }
+   },
+   "roof": {
+    "form": "long low hip and gable along SW-NE, 34 m, small gable dormer over the N side",
+    "col": "#6f6258",
+    "mat": "shingle"
+   },
+   "front": "SE, to Premiers Boulevard",
+   "facades_seen": [
+    "S",
+    "SE"
+   ],
+   "windows": "a large square window beside the entrance, small white-framed ones to the W",
+   "entrances": "glazed double door at (-8249,-5529), short paved walk to the path at (-8246,-5522)",
+   "features": [
+    "flat coloured cut-out of a child with a round pale blue balloon beside the door (plain substitute: 2 m, blue, yellow, green)",
+    "three wooden raised beds in the lawn at (-8264,-5515.5), (-8261.6,-5517), (-8259,-5518.6), each 3.5 x 1.7 m"
+   ],
+   "signs": [
+    {
+     "text": "Centre d'education IMAGINARIUM Education Centre",
+     "where": "white arched board 3 x 1.2 m on two white posts on the lawn at about (-8253,-5523), facing the path",
+     "col": "black, middle word in green and yellow"
+    }
+   ],
+   "source": "YouTube AtZ7Y5FNVUo (15 Sep 2025); YouTube l19ASKWeMWs (17 Apr 2026); City of Moncton aerial 2026 + GeoNB LiDAR outline 2017",
+   "imagery_date": "2026",
+   "confidence": "high"
+  },
+  {
+   "osm": 606423396,
+   "x": -8216,
+   "z": -5567,
+   "storeys": 1,
+   "type": "washrooms (red roof)",
+   "height_m": 5.0,
+   "cladding": {
+    "main": {
+     "mat": "board",
+     "col": "#a9a08f"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f2f1ec"
+    }
+   },
+   "roof": {
+    "form": "low gable along NW-SE",
+    "col": "#c9545c",
+    "mat": "ribbed metal"
+   },
+   "facades_seen": [
+    "roof"
+   ],
+   "front": "S, own paved loop off Premiers Boulevard",
+   "source": "City of Moncton aerial 2026 + GeoNB LiDAR outline 2017; City of Moncton aerial 2026 + GeoNB LiDAR outline 2017",
+   "imagery_date": "2026",
+   "confidence": "medium"
+  },
+  {
+   "osm": 673256464,
+   "x": -8203,
+   "z": -5608,
+   "storeys": 1,
+   "type": "works shed",
+   "height_m": 6.4,
+   "cladding": {
+    "main": {
+     "mat": "ribbed metal",
+     "col": "#8f9290"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f2f1ec"
+    }
+   },
+   "roof": {
+    "form": "gable along NW-SE",
+    "col": "#54585b"
+   },
+   "facades_seen": [
+    "roof"
+   ],
+   "note": "Works yard, closed to visitors, hidden by a board fence.",
+   "source": "City of Moncton aerial 2026 + GeoNB LiDAR outline 2017; City of Moncton aerial 2026 + GeoNB LiDAR outline 2017",
+   "imagery_date": "2026",
+   "confidence": "low"
+  },
+  {
+   "osm": 673256625,
+   "x": -8170,
+   "z": -5590,
+   "storeys": 1,
+   "type": "works garage",
+   "height_m": 7.2,
+   "cladding": {
+    "main": {
+     "mat": "ribbed metal",
+     "col": "#8f9290"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f2f1ec"
+    }
+   },
+   "roof": {
+    "form": "gable along NW-SE",
+    "col": "#55585c"
+   },
+   "facades_seen": [
+    "roof"
+   ],
+   "note": "Works yard. Black board fence 2.2 m on the S side, (-8181,-5574) to (-8152,-5588).",
+   "source": "City of Moncton aerial 2026 + GeoNB LiDAR outline 2017; City of Moncton aerial 2026 + GeoNB LiDAR outline 2017",
+   "imagery_date": "2026",
+   "confidence": "low"
+  },
+  {
+   "osm": 673256398,
+   "x": -8198,
+   "z": -5470,
+   "storeys": 1,
+   "type": "Primate Conservation Centre",
+   "height_m": 5.0,
+   "cladding": {
+    "main": {
+     "mat": "board, vertical",
+     "col": "#8d8674"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#3b3f38"
+    }
+   },
+   "roof": {
+    "form": "one tall pyramid at the W end and a long hipped wing to the E, sprung overhang",
+    "col": "#8fc4a2",
+    "mat": "standing seam"
+   },
+   "facades_seen": [
+    "N"
+   ],
+   "front": "N, but visitors only see it through the cages",
+   "windows": "hatches to the cages",
+   "features": [
+    "six outdoor cages in a fan round the N side, see enclosures"
+   ],
+   "source": "YouTube AtZ7Y5FNVUo (15 Sep 2025); City of Moncton aerial 2026 + GeoNB LiDAR outline 2017; City of Moncton aerial 2026 + GeoNB LiDAR outline 2017",
+   "imagery_date": "2026",
+   "confidence": "high"
+  },
+  {
+   "osm": 673256517,
+   "x": -8099,
+   "z": -5530,
+   "storeys": 1,
+   "type": "zebra and cattle barn",
+   "height_m": 5.5,
+   "cladding": {
+    "main": {
+     "mat": "board and grey metal",
+     "col": "#8b8d8b"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f2f1ec"
+    }
+   },
+   "roof": {
+    "form": "gable along NW-SE, 5 skylights",
+    "col": "#53565b",
+    "mat": "shingle"
+   },
+   "facades_seen": [
+    "W",
+    "N"
+   ],
+   "front": "none; pens on both sides",
+   "features": [
+    "new roof in 2023 (ZooChat, 29 Aug 2023)"
+   ],
+   "source": "YouTube l19ASKWeMWs (17 Apr 2026); City of Moncton aerial 2026 + GeoNB LiDAR outline 2017; City of Moncton aerial 2026 + GeoNB LiDAR outline 2017",
+   "imagery_date": "2026",
+   "confidence": "high"
+  },
+  {
+   "osm": 673256705,
+   "x": -8057,
+   "z": -5591,
+   "storeys": 1,
+   "type": "colobus and Barbary sheep house",
+   "height_m": 4.6,
+   "cladding": {
+    "main": {
+     "mat": "board",
+     "col": "#7f8a7c"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f2f1ec"
+    }
+   },
+   "roof": {
+    "form": "gable along SW-NE, 4 skylights",
+    "col": "#8fc0a0",
+    "mat": "ribbed metal"
+   },
+   "facades_seen": [
+    "W"
+   ],
+   "front": "W (cages)",
+   "source": "YouTube l19ASKWeMWs (17 Apr 2026); City of Moncton aerial 2026 + GeoNB LiDAR outline 2017; City of Moncton aerial 2026 + GeoNB LiDAR outline 2017",
+   "imagery_date": "2026",
+   "confidence": "high"
+  },
+  {
+   "osm": 673256460,
+   "x": -8071,
+   "z": -5726,
+   "storeys": 1,
+   "type": "lion deck pavilion",
+   "height_m": 7.6,
+   "cladding": {
+    "main": {
+     "mat": "board",
+     "col": "#b8ab90"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#8a765a"
+    }
+   },
+   "roof": {
+    "form": "gable along E-W with a cross gable on the N side",
+    "col": "#7f9fd0",
+    "mat": "ribbed metal"
+   },
+   "facades_seen": [
+    "S"
+   ],
+   "front": "S, over the lion yard",
+   "massing": "12 x 7 m roofed deck, floor 3 m above the yard, open S side with a timber rail and mesh, closed N wall with a painted panel wall",
+   "features": [
+    "white wall inside with one square picture and nine oval dark green text discs with orange rims",
+    "two yellow folding chairs"
+   ],
+   "note": "Renovated and reopened 2 July 2025.",
+   "source": "YouTube AtZ7Y5FNVUo (15 Sep 2025); City of Moncton aerial 2026 + GeoNB LiDAR outline 2017; City of Moncton aerial 2026 + GeoNB LiDAR outline 2017",
+   "imagery_date": "2026",
+   "confidence": "high"
+  },
+  {
+   "osm": 673256520,
+   "x": -8300,
+   "z": -5432,
+   "storeys": 1,
+   "type": "winter house / store",
+   "height_m": 4.6,
+   "cladding": {
+    "main": {
+     "mat": "ribbed metal",
+     "col": "#39584a"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f2f1ec"
+    }
+   },
+   "roof": {
+    "form": "gable along NW-SE, 7 skylights",
+    "col": "#2f6349",
+    "mat": "ribbed metal"
+   },
+   "facades_seen": [
+    "W end"
+   ],
+   "source": "City of Moncton aerial 2026 + GeoNB LiDAR outline 2017; YouTube l19ASKWeMWs (17 Apr 2026); City of Moncton aerial 2026 + GeoNB LiDAR outline 2017",
+   "imagery_date": "2026",
+   "confidence": "medium"
+  },
+  {
+   "osm": 673256753,
+   "x": -8274,
+   "z": -5435,
+   "storeys": 1,
+   "type": "party pavilion / store by the playground",
+   "height_m": 4.0,
+   "cladding": {
+    "main": {
+     "mat": "board",
+     "col": "#6d6f62"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f2f1ec"
+    }
+   },
+   "roof": {
+    "form": "low gable E-W",
+    "col": "#8fc0a4",
+    "mat": "ribbed metal"
+   },
+   "facades_seen": [
+    "roof"
+   ],
+   "source": "City of Moncton aerial 2026 + GeoNB LiDAR outline 2017; City of Moncton aerial 2026 + GeoNB LiDAR outline 2017",
+   "imagery_date": "2026",
+   "confidence": "low"
+  },
+  {
+   "osm": 702317059,
+   "x": -8430,
+   "z": -5387,
+   "storeys": 1,
+   "type": "octagonal gazebo on the lawn",
+   "height_m": 4.8,
+   "cladding": {
+    "main": {
+     "mat": "wood posts",
+     "col": "#7a6a55"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f2f1ec"
+    }
+   },
+   "roof": {
+    "form": "eight-sided pyramid, 7.5 m across",
+    "col": "#b9b7ad",
+    "mat": "shingle"
+   },
+   "facades_seen": [
+    "roof"
+   ],
+   "source": "City of Moncton aerial 2026 + GeoNB LiDAR outline 2017; City of Moncton aerial 2026 + GeoNB LiDAR outline 2017",
+   "imagery_date": "2026",
+   "confidence": "medium"
+  },
+  {
+   "osm": 702317060,
+   "x": -8426,
+   "z": -5402,
+   "storeys": 1,
+   "type": "square shelter / kiosk",
+   "height_m": 3.9,
+   "cladding": {
+    "main": {
+     "mat": "dark board, open front",
+     "col": "#4c4038"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f2f1ec"
+    }
+   },
+   "roof": {
+    "form": "pyramid, 5 x 5 m",
+    "col": "#8d8e88",
+    "mat": "shingle"
+   },
+   "facades_seen": [
+    "W"
+   ],
+   "front": "N, to the plaza",
+   "source": "YouTube AtZ7Y5FNVUo (15 Sep 2025); City of Moncton aerial 2026 + GeoNB LiDAR outline 2017",
+   "imagery_date": "2026",
+   "confidence": "medium"
+  },
+  {
+   "osm": 702317061,
+   "x": -8390,
+   "z": -5370,
+   "storeys": 1,
+   "type": "otter house",
+   "height_m": 4.8,
+   "cladding": {
+    "main": {
+     "mat": "fieldstone, dark grey with white joints",
+     "col": "#5f666e"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#2f3338"
+    }
+   },
+   "roof": {
+    "form": "hip, 6 x 5.5 m, lean-to behind",
+    "col": "#6c7886",
+    "mat": "shingle"
+   },
+   "facades_seen": [
+    "N",
+    "W"
+   ],
+   "front": "N, straight out of the pool",
+   "source": "YouTube AtZ7Y5FNVUo (15 Sep 2025); YouTube l19ASKWeMWs (17 Apr 2026); City of Moncton aerial 2026 + GeoNB LiDAR outline 2017",
+   "imagery_date": "2026",
+   "confidence": "high"
+  },
+  {
+   "osm": 673256348,
+   "x": -8194,
+   "z": -5777,
+   "storeys": 2,
+   "type": "old railway station (concert ticket house)",
+   "height_m": 9.3,
+   "cladding": {
+    "main": {
+     "mat": "ribbed metal, vertical",
+     "col": "#2f5a40"
+    },
+    "trim": {
+     "mat": "wood",
+     "col": "#f2f1ec"
+    }
+   },
+   "roof": {
+    "form": "long low hipped wings with two square towers in the middle, each with its own kicked hip roof and a tiny gabled lantern",
+    "col": "#b9bbb4",
+    "mat": "shingle"
+   },
+   "facades_seen": [
+    "W"
+   ],
+   "front": "W, to an empty gravel yard",
+   "windows": "bands of white shutters in the wings, small white 2-pane windows in the towers, white door in the middle",
+   "note": "OUTSIDE the zoo fence, W of the gravel road; built by the former miniature railway, 1988-2009, now used for concerts on the hill. One of the odd landmarks a local knows.",
+   "source": "YouTube l19ASKWeMWs (17 Apr 2026); City of Moncton aerial 2026 + GeoNB LiDAR outline 2017",
+   "imagery_date": "2026",
+   "confidence": "high"
+  },
+  {
+   "osm": 673256490,
+   "x": -8206,
+   "z": -5483,
+   "storeys": 1,
+   "type": "NOT A HOUSE: outdoor primate cage",
+   "height_m": 5.6,
+   "note": "The map draws this cage as a building. Take the box out and build a mesh cage, see enclosures \"primates\".",
+   "source": "City of Moncton aerial 2026 + GeoNB LiDAR outline 2017; YouTube AtZ7Y5FNVUo (15 Sep 2025)",
+   "imagery_date": "2026",
+   "confidence": "high"
+  },
+  {
+   "osm": 673256374,
+   "x": -8215,
+   "z": -5475,
+   "storeys": 1,
+   "type": "NOT A HOUSE: outdoor primate cage",
+   "height_m": 5.2,
+   "note": "The map draws this cage as a building. Take the box out and build a mesh cage, see enclosures \"primates\".",
+   "source": "City of Moncton aerial 2026 + GeoNB LiDAR outline 2017; YouTube AtZ7Y5FNVUo (15 Sep 2025)",
+   "imagery_date": "2026",
+   "confidence": "high"
+  },
+  {
+   "osm": 673256525,
+   "x": -8193,
+   "z": -5484,
+   "storeys": 1,
+   "type": "NOT A HOUSE: outdoor primate cage",
+   "height_m": 5.4,
+   "note": "The map draws this cage as a building. Take the box out and build a mesh cage, see enclosures \"primates\".",
+   "source": "City of Moncton aerial 2026 + GeoNB LiDAR outline 2017; YouTube AtZ7Y5FNVUo (15 Sep 2025)",
+   "imagery_date": "2026",
+   "confidence": "high"
+  },
+  {
+   "osm": 673256758,
+   "x": -8183,
+   "z": -5480,
+   "storeys": 1,
+   "type": "NOT A HOUSE: outdoor primate cage",
+   "height_m": 5.8,
+   "note": "The map draws this cage as a building. Take the box out and build a mesh cage, see enclosures \"primates\".",
+   "source": "City of Moncton aerial 2026 + GeoNB LiDAR outline 2017; YouTube AtZ7Y5FNVUo (15 Sep 2025)",
+   "imagery_date": "2026",
+   "confidence": "high"
+  },
+  {
+   "osm": 673256368,
+   "x": -8216,
+   "z": -5463,
+   "storeys": 1,
+   "type": "NOT A HOUSE: outdoor primate cage",
+   "height_m": 5.1,
+   "note": "The map draws this cage as a building. Take the box out and build a mesh cage, see enclosures \"primates\".",
+   "source": "City of Moncton aerial 2026 + GeoNB LiDAR outline 2017; YouTube AtZ7Y5FNVUo (15 Sep 2025)",
+   "imagery_date": "2026",
+   "confidence": "high"
+  }
+ ],
+ "street": {
+  "method": "All outlines read on a 10 m grid from the City of Moncton aerial 2026 (spring, leafless; used with the City's consent as reported by the owner, credit City of Moncton) and checked against GeoNB 0.15 m aerial 2020 and GeoNB LiDAR outlines 2017 (Open Government Licence - New Brunswick). Good to about 1 m, enclosure edges under trees 3 m. Heights: LiDAR for buildings, by proportion to people and 1.1 m rails for the rest. Species by the 2023 visitor map (drawn SOUTH UP) and dated videos.",
+  "layout": "Two loops meet at (-8315,-5475): the W loop (0.8 km, Americas, Asia, farm) and the E loop (Africa). Full round 2.2 km (printed on the map). Four colour zones: Americas navy #24357f, Asia orange #d98b46, Africa green #3f9a48, Discovery red #c9302f, service light blue #3f8fc0. Path names in roads.json are right.",
+  "enclosures": [
+   {
+    "name": "black bears",
+    "zone": "Americas",
+    "outline": [
+     [
+      -8416.9,
+      -5569.4
+     ],
+     [
+      -8410.4,
+      -5586
+     ],
+     [
+      -8390,
+      -5588.8
+     ],
+     [
+      -8365,
+      -5573.5
+     ],
+     [
+      -8371.8,
+      -5560
+     ],
+     [
+      -8379,
+      -5548.4
+     ],
+     [
+      -8398,
+      -5541
+     ],
+     [
+      -8410,
+      -5551.5
+     ],
+     [
+      -8412.7,
+      -5558.9
+     ]
+    ],
+    "animals": [
+     {
+      "kind": "black bear",
+      "number": 2,
+      "size": "1.6 m long, 0.9 m at the shoulder",
+      "colours": "black #17171a, brown muzzle",
+      "where": "one on the open slope at (-8385,-5556), one lying by the logs at (-8390,-5566)",
+      "confidence": "high"
+     }
+    ],
+    "fence": "galvanised and black chain-link 3.5 m on a low concrete kerb along the path, guard rail 1.1 m of black chain-link in front",
+    "ground": "grassy slope rising N, terraced with half-buried logs, leaf litter under maples; fallen trunks at (-8383,-5563), (-8384,-5568)",
+    "pool": "brown pond, roughly 14 x 13 m, centre (-8399,-5557)",
+    "view": "from the bend at (-8398,-5538): pond in front, slope with a dead stump, trees behind",
+    "source": "YouTube l19ASKWeMWs (17 Apr 2026) 55-100; YouTube dvsY9SSbUWg (5 Aug 2026) 250-260",
+    "confidence": "high",
+    "measured_from": "city 2026"
+   },
+   {
+    "name": "collared peccaries",
+    "zone": "Americas",
+    "outline": [
+     [
+      -8366,
+      -5575
+     ],
+     [
+      -8354,
+      -5588
+     ],
+     [
+      -8342,
+      -5597
+     ],
+     [
+      -8352,
+      -5603
+     ],
+     [
+      -8372,
+      -5602
+     ],
+     [
+      -8383,
+      -5597
+     ]
+    ],
+    "animals": [
+     {
+      "kind": "collared peccary",
+      "number": 3,
+      "size": "0.9 m long, 0.5 m high",
+      "colours": "grizzled grey-black, pale collar",
+      "where": "rooting among the trunks",
+      "confidence": "medium"
+     }
+    ],
+    "fence": "black chain-link 1.8 m, guard rail 1.1 m",
+    "ground": "bare brown earth and stones under maples, log pile, a tree with a tyre round it, piece of light concrete pipe",
+    "source": "YouTube l19ASKWeMWs (17 Apr 2026) 35-55; YouTube AtZ7Y5FNVUo (15 Sep 2025) 113-125; outline partly guessed",
+    "confidence": "low",
+    "measured_from": "city 2026"
+   },
+   {
+    "name": "woodland caribou",
+    "zone": "Americas",
+    "outline": [
+     [
+      -8485,
+      -5539.5
+     ],
+     [
+      -8470.6,
+      -5532.7
+     ],
+     [
+      -8431.5,
+      -5558.9
+     ],
+     [
+      -8416.9,
+      -5569.4
+     ],
+     [
+      -8429.4,
+      -5585.6
+     ],
+     [
+      -8485,
+      -5561
+     ]
+    ],
+    "animals": [
+     {
+      "kind": "woodland caribou",
+      "number": 2,
+      "size": "1.9 m long, 1.1 m at the shoulder",
+      "colours": "grey-brown body, cream neck and mane, dark face, small velvet antlers",
+      "where": "grazing on the stony strip near the wall at (-8462,-5545)",
+      "confidence": "high"
+     }
+    ],
+    "fence": "path side: row of dark rough boulders 0.6-0.9 m with black chain-link 1.8 m on it; road side: the grey timber perimeter fence",
+    "ground": "dry mown grass, stones scattered along the wall, one salt-lick stand at (-8454,-5551), small rock spring at (-8471.6,-5547) with a trickle E to the pond",
+    "pool": "brown pond, centre (-8452,-5558), 20 x 11 m",
+    "shelter": "caribou shed",
+    "source": "YouTube l19ASKWeMWs (17 Apr 2026) 122-142; YouTube WkS3yxdO9PA (26 Oct 2026) 362",
+    "confidence": "high",
+    "measured_from": "city 2026"
+   },
+   {
+    "name": "Andean condor",
+    "zone": "Americas",
+    "outline": [
+     [
+      -8505,
+      -5534.5
+     ],
+     [
+      -8492,
+      -5537.9
+     ],
+     [
+      -8490.7,
+      -5527.8
+     ],
+     [
+      -8503.7,
+      -5524.9
+     ]
+    ],
+    "animals": [
+     {
+      "kind": "Andean condor",
+      "number": 1,
+      "size": "1.1 m tall",
+      "colours": "black, white ruff, bare grey head",
+      "where": "on the perch log 1.8 m up, close to the front, or on the ground by the boulders",
+      "confidence": "high"
+     }
+    ],
+    "fence": "black welded mesh floor to roof between the posts, guard rail 1.1 m",
+    "ground": "earth, boulders",
+    "source": "YouTube l19ASKWeMWs (17 Apr 2026)",
+    "confidence": "high",
+    "measured_from": "city 2026"
+   },
+   {
+    "name": "macaws",
+    "zone": "Americas",
+    "outline": [
+     [
+      -8452,
+      -5537
+     ],
+     [
+      -8449,
+      -5538.5
+     ],
+     [
+      -8445.5,
+      -5536.5
+     ],
+     [
+      -8443.3,
+      -5528
+     ],
+     [
+      -8449.7,
+      -5526.5
+     ]
+    ],
+    "animals": [
+     {
+      "kind": "blue and yellow macaw",
+      "number": 2,
+      "size": "0.85 m with tail",
+      "colours": "bright blue #1f6fc4 above, yellow #f1b51c below",
+      "where": "in the nest boxes and on the branches",
+      "confidence": "high"
+     }
+    ],
+    "fence": "black tube frame and black chain-link, rounded top, 3.5 m",
+    "ground": "grass; peeled white branches between two posts, each with an orange-brown gabled nest box 2.3 m up and a small table; thick rope",
+    "source": "YouTube dvsY9SSbUWg (5 Aug 2026) 270-280; YouTube l19ASKWeMWs (17 Apr 2026) 183",
+    "confidence": "high",
+    "measured_from": "city 2026"
+   },
+   {
+    "name": "squirrel monkeys",
+    "zone": "Americas",
+    "outline": [
+     [
+      -8451.5,
+      -5515.5
+     ],
+     [
+      -8442.8,
+      -5515.3
+     ],
+     [
+      -8442.8,
+      -5506
+     ],
+     [
+      -8451.5,
+      -5505.8
+     ]
+    ],
+    "animals": [
+     {
+      "kind": "squirrel monkey",
+      "number": 6,
+      "size": "0.3 m, tail 0.4 m",
+      "colours": "olive-grey, yellow-orange arms and legs, white face, black muzzle",
+      "where": "on ropes and logs under the beam roof; seen through the window of the house in winter",
+      "confidence": "medium"
+     }
+    ],
+    "fence": "small-mesh wire to the roof",
+    "source": "huddle.today 2022; zoo visitor map 2023 (all-maps.com)",
+    "confidence": "medium",
+    "measured_from": "city 2026"
+   },
+   {
+    "name": "rhea and waterfowl yard",
+    "zone": "Americas",
+    "outline": [
+     [
+      -8440.8,
+      -5541.6
+     ],
+     [
+      -8434,
+      -5545
+     ],
+     [
+      -8422.3,
+      -5543.3
+     ],
+     [
+      -8413,
+      -5531.6
+     ],
+     [
+      -8403.5,
+      -5517.3
+     ],
+     [
+      -8415,
+      -5508
+     ],
+     [
+      -8428,
+      -5517
+     ],
+     [
+      -8439,
+      -5533
+     ]
+    ],
+    "animals": [
+     {
+      "kind": "rhea",
+      "number": 2,
+      "size": "1.4 m tall",
+      "colours": "one grey-brown, one nearly white",
+      "where": "pacing along the fence at (-8425,-5541)",
+      "confidence": "medium"
+     },
+     {
+      "kind": "Canada goose, muscovy duck, peafowl",
+      "number": 5,
+      "size": "0.7 m; peacock 2 m with train",
+      "colours": "as in nature",
+      "where": "by the pond",
+      "confidence": "low"
+     }
+    ],
+    "fence": "black chain-link 1.8 m, the N end rounded, outside kerb-less asphalt",
+    "ground": "grass, bare under the trees",
+    "pool": "dark pond, centre (-8430,-5542), 13 x 7 m",
+    "shelter": "two small sheds",
+    "source": "YouTube l19ASKWeMWs (17 Apr 2026) 115-122; YouTube AtZ7Y5FNVUo (15 Sep 2025) 137; zoo site list 2026",
+    "confidence": "medium",
+    "measured_from": "city 2026"
+   },
+   {
+    "name": "white-tailed deer",
+    "zone": "Americas",
+    "outline": [
+     [
+      -8398,
+      -5540
+     ],
+     [
+      -8385,
+      -5534
+     ],
+     [
+      -8372,
+      -5545
+     ],
+     [
+      -8345,
+      -5520
+     ],
+     [
+      -8350,
+      -5506
+     ],
+     [
+      -8381,
+      -5497
+     ],
+     [
+      -8391,
+      -5501
+     ],
+     [
+      -8405,
+      -5519
+     ]
+    ],
+    "animals": [
+     {
+      "kind": "white-tailed deer",
+      "number": 3,
+      "size": "1.6 m long, 0.95 m at the shoulder",
+      "colours": "red-brown in summer, white belly and tail",
+      "where": "lying in the shade near the spruces",
+      "confidence": "medium"
+     }
+    ],
+    "fence": "galvanised chain-link 2.4 m, 5 m apart posts",
+    "ground": "woodland floor, bare under big spruces at the W edge, small dark pond 5 x 6 m at (-8374,-5523)",
+    "source": "YouTube l19ASKWeMWs (17 Apr 2026) 105-110; zoo visitor map 2023 (all-maps.com); outline read from fence lines, partly hidden by trees",
+    "confidence": "low",
+    "measured_from": "city 2026"
+   },
+   {
+    "name": "jaguars",
+    "zone": "Americas",
+    "outline": [
+     [
+      -8460.1,
+      -5495.5
+     ],
+     [
+      -8451.3,
+      -5495.5
+     ],
+     [
+      -8442.5,
+      -5488
+     ],
+     [
+      -8442,
+      -5481.3
+     ],
+     [
+      -8451.3,
+      -5473.7
+     ],
+     [
+      -8460.5,
+      -5470.1
+     ],
+     [
+      -8468,
+      -5478
+     ]
+    ],
+    "animals": [
+     {
+      "kind": "black jaguar",
+      "number": 2,
+      "size": "1.6 m long, 0.7 m at the shoulder",
+      "colours": "black #15130f, faint rosettes in the sun",
+      "where": "lying side by side in the grass close to the mesh at (-8447,-5479)",
+      "confidence": "high"
+     }
+    ],
+    "fence": "silver chain-link 3.6 m with an inward overhang, black guard rail 1.1 m",
+    "ground": "grass, small trees, stepping stones to the house",
+    "pool": "round pool 3.8 m across, centre (-8456.5,-5474.8), next to a timber platform at (-8457.7,-5477); second platform at (-8454,-5480.6)",
+    "source": "YouTube AtZ7Y5FNVUo (15 Sep 2025) 185-221; zoo visitor map 2023 (all-maps.com)",
+    "confidence": "high",
+    "measured_from": "city 2026"
+   },
+   {
+    "name": "N cat yard (empty, being renewed in April 2026)",
+    "zone": "Americas",
+    "outline": [
+     [
+      -8483,
+      -5519.4
+     ],
+     [
+      -8474.8,
+      -5523
+     ],
+     [
+      -8464.7,
+      -5519.9
+     ],
+     [
+      -8460,
+      -5511.5
+     ],
+     [
+      -8461,
+      -5498.5
+     ],
+     [
+      -8470.6,
+      -5492.6
+     ],
+     [
+      -8481.5,
+      -5504.8
+     ],
+     [
+      -8489,
+      -5511.5
+     ]
+    ],
+    "animals": [],
+    "fence": "pale mesh 3.6 m with a rounded top edge, black guard rail 1.1 m, small path bay at (-8474,-5524)",
+    "ground": "mown grass",
+    "features": [
+     "open timber shelter with a green gable roof, 4.3 x 3.6 m, h 3.4, at (-8474,-5510): four braced posts, bench-high platform between them",
+     "octagonal log-rimmed bed 3 m across at (-8471.8,-5517)",
+     "two rows of pale boulders 8 m long at (-8465.5,-5503)"
+    ],
+    "note": "A yellow-green board HABITAT TEMPORARILY CLOSED hung here on 17 April 2026. Former cougar yard. A second jaguar place in the city list, so one black jaguar here would be fair too.",
+    "source": "YouTube l19ASKWeMWs (17 Apr 2026) 162-172",
+    "confidence": "medium",
+    "measured_from": "city 2026"
+   },
+   {
+    "name": "white wolves",
+    "zone": "Americas",
+    "outline": [
+     [
+      -8381.7,
+      -5493.8
+     ],
+     [
+      -8367.5,
+      -5499
+     ],
+     [
+      -8343,
+      -5502.7
+     ],
+     [
+      -8339.7,
+      -5481
+     ],
+     [
+      -8357,
+      -5470.7
+     ],
+     [
+      -8351,
+      -5457
+     ],
+     [
+      -8374,
+      -5443.5
+     ],
+     [
+      -8374,
+      -5479
+     ]
+    ],
+    "animals": [
+     {
+      "kind": "white (arctic / Hudson Bay) wolf",
+      "number": 4,
+      "size": "1.4 m long, 0.8 m at the shoulder",
+      "colours": "cream white #e6dfcf, greyer back, dark nose",
+      "where": "two trotting past the N hut, two lying by the green-roofed hut in the middle",
+      "confidence": "high"
+     }
+    ],
+    "fence": "black chain-link 3.6 m, along the S path a grey board wall 2 m, along the E approach a picket fence 1.2 m",
+    "ground": "bare reddish earth, leaves, many fallen trunks and brush piles, thin trees",
+    "features": [
+     "N viewing hut at (-8363,-5494.5): cedar boards #9a6238, green roof, 7 x 4 m, three large windows, short bridge with rails",
+     "S viewing hut at (-8352.5,-5453.7): 5 x 3.5 m, green roof, one side open to the plaza, big window",
+     "small side yard (-8351,-5457)-(-8336.6,-5465)-(-8339.7,-5481)-(-8357,-5470.7) with a rock-ringed den mound at (-8344,-5466)",
+     "boards on the approach path: a light grey panel 2.4 x 1.8 m with a family tree of round pictures, \"How much do you know about the Arctic Wolf\"; a white panel WELCOME / BIENVENUE with a wolf face"
+    ],
+    "size_note": "1,574 m2 after the enlargement of 2019 (CBC)",
+    "source": "YouTube l19ASKWeMWs (17 Apr 2026) 610-695; CBC 22 Jun 2019",
+    "confidence": "high",
+    "measured_from": "city 2026"
+   },
+   {
+    "name": "contact paddock: fallow deer and alpacas",
+    "zone": "Americas",
+    "outline": [
+     [
+      -8412.7,
+      -5488
+     ],
+     [
+      -8403,
+      -5493
+     ],
+     [
+      -8392,
+      -5500.6
+     ],
+     [
+      -8381,
+      -5483
+     ],
+     [
+      -8381.7,
+      -5475.4
+     ],
+     [
+      -8395,
+      -5462
+     ],
+     [
+      -8409.5,
+      -5453
+     ],
+     [
+      -8415.7,
+      -5448.9
+     ],
+     [
+      -8423,
+      -5460
+     ],
+     [
+      -8430,
+      -5472
+     ]
+    ],
+    "animals": [
+     {
+      "kind": "fallow deer",
+      "number": 5,
+      "size": "1.3 m long, 0.8 m high",
+      "colours": "light brown with white spots, one all white",
+      "where": "standing at the board fence, lying under the tree",
+      "confidence": "high"
+     },
+     {
+      "kind": "alpaca",
+      "number": 4,
+      "size": "1.5 m tall with neck",
+      "colours": "two black-brown, one white, one fawn",
+      "where": "at the fence, heads over the top",
+      "confidence": "high"
+     }
+    ],
+    "fence": "solid grey boards 1.1 m with a cap rail along the RCMP Path side, black chain-link 1.8 m elsewhere",
+    "ground": "bare grey-brown earth, no grass, one big spreading maple at (-8408,-5475), boulder heap at (-8387,-5484)",
+    "features": [
+     "small steel feed dispenser on a post by the fence"
+    ],
+    "source": "YouTube dvsY9SSbUWg (5 Aug 2026) 180-220; YouTube AtZ7Y5FNVUo (15 Sep 2025) 989-1025; city 2026 shows the animals",
+    "confidence": "high",
+    "measured_from": "city 2026"
+   },
+   {
+    "name": "cougars",
+    "zone": "Asia side",
+    "outline": [
+     [
+      -8498,
+      -5465.3
+     ],
+     [
+      -8486.3,
+      -5468.8
+     ],
+     [
+      -8473.3,
+      -5455.4
+     ],
+     [
+      -8479.6,
+      -5451.5
+     ],
+     [
+      -8485.9,
+      -5445
+     ],
+     [
+      -8493,
+      -5443
+     ],
+     [
+      -8498,
+      -5461
+     ]
+    ],
+    "animals": [
+     {
+      "kind": "cougar",
+      "number": 2,
+      "size": "1.4 m long, 0.65 m at the shoulder",
+      "colours": "tawny #a9835c, white muzzle, dark tail tip",
+      "where": "walking the fence line on the W side",
+      "confidence": "high"
+     }
+    ],
+    "fence": "row of thick BLACK round posts 0.35 m, 2.2 m apart, 5 m high, black mesh between and over the top; guard rail 1.1 m, tall pale grass and birches in between",
+    "ground": "brown bark, no grass",
+    "features": [
+     "ring of leaning grey logs and a tyre-size basket in the middle at (-8487,-5458)",
+     "white-washed plank table 1 m high with a ramp",
+     "stumps and log seats"
+    ],
+    "note": "Was the Amur leopard yard until September 2023; sign Cougar / Couguar there in April 2026.",
+    "source": "YouTube l19ASKWeMWs (17 Apr 2026) 240-282",
+    "confidence": "high",
+    "measured_from": "city 2026"
+   },
+   {
+    "name": "Amur tiger",
+    "zone": "Asia",
+    "outline": [
+     [
+      -8479.6,
+      -5430.7
+     ],
+     [
+      -8476,
+      -5426
+     ],
+     [
+      -8474,
+      -5410
+     ],
+     [
+      -8469.8,
+      -5402
+     ],
+     [
+      -8460,
+      -5400.4
+     ],
+     [
+      -8448,
+      -5405.5
+     ],
+     [
+      -8444.6,
+      -5420.4
+     ],
+     [
+      -8454.4,
+      -5439.3
+     ],
+     [
+      -8464.6,
+      -5446.4
+     ],
+     [
+      -8469,
+      -5449
+     ],
+     [
+      -8481,
+      -5439
+     ]
+    ],
+    "animals": [
+     {
+      "kind": "Amur tiger",
+      "number": 1,
+      "size": "1.9 m long, 0.95 m at the shoulder",
+      "colours": "orange #c9722c, black stripes, white belly",
+      "where": "lying under the platform or pacing along the N glass",
+      "confidence": "high"
+     }
+    ],
+    "fence": "black mesh 4.2 m, posts curving inwards at the top",
+    "ground": "green lawn falling S, slab stepping stones, terraces of flat boulders",
+    "pool": "two pools joined by stones: upper oval 5.5 x 4.6 m, centre (-8458.2,-5411.4); lower one 10 x 5 m, centre (-8459,-5403.5), dark green, bulrushes on the S edge; pale stone slabs all round",
+    "features": [
+     "timber platform 3.5 x 3.5 m, 1.2 m high, with a ramp at the N, (-8468.8,-5436.6)",
+     "leaning trunks at (-8464,-5436) and (-8463,-5429)",
+     "big tan barrel-shaped toy",
+     "strip of pale cobbles between house and lawn"
+    ],
+    "viewing": [
+     "N: pale concrete court (-8492,-5444) to (-8482,-5432), wall of rusty corrugated iron 2.2 m with a leopard-spot and tiger-stripe donation panel, bench, black steel frame with glass 2.6 m high and 5 m wide at (-8484,-5435)",
+     "W: concrete bay (-8483,-5423) to (-8476,-5414) with an olive-green army truck: cab at the E end against the glass, long box of brown planks 5.5 x 2 m behind it, crates beside it; you sit in the cab and look at the tiger through the windscreen",
+     "S: pale concrete terrace (-8463,-5397), (-8448,-5402), (-8444,-5398), (-8460,-5390.5), two dark benches, along the fence a wavy white panel 0.9 m high and 15 m long with grey paw prints and round discs in orange, blue, pink, green"
+    ],
+    "note": "Number not confirmed: I only ever saw one in 2025-26.",
+    "source": "YouTube AtZ7Y5FNVUo (15 Sep 2025) 245-329; YouTube l19ASKWeMWs (17 Apr 2026) 285-307; YouTube dvsY9SSbUWg (5 Aug 2026) 160-170",
+    "confidence": "high",
+    "measured_from": "city 2026"
+   },
+   {
+    "name": "barn owls",
+    "zone": "Asia",
+    "outline": [
+     [
+      -8493,
+      -5474
+     ],
+     [
+      -8488.3,
+      -5477.7
+     ],
+     [
+      -8485.2,
+      -5474.2
+     ],
+     [
+      -8489.9,
+      -5470
+     ]
+    ],
+    "animals": [
+     {
+      "kind": "barn owl",
+      "number": 2,
+      "size": "0.35 m",
+      "colours": "golden back, white heart-shaped face",
+      "where": "high on a perch in the shade",
+      "confidence": "low"
+     }
+    ],
+    "fence": "small aviary 5 x 5 m with a light roof, mesh front, on Pasha Place; white-roofed aviary seen in the aerial; that it holds the owls is read from the map only",
+    "source": "zoo visitor map 2023 (all-maps.com); city 2026",
+    "confidence": "low",
+    "measured_from": "city 2026"
+   },
+   {
+    "name": "Tarpan horses",
+    "zone": "Discovery",
+    "outline": [
+     [
+      -8422,
+      -5440
+     ],
+     [
+      -8419,
+      -5446
+     ],
+     [
+      -8412,
+      -5437
+     ],
+     [
+      -8407,
+      -5424
+     ],
+     [
+      -8417,
+      -5421.5
+     ]
+    ],
+    "animals": [
+     {
+      "kind": "Tarpan / pale pony",
+      "number": 2,
+      "size": "2.0 m long, 1.3 m at the shoulder",
+      "colours": "pale gold-dun, cream mane",
+      "where": "standing at the fence near the shelter",
+      "confidence": "high"
+     }
+    ],
+    "fence": "black chain-link 1.2 m with gates, inner galvanised rails",
+    "ground": "grey gravel and trampled grass",
+    "shelter": "open shelter with brown gable roof on four light posts, white horse roundel, at (-8413,-5434)",
+    "features": [
+     "yellow-on-brown boards on a round post"
+    ],
+    "source": "YouTube l19ASKWeMWs (17 Apr 2026) 343-365",
+    "confidence": "high",
+    "measured_from": "city 2026"
+   },
+   {
+    "name": "river otters",
+    "zone": "Discovery",
+    "outline": [
+     [
+      -8397,
+      -5380
+     ],
+     [
+      -8395,
+      -5383
+     ],
+     [
+      -8391,
+      -5383.3
+     ],
+     [
+      -8388,
+      -5381
+     ],
+     [
+      -8387,
+      -5377
+     ],
+     [
+      -8390,
+      -5374
+     ],
+     [
+      -8395,
+      -5374.5
+     ]
+    ],
+    "animals": [
+     {
+      "kind": "river otter",
+      "number": 3,
+      "size": "0.7 m plus tail 0.4 m",
+      "colours": "dark brown, paler throat",
+      "where": "one swimming rings, two lying on the wooden platform in the middle",
+      "confidence": "high"
+     }
+    ],
+    "fence": "round basin: outside wall of rough fieldstone 1.1 m high with a broad concrete cap and a two-bar metal rail; INSIDE painted pale blue #8fc4de",
+    "pool": "water dark blue-green 0.6 m below the cap, 9.5 m across; a rock island with a log table in the middle, water jet falling from a hollow log",
+    "features": [
+     "joined land yard to the W: oval 14 x 8 m, centre (-8401,-5370), concrete wall 1.3 m, sand, grass, platform and den boxes",
+     "stone otter house on the S rim",
+     "a glass window in the wall on the E side"
+    ],
+    "source": "YouTube l19ASKWeMWs (17 Apr 2026) 475-515, 1005-1040; YouTube AtZ7Y5FNVUo (15 Sep 2025) 713-773",
+    "confidence": "high",
+    "measured_from": "city 2026"
+   },
+   {
+    "name": "goats (contact)",
+    "zone": "Discovery",
+    "outline": [
+     [
+      -8350,
+      -5393
+     ],
+     [
+      -8332,
+      -5404.8
+     ],
+     [
+      -8328,
+      -5400
+     ],
+     [
+      -8323,
+      -5394
+     ],
+     [
+      -8326.7,
+      -5386
+     ],
+     [
+      -8323.6,
+      -5382
+     ],
+     [
+      -8344,
+      -5380
+     ]
+    ],
+    "animals": [
+     {
+      "kind": "pygmy and Nigerian dwarf goat",
+      "number": 8,
+      "size": "0.7 m long, 0.5 m high",
+      "colours": "white, black and white, brown, grey",
+      "where": "one white goat on top of the stone stack, four at the fence, the rest by the barn",
+      "confidence": "high"
+     }
+    ],
+    "fence": "path side: board wall 1.1 m with a flat cap you lean on; back: black chain-link 1.8 m",
+    "ground": "sandy earth near the fence, mown grass behind",
+    "features": [
+     "stack of three flat pale boulders 1.2 m high at (-8339,-5394)",
+     "two grey wooden ramps",
+     "three tree-stump steps of rising height",
+     "half-buried logs",
+     "goat barn, red roof"
+    ],
+    "source": "YouTube dvsY9SSbUWg (5 Aug 2026) 84-92; YouTube AtZ7Y5FNVUo (15 Sep 2025) 893-977",
+    "confidence": "high",
+    "measured_from": "city 2026"
+   },
+   {
+    "name": "N yard of the farm",
+    "zone": "Discovery",
+    "outline": [
+     [
+      -8353.5,
+      -5404.8
+     ],
+     [
+      -8338.8,
+      -5413
+     ],
+     [
+      -8332,
+      -5404.8
+     ],
+     [
+      -8350,
+      -5393
+     ]
+    ],
+    "animals": [
+     {
+      "kind": "goat",
+      "number": 2,
+      "size": "0.6 m",
+      "colours": "black and white",
+      "where": "on the grass",
+      "confidence": "low"
+     }
+    ],
+    "fence": "WHITE post and rail 1.2 m with mesh along the path",
+    "source": "YouTube l19ASKWeMWs (17 Apr 2026) 535; city 2026",
+    "confidence": "medium",
+    "ground": "mown grass",
+    "measured_from": "city 2026"
+   },
+   {
+    "name": "farm paddock E",
+    "zone": "Discovery",
+    "outline": [
+     [
+      -8335,
+      -5412
+     ],
+     [
+      -8308.4,
+      -5422.6
+     ],
+     [
+      -8295.8,
+      -5414.7
+     ],
+     [
+      -8295.3,
+      -5400
+     ],
+     [
+      -8313.6,
+      -5389.6
+     ],
+     [
+      -8328,
+      -5400
+     ]
+    ],
+    "animals": [
+     {
+      "kind": "emu",
+      "number": 2,
+      "size": "1.7 m tall",
+      "colours": "shaggy brown-grey, blue neck",
+      "where": "walking in the middle",
+      "confidence": "low"
+     },
+     {
+      "kind": "Kunekune pig",
+      "number": 2,
+      "size": "1.1 m long, 0.6 m high",
+      "colours": "ginger-black and cream",
+      "where": "by the red-roofed shed",
+      "confidence": "low"
+     }
+    ],
+    "fence": "white rail on the NW, black chain-link 1.8 m on the rest",
+    "ground": "mown grass, big bush at the W corner",
+    "shelter": "grey shingled hut 3.5 x 3.5 m at (-8313,-5414), red-roofed hut 3.5 x 3.5 m at (-8320.8,-5403), small pale hut at (-8318,-5420)",
+    "note": "Which farm animals are in here is NOT seen, only that the zoo keeps emu, Kunekune pigs and donkeys in this section.",
+    "source": "city 2026; zoo site 2026",
+    "confidence": "low",
+    "measured_from": "city 2026"
+   },
+   {
+    "name": "turtle pond",
+    "zone": "Discovery",
+    "outline": [
+     [
+      -8353.5,
+      -5431
+     ],
+     [
+      -8353,
+      -5424
+     ],
+     [
+      -8348,
+      -5420.5
+     ],
+     [
+      -8341,
+      -5420.5
+     ],
+     [
+      -8338.5,
+      -5426
+     ],
+     [
+      -8340,
+      -5434
+     ],
+     [
+      -8346,
+      -5442
+     ],
+     [
+      -8351,
+      -5437
+     ]
+    ],
+    "animals": [
+     {
+      "kind": "red-eared slider",
+      "number": 4,
+      "size": "0.25 m",
+      "colours": "dark olive shell, red ear stripe",
+      "where": "on the flat stones at the rim",
+      "confidence": "high"
+     }
+    ],
+    "fence": "black pipe rail with mesh, 0.9 m",
+    "pool": "brown clear water 7 m across, centre (-8347,-5427), rim of flat grey stones",
+    "features": [
+     "rock island in the middle planted with red, yellow and lime-green flowers",
+     "tall grasses and yellow daisies",
+     "spruce at (-8349,-5439)"
+    ],
+    "source": "YouTube AtZ7Y5FNVUo (15 Sep 2025) 1037-1061; modernmississauga.com 2025",
+    "confidence": "high",
+    "measured_from": "city 2026"
+   },
+   {
+    "name": "red-necked wallabies (Wallaby Way)",
+    "zone": "Discovery",
+    "outline": [
+     [
+      -8331.5,
+      -5450.4
+     ],
+     [
+      -8332,
+      -5457
+     ],
+     [
+      -8328.3,
+      -5464.5
+     ],
+     [
+      -8320,
+      -5469
+     ],
+     [
+      -8316.3,
+      -5467
+     ],
+     [
+      -8301.6,
+      -5455
+     ],
+     [
+      -8301,
+      -5451
+     ],
+     [
+      -8310,
+      -5442.5
+     ],
+     [
+      -8320,
+      -5433.6
+     ]
+    ],
+    "animals": [
+     {
+      "kind": "red-necked wallaby",
+      "number": 4,
+      "size": "0.8 m sitting",
+      "colours": "grey-brown, reddish shoulders, dark paws",
+      "where": "two lying in the long grass under the trees, one by the shelter",
+      "confidence": "high"
+     }
+    ],
+    "fence": "curved wall of grey boards 1.8 m along the path with eight square openings with black wire and small orange boards; SE side black chain-link",
+    "ground": "mown grass, spruces and a big maple at the E end",
+    "shelter": "open grey timber shelter 4 x 3 m at (-8320,-5456) on a concrete slab; orange-brown house wall with a black leaping-kangaroo shape and a band of white waves on the N flank of the red barn",
+    "path": "walk-through strip 4 m wide outside the SE fence, gates at (-8317,-5467) and (-8302,-5458)",
+    "source": "YouTube l19ASKWeMWs (17 Apr 2026) 700-765; YouTube dvsY9SSbUWg (5 Aug 2026) 76; ZooChat (opened 26 Aug 2022)",
+    "confidence": "high",
+    "measured_from": "city 2026"
+   },
+   {
+    "name": "flamingo and duck pond",
+    "zone": "Discovery",
+    "outline": [
+     [
+      -8255,
+      -5508
+     ],
+     [
+      -8248,
+      -5517
+     ],
+     [
+      -8240,
+      -5519
+     ],
+     [
+      -8231,
+      -5514
+     ],
+     [
+      -8225,
+      -5503
+     ],
+     [
+      -8228,
+      -5493
+     ],
+     [
+      -8236,
+      -5490
+     ],
+     [
+      -8246,
+      -5495
+     ]
+    ],
+    "animals": [
+     {
+      "kind": "American flamingo",
+      "number": 7,
+      "size": "1.3 m tall",
+      "colours": "coral pink #ef8f7c, black bill tip",
+      "where": "wading in the shallows along the N and W edge, close to the dock",
+      "confidence": "high"
+     },
+     {
+      "kind": "mallard",
+      "number": 6,
+      "size": "0.5 m",
+      "colours": "green-headed drakes, brown ducks",
+      "where": "round the dock",
+      "confidence": "high"
+     }
+    ],
+    "fence": "black chain-link 1.2 m along the path",
+    "pool": "olive-brown, 0.5 m below the path, banks of reeds and irises, water lilies",
+    "features": [
+     "timber DOCK: 13 m long, 2.2 m wide from (-8247.7,-5516) to a 5.5 x 4 m platform at (-8239,-5503), grey rails with upright pickets",
+     "fountain jet 3 m high at (-8231.3,-5499.5)",
+     "weeping willow at (-8234.7,-5517)",
+     "four tall spruces behind the N end, more at (-8245,-5493)"
+    ],
+    "source": "YouTube AtZ7Y5FNVUo (15 Sep 2025) 1277-1313; YouTube dvsY9SSbUWg (5 Aug 2026) 3; YouTube l19ASKWeMWs (17 Apr 2026) 1085-1100",
+    "confidence": "high",
+    "measured_from": "city 2026"
+   },
+   {
+    "name": "primates",
+    "zone": "Discovery",
+    "outline": [
+     [
+      -8224.5,
+      -5465.6
+     ],
+     [
+      -8220.6,
+      -5482.6
+     ],
+     [
+      -8209.5,
+      -5492.2
+     ],
+     [
+      -8198,
+      -5494.7
+     ],
+     [
+      -8183.4,
+      -5491.8
+     ],
+     [
+      -8175.6,
+      -5485
+     ],
+     [
+      -8184,
+      -5472
+     ],
+     [
+      -8202,
+      -5477
+     ],
+     [
+      -8209,
+      -5461
+     ],
+     [
+      -8219,
+      -5457
+     ]
+    ],
+    "animals": [
+     {
+      "kind": "siamang",
+      "number": 2,
+      "size": "0.9 m sitting",
+      "colours": "all black, grey throat",
+      "where": "sitting on the grass by the mesh, cage W",
+      "confidence": "high"
+     },
+     {
+      "kind": "white-handed gibbon",
+      "number": 3,
+      "size": "0.6 m",
+      "colours": "cream-blond, white face ring; one black",
+      "where": "hanging from the roof by one arm, cage N",
+      "confidence": "high"
+     }
+    ],
+    "fence": "guard rail 1.1 m of black chain-link in an arc along the path, then 3-5 m of mown grass, then the cages",
+    "cages": [
+     "W: 10 x 9 m at (-8213.8,-5477), heavy black-brown timber frame with sloping roof beams, wire over it, h 5.2",
+     "NW: 9 x 12 m at (-8205,-5485), h 5.6",
+     "N: 7 x 11 m at (-8193,-5487), h 5.4",
+     "NE: 8 x 10 m at (-8182.4,-5478), h 5.8, metal hoops, dome-like",
+     "SW: 10 x 8 m at (-8215.8,-5462.7), h 5.1, tan and black climbing frame, sand"
+    ],
+    "features": [
+     "ropes, tyres, plank shelves, white and red playhouse on stilts, grey boxes"
+    ],
+    "note": "The five map buildings 673256490, 673256374, 673256525, 673256758, 673256368 are these cages.",
+    "source": "YouTube AtZ7Y5FNVUo (15 Sep 2025) 1121-1217; YouTube l19ASKWeMWs (17 Apr 2026) 797-801",
+    "confidence": "high",
+    "measured_from": "city 2026"
+   },
+   {
+    "name": "zebra paddock",
+    "zone": "Africa",
+    "outline": [
+     [
+      -8174.3,
+      -5534.6
+     ],
+     [
+      -8132.8,
+      -5563.8
+     ],
+     [
+      -8128.4,
+      -5558.2
+     ],
+     [
+      -8120.6,
+      -5562.9
+     ],
+     [
+      -8118.3,
+      -5567.3
+     ],
+     [
+      -8098,
+      -5539.6
+     ],
+     [
+      -8114.5,
+      -5529
+     ],
+     [
+      -8105.7,
+      -5515
+     ],
+     [
+      -8144.7,
+      -5491.8
+     ]
+    ],
+    "animals": [
+     {
+      "kind": "plains zebra",
+      "number": 0,
+      "size": "2.2 m long, 1.3 m at the shoulder",
+      "colours": "black and white, faint brown shadow stripes",
+      "where": "were under the W shelter",
+      "confidence": "high"
+     }
+    ],
+    "fence": "black chain-link 1.8 m on a strip of grey broken stone 1.5 m wide",
+    "ground": "dry short grass and worn brown earth",
+    "features": [
+     "two open shelters, green gable roofs on four braced grey posts with a log frame at the foot: (-8128.7,-5547.8) and (-8141,-5507)",
+     "big maple at (-8141,-5524), bush at (-8156,-5523)",
+     "one big grey boulder and six smaller ones",
+     "square rail pen 4 x 4 m at (-8138,-5537)"
+    ],
+    "note": "The pair (Koffee, LeeLoo) left for Safari Niagara about 26 August 2026 (ZooChat, CTV). What lives there now is not known. For the newest state leave it empty or let ostriches use it; if the owner wants the look of summer 2024 to August 2026, put 2 zebras in.",
+    "source": "YouTube l19ASKWeMWs (17 Apr 2026) 805-825",
+    "confidence": "high",
+    "measured_from": "city 2026"
+   },
+   {
+    "name": "Ankole-Watusi cattle",
+    "zone": "Africa",
+    "outline": [
+     [
+      -8116.4,
+      -5570
+     ],
+     [
+      -8092.5,
+      -5598.7
+     ],
+     [
+      -8088.7,
+      -5598.7
+     ],
+     [
+      -8079.3,
+      -5583.6
+     ],
+     [
+      -8068.6,
+      -5564
+     ],
+     [
+      -8058,
+      -5552
+     ],
+     [
+      -8063,
+      -5545
+     ],
+     [
+      -8080.6,
+      -5531.4
+     ],
+     [
+      -8092,
+      -5545
+     ]
+    ],
+    "animals": [
+     {
+      "kind": "Watusi",
+      "number": 3,
+      "size": "2.4 m long, 1.35 m at the shoulder",
+      "colours": "dark red-brown #4a1f18, one flecked white; horns ivory, 1.6 m spread, dark tips",
+      "where": "two at the hay post (-8084,-5563), one lying near the E fence",
+      "confidence": "high"
+     }
+    ],
+    "fence": "black chain-link 1.8 m on broken stone",
+    "ground": "trodden brown earth, grass at the edges",
+    "features": [
+     "shelter like the zebras at (-8097.5,-5564.4)",
+     "hay post with a red net",
+     "square rail pen at (-8088,-5578.5)",
+     "boulder at (-8089,-5567)"
+    ],
+    "source": "YouTube l19ASKWeMWs (17 Apr 2026) 850-865; YouTube dvsY9SSbUWg (5 Aug 2026) 20",
+    "confidence": "high",
+    "measured_from": "city 2026"
+   },
+   {
+    "name": "colobus monkeys",
+    "zone": "Africa",
+    "outline": [
+     [
+      -8078,
+      -5597
+     ],
+     [
+      -8076,
+      -5602
+     ],
+     [
+      -8071,
+      -5605
+     ],
+     [
+      -8066,
+      -5607
+     ],
+     [
+      -8062,
+      -5603
+     ],
+     [
+      -8063,
+      -5597
+     ],
+     [
+      -8069,
+      -5591
+     ]
+    ],
+    "animals": [
+     {
+      "kind": "Angolan colobus",
+      "number": 3,
+      "size": "0.6 m plus tail 0.7 m",
+      "colours": "black, long white shoulder fringe, white tail tip",
+      "where": "high on the shelves",
+      "confidence": "medium"
+     }
+    ],
+    "fence": "two half-domes of black mesh on curved pipes side by side, each about 9 m across and 5 m high, up against the asphalt",
+    "ground": "grass, platforms, branches",
+    "source": "city 2026; zoo visitor map 2023 (all-maps.com); zoo site 2026",
+    "confidence": "medium",
+    "measured_from": "city 2026"
+   },
+   {
+    "name": "Barbary sheep",
+    "zone": "Africa",
+    "outline": [
+     [
+      -8070.8,
+      -5639.8
+     ],
+     [
+      -8067.7,
+      -5631.5
+     ],
+     [
+      -8071.9,
+      -5613.6
+     ],
+     [
+      -8056.7,
+      -5599
+     ],
+     [
+      -8051,
+      -5603
+     ],
+     [
+      -8036.8,
+      -5593.7
+     ],
+     [
+      -8021.6,
+      -5609.4
+     ],
+     [
+      -8031,
+      -5634
+     ],
+     [
+      -8051,
+      -5643
+     ]
+    ],
+    "animals": [
+     {
+      "kind": "Barbary sheep",
+      "number": 4,
+      "size": "1.4 m long, 0.95 m at the shoulder",
+      "colours": "sand-brown #b08a5b, long chest hair, thick curved horns",
+      "where": "one on the top of the rock hill against the sky, others lying on the slope",
+      "confidence": "high"
+     }
+    ],
+    "fence": "chain-link 1.8 m with a silver top rail, on a planted boulder edge",
+    "ground": "dry grass, green hollow",
+    "features": [
+     "round heap of dark angular boulders 12 m across and 3 m high at (-8056,-5629.4)",
+     "long boulder ridge, 18 m, 1.5 m high at (-8029.4,-5603.7), running NE",
+     "shelter 6 x 5 m with a wooden shingle roof at (-8053.5,-5618.4)"
+    ],
+    "source": "YouTube l19ASKWeMWs (17 Apr 2026) 875-880; city 2026",
+    "confidence": "high",
+    "measured_from": "city 2026"
+   },
+   {
+    "name": "African lion",
+    "zone": "Africa",
+    "outline": [
+     [
+      -8092,
+      -5717.6
+     ],
+     [
+      -8085.8,
+      -5725.8
+     ],
+     [
+      -8076.6,
+      -5724.3
+     ],
+     [
+      -8067,
+      -5716.6
+     ],
+     [
+      -8063,
+      -5710.8
+     ],
+     [
+      -8062.6,
+      -5696.3
+     ],
+     [
+      -8068.4,
+      -5688
+     ],
+     [
+      -8090.2,
+      -5691
+     ],
+     [
+      -8093,
+      -5703
+     ]
+    ],
+    "animals": [
+     {
+      "kind": "lioness",
+      "number": 1,
+      "size": "1.6 m long, 0.95 m at the shoulder",
+      "colours": "tawny #b98a55, paler belly",
+      "where": "lying on the lower floor of the platform at (-8072.7,-5713.7)",
+      "confidence": "high"
+     }
+    ],
+    "fence": "black chain-link 4 m with overhang, second lower fence outside",
+    "ground": "green grass, sandy patch before the deck",
+    "features": [
+     "two-level grey timber platform 4 x 3 m with posts and a small roof level, (-8072.7,-5713.7)",
+     "low platform with a long ramp at (-8082.4,-5705)",
+     "heated flat rock at (-8085.5,-5716)",
+     "logs at (-8077,-5709), (-8073,-5702), rubbing posts"
+    ],
+    "note": "One lioness, Amara. The male, Azizi, died in November 2025; there is no male now.",
+    "source": "YouTube l19ASKWeMWs (17 Apr 2026) 955-980; YouTube AtZ7Y5FNVUo (15 Sep 2025) 1675-1745; City of Moncton notice 19 Nov 2025",
+    "confidence": "high",
+    "measured_from": "city 2026"
+   },
+   {
+    "name": "ostrich",
+    "zone": "Africa",
+    "outline": [
+     [
+      -8056.3,
+      -5708.9
+     ],
+     [
+      -8040.8,
+      -5718.5
+     ],
+     [
+      -8028,
+      -5720
+     ],
+     [
+      -8014,
+      -5729
+     ],
+     [
+      -8006,
+      -5712
+     ],
+     [
+      -8003.5,
+      -5692
+     ],
+     [
+      -8006,
+      -5655
+     ],
+     [
+      -8030,
+      -5665
+     ],
+     [
+      -8048,
+      -5689.5
+     ],
+     [
+      -8055.3,
+      -5698
+     ]
+    ],
+    "animals": [
+     {
+      "kind": "ostrich",
+      "number": 2,
+      "size": "2.3 m tall",
+      "colours": "male black with white wing tips, female grey-brown, pink-grey neck",
+      "where": "one near the little shelter, one by the E fence",
+      "confidence": "medium"
+     }
+    ],
+    "fence": "chain-link 1.8 m",
+    "ground": "grass, thicket in the SW half",
+    "shelter": "open shelter, pale roof, 4 x 4 m at (-8024.8,-5704.7); house at (-8019,-5732)",
+    "source": "YouTube l19ASKWeMWs (17 Apr 2026) 948-952; city 2026 (one dark bird at (-8014,-5712))",
+    "confidence": "medium",
+    "measured_from": "city 2026"
+   },
+   {
+    "name": "camel meadow",
+    "zone": "Africa",
+    "outline": [
+     [
+      -8154,
+      -5770.5
+     ],
+     [
+      -8103.4,
+      -5809.8
+     ],
+     [
+      -8042.8,
+      -5766
+     ],
+     [
+      -8046,
+      -5747
+     ],
+     [
+      -8074,
+      -5743.5
+     ],
+     [
+      -8092,
+      -5743.5
+     ],
+     [
+      -8130.4,
+      -5741.3
+     ]
+    ],
+    "animals": [
+     {
+      "kind": "dromedary",
+      "number": 0,
+      "size": "3 m long, 2 m at the hump",
+      "colours": "light brown",
+      "where": "was lying under the green shelter",
+      "confidence": "high"
+     }
+    ],
+    "fence": "black chain-link 1.8 m",
+    "ground": "large open rough meadow, low bushes at (-8115,-5785), forest hills on the skyline behind",
+    "shelter": "camel shelter (-8076,-5764.4)",
+    "note": "The dromedary (Goofy) was announced as leaving in early August 2026 (ZooChat, 5 Aug 2026). Nothing is known of a successor: leave the meadow empty, or put him back if the owner prefers the summer 2025 state.",
+    "source": "YouTube AtZ7Y5FNVUo (15 Sep 2025) 1805-1845; YouTube l19ASKWeMWs (17 Apr 2026) 920-945",
+    "confidence": "high",
+    "measured_from": "city 2026"
+   }
+  ],
+  "structures_missing_on_map": [
+   {
+    "name": "Acadian Forest Bistro",
+    "outline": [
+     [
+      -8274.8,
+      -5455.5
+     ],
+     [
+      -8255,
+      -5469
+     ],
+     [
+      -8248,
+      -5459.8
+     ],
+     [
+      -8256.4,
+      -5453.5
+     ],
+     [
+      -8255,
+      -5449.6
+     ],
+     [
+      -8261.3,
+      -5445.3
+     ],
+     [
+      -8268,
+      -5450
+     ]
+    ],
+    "height_m": 5,
+    "walls": "grey-brown lap siding #8d8375",
+    "roof": "low gable along the long side plus one S wing, dark grey-green shingle #5d655f, two steel vents",
+    "front": "N and E",
+    "details": "glazed double door on the N side under a small orange-brown timber canopy, hanging sign; two poster boards; row of windows at the E end to the playground",
+    "source": "YouTube l19ASKWeMWs (17 Apr 2026) 770-775; city 2026",
+    "confidence": "high",
+    "measured_from": "city 2026"
+   },
+   {
+    "name": "Madagascar lemur house (new)",
+    "outline": [
+     [
+      -8113.8,
+      -5633.6
+     ],
+     [
+      -8104.4,
+      -5639.8
+     ],
+     [
+      -8097,
+      -5632.5
+     ],
+     [
+      -8098.6,
+      -5624.6
+     ],
+     [
+      -8107.5,
+      -5624
+     ]
+    ],
+    "height_m": 5,
+    "walls": "pale beige panels #d9cfb9, grey plinth",
+    "roof": "flat pale grey #bfc4bf over the main part; two single-slope roofs, 7 x 7.5 m each, dark brown ribbed metal with a bright red edge #b8322c, centred at (-8094.2,-5628.1) and (-8105,-5619.7); white-roofed timber porch between them, centre (-8095.5,-5620.5), facing SE to the path",
+    "yards": "two outdoor yards with 1 m concrete walls and mesh to come: (-8089.7,-5635.6)-(-8081,-5623.6) and (-8112.5,-5615.2)-(-8101.7,-5606.8)",
+    "state": "building site in the 2026 aerial and still fenced on 17 April 2026; the board said 2026. I found no proof that it had opened by December 2026. Suggest: build it finished, with a black mesh yard on each side and an earth bank, and keep the banner DISCOVER / DECOUVREZ MADAGASCAR.",
+    "source": "YouTube l19ASKWeMWs (17 Apr 2026) 870-888; ZooChat 22 Sep 2025",
+    "confidence": "medium",
+    "measured_from": "city 2026"
+   },
+   {
+    "name": "condor aviary",
+    "outline": [
+     [
+      -8505,
+      -5534.5
+     ],
+     [
+      -8492,
+      -5537.9
+     ],
+     [
+      -8490.7,
+      -5527.8
+     ],
+     [
+      -8503.7,
+      -5524.9
+     ]
+    ],
+    "height_m": 6.1,
+    "walls": "no walls: round peeled posts #b9793f and black mesh, red-brown boarded back wall (W) #8a4b2a",
+    "roof": "gable, ridge E-W, dark green ribbed metal #2f6049, pine boards underneath",
+    "front": "E gable, 10 m wide, to the plaza at (-8480,-5531): boarded gable triangle with a round iron lion-head outline 2 m across (plain substitute: black ring with a few rays), open timber truss, waist-high chain-link rail before it",
+    "inside": "two white birch trunks, round poles as perches, a hill of grey boulders, bare earth",
+    "source": "YouTube l19ASKWeMWs (17 Apr 2026) 145-160; YouTube WkS3yxdO9PA (26 Oct 2026) 394",
+    "confidence": "high",
+    "measured_from": "city 2026"
+   },
+   {
+    "name": "squirrel monkey house",
+    "outline": [
+     [
+      -8460,
+      -5520
+     ],
+     [
+      -8449.5,
+      -5521
+     ],
+     [
+      -8449,
+      -5516
+     ],
+     [
+      -8459,
+      -5515.7
+     ]
+    ],
+    "height_m": 4.2,
+    "walls": "tan ribbed metal #b39b72 with a grey concrete plinth",
+    "roof": "gable E-W, green standing seam #2f6b55, white fascia and gutters",
+    "front": "W gable: one big white-framed window of three panes, 2.6 x 1.8 m, dark blue text panels with yellow heads left and right; another 2-pane window on the N or S long side; new board fence 2 m beside it with five small blue signs",
+    "source": "huddle.today photo (2022); YouTube l19ASKWeMWs (17 Apr 2026) 175",
+    "confidence": "high",
+    "measured_from": "city 2026"
+   },
+   {
+    "name": "keeper and outdoor monkey building",
+    "outline": [
+     [
+      -8451.5,
+      -5515.5
+     ],
+     [
+      -8442.8,
+      -5515.3
+     ],
+     [
+      -8442.8,
+      -5506
+     ],
+     [
+      -8451.5,
+      -5505.8
+     ]
+    ],
+    "height_m": 4.7,
+    "walls": "dark board",
+    "roof": "green metal, with a wide open slot of light-coloured beams right across the middle (mesh roof for the monkeys)",
+    "source": "city 2026",
+    "confidence": "medium",
+    "measured_from": "city 2026"
+   },
+   {
+    "name": "macaw house",
+    "outline": [
+     [
+      -8449.7,
+      -5526.5
+     ],
+     [
+      -8443.3,
+      -5528
+     ],
+     [
+      -8442.6,
+      -5522.5
+     ],
+     [
+      -8448.5,
+      -5521
+     ]
+    ],
+    "height_m": 3.8,
+    "walls": "grey-beige panels #a89f8c",
+    "roof": "green gable #2f6b55",
+    "source": "YouTube dvsY9SSbUWg (5 Aug 2026) 270; city 2026",
+    "confidence": "medium",
+    "measured_from": "city 2026"
+   },
+   {
+    "name": "jaguar house (S yard)",
+    "outline": [
+     [
+      -8467,
+      -5487
+     ],
+     [
+      -8463,
+      -5491
+     ],
+     [
+      -8460.5,
+      -5492.5
+     ],
+     [
+      -8456,
+      -5489
+     ],
+     [
+      -8460.5,
+      -5482.4
+     ]
+    ],
+    "height_m": 5.2,
+    "walls": "grey-green board",
+    "roof": "two crossing gables, grey-green #55695f",
+    "source": "GeoNB LiDAR; city 2026",
+    "confidence": "medium",
+    "measured_from": "city 2026"
+   },
+   {
+    "name": "cat house (N yard)",
+    "outline": [
+     [
+      -8490,
+      -5511.5
+     ],
+     [
+      -8487,
+      -5513
+     ],
+     [
+      -8481.5,
+      -5504.5
+     ],
+     [
+      -8485,
+      -5503
+     ]
+    ],
+    "height_m": 4.1,
+    "walls": "big grey-beige blocks",
+    "roof": "single gable, grey-green",
+    "source": "YouTube l19ASKWeMWs (17 Apr 2026) 167-172",
+    "confidence": "medium",
+    "measured_from": "city 2026"
+   },
+   {
+    "name": "waterfowl and rhea houses",
+    "outline": [
+     [
+      -8432,
+      -5513.5
+     ],
+     [
+      -8427.5,
+      -5516
+     ],
+     [
+      -8423,
+      -5509
+     ],
+     [
+      -8428.5,
+      -5506
+     ]
+    ],
+    "height_m": 4.5,
+    "walls": "board, grey",
+    "roof": "green metal gable; beside it two sheds: brown roof at (-8428,-5522), 5 x 4 m, h 3.5; green roof at (-8422.5,-5515), 4 x 4 m, h 3.5; grey roof at (-8424,-5491.5), 4 x 3.5 m, h 3.5",
+    "source": "city 2026; GeoNB LiDAR",
+    "confidence": "medium",
+    "measured_from": "city 2026"
+   },
+   {
+    "name": "contact paddock shelter",
+    "outline": [
+     [
+      -8403,
+      -5492.2
+     ],
+     [
+      -8395,
+      -5498
+     ],
+     [
+      -8392,
+      -5494
+     ],
+     [
+      -8400,
+      -5487.6
+     ]
+    ],
+    "height_m": 4.1,
+    "walls": "open to the S, grey board behind",
+    "roof": "gable, NW slope green, SE slope pale",
+    "source": "city 2026",
+    "confidence": "medium",
+    "measured_from": "city 2026"
+   },
+   {
+    "name": "pony shelter",
+    "outline": [
+     [
+      -8434.5,
+      -5472
+     ],
+     [
+      -8433,
+      -5476
+     ],
+     [
+      -8429,
+      -5475
+     ],
+     [
+      -8430,
+      -5471
+     ]
+    ],
+    "height_m": 3.4,
+    "roof": "green metal gable",
+    "walls": "board",
+    "source": "GeoNB LiDAR; city 2026",
+    "confidence": "medium"
+   },
+   {
+    "name": "bear house",
+    "outline": [
+     [
+      -8386,
+      -5598
+     ],
+     [
+      -8381,
+      -5592
+     ],
+     [
+      -8387,
+      -5590
+     ],
+     [
+      -8390,
+      -5595
+     ]
+    ],
+    "height_m": 4.4,
+    "roof": "green gable",
+    "walls": "grey blocks",
+    "source": "GeoNB LiDAR; city 2026",
+    "confidence": "medium"
+   },
+   {
+    "name": "caribou shed",
+    "outline": [
+     [
+      -8446,
+      -5570
+     ],
+     [
+      -8442,
+      -5572.5
+     ],
+     [
+      -8440,
+      -5568
+     ],
+     [
+      -8444,
+      -5566
+     ]
+    ],
+    "height_m": 3.3,
+    "walls": "orange-brown board #a8703c",
+    "roof": "brown shingle gable #6f5c4d",
+    "source": "YouTube l19ASKWeMWs (17 Apr 2026) 122",
+    "confidence": "high"
+   },
+   {
+    "name": "peccary shed",
+    "outline": [
+     [
+      -8375,
+      -5592
+     ],
+     [
+      -8372,
+      -5595
+     ],
+     [
+      -8370,
+      -5592
+     ],
+     [
+      -8373,
+      -5590
+     ]
+    ],
+    "height_m": 3.3,
+    "roof": "green",
+    "walls": "grey blocks",
+    "source": "GeoNB LiDAR",
+    "confidence": "low"
+   },
+   {
+    "name": "goat barn",
+    "outline": [
+     [
+      -8327,
+      -5386
+     ],
+     [
+      -8316,
+      -5393
+     ],
+     [
+      -8313,
+      -5389
+     ],
+     [
+      -8325,
+      -5382
+     ]
+    ],
+    "height_m": 4.3,
+    "walls": "weathered grey vertical boards #847d72, white-washed double door in the W gable",
+    "roof": "gable, red ribbed metal #d8483f, two little red lean-to roofs over the hatches on the N side",
+    "source": "YouTube l19ASKWeMWs (17 Apr 2026) 545-592; YouTube dvsY9SSbUWg (5 Aug 2026) 84",
+    "confidence": "high"
+   },
+   {
+    "name": "Container (insects and spiders)",
+    "outline": [
+     [
+      -8179.5,
+      -5561
+     ],
+     [
+      -8172,
+      -5568
+     ],
+     [
+      -8169.8,
+      -5565.8
+     ],
+     [
+      -8177,
+      -5558.3
+     ]
+    ],
+    "height_m": 3.3,
+    "walls": "shipping container clad in pale green vertical boards #a9b8a4, dark green glazed door on the SE side",
+    "roof": "flat",
+    "details": "timber deck in front, ramp with grey picket rail down NE to the path at (-8166,-5560), a few steps with orange-brown rails at the SW end",
+    "source": "YouTube AtZ7Y5FNVUo (15 Sep 2025) 1544-1621; YouTube l19ASKWeMWs (17 Apr 2026) 830",
+    "confidence": "high"
+   },
+   {
+    "name": "entrance shed (toddler carts)",
+    "outline": [
+     [
+      -8312.8,
+      -5613.7
+     ],
+     [
+      -8307.8,
+      -5613
+     ],
+     [
+      -8308,
+      -5609.8
+     ],
+     [
+      -8312.9,
+      -5610.4
+     ]
+    ],
+    "height_m": 3.2,
+    "walls": "orange-brown board #a3602a, two dark blue posters on the N wall",
+    "roof": "pale green-white ribbed metal gable",
+    "source": "modernmississauga.com photo 2025; city 2026",
+    "confidence": "high",
+    "measured_from": "city 2026"
+   },
+   {
+    "name": "deck kiosks",
+    "outline": [
+     [
+      -8302,
+      -5582
+     ],
+     [
+      -8296,
+      -5583
+     ],
+     [
+      -8296,
+      -5575
+     ],
+     [
+      -8302,
+      -5574.5
+     ]
+    ],
+    "height_m": 3.2,
+    "walls": "pale grey-green board #aab2a2, white doors and frames, serving hatch with counter, open roofed porch at the N end",
+    "roof": "low hip, dark grey-green shingle",
+    "source": "YouTube l19ASKWeMWs (17 Apr 2026) 19-25",
+    "confidence": "medium",
+    "measured_from": "city 2026"
+   },
+   {
+    "name": "camel shelter",
+    "outline": [
+     [
+      -8079.5,
+      -5765
+     ],
+     [
+      -8074,
+      -5768
+     ],
+     [
+      -8072,
+      -5764
+     ],
+     [
+      -8077.5,
+      -5761
+     ]
+    ],
+    "height_m": 3.6,
+    "walls": "open: six grey posts with braces",
+    "roof": "green metal gable",
+    "source": "YouTube AtZ7Y5FNVUo (15 Sep 2025) 1805",
+    "confidence": "high",
+    "measured_from": "city 2026"
+   },
+   {
+    "name": "camel and ostrich houses",
+    "outline": [
+     [
+      -8038,
+      -5754
+     ],
+     [
+      -8035,
+      -5757
+     ],
+     [
+      -8027,
+      -5750
+     ],
+     [
+      -8031,
+      -5746
+     ]
+    ],
+    "height_m": 3.5,
+    "walls": "pale blue-grey board #aeb6c2",
+    "roof": "pale blue-grey metal gable; second one like it at (-8019,-5732), 9 x 5 m, turned ENE; third, 5 x 4 m, blue roof, at (-8074.5,-5743) at the end of the N deck, h 5.8 above the lower ground",
+    "source": "YouTube l19ASKWeMWs (17 Apr 2026) 948; city 2026",
+    "confidence": "high",
+    "measured_from": "city 2026"
+   },
+   {
+    "name": "E deck pavilion",
+    "outline": [
+     [
+      -8047,
+      -5714
+     ],
+     [
+      -8046,
+      -5720
+     ],
+     [
+      -8040,
+      -5718.5
+     ],
+     [
+      -8041,
+      -5712.5
+     ]
+    ],
+    "height_m": 7.1,
+    "walls": "open",
+    "roof": "gable, darker blue #5b7fae",
+    "source": "city 2026; GeoNB LiDAR",
+    "confidence": "high",
+    "measured_from": "city 2026"
+   }
+  ],
+  "paths": [
+   {
+    "name": "Car park",
+    "osm_area": 97475786,
+    "text": "worn grey asphalt with a slight fall, white lines, tall steel lamp masts with double heads, spruce hedge 6-8 m high along the S edge E of the gate house. In front of the arch two rows of 5 blue plastic bollards with white bands, (-8309,-5621) to (-8306.4,-5628.7) and (-8293.7,-5618) to (-8292.9,-5625.4)."
+   },
+   {
+    "name": "Entrance plaza",
+    "from": [
+     -8303,
+     -5620
+    ],
+    "to": [
+     -8303,
+     -5608
+    ],
+    "text": "pale concrete slabs with a rounded paler field, 16 x 12 m. ARCH at (-8304.3,-5618.2), facing NNE: two square dark-brown posts 0.35 m, 4.2 m apart, on round concrete feet, tie beam 5 m long at 3.3 m, low truss gable above to 5 m; on the beam an orange-brown board with black letters MAGNETIC HILL ZOO DE MAGNETIC HILL (ZOO much larger); on top in the middle a round lion emblem 1.4 m (plain substitute: yellow-green disc with black rays). Navy arrow boards on both posts. Black rope posts, yellow-green A-frame boards. Bark bed with low shrubs E of it, (-8294.7,-5614.5) to (-8279.6,-5612.8). Three picnic tables on the lawn W, (-8327,-5611), (-8329.5,-5605.5), (-8324,-5606)."
+   },
+   {
+    "name": "Shop deck",
+    "from": [
+     -8310,
+     -5593
+    ],
+    "to": [
+     -8314,
+     -5578
+    ],
+    "text": "large deck of weathered grey-pink boards running N-S, outline (-8315.7,-5594.8), (-8299.3,-5589), (-8301.8,-5576), (-8312.3,-5578), (-8316,-5580). A tree grows through it at (-8309,-5586). Rail of grey upright boards. Two fat columns wrapped in orange-red with black tiger stripes at the S door of the gate house. Red and yellow toddler carts in a row. Woods on all sides."
+   },
+   {
+    "name": "Boardwalk bridge",
+    "from": [
+     -8314,
+     -5578
+    ],
+    "to": [
+     -8331,
+     -5561
+    ],
+    "text": "5 m wide boards, slightly down, grey picket rails 1.1 m on both sides, two bins (grey, black) at the start, tree crowns close over it. The nicest entrance: from sun into green shade."
+   },
+   {
+    "name": "Fork",
+    "at": [
+     -8334,
+     -5551
+    ],
+    "text": "path of grey asphalt 4 m, gravel edge. First TOTEM: grey weathered planks 0.7 m wide, 2.9 m high, with coloured blades one above the other: blue (Education Centre, left), navy (Americas, right), orange (Asia, right), green (Africa, left), red (Discovery, left), then a black panel and the map. LEFT to Lounsbury Lane, RIGHT to Coca-Cola Crescent."
+   },
+   {
+    "name": "Coca-Cola Crescent",
+    "from": [
+     -8334,
+     -5551
+    ],
+    "to": [
+     -8415,
+     -5539
+    ],
+    "text": "grey-brown asphalt 4 m, no kerbs. Woods; peccaries then bears on the right (N), deer woods on the left. The path runs (-8334,-5551), (-8342,-5552), (-8356,-5559), (-8364,-5566), (-8371,-5558), (-8378,-5546), (-8398,-5539), (-8415,-5539): it hugs the bear fence in a wide bend. Opens at (-8415,-5545) to a broad reddish plaza."
+   },
+   {
+    "name": "Americas plaza",
+    "from": [
+     -8415,
+     -5545
+    ],
+    "to": [
+     -8480,
+     -5530
+    ],
+    "text": "widens to 7-9 m, old pinkish-brown asphalt. Boulder wall and caribou on the right, waterfowl yard and macaws on the left, condor aviary closes the view W. A lone maple in the paving at (-8482,-5533), dark spruce at (-8464,-5528), orange-brown bench by it."
+   },
+   {
+    "name": "Wildcats Way",
+    "from": [
+     -8464,
+     -5525
+    ],
+    "to": [
+     -8437,
+     -5476
+    ],
+    "text": "5 m, brown asphalt, slightly downhill to the S. Monkey houses on the left, N cat yard then jaguars on the right. Orange Asia totem among spruces at about (-8440,-5469)."
+   },
+   {
+    "name": "RCMP Path",
+    "from": [
+     -8415,
+     -5539
+    ],
+    "to": [
+     -8376,
+     -5479
+    ],
+    "text": "3 m asphalt between two chain-link fences under big spruces. Gated in winter and spring, open in summer; leads to the contact paddock (E side), then turns W along (-8380,-5466) to (-8412,-5445) and up to Wildcats Way."
+   },
+   {
+    "name": "Pasha Place / Amur Exhibit",
+    "from": [
+     -8437,
+     -5476
+    ],
+    "to": [
+     -8500,
+     -5466
+    ],
+    "text": "stage set of a run-down Siberian railway halt. Reddish earth-coloured asphalt. On the S side a spur court at (-8466,-5462): an L of station walls 3 m high, faded turquoise #8fc3c4 and pale green #b9c8a5 panels in white-worn frames, small gables with brown wooden shingles, windows with carved white heads, one gable with Cyrillic lettering for INFORMATION (black), wide pale double gate, luggage cart with brown trunks. Next to it a RED BOXCAR 6 x 2.4 m, 3.4 m high, grey barrel roof, at (-8471.3,-5458.2), long axis bearing 60, on rails with a wooden buffer block, black eagle emblem and AMUR on its end (plain substitute: black shield). A red post. Then left round the cougars."
+   },
+   {
+    "name": "Tomar Trail",
+    "from": [
+     -8500,
+     -5466
+    ],
+    "to": [
+     -8469,
+     -5384
+    ],
+    "text": "wide 5 m, grey-brown asphalt, downhill S. Left: cougars, tiger court N, truck bay, tiger terrace S. Right: lawn with single trees, then the gravel service road and the grey side of the covered bridge (1592390128) above dark boulders. At (-8486,-5387) the path forks round a group of tall blue spruces."
+   },
+   {
+    "name": "Pond path (Tim Hortons Trail)",
+    "from": [
+     -8490,
+     -5376
+    ],
+    "to": [
+     -8397,
+     -5388
+    ],
+    "text": "3 m asphalt, along the reedy W pond (97516294, dark, 1 m below) behind a black chain-link fence 1.2 m, white birch at the lookout (-8495,-5370). Then open lawn on the left with the octagonal gazebo, two long logs on the grass at (-8422,-5394) and (-8417,-5396), in summer a red-white striped party tent."
+   },
+   {
+    "name": "Bioko Junction / Ecodome plaza",
+    "from": [
+     -8469,
+     -5384
+    ],
+    "to": [
+     -8360,
+     -5424
+    ],
+    "text": "the widest paving, up to 15 m, pinkish-grey. Bronze: a tiger cub standing upright with a ball, 0.8 m, on a sandstone block 2 x 1.2 x 0.6 m with a small field of brown pavers, about (-8441,-5407). Red Discovery totem beside it. Horses on the left, kiosk on the right, Ecodome in the middle, otters behind it on the right."
+   },
+   {
+    "name": "Barn square",
+    "at": [
+     -8350,
+     -5440
+    ],
+    "text": "plaza round the turtle pond island. Red gambrel barn E, wolves hut and long fence N with a row of picnic tables behind a low rail, white rails of the farm yards S. A small fenced triangle (white boards 0.6 m with mesh) at (-8372.6,-5440.8), (-8358.7,-5437.7), (-8366.8,-5431.5), with two little hutches: rabbits (two big grey and tan ones in 2025, place not certain)."
+   },
+   {
+    "name": "Path into the goats",
+    "from": [
+     -8357,
+     -5412
+    ],
+    "to": [
+     -8355,
+     -5390
+    ],
+    "text": "white timber portal over the path at (-8353,-5400) in 2020-2025: white posts and beams, 3 m high; in 2026 only white rails are left at its place."
+   },
+   {
+    "name": "Premiers Boulevard W",
+    "from": [
+     -8346,
+     -5447
+    ],
+    "to": [
+     -8293,
+     -5490
+    ],
+    "text": "5 m asphalt uphill E through woods; wallaby wall on the right at the start."
+   },
+   {
+    "name": "Dingley Path",
+    "from": [
+     -8293,
+     -5490
+    ],
+    "to": [
+     -8266,
+     -5464
+    ],
+    "text": "2.5 m through trees to the bistro."
+   },
+   {
+    "name": "Playground",
+    "at": [
+     -8243,
+     -5443
+    ],
+    "text": "pea gravel, pale grey, 30 x 28 m. Main tower group at (-8243,-5439.6), 11 x 11 m: brown posts, dark green #1f6a4c pyramid roofs to 5.5 m, two green tube and spiral slides, two open green slides, brown plank panels. Small unit at (-8242.4,-5455): one tower with a green roof, one short wide slide, brown moulded log ramp and a tan climbing rock. Picnic tables in rows at (-8251,-5449) and (-8228,-5448), benches along the E side. Gravel road and pole line with wires behind (S)."
+   },
+   {
+    "name": "Primate loop",
+    "from": [
+     -8238,
+     -5463
+    ],
+    "to": [
+     -8155,
+     -5492
+    ],
+    "text": "3.5 m asphalt in an arc N of the cages, grass and birches on the outer side, then along the zebra fence NW to (-8178,-5535)."
+   },
+   {
+    "name": "Premiers Boulevard E",
+    "from": [
+     -8293,
+     -5490
+    ],
+    "to": [
+     -8126,
+     -5570
+    ],
+    "text": "the long straight, 5 m, pale grey asphalt with cracks, slightly downhill E. N: woods with a dark board fence, Imaginarium, red-roofed washrooms, Container among three spruces. S: flamingo pond with dock, spruce grove, then zebras. Blue-and-grey totem at (-8135,-5569)."
+   },
+   {
+    "name": "LA Spa Promenade",
+    "from": [
+     -8126,
+     -5570
+    ],
+    "to": [
+     -8076,
+     -5641
+    ],
+    "text": "4.5 m, new dark asphalt from (-8090,-5605) on; Watusi on the right, Madagascar on the left, colobus domes and Barbary sheep on the right."
+   },
+   {
+    "name": "Molly Rose Way, W leg",
+    "from": [
+     -8076,
+     -5641
+    ],
+    "to": [
+     -8095,
+     -5726
+    ],
+    "text": "2.5-3 m asphalt through dense young wood, long picture boards and one bench bay at (-8080,-5656). The lion fence appears on the right for the last 25 m with a planted rock strip."
+   },
+   {
+    "name": "Lion boardwalk",
+    "from": [
+     -8095,
+     -5726.3
+    ],
+    "to": [
+     -8058.7,
+     -5710.3
+    ],
+    "text": "grey-brown timber, 2.2 m wide, solid picket rails 1.1 m: N to (-8092,-5741.3), E to (-8080,-5739.3), S to (-8083.9,-5727.2), E to (-8077,-5725.8), short spur N to the camel hut (-8077,-5741); rises 3 m to the blue-roofed lion pavilion (-8070.6,-5724.6), then E as two parallel flights to (-8047,-5717) with the second blue pavilion over the ostriches, back W and down to the ground at (-8058.7,-5710.3)."
+   },
+   {
+    "name": "Molly Rose Way, E leg",
+    "from": [
+     -8058.7,
+     -5710.3
+    ],
+    "to": [
+     -8076,
+     -5641
+    ],
+    "text": "2.5 m asphalt, wood on both sides, ostrich fence on the left."
+   }
+  ],
+  "fence_types": {
+   "guard rail": "black vinyl chain-link 1.1 m, black tube top and posts every 2.4 m, 1-2 m in front of nearly every enclosure",
+   "enclosure": "black chain-link 1.8 m (hoofed animals) or 3.6-4.2 m with inward overhang (cats, wolves, bears)",
+   "boards": "weathered grey vertical boards 1.1 m (contact), 1.8 m (wallabies), 2 m (perimeter, wolves S)",
+   "white rails": "white three-rail fence 1.2 m round the farm yards",
+   "perimeter": "along Magic Mountain Road grey timber fence 2.4 m with blue panels, shrubs in front (see magnetic-hill.json); S side black chain-link along a gravel service road; N and E a gravel road"
+  },
+  "signs": "at every enclosure a navy board 0.75 x 0.45 m, tilted, on the guard rail, with a white round animal head at its left end that stands out over the edge, small photo at the right (red boards in Discovery). Totems 2.9 m of grey planks at (-8334,-5551), (-8440,-5469), (-8441,-5409), (-8306,-5477), (-8135,-5569). Yellow-green boards for temporary notices.",
+  "furniture": "bins in pairs, black plastic with domed lid and grey square ones, every 40-60 m; brown slat benches with dark metal frame; pine picnic tables on the lawns at (-8378.5,-5411.5), (-8370,-5408.5), (-8362,-5413) and by the bistro; grey steel lamp poles with one head on the main path about every 50 m (seen at the Ecodome and in the E, count not certain); a dark drinks machine under a shelter at the N end of the RCMP Path (place by eye).",
+  "planting": "W loop: mixed old wood of maple, birch, poplar, fir, 12-16 m; dark spruces 12-15 m in groups at (-8400,-5525), (-8485,-5383), (-8478,-5381), (-8463,-5382), (-8453,-5381), (-8411,-5367), (-8394,-5404). Lawns that must stay open: S of the kiosk (-8450..-8400, -5400..-5378), E of the Ecodome (-8385..-8362, -5425..-5390), W of Tomar Trail (-8530..-8503, -5490..-5435). E: spruce grove (-8215..-8170, -5530..-5500), then open paddocks under a wide sky, young alder and birch wood round Molly Rose Way.",
+  "levels": "ground from LiDAR, metres above sea: gate house 76, bears and condor 80-81, tiger house 77, Ecodome 74, otters 73, barn square 73, Imaginarium 72, zebra 68-69, Madagascar about 70, Barbary sheep 67-68, lion 70.5, camel house 71. So: a gentle fall of 8-10 m from NW to the middle and E, and a small rise to the lions. The lion deck floor is 3 m above the yard. Wooded pond N of the lions (185833913) is not visible from the path.",
+  "summer_life": "busiest at the gate, playground, goats and tiger glass; prams and wagons, families at picnic tables, children at the board fences with hands full of feed; keepers in dark blue shirts with small green utility carts. Peafowl may walk free (listed by the zoo, not seen by me).",
+  "map_errors": [
+   "Buildings missing: every entry of structures_missing_on_map, first the bistro, the condor aviary, the monkey house and the Madagascar house.",
+   "Buildings that are not buildings: 673256490, 673256374, 673256525, 673256758, 673256368 are mesh cages.",
+   "Coca-Cola Crescent (702283888) starts wrong: it does not leave from (-8306,-5588) W along z -5594; that strip is lawn, fence and wood. It leaves the fork at (-8334,-5551), see paths.",
+   "Lounsbury Lane (702283887): from (-8314,-5578) to (-8331,-5561) it is the 5 m wide boardwalk bridge, the piece before is the deck.",
+   "Footway 555872129 and 702283905: boardwalk, see Lion boardwalk for its true line.",
+   "Tunnel 702283910 through the gate house is the way through the shop.",
+   "Path widths of 1.5 m are far too narrow: 3 m on the small loops, 4-5 m on the main ones, plazas 8-15 m.",
+   "Missing path: woodland path 3 m wide from Premiers Boulevard at about (-8308,-5509) W to the wolf hut (-8357,-5498), by eye through (-8325,-5508), (-8343,-5505). Missing: walkway along the wallabies (-8317,-5467) to (-8302,-5458), court of the rail halt, tiger terraces, loop to the red-roofed washrooms (-8218,-5543)-(-8216,-5557)-(-8187,-5551).",
+   "Missing water: bear and caribou ponds are smaller than in 2026; tiger pools 702317056 and 702317057, rhea pond 702317065 and dock pond 185844031 are right; turtle pond, otter pool and jaguar pool are missing.",
+   "magnetic-hill.py dresses 673256402, 673256515, 673256523 and 673256619 as Wharf Village shops: they are zoo service buildings and the tiger house.",
+   "The zoo outline 97506261 cuts off its N corner of the camel meadow slightly, else right."
+  ],
+  "animals_not_shown": "Gone: Amur leopards (last one died September 2023), male lion (November 2025), zebras (left end of August 2026), dromedary (leaving August 2026). Listed by the zoo but not placed: marabou stork, ring-tailed and ruffed lemurs (move to Madagascar house), red fox, chickens and rabbits, marmosets, meerkats, python, dwarf caiman, tortoise (the last five live inside the Ecodome). NOT at this zoo although asked: elk, bison, pelicans, swans, wild eagles; the only owls are barn owls. Peregrine falcons nest on boxes in the zoo in spring.",
+  "views": [
+   {
+    "n": 1,
+    "at": [
+     -8303,
+     -5636
+    ],
+    "dir": 180,
+    "what": "arch with the lion disc, grey gate house and orange-brown shed under a wall of trees"
+   },
+   {
+    "n": 2,
+    "at": [
+     -8317,
+     -5576
+    ],
+    "dir": 225,
+    "what": "down the boardwalk bridge into the wood"
+   },
+   {
+    "n": 3,
+    "at": [
+     -8436,
+     -5551
+    ],
+    "dir": 258,
+    "what": "caribou behind boulders right, macaws and spruce left, condor gable with the ring straight ahead"
+   },
+   {
+    "n": 4,
+    "at": [
+     -8457,
+     -5463
+    ],
+    "dir": 262,
+    "what": "Siberian halt: turquoise walls, red boxcar, black poles of the cougars behind"
+   },
+   {
+    "n": 5,
+    "at": [
+     -8488,
+     -5439
+    ],
+    "dir": 130,
+    "what": "tiger lawn through the tall glass, rusty iron wall on the left"
+   },
+   {
+    "n": 6,
+    "at": [
+     -8458,
+     -5391
+    ],
+    "dir": 20,
+    "what": "wavy white paw panel, bulrushes, pools and the tiger platform up the slope"
+   },
+   {
+    "n": 7,
+    "at": [
+     -8418,
+     -5398
+    ],
+    "dir": 60,
+    "what": "Ecodome stone gable with the coloured sign, spruces, plaza"
+   },
+   {
+    "n": 8,
+    "at": [
+     -8397,
+     -5387
+    ],
+    "dir": 150,
+    "what": "blue-lined otter pool with the stone house, white barn with red cupolas to the left"
+   },
+   {
+    "n": 9,
+    "at": [
+     -8353,
+     -5419
+    ],
+    "dir": 45,
+    "what": "flower island in the turtle pond, red gambrel barn filling the sky"
+   },
+   {
+    "n": 10,
+    "at": [
+     -8356,
+     -5398
+    ],
+    "dir": 95,
+    "what": "goat on the stone stack, grey barn with the bright red roof"
+   },
+   {
+    "n": 11,
+    "at": [
+     -8247,
+     -5516
+    ],
+    "dir": 140,
+    "what": "from the head of the dock: flamingos, fountain, willow, dark spruces"
+   },
+   {
+    "n": 12,
+    "at": [
+     -8071,
+     -5721
+    ],
+    "dir": 190,
+    "what": "from the lion deck down on the lioness on her platform; turn to 350 at (-8077,-5741) for the camel meadow with the forest hills"
+   }
+  ],
+  "best_route": "Start on the car park at (-8303,-5636) heading 180. Through the arch, W of the gate house to the deck (ride the strip (-8313,-5611)-(-8314,-5597)), boardwalk bridge, fork RIGHT. Crescent past bears to the plaza, Wildcats Way, Pasha Place, Tomar Trail to the tiger terrace, pond path, otters, goats, barn square, Premiers Boulevard W, right on Dingley Path to the playground, primate loop, along the zebras to (-8178,-5535), Promenade past Watusi, Madagascar and Barbary sheep, Molly Rose Way W leg, up the lion boardwalk and down, E leg, back along Premiers Boulevard past the flamingo dock, Lounsbury Lane to the exit. 2.6 km, no steps anywhere (ramps throughout)."
+ }
+}

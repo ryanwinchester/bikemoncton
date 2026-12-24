@@ -1,0 +1,4174 @@
+{
+ "area": "Wintergreen Drive, Fiddlers Green Drive to Zack Road, with the first houses of the crossings",
+ "coverage": {
+  "houses_on_street": 14,
+  "pictured": 12,
+  "only_glimpsed": [
+   "W2",
+   "E2",
+   "W4"
+  ],
+  "front_unseen": {
+   "E5": "E side, (-9169,-2873), opposite Wichita Drive",
+   "W5": "W side, (-9274,-2835), S corner of Wichita Drive"
+  },
+  "years": "2026 (City aerial, spring, trees bare), 2025-07 (reference pictures), 2024/2022/2018 (City), 2020 summer (GeoNB), 2017 (LiDAR)",
+  "gaps": "No KartaView or Mapillary pictures on this street or the four it meets (checked 23 December 2026); no listing found. The walls of the nine side-street houses are unseen. Backs of all houses only from above. Keys: W/E = side of the road, numbered from the south."
+ },
+ "sources": [
+  "Aerial photos: City of Moncton 2018, 2022, 2024, 2026",
+  "City of Moncton open data: road centre line, 1 m contours, buildings, water courses",
+  "Service New Brunswick (GeoNB) orthophoto 2020 and building outlines, Open Government Licence - New Brunswick",
+  "reference pictures, July 2025 (passed on to the surveyor in words)"
+ ],
+ "buildings": [
+  {
+   "key": "E3",
+   "osm": 1124318133,
+   "x": -9163,
+   "z": -2663,
+   "confidence": "high",
+   "outline": [
+    [
+     -9171,
+     -2674.9
+    ],
+    [
+     -9165.2,
+     -2675.6
+    ],
+    [
+     -9165.4,
+     -2677.3
+    ],
+    [
+     -9158.5,
+     -2677.9
+    ],
+    [
+     -9157.2,
+     -2664.4
+    ],
+    [
+     -9154.2,
+     -2664.7
+    ],
+    [
+     -9153.9,
+     -2658.3
+    ],
+    [
+     -9159.8,
+     -2657.8
+    ],
+    [
+     -9159.1,
+     -2649.5
+    ],
+    [
+     -9169.6,
+     -2648.7
+    ],
+    [
+     -9170.4,
+     -2657.7
+    ],
+    [
+     -9168.9,
+     -2657.9
+    ],
+    [
+     -9169,
+     -2660.8
+    ],
+    [
+     -9170.3,
+     -2660.7
+    ],
+    [
+     -9170.8,
+     -2665.6
+    ]
+   ],
+   "measured_from": "city 2026",
+   "storeys": 1,
+   "type": "house, L-shaped bungalow",
+   "side": "E",
+   "front": "W",
+   "setback_m": "about 55 m from the road centre",
+   "height_m": 9.2,
+   "massing": "Main body 26 m N-S. Garage wing = the southern 9 m (z -2657.7 to -2648.7), its gable to the WEST. Rear wing to the E at z -2664.7 to -2658.3.",
+   "roof": {
+    "form": "hipped main roof, highest line N-S at x -9164 from z -2670 to -2664; three gables face W: north room (ridge z -2670.7, 9 m wide), entrance porch (ridge z -2663.4, 5 m wide), garage (ridge z -2653.6, 9 m wide, hipped at its E end); north end hipped",
+    "col": "#7d736a",
+    "mat": "architectural shingle",
+    "pitch": "fairly steep"
+   },
+   "cladding": {
+    "main": {
+     "mat": "lap siding",
+     "col": "#4a4440"
+    },
+    "shade": "#35322f",
+    "trim": {
+     "col": "#e6e4df"
+    },
+    "plinth": {
+     "mat": "cut stone",
+     "col": "#8f7c67",
+     "h": 1.0,
+     "where": "piers beside and between the garage doors"
+    }
+   },
+   "windows": "white frames. Left of the garage, set back in the notch at z -2659: one small square window; arched-top window beside the door; south garage wall: two tall narrow windows",
+   "ground_floor": "Garage W wall, dark siding in the gable, pale rake boards and a pale band at eave height: two single white carriage doors, two rows of small panes near the top, black strap hinges and twin handles; black wall lanterns left, between and right. Entrance at (-9170,-2663.4): small gabled porch, white segmental arch, one thick white tapered column on a stone base, 2-3 pale steps. Pale walk 2 m wide along the front, z -2665 to -2657.",
+   "features": [
+    "deck at the back, pale grey boards, 6 x 4.5 m, x -9157 to -9151, z -2659 to -2654.5",
+    "white hydrangeas and low shrubs along the front between porch and garage; shrub bed at the NW corner (-9172,-2673)",
+    "pool terrace 14 x 11 m behind, centre (-9130,-2662), fenced, grey hut 4 x 4 at (-9127,-2657): cannot be seen from the road"
+   ],
+   "source": [
+    "reference pictures, July 2025 (passed on to the surveyor in words)",
+    "City of Moncton aerial 2026",
+    "GeoNB building outlines (LiDAR 2017)"
+   ],
+   "imagery_date": "2025-07, 2026 spring"
+  },
+  {
+   "key": "W3",
+   "osm": 1124318135,
+   "x": -9290,
+   "z": -2605,
+   "confidence": "high for the outline, medium for the front",
+   "outline": [
+    [
+     -9301.3,
+     -2608.6
+    ],
+    [
+     -9295.6,
+     -2611.8
+    ],
+    [
+     -9297.9,
+     -2613
+    ],
+    [
+     -9293.7,
+     -2615.4
+    ],
+    [
+     -9292.6,
+     -2613.6
+    ],
+    [
+     -9288.6,
+     -2615.7
+    ],
+    [
+     -9286.7,
+     -2612.3
+    ],
+    [
+     -9285.6,
+     -2612.7
+    ],
+    [
+     -9283.6,
+     -2609.6
+    ],
+    [
+     -9285.6,
+     -2608.5
+    ],
+    [
+     -9284.9,
+     -2605.7
+    ],
+    [
+     -9280.1,
+     -2608.1
+    ],
+    [
+     -9276.3,
+     -2600.1
+    ],
+    [
+     -9288.1,
+     -2593.5
+    ],
+    [
+     -9290.8,
+     -2598.4
+    ],
+    [
+     -9294.3,
+     -2596.6
+    ],
+    [
+     -9295.8,
+     -2598.5
+    ],
+    [
+     -9299.3,
+     -2599.1
+    ],
+    [
+     -9299.5,
+     -2601
+    ],
+    [
+     -9298.3,
+     -2602.8
+    ]
+   ],
+   "measured_from": "city 2026",
+   "storeys": 2,
+   "type": "house, large, stone front",
+   "side": "W",
+   "front": "NE (bearing about 60)",
+   "setback_m": "70 m from the road centre",
+   "height_m": 10.6,
+   "massing": "Two-storey middle, lower wing with the garage at the SE end; the whole house is turned about 28 degrees from the grid (long side bearing 60).",
+   "roof": {
+    "form": "steep hips with staggered gables on the NE front: lower one at the left (SE end), 6 m wide, peak at (-9279,-2605.3); higher one behind and to the right, eave end (-9288.6,-2615.7) to (-9286.7,-2612.3); small porch gable between them at (-9284.5,-2611)",
+    "col": "#7d746a",
+    "mat": "shingle"
+   },
+   "cladding": {
+    "main": {
+     "mat": "ashlar stone, uneven courses, front",
+     "col": "#a89c86"
+    },
+    "trim": {
+     "col": "#ece9e2"
+    }
+   },
+   "windows": "lower gable: wide three-light window with a flat arch; upper gable: white window with an arched top; white frames. Other sides not seen.",
+   "ground_floor": "Entrance to the right of the lower gable, reached by a curved pale walk along the front, from the court (-9276,-2600) round to (-9288,-2613). SE wall (-9276.3,-2600.1) to (-9284.1,-2595.6), 9 m, stands on the paved court: garage doors there (assumed from the paving).",
+   "features": [
+    "clipped hedges and shrubs along the foot of the front",
+    "behind: kidney-shaped pool 7 x 12 m, centre (-9312,-2607), pale paving, dark fence, hipped pavilion 7 x 6 m at (-9308.5,-2618), grey hut 5 x 4 at (-9312,-2595): not visible from the road"
+   ],
+   "source": [
+    "reference pictures, July 2025 (passed on to the surveyor in words)",
+    "City of Moncton aerial 2026",
+    "GeoNB building outlines (LiDAR 2017)"
+   ],
+   "imagery_date": "2025-07, 2026 spring"
+  },
+  {
+   "key": "W3-garage",
+   "osm": null,
+   "x": -9303.5,
+   "z": -2579.5,
+   "confidence": "high for the outline, low for the look",
+   "outline": [
+    [
+     -9311.4,
+     -2580.9
+    ],
+    [
+     -9300.4,
+     -2586.8
+    ],
+    [
+     -9298.4,
+     -2583.4
+    ],
+    [
+     -9295.2,
+     -2578
+    ],
+    [
+     -9306.8,
+     -2571.8
+    ]
+   ],
+   "measured_from": "city 2026",
+   "missing_in_map": true,
+   "storeys": 1,
+   "type": "detached garage",
+   "side": "W",
+   "front": "NE, onto the paved court",
+   "height_m": 6.0,
+   "height_note": "assumed: newer than the LiDAR",
+   "roof": {
+    "form": "gable, ridge along the long side (bearing 60), small cross gable near the NE end",
+    "col": "#7d746a"
+   },
+   "cladding": {
+    "main": {
+     "mat": "lap siding",
+     "col": "#a89c86",
+     "note": "assumed, to match the house"
+    },
+    "trim": {
+     "col": "#ece9e2"
+    }
+   },
+   "ground_floor": "grey garage door on the NE end (a grey door was glimpsed here)",
+   "note": "Foundation only in the 2018 aerial, complete in 2020.",
+   "source": [
+    "City of Moncton aerial 2026",
+    "City 2018",
+    "GeoNB 2020",
+    "reference pictures, July 2025 (passed on to the surveyor in words)"
+   ],
+   "imagery_date": "2026"
+  },
+  {
+   "key": "W4-garage",
+   "osm": 1124318132,
+   "x": -9299,
+   "z": -2753,
+   "confidence": "high",
+   "outline": [
+    [
+     -9304.9,
+     -2759.3
+    ],
+    [
+     -9291.9,
+     -2757.5
+    ],
+    [
+     -9293.4,
+     -2747.6
+    ],
+    [
+     -9306.4,
+     -2749.4
+    ]
+   ],
+   "measured_from": "city 2026",
+   "storeys": "1 and loft",
+   "type": "detached garage",
+   "side": "W",
+   "front": "gable end E to the road, doors S",
+   "height_m": 7.4,
+   "roof": {
+    "form": "gable, ridge E-W at z about -2753.5; narrow shingled skirt roof across the E gable at eave height",
+    "col": "#9a8272",
+    "mat": "shingle",
+    "pitch": "medium"
+   },
+   "cladding": {
+    "main": {
+     "mat": "siding",
+     "col": "#d5d2cd"
+    },
+    "trim": {
+     "col": "#f1f0ec"
+    }
+   },
+   "windows": "E gable: two six-pane windows with white bars at the bottom, one small four-pane window high in the middle",
+   "ground_floor": "S long side: at least two white garage doors",
+   "features": [
+    "small stack of firewood against the E wall",
+    "brook passes 2-3 m behind the N wall"
+   ],
+   "source": [
+    "reference pictures, July 2025 (passed on to the surveyor in words)",
+    "City of Moncton aerial 2026",
+    "GeoNB building outlines (LiDAR 2017)"
+   ],
+   "imagery_date": "2025-07, 2026 spring"
+  },
+  {
+   "key": "W4",
+   "osm": 1124318131,
+   "x": -9308,
+   "z": -2712,
+   "confidence": "high for the outline, low for the look",
+   "outline": [
+    [
+     -9310.7,
+     -2724.4
+    ],
+    [
+     -9299.2,
+     -2722.7
+    ],
+    [
+     -9300.7,
+     -2715
+    ],
+    [
+     -9301.3,
+     -2712.6
+    ],
+    [
+     -9302.5,
+     -2700.4
+    ],
+    [
+     -9316.9,
+     -2702.4
+    ],
+    [
+     -9316.3,
+     -2708.9
+    ],
+    [
+     -9313.7,
+     -2708.9
+    ],
+    [
+     -9312.4,
+     -2713.3
+    ],
+    [
+     -9314.9,
+     -2714.3
+    ],
+    [
+     -9314.9,
+     -2717.2
+    ],
+    [
+     -9312,
+     -2719.8
+    ]
+   ],
+   "measured_from": "city 2026",
+   "storeys": "1 and a half",
+   "type": "house",
+   "side": "W",
+   "front": "E",
+   "setback_m": "72 m",
+   "height_m": 8.6,
+   "massing": "South body 12 m with side-gable roof along N-S and THREE gabled dormers facing E (peaks at z -2711, -2708, -2704.5); north wing 8-9 m with its ridge E-W and a small cross gable, probably the garage, on the gravel court.",
+   "roof": {
+    "form": "side gable with three dormers + gabled north wing",
+    "col": "#9a8272",
+    "mat": "shingle"
+   },
+   "cladding": {
+    "main": {
+     "mat": "siding",
+     "col": "#d5d2cd",
+     "note": "glimpsed: pale, white trim, a decorated gable"
+    },
+    "trim": {
+     "col": "#f1f0ec"
+    }
+   },
+   "ground_floor": "pale boardwalk or porch floor 2 m wide along the E front, z -2722 to -2704",
+   "note": "Hidden by the wood from almost everywhere on the road. Keep it hidden.",
+   "source": [
+    "reference pictures, July 2025 (passed on to the surveyor in words)",
+    "City of Moncton aerial 2026",
+    "GeoNB building outlines (LiDAR 2017)"
+   ],
+   "imagery_date": "2025-07, 2026 spring"
+  },
+  {
+   "key": "E4",
+   "osm": 672584843,
+   "x": -9184,
+   "z": -2731,
+   "confidence": "high",
+   "outline": [
+    [
+     -9189.5,
+     -2741.5
+    ],
+    [
+     -9175.9,
+     -2742.8
+    ],
+    [
+     -9175,
+     -2732.7
+    ],
+    [
+     -9173.9,
+     -2731.9
+    ],
+    [
+     -9173.9,
+     -2730.3
+    ],
+    [
+     -9175.1,
+     -2728.8
+    ],
+    [
+     -9175.6,
+     -2724.7
+    ],
+    [
+     -9181.8,
+     -2723.9
+    ],
+    [
+     -9181.7,
+     -2720.7
+    ],
+    [
+     -9191.6,
+     -2719.8
+    ],
+    [
+     -9191.8,
+     -2723.3
+    ],
+    [
+     -9192.8,
+     -2723.3
+    ],
+    [
+     -9193.1,
+     -2727.9
+    ],
+    [
+     -9188.6,
+     -2728.4
+    ],
+    [
+     -9188.8,
+     -2732.3
+    ]
+   ],
+   "measured_from": "city 2026",
+   "storeys": 2,
+   "type": "house",
+   "side": "E",
+   "front": "W",
+   "setback_m": "43 m",
+   "height_m": 9.9,
+   "massing": "Two-storey block [-9186.7,-2735.9] [-9176.7,-2736.8] [-9175.6,-2724.7] [-9188.1,-2723.5]; lower one-storey hipped roof on the N and NW, over the wrap-round porch; one-storey garage wing at the SW, 11 x 8 m.",
+   "roof": {
+    "form": "upper hip, ridge N-S at x -9181.4, z -2732.3 to -2728.9; street gable to the W at the right (S) end, ridge z -2728.5; big lower hip N of it with its peak at (-9182.3,-2736.5); hipped garage wing with a small cross gable",
+    "col": "#6f615c",
+    "mat": "shingle"
+   },
+   "cladding": {
+    "main": {
+     "mat": "lap siding",
+     "col": "#a8946f"
+    },
+    "trim": {
+     "col": "#d9cfb9"
+    }
+   },
+   "windows": "white. Street gable at the right, over a two-storey bay: one window above, one large below; strip above the porch roof: one long low window; behind the porch three tall windows",
+   "ground_floor": "Deep covered porch round the W front and the N corner: dark wooden floor and railings with square balusters 0.6-0.8 m above the lawn, grey-brown square posts on stone-clad bases, a few steps at the corner; glazed door. Garage doors on the S side, onto the court (assumed).",
+   "features": [
+    "ornamental grass clumps and a low fence at the left (N) end of the porch",
+    "pool 6 x 12 m centre (-9165,-2733) with pale paving, metal fence, hut (outline key E4-hut); behind the house"
+   ],
+   "source": [
+    "reference pictures, July 2025 (passed on to the surveyor in words)",
+    "City of Moncton aerial 2026",
+    "GeoNB building outlines (LiDAR 2017)"
+   ],
+   "imagery_date": "2025-07, 2026 spring"
+  },
+  {
+   "key": "E4-hut",
+   "osm": null,
+   "x": -9166.8,
+   "z": -2721.7,
+   "confidence": "medium",
+   "outline": [
+    [
+     -9169.2,
+     -2723.8
+    ],
+    [
+     -9164.7,
+     -2724.3
+    ],
+    [
+     -9164.2,
+     -2719.7
+    ],
+    [
+     -9168.8,
+     -2719
+    ]
+   ],
+   "measured_from": "city 2026",
+   "missing_in_map": true,
+   "storeys": 1,
+   "type": "pool hut",
+   "side": "E",
+   "height_m": 4.0,
+   "roof": {
+    "form": "hip",
+    "col": "#6f615c"
+   },
+   "cladding": {
+    "main": {
+     "mat": "lap siding",
+     "col": "#a8946f",
+     "note": "assumed"
+    }
+   },
+   "source": [
+    "City of Moncton aerial 2026",
+    "GeoNB building outlines (LiDAR 2017)"
+   ],
+   "imagery_date": "2026"
+  },
+  {
+   "key": "W6",
+   "osm": 672585118,
+   "x": -9262,
+   "z": -2928,
+   "confidence": "high for the outline, medium for the front",
+   "outline": [
+    [
+     -9267.9,
+     -2938.4
+    ],
+    [
+     -9257,
+     -2938.6
+    ],
+    [
+     -9256.8,
+     -2934.2
+    ],
+    [
+     -9255.3,
+     -2934.2
+    ],
+    [
+     -9254.8,
+     -2924.8
+    ],
+    [
+     -9257,
+     -2924.6
+    ],
+    [
+     -9256.6,
+     -2917.7
+    ],
+    [
+     -9267,
+     -2916.9
+    ],
+    [
+     -9267.4,
+     -2924.6
+    ],
+    [
+     -9269.6,
+     -2927.6
+    ],
+    [
+     -9269.3,
+     -2929.1
+    ],
+    [
+     -9267.1,
+     -2929.4
+    ]
+   ],
+   "measured_from": "city 2026",
+   "storeys": "1 and a half",
+   "type": "house",
+   "side": "W",
+   "front": "E",
+   "setback_m": "50 m",
+   "height_m": 9.1,
+   "massing": "Garage wing 10.5 x 7 m at the S end (left from the road), main house N of it.",
+   "roof": {
+    "form": "ridge N-S at x -9262; steep narrow gable to the E just N of the garage, ridge z -2927.5, about 6.5 m wide, about 50 degrees; a smaller gable at z about -2936; the low garage roof runs on as porch roof over the entrance",
+    "col": "#6f7f92",
+    "mat": "shingle, blue-grey"
+   },
+   "cladding": {
+    "main": {
+     "mat": "lap siding",
+     "col": "#eeeeea"
+    },
+    "trim": {
+     "col": "#ffffff"
+    }
+   },
+   "windows": "steep gable: a row of three white windows, each 3 x 3 panes, small fan or round ornament near the top; white window beside the door",
+   "ground_floor": "E wall of the garage wing: two plain white single doors, pale stone-clad pier between; entrance under the porch roof right of it",
+   "features": [
+    "two clipped column cedars 2 m, small blue spruce, white hydrangeas and hostas by the door",
+    "curved pale walk (-9255,-2933) to (-9253,-2927)",
+    "white chimney block at the N end (-9259.8,-2937.7)",
+    "behind: pool, terrace, fence"
+   ],
+   "source": [
+    "reference pictures, July 2025 (passed on to the surveyor in words)",
+    "City of Moncton aerial 2026",
+    "GeoNB building outlines (LiDAR 2017)"
+   ],
+   "imagery_date": "2025-07, 2026 spring"
+  },
+  {
+   "key": "W6-poolhouse",
+   "osm": null,
+   "x": -9270.5,
+   "z": -2913,
+   "confidence": "medium",
+   "outline": [
+    [
+     -9275.3,
+     -2914.7
+    ],
+    [
+     -9271.3,
+     -2915.2
+    ],
+    [
+     -9271.3,
+     -2916.2
+    ],
+    [
+     -9266,
+     -2916.6
+    ],
+    [
+     -9265.7,
+     -2910.4
+    ],
+    [
+     -9275.1,
+     -2909.7
+    ]
+   ],
+   "measured_from": "city 2026",
+   "missing_in_map": true,
+   "storeys": 1,
+   "type": "pool house",
+   "side": "W",
+   "height_m": 3.6,
+   "roof": {
+    "form": "low gable",
+    "col": "#8d959d"
+   },
+   "cladding": {
+    "main": {
+     "mat": "lap siding",
+     "col": "#eeeeea",
+     "note": "assumed"
+    }
+   },
+   "source": [
+    "City of Moncton aerial 2026",
+    "GeoNB building outlines (LiDAR 2017)"
+   ],
+   "imagery_date": "2026"
+  },
+  {
+   "key": "W6-shed",
+   "osm": null,
+   "x": -9259.4,
+   "z": -2908.3,
+   "confidence": "medium",
+   "outline": [
+    [
+     -9263.5,
+     -2911.5
+    ],
+    [
+     -9255.8,
+     -2912
+    ],
+    [
+     -9255.3,
+     -2905.6
+    ],
+    [
+     -9263.1,
+     -2904.7
+    ]
+   ],
+   "measured_from": "city 2026",
+   "missing_in_map": true,
+   "storeys": 1,
+   "type": "garden garage or shed",
+   "side": "W",
+   "height_m": 4.0,
+   "height_note": "assumed: newer than the LiDAR",
+   "roof": {
+    "form": "gable, ridge N-S (from its shadow)",
+    "col": "#5a5b5c"
+   },
+   "cladding": {
+    "main": {
+     "mat": "lap siding",
+     "col": "#eeeeea",
+     "note": "assumed"
+    }
+   },
+   "note": "Not there in summer 2020.",
+   "source": [
+    "City of Moncton aerial 2026",
+    "GeoNB 2020"
+   ],
+   "imagery_date": "2026"
+  },
+  {
+   "key": "W7",
+   "osm": 672584857,
+   "x": -9252,
+   "z": -2994,
+   "confidence": "high for the right part, medium for the left",
+   "outline": [
+    [
+     -9260.2,
+     -2999.2
+    ],
+    [
+     -9245.8,
+     -3001.5
+    ],
+    [
+     -9244.3,
+     -3001.6
+    ],
+    [
+     -9243.3,
+     -2994.4
+    ],
+    [
+     -9244.8,
+     -2994.2
+    ],
+    [
+     -9244,
+     -2988.3
+    ],
+    [
+     -9252.2,
+     -2987.2
+    ],
+    [
+     -9258.3,
+     -2986.4
+    ]
+   ],
+   "measured_from": "city 2026",
+   "storeys": "2 (north block), split level south wing",
+   "type": "house, split level",
+   "side": "W",
+   "front": "E",
+   "setback_m": "36 m",
+   "height_m": 7.6,
+   "massing": "N block about 14.5 x 8-9 m, two storeys; S wing side-gable, floor raised half a level.",
+   "roof": {
+    "form": "N block: gable to the E, ridge E-W at z about -2996; S wing: side gable, ridge N-S at x about -9252; grey skirt roof 1-1.5 m deep over the garage door, x -9245.8 to -9243.3",
+    "col": "#83868a",
+    "mat": "shingle",
+    "pitch": "medium-low"
+   },
+   "cladding": {
+    "main": {
+     "mat": "lap siding",
+     "col": "#b0a9a3"
+    },
+    "trim": {
+     "col": "#f2f1ee"
+    }
+   },
+   "windows": "N gable upstairs: two square white small-paned windows; S wing: one white window; N side wall: white-trimmed windows",
+   "ground_floor": "N block: one wide white double garage door, white lantern right of it. Entrance in the corner S of the garage: about 6 pale steps with railing; small ground-level deck.",
+   "features": [
+    "three groups of dark solar panels on the S slopes (2026): cannot be seen from the front",
+    "lean-to at the back x -9263.5 to -9260, z -2998 to -2992",
+    "deck on the S side z -2987 to -2983.5"
+   ],
+   "source": [
+    "reference pictures, July 2025 (passed on to the surveyor in words)",
+    "City of Moncton aerial 2026",
+    "GeoNB building outlines (LiDAR 2017)"
+   ],
+   "imagery_date": "2025-07, 2026 spring"
+  },
+  {
+   "key": "W7-shed",
+   "osm": null,
+   "x": -9275,
+   "z": -3012.8,
+   "confidence": "medium",
+   "outline": [
+    [
+     -9277.5,
+     -3014.2
+    ],
+    [
+     -9272.5,
+     -3014.9
+    ],
+    [
+     -9271.9,
+     -3011.1
+    ],
+    [
+     -9276.9,
+     -3010.3
+    ]
+   ],
+   "measured_from": "city 2026",
+   "missing_in_map": true,
+   "storeys": 1,
+   "type": "shed by a small pool",
+   "side": "W",
+   "height_m": 3.5,
+   "roof": {
+    "form": "gable",
+    "col": "#6d6660"
+   },
+   "cladding": {
+    "main": {
+     "mat": "boards",
+     "col": "#9fc0bb",
+     "note": "a small pale turquoise shed or pool building was seen about here behind a low grey board fence"
+    }
+   },
+   "source": [
+    "GeoNB building outlines (LiDAR 2017)",
+    "City of Moncton aerial 2026",
+    "reference pictures, July 2025 (passed on to the surveyor in words)"
+   ],
+   "imagery_date": "2026"
+  },
+  {
+   "key": "E6",
+   "osm": 672586060,
+   "x": -9162,
+   "z": -3002,
+   "confidence": "high",
+   "outline": [
+    [
+     -9168.5,
+     -3012.4
+    ],
+    [
+     -9158.6,
+     -3013.7
+    ],
+    [
+     -9157.6,
+     -3006.1
+    ],
+    [
+     -9156.2,
+     -3006.3
+    ],
+    [
+     -9155,
+     -2991.9
+    ],
+    [
+     -9167.6,
+     -2990.3
+    ],
+    [
+     -9169.5,
+     -3004.5
+    ],
+    [
+     -9167.5,
+     -3004.8
+    ]
+   ],
+   "measured_from": "city 2026",
+   "storeys": "1 and a half",
+   "type": "house, Cape Cod",
+   "side": "E",
+   "front": "W",
+   "setback_m": "40 m",
+   "height_m": 9.2,
+   "massing": "Main body 14.3 x 13 m including the porch; garage wing 7.7 x 10 m at the N end (left), lower ridge, front set back 2 m.",
+   "roof": {
+    "form": "steep side gable, ridge N-S from (-9162.5,-3004.8) to (-9161.1,-2991.5); to the W a big centre gable, ridge z -2997.8, 6-7 m wide, between two small gabled dormers at z -3002.4 and -2993; two cross gables at the back; garage ridge N-S",
+    "col": "#5f5a5c",
+    "mat": "shingle"
+   },
+   "cladding": {
+    "main": {
+     "mat": "lap siding",
+     "col": "#a9adba"
+    },
+    "trim": {
+     "col": "#f4f4f2"
+    }
+   },
+   "windows": "centre gable: white round-arched window with small panes; dormers: one small-paned window each, cornice returns; behind the porch from the left: double window, single, door, double; garage wing W wall: two narrow small-paned windows; garage N gable: wide three-light window with slanted top corners high up",
+   "ground_floor": "Full-width porch under a lower-pitched roof strip: about six slim square white posts, white railing, floor 0.5 m up, 1-2 steps in the middle; dark blue-grey door with white sidelights just right of the middle. Garage doors: on the N end, where the paving touches the wall (doors not seen).",
+   "features": [
+    "light grey chimney box at the S end, (-9159,-2991), east of the ridge",
+    "pale curved walk x -9171 from z -3017 to -2997",
+    "round clipped shrubs, one narrow cedar at the porch, reddish Japanese maple 3-4 m right of the door, dark purple round shrub 2.5 m at the NW corner, square clipped yellow-green bush by the drive",
+    "behind: tan deck, covered pool, small hipped gazebo (-9140.5,-3001)"
+   ],
+   "source": [
+    "reference pictures, July 2025 (passed on to the surveyor in words)",
+    "City of Moncton aerial 2026",
+    "GeoNB building outlines (LiDAR 2017)"
+   ],
+   "imagery_date": "2025-07, 2026 spring"
+  },
+  {
+   "key": "E8",
+   "osm": 672584240,
+   "x": -9204,
+   "z": -3116,
+   "confidence": "high",
+   "outline": [
+    [
+     -9214,
+     -3121
+    ],
+    [
+     -9210.4,
+     -3125.2
+    ],
+    [
+     -9204.5,
+     -3128.5
+    ],
+    [
+     -9193.2,
+     -3108.8
+    ],
+    [
+     -9199.9,
+     -3104.8
+    ],
+    [
+     -9203.5,
+     -3110.6
+    ],
+    [
+     -9205.8,
+     -3109.4
+    ],
+    [
+     -9208.9,
+     -3114.2
+    ]
+   ],
+   "measured_from": "city 2026",
+   "storeys": 1,
+   "type": "house, long bungalow",
+   "side": "E",
+   "front": "SW (bearing about 240)",
+   "setback_m": "42 m",
+   "height_m": 7.9,
+   "height_note": "ground falls away to the back; less above the front lawn",
+   "massing": "22.7 m long, bearing 330. Left (NW) front gable block, middle with recessed porch, right wing slightly lower.",
+   "roof": {
+    "form": "gable along the street; the front gable block at the left end carries two staggered gables, the smaller in front at the left; right wing a step lower",
+    "col": "#857b73",
+    "mat": "shingle"
+   },
+   "cladding": {
+    "main": {
+     "mat": "lap siding",
+     "col": "#b5a78a"
+    },
+    "trim": {
+     "col": "#f2f0ea"
+    },
+    "plinth": {
+     "mat": "cultured stone",
+     "col": "#8d7f70",
+     "h": 0.8,
+     "where": "along the front"
+    },
+    "shutters": {
+     "col": "#8a4a42"
+    }
+   },
+   "windows": "front gable: tall white round-arched window; larger gable behind: wide white window; middle: one window; right wing: two white small-paned windows; all with muted red shutters; small round vent in the gable",
+   "ground_floor": "recessed porch about 6 m wide, two slim white columns, low pale step, red-brown door; walk from the porch to the turning circle (-9209,-3114) to (-9206.5,-3105)",
+   "features": [
+    "clipped round and low shrubs along the whole front",
+    "behind: pale deck and round pool 7 m across at (-9190,-3119)"
+   ],
+   "source": [
+    "reference pictures, July 2025 (passed on to the surveyor in words)",
+    "City of Moncton aerial 2026",
+    "GeoNB building outlines (LiDAR 2017)"
+   ],
+   "imagery_date": "2025-07, 2026 spring"
+  },
+  {
+   "key": "E8-garage",
+   "osm": null,
+   "x": -9183,
+   "z": -3104,
+   "confidence": "high",
+   "outline": [
+    [
+     -9189.5,
+     -3105.2
+    ],
+    [
+     -9180.8,
+     -3110.3
+    ],
+    [
+     -9176.5,
+     -3103.1
+    ],
+    [
+     -9185.2,
+     -3097.9
+    ]
+   ],
+   "measured_from": "city 2026",
+   "missing_in_map": true,
+   "storeys": 1,
+   "type": "detached double garage",
+   "side": "E",
+   "front": "WSW, gable end",
+   "height_m": 5.8,
+   "roof": {
+    "form": "low gable, ridge bearing 60",
+    "col": "#5b5a5a",
+    "note": "darker than the house in 2026"
+   },
+   "cladding": {
+    "main": {
+     "mat": "lap siding",
+     "col": "#b5a78a"
+    },
+    "trim": {
+     "col": "#f2f0ea"
+    },
+    "plinth": {
+     "mat": "cultured stone",
+     "col": "#8d7f70",
+     "h": 0.8
+    }
+   },
+   "windows": "small window on the N side",
+   "ground_floor": "two brick-red garage doors (#8a4a42) with a row of small panes, white frames, lantern between",
+   "source": [
+    "reference pictures, July 2025 (passed on to the surveyor in words)",
+    "City of Moncton aerial 2026",
+    "GeoNB building outlines (LiDAR 2017)"
+   ],
+   "imagery_date": "2025-07, 2026 spring"
+  },
+  {
+   "key": "E8-workshop",
+   "osm": null,
+   "x": -9177,
+   "z": -3078,
+   "confidence": "medium for the outline, low for the use",
+   "outline": [
+    [
+     -9184.4,
+     -3076.4
+    ],
+    [
+     -9176.9,
+     -3081.4
+    ],
+    [
+     -9172,
+     -3078.5
+    ],
+    [
+     -9175,
+     -3076.8
+    ],
+    [
+     -9173.7,
+     -3074.7
+    ],
+    [
+     -9177.2,
+     -3070.6
+    ]
+   ],
+   "measured_from": "city 2026",
+   "outline_note": "LiDAR 2017, simplified, about 73 m2; trees cover part of it in 2026",
+   "missing_in_map": true,
+   "storeys": 1,
+   "type": "workshop or outbuilding",
+   "side": "E",
+   "height_m": 4.2,
+   "roof": {
+    "form": "two low gables in an L",
+    "col": "#77716a"
+   },
+   "cladding": {
+    "main": {
+     "mat": "boards or siding",
+     "col": "#9a948b",
+     "note": "assumed"
+    }
+   },
+   "note": "The only building near the bend that could be the small repair workshop marked on a map; that link is NOT confirmed. Stands in a gravel yard behind trees S of E8. A second hut 3 x 4 m at (-9164,-3076.5), h 3.8.",
+   "source": [
+    "City of Moncton aerial 2026",
+    "GeoNB building outlines (LiDAR 2017)"
+   ],
+   "imagery_date": "2026"
+  },
+  {
+   "key": "E10",
+   "osm": 672585896,
+   "x": -9271,
+   "z": -3198,
+   "confidence": "high",
+   "outline": [
+    [
+     -9281.3,
+     -3196.3
+    ],
+    [
+     -9276.5,
+     -3199.1
+    ],
+    [
+     -9277,
+     -3201
+    ],
+    [
+     -9265.9,
+     -3207.5
+    ],
+    [
+     -9260.8,
+     -3199.1
+    ],
+    [
+     -9278.1,
+     -3189
+    ]
+   ],
+   "measured_from": "city 2026",
+   "storeys": "split entry: raised main floor over a half-sunk lower level",
+   "type": "house, raised bungalow",
+   "side": "E, corner of Zack Road",
+   "front": "NW, to Zack Road (bearing about 330)",
+   "setback_m": "32 m from Zack Road, 30 m from Wintergreen",
+   "height_m": 5.9,
+   "massing": "Main part 13 x 10 m at the NE; one-storey garage wing 5.5 x 8.5 m at the SW, its front eave 2 m behind the main front (aerial).",
+   "roof": {
+    "form": "low gable, one straight ridge bearing 60 over both parts",
+    "col": "#7d746a",
+    "mat": "shingle",
+    "pitch": "low"
+   },
+   "cladding": {
+    "main": {
+     "mat": "lap siding",
+     "col": "#d9d2bd"
+    },
+    "trim": {
+     "col": "#f2f0ea"
+    },
+    "lower": {
+     "mat": "brick or stone",
+     "col": "#4d3c33"
+    },
+    "entrance": {
+     "mat": "brick",
+     "col": "#7a4a3a"
+    }
+   },
+   "windows": "from Zack Road: left of the entrance a wide three-part white window, right of it two smaller ones, black shutters; white windows in the lower level; upper floor overhangs slightly",
+   "ground_floor": "recessed brick entrance strip over both levels, dark door, white sidelights; garage wing: black entrance door at its left, one black garage door, black lanterns",
+   "features": [
+    "red-brown brick chimney outside the NE gable wall",
+    "round pool 7.5 m with deck behind, (-9259,-3190)"
+   ],
+   "source": [
+    "reference pictures, July 2025 (passed on to the surveyor in words)",
+    "City of Moncton aerial 2026",
+    "GeoNB building outlines (LiDAR 2017)"
+   ],
+   "imagery_date": "2025-07, 2026 spring"
+  },
+  {
+   "key": "E10-shed",
+   "osm": null,
+   "x": -9276.5,
+   "z": -3180,
+   "confidence": "high",
+   "outline": [
+    [
+     -9281,
+     -3181.9
+    ],
+    [
+     -9276.2,
+     -3184.8
+    ],
+    [
+     -9272,
+     -3178.3
+    ],
+    [
+     -9276.2,
+     -3175.4
+    ]
+   ],
+   "measured_from": "city 2026",
+   "missing_in_map": true,
+   "storeys": 1,
+   "type": "shed",
+   "side": "E",
+   "height_m": 3.2,
+   "roof": {
+    "form": "low gable or lean-to, long side bearing 330",
+    "col": "#77736a"
+   },
+   "cladding": {
+    "main": {
+     "mat": "siding",
+     "col": "#d9d2bd"
+    }
+   },
+   "note": "The outbuilding nearest to Wintergreen, about 14 m from the road centre, behind bushes. A dark board fence about 1.5 m high runs on from it: (-9274,-3173) to (-9262,-3151.4), then 2 m E.",
+   "source": [
+    "reference pictures, July 2025 (passed on to the surveyor in words)",
+    "City of Moncton aerial 2026",
+    "GeoNB building outlines (LiDAR 2017)"
+   ],
+   "imagery_date": "2026"
+  },
+  {
+   "key": "W9",
+   "osm": 672585636,
+   "x": -9319,
+   "z": -3169,
+   "confidence": "high",
+   "outline": [
+    [
+     -9327.6,
+     -3170.1
+    ],
+    [
+     -9312.9,
+     -3176.7
+    ],
+    [
+     -9309.6,
+     -3168.8
+    ],
+    [
+     -9309.1,
+     -3165.5
+    ],
+    [
+     -9316.5,
+     -3162.3
+    ],
+    [
+     -9317.7,
+     -3164.9
+    ],
+    [
+     -9324.2,
+     -3162.2
+    ]
+   ],
+   "measured_from": "city 2026",
+   "storeys": "1, raised",
+   "type": "house, raised bungalow",
+   "side": "W, corner of Zack Road",
+   "front": "NW, to Zack Road (bearing about 330)",
+   "setback_m": "37 m from Zack Road, 27 m from Wintergreen",
+   "height_m": 6.0,
+   "roof": {
+    "form": "low hipped, ridge bearing 60, (-9322,-3168) to (-9314,-3171)",
+    "col": "#8d7468",
+    "mat": "shingle, reddish-brown"
+   },
+   "cladding": {
+    "main": {
+     "mat": "lap siding",
+     "col": "#aaa39b",
+     "where": "upper half"
+    },
+    "lower": {
+     "mat": "brick",
+     "col": "#5d5552",
+     "where": "band down to the ground"
+    },
+    "trim": {
+     "col": "#f2f0ea"
+    }
+   },
+   "windows": "NW front from the left: wide three-part white window, glazed door, double window, single window; small white basement windows in the brick",
+   "ground_floor": "white glazed door with two black lanterns and a small wooden stair with railing, about 6 steps",
+   "features": [
+    "big square red-brown brick chimney with several pots at the NE end, (-9312,-3174.3)",
+    "NE side, to Wintergreen: raised wooden deck about 8 x 4 m, x -9311.7 to -9307.7, floor 1.8 m up, white vertical boards below, natural wood railing with black balusters, gazebo with a pale beige two-tier canvas roof (summer only), white glazed doors, steps with black iron railing at the left (S)",
+    "low edge of pale stone blocks along the house",
+    "low white connecting part with a tall small-paned window between house and garage wing, about (-9325,-3161)"
+   ],
+   "source": [
+    "reference pictures, July 2025 (passed on to the surveyor in words)",
+    "City of Moncton aerial 2026",
+    "GeoNB building outlines (LiDAR 2017)"
+   ],
+   "imagery_date": "2025-07, 2026 spring"
+  },
+  {
+   "key": "W9-garage",
+   "osm": null,
+   "x": -9322,
+   "z": -3154,
+   "confidence": "high for the look, medium for the outline",
+   "outline": [
+    [
+     -9328.2,
+     -3157.4
+    ],
+    [
+     -9321.5,
+     -3160.5
+    ],
+    [
+     -9316.5,
+     -3149.5
+    ],
+    [
+     -9323,
+     -3146.5
+    ]
+   ],
+   "measured_from": "city 2026",
+   "outline_note": "W corner under trees",
+   "missing_in_map": true,
+   "storeys": "1 and a half",
+   "type": "garage wing",
+   "side": "W",
+   "front": "NE, to Wintergreen (bearing about 60)",
+   "height_m": 5.3,
+   "roof": {
+    "form": "gambrel-like, long side bearing 330: steep lower slope to the front, clipped ends; one small shed dormer with a window",
+    "col": "#8d7468"
+   },
+   "cladding": {
+    "main": {
+     "mat": "siding",
+     "col": "#f0eeea"
+    }
+   },
+   "ground_floor": "two white garage doors in the NE side, white wall at the left",
+   "source": [
+    "reference pictures, July 2025 (passed on to the surveyor in words)",
+    "City of Moncton aerial 2026",
+    "GeoNB building outlines (LiDAR 2017)"
+   ],
+   "imagery_date": "2025-07, 2026"
+  },
+  {
+   "key": "W9-shed",
+   "osm": null,
+   "x": -9313,
+   "z": -3150,
+   "confidence": "high",
+   "outline": [
+    [
+     -9315.6,
+     -3150.5
+    ],
+    [
+     -9312.6,
+     -3152.3
+    ],
+    [
+     -9310.4,
+     -3149
+    ],
+    [
+     -9313.9,
+     -3147.2
+    ]
+   ],
+   "measured_from": "city 2026",
+   "missing_in_map": true,
+   "storeys": 1,
+   "type": "small shed",
+   "side": "W",
+   "height_m": 2.9,
+   "roof": {
+    "form": "rounded gambrel, ridge bearing 330",
+    "col": "#8d7468"
+   },
+   "cladding": {
+    "main": {
+     "mat": "siding",
+     "col": "#f0eeea"
+    }
+   },
+   "note": "left (S) of it a vegetable garden about 8 x 8 m at (-9313,-3141) with low mesh fence, hoops and stakes",
+   "source": [
+    "reference pictures, July 2025 (passed on to the surveyor in words)",
+    "City of Moncton aerial 2026",
+    "GeoNB building outlines (LiDAR 2017)"
+   ],
+   "imagery_date": "2025-07, 2026"
+  },
+  {
+   "key": "W2",
+   "osm": 1124318134,
+   "x": -9246,
+   "z": -2531,
+   "confidence": "high for the outline, very low for the look",
+   "outline": [
+    [
+     -9256.8,
+     -2538.3
+    ],
+    [
+     -9246.5,
+     -2544.8
+    ],
+    [
+     -9241.5,
+     -2537
+    ],
+    [
+     -9240.2,
+     -2537.8
+    ],
+    [
+     -9233.5,
+     -2522.6
+    ],
+    [
+     -9242.1,
+     -2517.1
+    ],
+    [
+     -9249,
+     -2528.4
+    ],
+    [
+     -9252,
+     -2525.8
+    ],
+    [
+     -9254.3,
+     -2529.7
+    ],
+    [
+     -9253.4,
+     -2531.2
+    ]
+   ],
+   "measured_from": "city 2026",
+   "storeys": "probably 2",
+   "type": "house, large",
+   "side": "W, corner of Fiddlers Green",
+   "front": "NE (walk and bed along that side)",
+   "setback_m": "70 m",
+   "height_m": 11.3,
+   "roof": {
+    "form": "hips and gables, main ridge bearing 330; two gables to the NE",
+    "col": "#8a7f72",
+    "mat": "shingle"
+   },
+   "cladding": {
+    "main": {
+     "mat": "lap siding",
+     "col": "#dfe1e2",
+     "note": "only glimpsed: whitish or very light blue-grey; kind of siding assumed"
+    },
+    "trim": {
+     "col": "#f4f4f2"
+    }
+   },
+   "windows": "white frames; layout not seen",
+   "ground_floor": "paved court on the NW side: garage doors there (assumed)",
+   "note": "Almost invisible from the road. Keep it hidden.",
+   "features": [
+    "pool with fence behind, SW side"
+   ],
+   "source": [
+    "reference pictures, July 2025 (passed on to the surveyor in words)",
+    "City of Moncton aerial 2026",
+    "GeoNB building outlines (LiDAR 2017)"
+   ],
+   "imagery_date": "2025-07, 2026 spring"
+  },
+  {
+   "key": "E2",
+   "osm": 672584613,
+   "x": -9118,
+   "z": -2608,
+   "confidence": "high for the outline, low for the look",
+   "outline": [
+    [
+     -9136.2,
+     -2608.2
+    ],
+    [
+     -9119.3,
+     -2619
+    ],
+    [
+     -9120.4,
+     -2622.2
+    ],
+    [
+     -9116,
+     -2625.1
+    ],
+    [
+     -9113,
+     -2620.8
+    ],
+    [
+     -9115.7,
+     -2619
+    ],
+    [
+     -9112.8,
+     -2616.1
+    ],
+    [
+     -9106.1,
+     -2607.8
+    ],
+    [
+     -9103.9,
+     -2609.2
+    ],
+    [
+     -9100.1,
+     -2603
+    ],
+    [
+     -9104.8,
+     -2600
+    ],
+    [
+     -9103.5,
+     -2598
+    ],
+    [
+     -9111.1,
+     -2593.2
+    ],
+    [
+     -9113.2,
+     -2596.2
+    ],
+    [
+     -9116.5,
+     -2594.2
+    ],
+    [
+     -9120,
+     -2599.3
+    ],
+    [
+     -9121.5,
+     -2598.8
+    ],
+    [
+     -9123.5,
+     -2601.8
+    ],
+    [
+     -9121.5,
+     -2605.4
+    ],
+    [
+     -9130.9,
+     -2600
+    ],
+    [
+     -9133,
+     -2602.2
+    ]
+   ],
+   "measured_from": "city 2026",
+   "storeys": 1,
+   "storeys_note": "seen as one storey at the corner; the 9.3 m come from the high hip in the middle",
+   "type": "house, the largest on the street",
+   "side": "E",
+   "front": "SW (walk from the drive)",
+   "setback_m": "75 m",
+   "height_m": 9.3,
+   "roof": {
+    "form": "hipped, wide eaves: tall square middle roof 14 x 13 m, lower hipped wings to W, E and S",
+    "col": "#9c8670",
+    "mat": "shingle, white fascia all round (aerial)"
+   },
+   "cladding": {
+    "main": {
+     "mat": "lap siding",
+     "col": "#55594a",
+     "note": "dark olive to green-grey, one corner seen; kind and the other sides assumed"
+    },
+    "trim": {
+     "col": "#f0eee8"
+    }
+   },
+   "ground_floor": "W wing stands on the paved court on its NW and W sides: garage (assumed)",
+   "note": "The trees hide it almost completely. Keep it that way.",
+   "features": [
+    "stone-paved curved walk from the drive to the entrance (-9133,-2600) to (-9122,-2600)",
+    "yard lamp by the house",
+    "pool with fence at (-9098,-2620)"
+   ],
+   "source": [
+    "reference pictures, July 2025 (passed on to the surveyor in words)",
+    "City of Moncton aerial 2026",
+    "GeoNB building outlines (LiDAR 2017)"
+   ],
+   "imagery_date": "2025-07, 2026 spring"
+  },
+  {
+   "key": "E5",
+   "osm": 672584493,
+   "x": -9169,
+   "z": -2873,
+   "confidence": "high for the outline; front unseen",
+   "outline": [
+    [
+     -9179,
+     -2871.3
+    ],
+    [
+     -9171,
+     -2876.3
+    ],
+    [
+     -9174,
+     -2881.1
+    ],
+    [
+     -9167.3,
+     -2885.5
+    ],
+    [
+     -9162.6,
+     -2878.3
+    ],
+    [
+     -9158.9,
+     -2871.6
+    ],
+    [
+     -9167.5,
+     -2866
+    ],
+    [
+     -9165.8,
+     -2863.7
+    ],
+    [
+     -9171.4,
+     -2859.7
+    ]
+   ],
+   "measured_from": "city 2026",
+   "storeys": 2,
+   "storeys_note": "assumed from the height",
+   "type": "house",
+   "side": "E",
+   "front": "NW (drive and entrance bed there)",
+   "setback_m": "45 m",
+   "height_m": 10.4,
+   "roof": {
+    "form": "gables: main ridge bearing 60, garage wing at the N with its own ridge",
+    "col": "#5f5148",
+    "mat": "shingle, dark brown"
+   },
+   "cladding": {
+    "main": {
+     "mat": "lap siding",
+     "col": "#b8ab95",
+     "note": "assumed"
+    },
+    "trim": {
+     "col": "#f0eee8",
+     "note": "assumed"
+    }
+   },
+   "note": "FRONT NOT SEEN by anybody. Walls, windows and doors are assumed; build plain and let the trees hide it.",
+   "features": [
+    "pool 6 x 12 m and hut at (-9154,-2853) behind"
+   ],
+   "source": [
+    "City of Moncton aerial 2026",
+    "GeoNB building outlines (LiDAR 2017)"
+   ],
+   "imagery_date": "2026"
+  },
+  {
+   "key": "W5",
+   "osm": 672585757,
+   "x": -9274,
+   "z": -2835,
+   "confidence": "high for the outline; front unseen",
+   "outline": [
+    [
+     -9284.7,
+     -2842.4
+    ],
+    [
+     -9278.5,
+     -2842.1
+    ],
+    [
+     -9273,
+     -2841
+    ],
+    [
+     -9269.2,
+     -2840
+    ],
+    [
+     -9269.1,
+     -2840.8
+    ],
+    [
+     -9261.5,
+     -2839.9
+    ],
+    [
+     -9263,
+     -2828.3
+    ],
+    [
+     -9276,
+     -2829.7
+    ],
+    [
+     -9285.9,
+     -2831.5
+    ]
+   ],
+   "measured_from": "city 2026",
+   "storeys": "probably 2 (W part) and 1 (garage, E part)",
+   "type": "house",
+   "side": "W, corner of Wichita Drive",
+   "front": "N, to Wichita Drive",
+   "setback_m": "45 m from Wichita Drive, 42 m from Wintergreen",
+   "height_m": 10.1,
+   "roof": {
+    "form": "ridge E-W; gable to the N at the W end; garage part at the E with its own hip",
+    "col": "#75706a",
+    "mat": "shingle"
+   },
+   "cladding": {
+    "main": {
+     "mat": "lap siding",
+     "col": "#cfcac0",
+     "note": "assumed"
+    },
+    "trim": {
+     "col": "#f0eee8",
+     "note": "assumed"
+    }
+   },
+   "ground_floor": "garage doors on the E end (assumed: the court lies there)",
+   "note": "FRONT NOT SEEN by anybody. Walls, windows and doors are assumed; build plain and let the trees hide it. From Wintergreen it stands behind 25 m of wood.",
+   "features": [
+    "pale deck and roofed porch on the S side, z -2831 to -2822",
+    "pool centre (-9284.5,-2812), hut 4 x 6 m at (-9276.5,-2812), h 3.6"
+   ],
+   "source": [
+    "City of Moncton aerial 2026",
+    "GeoNB building outlines (LiDAR 2017)"
+   ],
+   "imagery_date": "2026"
+  },
+  {
+   "key": "wichita-S1",
+   "osm": 1124318130,
+   "x": -9339,
+   "z": -2845,
+   "confidence": "medium for height and roof colour; walls unseen",
+   "height_m": 7.7,
+   "roof": {
+    "col": "#8b9096"
+   },
+   "note": "house on a wide open lawn, L-shape, grey roof with dormers; huts at (-9340.7,-2801.5) and (-9361,-2848.5)",
+   "source": [
+    "City of Moncton aerial 2026",
+    "GeoNB building outlines (LiDAR 2017)"
+   ],
+   "imagery_date": "2026",
+   "role": "side street"
+  },
+  {
+   "key": "wichita-N1",
+   "osm": 1124318129,
+   "x": -9357,
+   "z": -2941,
+   "confidence": "medium for height and roof colour; walls unseen",
+   "height_m": 6.6,
+   "roof": {
+    "col": "#5c5a58"
+   },
+   "note": "bungalow, dark roof, lawn",
+   "source": [
+    "City of Moncton aerial 2026",
+    "GeoNB building outlines (LiDAR 2017)"
+   ],
+   "imagery_date": "2026",
+   "role": "side street"
+  },
+  {
+   "key": "fiddlers-S1",
+   "osm": 1124318251,
+   "x": -9171,
+   "z": -2443,
+   "confidence": "medium for height and roof colour; walls unseen",
+   "height_m": 8.8,
+   "roof": {
+    "col": "#857d72"
+   },
+   "note": "house 55 m S of Fiddlers Green, just W of the junction; light gravel drive from (-9179,-2499) to a court at (-9165,-2456); open lawn, hut (-9150,-2426)",
+   "source": [
+    "City of Moncton aerial 2026",
+    "GeoNB building outlines (LiDAR 2017)"
+   ],
+   "imagery_date": "2026",
+   "role": "side street"
+  },
+  {
+   "key": "fiddlers-S2",
+   "osm": 672584957,
+   "x": -9085,
+   "z": -2494,
+   "confidence": "medium for height and roof colour; walls unseen",
+   "height_m": 9.6,
+   "roof": {
+    "col": "#77736c"
+   },
+   "note": "house, drive from (-9121,-2530), wood to the W",
+   "source": [
+    "City of Moncton aerial 2026",
+    "GeoNB building outlines (LiDAR 2017)"
+   ],
+   "imagery_date": "2026",
+   "role": "side street"
+  },
+  {
+   "key": "balsam-N1",
+   "osm": 672584399,
+   "x": -9081,
+   "z": -2997,
+   "confidence": "medium for height and roof colour; walls unseen",
+   "height_m": 10.2,
+   "roof": {
+    "col": "#5f5d5b"
+   },
+   "note": "house, long drive S to Balsam at x about -9090",
+   "source": [
+    "City of Moncton aerial 2026",
+    "GeoNB building outlines (LiDAR 2017)"
+   ],
+   "imagery_date": "2026",
+   "role": "side street"
+  },
+  {
+   "key": "balsam-S1",
+   "osm": 672584707,
+   "x": -9073,
+   "z": -2895,
+   "confidence": "medium for height and roof colour; walls unseen",
+   "height_m": 9.5,
+   "roof": {
+    "col": "#7a746c"
+   },
+   "note": "house near the Stelor corner",
+   "source": [
+    "City of Moncton aerial 2026",
+    "GeoNB building outlines (LiDAR 2017)"
+   ],
+   "imagery_date": "2026",
+   "role": "side street"
+  },
+  {
+   "key": "zack-S1",
+   "osm": 672585772,
+   "x": -9349,
+   "z": -3156,
+   "confidence": "medium for height and roof colour; walls unseen",
+   "height_m": 5.1,
+   "roof": {
+    "col": "#5e6063"
+   },
+   "note": "bungalow, blue-grey roof, big pines between it and the road",
+   "source": [
+    "City of Moncton aerial 2026",
+    "GeoNB building outlines (LiDAR 2017)"
+   ],
+   "imagery_date": "2026",
+   "role": "side street"
+  },
+  {
+   "key": "zack-N1",
+   "osm": 672585515,
+   "x": -9395,
+   "z": -3211,
+   "confidence": "medium for height and roof colour; walls unseen",
+   "height_m": 7.7,
+   "roof": {
+    "col": "#6d7768"
+   },
+   "note": "house with grey-green roof, dark paved drive, lawn with ball-shaped trees; same-coloured garage 9 x 9.5 m at (-9390.5,-3228.5) missing in the map",
+   "source": [
+    "City of Moncton aerial 2026",
+    "GeoNB building outlines (LiDAR 2017)"
+   ],
+   "imagery_date": "2026",
+   "role": "side street"
+  },
+  {
+   "key": "zack-E1",
+   "osm": 672584368,
+   "x": -9223,
+   "z": -3237,
+   "confidence": "medium for height and roof colour; walls unseen",
+   "height_m": 5.2,
+   "roof": {
+    "col": "#55575c"
+   },
+   "note": "bungalow behind conifers, sheds at (-9190.5,-3220) and (-9207.5,-3230)",
+   "source": [
+    "City of Moncton aerial 2026",
+    "GeoNB building outlines (LiDAR 2017)"
+   ],
+   "imagery_date": "2026",
+   "role": "side street"
+  }
+ ],
+ "street": {
+  "course": {
+   "centre_line": [
+    [
+     -9153.8,
+     -2523.6
+    ],
+    [
+     -9187.2,
+     -2581.8
+    ],
+    [
+     -9197.9,
+     -2597.9
+    ],
+    [
+     -9207.4,
+     -2614.8
+    ],
+    [
+     -9213.6,
+     -2627.5
+    ],
+    [
+     -9219.6,
+     -2641.4
+    ],
+    [
+     -9227.8,
+     -2669.1
+    ],
+    [
+     -9231.8,
+     -2688.1
+    ],
+    [
+     -9234.2,
+     -2707.3
+    ],
+    [
+     -9235,
+     -2726.6
+    ],
+    [
+     -9234.2,
+     -2747
+    ],
+    [
+     -9231.2,
+     -2772
+    ],
+    [
+     -9227.8,
+     -2800
+    ],
+    [
+     -9225,
+     -2822
+    ],
+    [
+     -9221,
+     -2852
+    ],
+    [
+     -9217.4,
+     -2880
+    ],
+    [
+     -9212.8,
+     -2915
+    ],
+    [
+     -9210.2,
+     -2936.4
+    ],
+    [
+     -9209.2,
+     -2955
+    ],
+    [
+     -9209,
+     -2970
+    ],
+    [
+     -9209.5,
+     -2986
+    ],
+    [
+     -9211.2,
+     -3005.9
+    ],
+    [
+     -9213,
+     -3015.7
+    ],
+    [
+     -9217.3,
+     -3035.1
+    ],
+    [
+     -9223.3,
+     -3054.1
+    ],
+    [
+     -9227.2,
+     -3063.4
+    ],
+    [
+     -9239.8,
+     -3090.2
+    ],
+    [
+     -9258,
+     -3120.6
+    ],
+    [
+     -9280,
+     -3157.5
+    ],
+    [
+     -9300,
+     -3191
+    ],
+    [
+     -9315.9,
+     -3217.8
+    ]
+   ],
+   "ground_m": [
+    61.4,
+    62.1,
+    62.4,
+    62.7,
+    63.0,
+    63.2,
+    62.6,
+    62.3,
+    62.0,
+    61.8,
+    61.5,
+    61.2,
+    61.2,
+    61.3,
+    61.9,
+    62.6,
+    63.1,
+    63.2,
+    62.9,
+    62.5,
+    62.4,
+    62.4,
+    62.3,
+    62.1,
+    61.9,
+    61.8,
+    61.6,
+    60.7,
+    59.6,
+    59.1,
+    59.0
+   ],
+   "source": "City open data road centre line, moved by up to 2 m by eye on the City aerial 2026; accuracy about 1-1.5 m. Heights from the City 1 m contours, about 0.3 m, some points in between interpolated.",
+   "map_error": "The map line is within 1-3 m except between z about -2720 and -2880, where it cuts the curve and lies up to 5 m too far EAST. The street is one soft S-curve, not a chain of straight pieces."
+  },
+  "width_m": 7.2,
+  "width_note": "asphalt including the pale edge strips; in a reference picture at the north end it looks like 6-6.5 m",
+  "asphalt": "worn coarse chip seal, patched and cracked. Middle dark pinkish brown-grey #8d7f78, wheel paths #6b6360; a paler, smoother grey strip 0.6-1 m wide along both edges #a39a92 with a ragged cracked seam; edges crumble. The strips show as two light lines along most of the street in the aerial.",
+  "lines": "none, neither centre nor edge",
+  "kerb": "none",
+  "sidewalk": "none on either side (City sidewalk data: none)",
+  "shoulder": "pinkish-brown gravel with thin weeds, 1-2.5 m each side; asphalt plus gravel about 10-11 m",
+  "speed_kmh": 50,
+  "speed_source": "City road data; no speed sign seen",
+  "hydrants": "none (City data)",
+  "lamps": "none (none in the City street-light data, none reported in the pictures)",
+  "storm_drains": "none (City data): open ditches",
+  "junction_shape": "wide unmarked gravelly mouths, corner radii 10-15 m, no islands. Fiddlers Green, Wichita, Balsam and Stelor look the same as Wintergreen from above. Zack Road: grey asphalt 7 m with ONE yellow centre line (solid close by; further off unclear), no edge lines, gravel shoulder 1-1.5 m, no kerb or sidewalk.",
+  "signs": [
+   {
+    "what": "street sign: weathered square wooden post 2.7 m, green plate, white letters \"Prom Wintergreen Dr\"",
+    "x": -9304.5,
+    "z": -3216.5,
+    "confidence": "high that it is there, on the E side of the mouth between two young spruces; exact spot by eye"
+   },
+   {
+    "what": "stop signs",
+    "note": "none seen in the pictures at Zack Road; others not visible from above. Leave them out or mark as assumed."
+   }
+  ],
+  "driveway_posts": "slim wooden post with a small blue plate at each driveway, or the plate on the power pole: blank plates only",
+  "mailboxes": {
+   "x": -9224.4,
+   "z": -3038,
+   "what": "pale unit about 3.5 x 1 m, long side along the road, on the W shoulder; there in 2020 and in 2026: possibly the community mailbox (grey-white steel cabinets)",
+   "confidence": "high for the object, low for the use"
+  },
+  "driveways": [
+   {
+    "house": "W2",
+    "side": "W",
+    "line": [
+     [
+      -9183.5,
+      -2565
+     ],
+     [
+      -9187.8,
+      -2563.7
+     ],
+     [
+      -9198.7,
+      -2562
+     ],
+     [
+      -9219.7,
+      -2561.6
+     ],
+     [
+      -9233.9,
+      -2559.9
+     ]
+    ],
+    "width": 4,
+    "mouth": 13,
+    "surface": "worn grey-brown asphalt",
+    "court": [
+     [
+      -9240.6,
+      -2552.8
+     ],
+     [
+      -9246.1,
+      -2547.3
+     ],
+     [
+      -9256.6,
+      -2541
+     ],
+     [
+      -9261.6,
+      -2548.2
+     ],
+     [
+      -9249.9,
+      -2556.1
+     ],
+     [
+      -9242.3,
+      -2562.4
+     ]
+    ],
+    "note": "round field stones over the black plastic culvert, S side; small mulch bed with a blue spruce where the drive goes behind the trees"
+   },
+   {
+    "house": "E2",
+    "side": "E",
+    "line": [
+     [
+      -9179,
+      -2563
+     ],
+     [
+      -9173.2,
+      -2565.7
+     ],
+     [
+      -9165.7,
+      -2572
+     ],
+     [
+      -9159,
+      -2578.3
+     ],
+     [
+      -9154.8,
+      -2585
+     ],
+     [
+      -9152.2,
+      -2595.9
+     ]
+    ],
+    "width": 4.5,
+    "mouth": 14,
+    "surface": "new, very dark smooth asphalt #4c4a48; band 0.5-1 m of loose grey-white crushed stone along both edges",
+    "court": [
+     [
+      -9154.3,
+      -2606.8
+     ],
+     [
+      -9133.8,
+      -2624.9
+     ],
+     [
+      -9127.1,
+      -2616.9
+     ],
+     [
+      -9136,
+      -2608
+     ],
+     [
+      -9132.1,
+      -2599.7
+     ],
+     [
+      -9138,
+      -2597.6
+     ],
+     [
+      -9144.7,
+      -2603.1
+     ]
+    ],
+    "note": "S side of the mouth: mound of dark bark mulch 5 x 4 m at (-9163.2,-2567.4) with a wide low juniper, 1 m high, 3 m across; behind it a dark brown lamp post 2.7 m with a square four-sided lantern and a small pyramid roof. Planted bed with a low stone edge in the last bend (-9143,-2598)."
+   },
+   {
+    "house": "E3",
+    "side": "E",
+    "line": [
+     [
+      -9213.5,
+      -2624.5
+     ],
+     [
+      -9210,
+      -2625.5
+     ],
+     [
+      -9199.7,
+      -2630.4
+     ],
+     [
+      -9188,
+      -2638
+     ],
+     [
+      -9181,
+      -2645.5
+     ]
+    ],
+    "width": 4.3,
+    "mouth": 10,
+    "surface": "smooth dark-grey asphalt",
+    "court": [
+     [
+      -9182.1,
+      -2655.6
+     ],
+     [
+      -9170.4,
+      -2656.8
+     ],
+     [
+      -9170,
+      -2648.5
+     ],
+     [
+      -9159,
+      -2649.5
+     ],
+     [
+      -9156.5,
+      -2645.9
+     ],
+     [
+      -9171.2,
+      -2644.2
+     ],
+     [
+      -9181.3,
+      -2639.6
+     ]
+    ],
+    "note": "gravel strip with a low stone edge on the inside of the bend"
+   },
+   {
+    "house": "W3",
+    "side": "W",
+    "line": [
+     [
+      -9224.5,
+      -2639.5
+     ],
+     [
+      -9230,
+      -2636.6
+     ],
+     [
+      -9236.9,
+      -2633.2
+     ],
+     [
+      -9243.6,
+      -2627.4
+     ],
+     [
+      -9247.8,
+      -2618.1
+     ],
+     [
+      -9250.3,
+      -2608.9
+     ],
+     [
+      -9255.3,
+      -2600.5
+     ],
+     [
+      -9264.6,
+      -2595.5
+     ]
+    ],
+    "width": 4.7,
+    "mouth": 13,
+    "surface": "newer, very dark smooth asphalt #4c4a48",
+    "court": [
+     [
+      -9270,
+      -2598.7
+     ],
+     [
+      -9276.7,
+      -2599.2
+     ],
+     [
+      -9283.9,
+      -2595.5
+     ],
+     [
+      -9285.5,
+      -2590
+     ],
+     [
+      -9293.9,
+      -2589.2
+     ],
+     [
+      -9299,
+      -2587.9
+     ],
+     [
+      -9294.8,
+      -2580
+     ],
+     [
+      -9276.3,
+      -2585.4
+     ],
+     [
+      -9264,
+      -2593
+     ]
+    ]
+   },
+   {
+    "house": "E4",
+    "side": "E",
+    "line": [
+     [
+      -9231.6,
+      -2693.8
+     ],
+     [
+      -9217.3,
+      -2695.5
+     ],
+     [
+      -9206.4,
+      -2701.7
+     ],
+     [
+      -9198,
+      -2705.5
+     ],
+     [
+      -9190.5,
+      -2710
+     ]
+    ],
+    "width": 4,
+    "mouth": 12,
+    "surface": "light grey crushed gravel #b4afa7",
+    "court": [
+     [
+      -9190.8,
+      -2720
+     ],
+     [
+      -9181.8,
+      -2720.7
+     ],
+     [
+      -9181.6,
+      -2708.5
+     ],
+     [
+      -9190.5,
+      -2706
+     ]
+    ],
+    "note": "CHECKED: the gravel drive leads to the same tan house that is seen over the lawn further north. It is nearly straight and turns N only at the very end."
+   },
+   {
+    "house": "W4",
+    "side": "W",
+    "line": [
+     [
+      -9241.1,
+      -2738.6
+     ],
+     [
+      -9252.9,
+      -2739.9
+     ],
+     [
+      -9266.3,
+      -2742
+     ],
+     [
+      -9279.7,
+      -2742.8
+     ],
+     [
+      -9288.1,
+      -2742
+     ]
+    ],
+    "width": 4,
+    "mouth": 9,
+    "surface": "gravel, pinkish-brown at the road #a08a7e, grey further in",
+    "court": [
+     [
+      -9291.4,
+      -2736.1
+     ],
+     [
+      -9297.3,
+      -2727.7
+     ],
+     [
+      -9299.5,
+      -2723
+     ],
+     [
+      -9310.7,
+      -2726.5
+     ],
+     [
+      -9307.8,
+      -2739.5
+     ],
+     [
+      -9306.1,
+      -2747.5
+     ],
+     [
+      -9293.5,
+      -2747
+     ]
+    ],
+    "note": "metal culvert under it; two low white wooden boxes with black rims, one each side of the mouth, one on short legs with a plant; a few saplings in mesh guards with stakes"
+   },
+   {
+    "house": "E5",
+    "side": "E",
+    "line": [
+     [
+      -9213.6,
+      -2873.5
+     ],
+     [
+      -9198.5,
+      -2874.8
+     ],
+     [
+      -9186.8,
+      -2877.3
+     ],
+     [
+      -9175,
+      -2886.5
+     ],
+     [
+      -9166.6,
+      -2900
+     ],
+     [
+      -9160,
+      -2930
+     ]
+    ],
+    "width": 4.5,
+    "surface": "brown-grey, old asphalt or packed gravel (cannot tell)",
+    "note": "runs THROUGH: a second mouth on Balsam Drive at (-9160,-2931). Mouth on Wintergreen is opposite Wichita Drive, half hidden by bushes."
+   },
+   {
+    "house": "W5",
+    "side": "Wichita",
+    "line": [
+     [
+      -9267.6,
+      -2879
+     ],
+     [
+      -9267.6,
+      -2871.6
+     ],
+     [
+      -9268.8,
+      -2858.2
+     ],
+     [
+      -9259.6,
+      -2844
+     ]
+    ],
+    "width": 4.5,
+    "surface": "cracked grey asphalt",
+    "court": [
+     [
+      -9262.5,
+      -2840
+     ],
+     [
+      -9250.4,
+      -2839.8
+     ],
+     [
+      -9252.9,
+      -2825.9
+     ],
+     [
+      -9262.5,
+      -2827.2
+     ]
+    ]
+   },
+   {
+    "house": "W6",
+    "side": "W",
+    "line": [
+     [
+      -9213.7,
+      -2936.1
+     ],
+     [
+      -9226.2,
+      -2936.1
+     ],
+     [
+      -9235.5,
+      -2934
+     ],
+     [
+      -9243,
+      -2928.9
+     ],
+     [
+      -9249.7,
+      -2924.7
+     ],
+     [
+      -9256.4,
+      -2921.4
+     ]
+    ],
+    "width": 5,
+    "mouth": 13,
+    "surface": "mid-grey asphalt",
+    "note": "grey landscape timbers at the mouth: S side (-9221.2,-2931) to (-9216.5,-2930); N side (-9219.8,-2940.4) to (-9215.3,-2939.8), a low retaining wall over the culvert. Opposite Balsam Drive."
+   },
+   {
+    "house": "W7",
+    "side": "W",
+    "line": [
+     [
+      -9216.2,
+      -3010.2
+     ],
+     [
+      -9226.2,
+      -3007.7
+     ],
+     [
+      -9236.3,
+      -3003.5
+     ],
+     [
+      -9243.9,
+      -2999.7
+     ]
+    ],
+    "width": 5,
+    "mouth": 12,
+    "surface": "gravel, reddish grey-brown",
+    "note": "about 28 m from asphalt to garage by the aerial (it looked like 40-45 m in the picture). Branch track N from (-9231.3,-3011.5) to (-9237,-3022), behind the spruces. Oval island bed S of the drive with hostas, daylilies, white hydrangea and a purple smoke bush."
+   },
+   {
+    "house": "E6",
+    "side": "E",
+    "line": [
+     [
+      -9207.4,
+      -3014.8
+     ],
+     [
+      -9189.8,
+      -3017.8
+     ],
+     [
+      -9174.7,
+      -3020.3
+     ],
+     [
+      -9164.7,
+      -3021.1
+     ]
+    ],
+    "width": 5,
+    "mouth": 14,
+    "surface": "mid-grey smooth asphalt",
+    "court": [
+     [
+      -9170,
+      -3025.5
+     ],
+     [
+      -9159.5,
+      -3027
+     ],
+     [
+      -9158.8,
+      -3014
+     ],
+     [
+      -9168.5,
+      -3013
+     ],
+     [
+      -9172,
+      -3016.5
+     ]
+    ]
+   },
+   {
+    "house": "E8",
+    "side": "E",
+    "line": [
+     [
+      -9234,
+      -3088.2
+     ],
+     [
+      -9229.9,
+      -3089.2
+     ],
+     [
+      -9222.8,
+      -3092.2
+     ]
+    ],
+    "width": 5.5,
+    "mouth": 14,
+    "surface": "mid-grey asphalt",
+    "ring": {
+     "island_centre": [
+      -9207.7,
+      -3097.5
+     ],
+     "island_axes": [
+      13,
+      7.3
+     ],
+     "island_bearing": 82,
+     "lane": 5
+    },
+    "court": [
+     [
+      -9203,
+      -3103.5
+     ],
+     [
+      -9193,
+      -3108.8
+     ],
+     [
+      -9189.5,
+      -3105
+     ],
+     [
+      -9185.2,
+      -3098
+     ],
+     [
+      -9196,
+      -3093.5
+     ],
+     [
+      -9201.5,
+      -3094
+     ]
+    ],
+    "note": "the island measures 13 x 7.3 m; black corrugated plastic culvert at the road"
+   },
+   {
+    "house": "E10",
+    "side": "Zack Road",
+    "line": [
+     [
+      -9297,
+      -3225
+     ],
+     [
+      -9295.6,
+      -3222.7
+     ],
+     [
+      -9288.6,
+      -3212.9
+     ],
+     [
+      -9281,
+      -3203.1
+     ]
+    ],
+    "width": 5.5,
+    "surface": "reddish-brown asphalt",
+    "note": "brown field stones round both culvert ends, black plastic pipe"
+   },
+   {
+    "house": "W9",
+    "side": "Zack Road",
+    "line": [
+     [
+      -9328.5,
+      -3206
+     ],
+     [
+      -9326.9,
+      -3203.5
+     ],
+     [
+      -9316.4,
+      -3191.7
+     ],
+     [
+      -9308.1,
+      -3180.8
+     ],
+     [
+      -9304.7,
+      -3171.6
+     ],
+     [
+      -9303,
+      -3165
+     ]
+    ],
+    "width": 3.7,
+    "surface": "grey-brown asphalt",
+    "court": [
+     [
+      -9317.5,
+      -3155
+     ],
+     [
+      -9320.5,
+      -3161
+     ],
+     [
+      -9307.5,
+      -3166.5
+     ],
+     [
+      -9302,
+      -3165.5
+     ],
+     [
+      -9295.5,
+      -3163.3
+     ],
+     [
+      -9294.5,
+      -3160.8
+     ],
+     [
+      -9302,
+      -3158.6
+     ],
+     [
+      -9307,
+      -3159.7
+     ]
+    ],
+    "note": "CHECKED in 2024 and 2026: it does NOT join Wintergreen. The paving ends in a point at (-9294.8,-3162), at a post, and the uncut ditch strip lies between it and the road."
+   },
+   {
+    "house": null,
+    "side": "E",
+    "line": [
+     [
+      -9219,
+      -3059
+     ],
+     [
+      -9210,
+      -3062
+     ]
+    ],
+    "width": 4,
+    "surface": "grass and gravel",
+    "note": "short field entrance over the ditch at the bend"
+   }
+  ],
+  "poles": {
+   "kind": "round grey wood, 10-11 m, NO crossarm, one top wire on a pin, a neutral about 2 m below, two thick black cables at about 6 m. Along the WEST side the whole way; the crossarm type (12 m, three insulators) only on Zack Road.",
+   "measured_from": "city 2026, foot of the shadow, about 0.7 m",
+   "west_line": [
+    [
+     -9179.6,
+     -2548.8
+    ],
+    [
+     -9206.1,
+     -2593.2
+    ],
+    [
+     -9227.5,
+     -2628.7
+    ],
+    [
+     -9239.7,
+     -2668.8
+    ],
+    [
+     -9246.1,
+     -2708.3
+    ],
+    [
+     -9243.9,
+     -2749.7
+    ],
+    [
+     -9236.1,
+     -2807.4
+    ],
+    [
+     -9228.4,
+     -2865.1
+    ],
+    [
+     -9220.6,
+     -2927
+    ],
+    [
+     -9216.5,
+     -2990.4
+    ],
+    [
+     -9229.9,
+     -3049.7
+    ],
+    [
+     -9255.1,
+     -3104.1
+    ],
+    [
+     -9288.3,
+     -3156.5
+    ],
+    [
+     -9319.4,
+     -3209
+    ]
+   ],
+   "transformers": [
+    [
+     -9227.5,
+     -2628.7
+    ],
+    [
+     -9216.5,
+     -2990.4
+    ]
+   ],
+   "notes": [
+    "(-9179.6,-2548.8): small splice box on the cables",
+    "(-9220.6,-2927): line junction, guys with yellow guards to the SW, black splice cylinders on the low cables; a line crosses the road here to Balsam Drive, S side: (-9167.4,-2928.5), (-9117.7,-2927.7)",
+    "(-9288.3,-3156.5): medium confidence, among bushes",
+    "(-9319.4,-3209): corner pole on Zack Road, with crossarm; next one NE (-9279.5,-3231.8)",
+    "guy on the house side of (-9227.5,-2628.7) and (-9216.5,-2990.4), yellow guards"
+   ],
+   "east_branches": [
+    {
+     "from": [
+      -9216.5,
+      -2990.4
+     ],
+     "poles": [
+      [
+       -9199.4,
+       -2992.6
+      ],
+      [
+       -9182,
+       -2991.8
+      ]
+     ],
+     "to": "E6"
+    },
+    {
+     "from": [
+      -9255.1,
+      -3104.1
+     ],
+     "poles": [
+      [
+       -9240.4,
+       -3113.2
+      ],
+      [
+       -9214.8,
+       -3127
+      ]
+     ],
+     "to": "E8"
+    },
+    {
+     "from": [
+      -9229.9,
+      -3049.7
+     ],
+     "poles": [
+      [
+       -9212.7,
+       -3056.3
+      ]
+     ],
+     "to": "yard behind the bend (assumed)"
+    },
+    {
+     "from": [
+      -9246.1,
+      -2708.3
+     ],
+     "poles": [],
+     "to": "E, wire over the road at z about -2711"
+    },
+    {
+     "from": [
+      -9239.7,
+      -2668.8
+     ],
+     "poles": [
+      [
+       -9180,
+       -2686
+      ]
+     ],
+     "to": "E3, wire over the road at z about -2676"
+    }
+   ]
+  },
+  "brook": {
+   "what": "a small branch of Jonathan Creek, 0.5-1 m wide, cut in the grass, crosses UNDER the road in a pipe at z about -2800; the lowest point of the southern half (61.2 m)",
+   "line": [
+    [
+     -9325,
+     -2763
+    ],
+    [
+     -9318,
+     -2758.5
+    ],
+    [
+     -9308,
+     -2762
+    ],
+    [
+     -9291,
+     -2759
+    ],
+    [
+     -9267,
+     -2752.5
+    ],
+    [
+     -9250,
+     -2748
+    ],
+    [
+     -9243.5,
+     -2747
+    ],
+    [
+     -9242.5,
+     -2756
+    ],
+    [
+     -9240,
+     -2770
+    ],
+    [
+     -9237.5,
+     -2783
+    ],
+    [
+     -9236.5,
+     -2795
+    ],
+    [
+     -9233,
+     -2799.5
+    ],
+    [
+     -9219.5,
+     -2799.5
+    ],
+    [
+     -9216,
+     -2802.5
+    ],
+    [
+     -9180,
+     -2802.5
+    ],
+    [
+     -9130,
+     -2802.5
+    ]
+   ],
+   "confidence": "high W of the road; medium for the pipe and the cut E of it",
+   "note": "From (-9243.5,-2747) to z -2800 it IS the western road ditch, open water, 5-7 m from the asphalt. East of the road it follows a straight cut through the wood. An asphalt seam crosses the road at z -2800."
+  },
+  "ditches": "both sides nearly everywhere, 5-9 m from the asphalt edge, 0.6-1 m deep, 5-8 m wide with gentle grass sides, corrugated pipe (metal or black plastic) under the drives. The 1 m contours are too coarse for their depth: depth from the reference pictures.",
+  "land": "City contours: gentle. 61.4 m at Fiddlers Green, rise to 63.2 at z -2640, dip to 61.2 at the brook (z -2772 to -2800), rise to 63.2 at Balsam (z -2936), then steadily down to 59.0 at Zack Road. The W side is mostly 1-3 m higher at 60-80 m from the road, the E side level or falling 1-2.5 m. House ground (m): W2 63.7, E2 61.7, E3 63.8, W3 65.8, E4 61.7, W4 62.7, W4-garage 62.2, W5 63.9, E5 63.0, W6 63.7, W7 63.3, E6 62.8, E8 60.8, E10 58.8, W9 60.5.",
+  "roadside": [
+   {
+    "side": "W",
+    "z": [
+     -2530,
+     -2562
+    ],
+    "edge": "W2, the tidiest stretch: mown field from the road to x about -9200, 15-25 m deep, shallow mown ditch 5-8 m from the asphalt, then a clean straight wood edge 15-18 m high"
+   },
+   {
+    "side": "W",
+    "z": [
+     -2566,
+     -2594
+    ],
+    "edge": "W2: mown grass wedge 12 m wide narrowing to 5 m, ditch (-9190,-2567) to (-9206,-2594), then wood"
+   },
+   {
+    "side": "W",
+    "z": [
+     -2594,
+     -2616
+    ],
+    "edge": "wood 6-7 m from the asphalt, dark spruces at (-9214,-2600)"
+   },
+   {
+    "side": "W",
+    "z": [
+     -2616,
+     -2665
+    ],
+    "edge": "W3: mown lawn through a broad shallow swale down to the gravel, 10-15 m, opening into the big lawn between the drive and the wood"
+   },
+   {
+    "side": "W",
+    "z": [
+     -2665,
+     -2736
+    ],
+    "edge": "wood 7-8 m from the asphalt; not mown; from z -2700 to -2733 a wet ditch full of cattails 1.5-2 m high at x about -9245"
+   },
+   {
+    "side": "W",
+    "z": [
+     -2741,
+     -2800
+    ],
+    "edge": "brook ditch; near W4 a broad mass of yellow wildflowers, white asters, raspberry-like bushes 0.5-1 m up to the asphalt; wet alder scrub behind"
+   },
+   {
+    "side": "W",
+    "z": [
+     -2800,
+     -2872
+    ],
+    "edge": "wood and alder scrub 6-7 m from the asphalt, ditch with cattail tufts to z -2825"
+   },
+   {
+    "side": "W",
+    "z": [
+     -2893,
+     -2934
+    ],
+    "edge": "W6: mown verge 5-7 m, shallow ditch, then dense young birch, alder and maple; a lawn gap at z -2905 to -2920"
+   },
+   {
+    "side": "W",
+    "z": [
+     -2940,
+     -2962
+    ],
+    "edge": "mown verge, a dozen small trees 6-12 m on the lawn behind"
+   },
+   {
+    "side": "W",
+    "z": [
+     -2962,
+     -3005
+    ],
+    "edge": "wild wet ditch, cattails 2 m, x -9217; wood to z -2985, then lawn with a berry patch (-9226,-2990), 12 x 6 m, rows of canes, weathered posts 2 m"
+   },
+   {
+    "side": "W",
+    "z": [
+     -3013,
+     -3035
+    ],
+    "edge": "wild wet ditch, cattails 2 m, mullein, white and yellow flowers; silver willow and alder; spruces 8-13 m at (-9228,-3018)"
+   },
+   {
+    "side": "W",
+    "z": [
+     -3040,
+     -3160
+    ],
+    "edge": "gravel shoulder, then bushes 3-5 m high under the wires, wood behind; from z -3105 to -3160 only a 5-8 m deep hedge of bushes and small spruces with a long meadow behind it (x -9310 to -9285)"
+   },
+   {
+    "side": "W",
+    "z": [
+     -3160,
+     -3208
+    ],
+    "edge": "W9: uncut hedge-like strip 3-4 m deep, 1-2 m high in the ditch: silver willow, goldenrod, vines, daisies, cattails at the S end; lawn and the parallel drive behind; long grass near the corner"
+   },
+   {
+    "side": "E",
+    "z": [
+     -2532,
+     -2562
+    ],
+    "edge": "wood 6-8 m from the asphalt, long grass and pebbles"
+   },
+   {
+    "side": "E",
+    "z": [
+     -2570,
+     -2622
+    ],
+    "edge": "pale gravel edge, mown hollowed grass strip 5-8 m with a shallow ditch (-9191,-2602) to (-9203,-2621), then the tallest wood of the street (18-22 m) as a straight dense edge"
+   },
+   {
+    "side": "E",
+    "z": [
+     -2630,
+     -2690
+    ],
+    "edge": "E3: widest mown verge of the E side: 14-18 m; ditch (-9209,-2632) to (-9224,-2687)"
+   },
+   {
+    "side": "E",
+    "z": [
+     -2698,
+     -2747
+    ],
+    "edge": "grass strip 5 m, straight ditch at x -9227.5, wood from x -9225"
+   },
+   {
+    "side": "E",
+    "z": [
+     -2748,
+     -2764
+    ],
+    "edge": "THE GAP of E4: mown lawn from the road to the house, about 16 m wide at the road (looked wider, 25-30 m, in the picture); cattails and a young alder at its N edge"
+   },
+   {
+    "side": "E",
+    "z": [
+     -2764,
+     -2872
+    ],
+    "edge": "wild ditch at x -9224, cattails z -2764 to -2800; wood right up; from z -2820 to -2868 a dark closed stand of fir and spruce"
+   },
+   {
+    "side": "E",
+    "z": [
+     -2880,
+     -2926
+    ],
+    "edge": "mixed wood 6-7 m from the asphalt"
+   },
+   {
+    "side": "E",
+    "z": [
+     -2946,
+     -2986
+    ],
+    "edge": "dense wood, ditch with tufts, spruces at the Balsam corner"
+   },
+   {
+    "side": "E",
+    "z": [
+     -2986,
+     -3014
+    ],
+    "edge": "E6: wide wet ditch left wild, x -9205 to -9201, cattails; low bright green ferny mound 12 x 2.5 m at (-9201.5,-3007) (bare red-brown in spring); lawn behind"
+   },
+   {
+    "side": "E",
+    "z": [
+     -3019,
+     -3057
+    ],
+    "edge": "mown strip N of the drive of E6, then cattail ditch x -9209 to -9215, wood"
+   },
+   {
+    "side": "E",
+    "z": [
+     -3062,
+     -3088
+    ],
+    "edge": "grass 8 m, deeper ditch with long grass and daisies, single trees and spruces"
+   },
+   {
+    "side": "E",
+    "z": [
+     -3092,
+     -3134
+    ],
+    "edge": "E8: very large close-mown clover lawn, mown through the shallow ditch to the gravel, 50 x 40 m"
+   },
+   {
+    "side": "E",
+    "z": [
+     -3134,
+     -3205
+    ],
+    "edge": "spruces at (-9250,-3131) and (-9260,-3146), then willow, birch and alder 4-10 m right up to the verge, hiding a board fence and shed; birches near Zack Road"
+   }
+  ],
+  "woods": {
+   "mix": "trembling aspen and white birch 15-20 m with bare pale trunks and leaves in the upper half, maple, balsam fir and black/red spruce between, some dead or lichen-grey, a larch here and there; alder, willow and young maple 2-4 m as a thick front edge. S of Balsam 15-22 m, N of it 10-15 m and lighter green. By eye about a third evergreen; nearly all fir and spruce E at z -2820 to -2868.",
+   "clearings": "the game treats nearly all of this as one closed wood. Real clearings, corners by eye to about 3 m:",
+   "polygons": {
+    "E3": [
+     [
+      -9189,
+      -2690
+     ],
+     [
+      -9150,
+      -2705
+     ],
+     [
+      -9110,
+      -2668
+     ],
+     [
+      -9140,
+      -2645
+     ],
+     [
+      -9172,
+      -2642
+     ],
+     [
+      -9191,
+      -2645
+     ]
+    ],
+    "W3": [
+     [
+      -9318,
+      -2625
+     ],
+     [
+      -9285,
+      -2642
+     ],
+     [
+      -9262,
+      -2630
+     ],
+     [
+      -9250,
+      -2645
+     ],
+     [
+      -9228,
+      -2650
+     ],
+     [
+      -9218,
+      -2618
+     ],
+     [
+      -9240,
+      -2620
+     ],
+     [
+      -9258,
+      -2594
+     ],
+     [
+      -9300,
+      -2570
+     ],
+     [
+      -9322,
+      -2590
+     ]
+    ],
+    "W2": [
+     [
+      -9268,
+      -2552
+     ],
+     [
+      -9238,
+      -2563
+     ],
+     [
+      -9225,
+      -2556
+     ],
+     [
+      -9222,
+      -2530
+     ],
+     [
+      -9232,
+      -2515
+     ],
+     [
+      -9262,
+      -2512
+     ]
+    ],
+    "E2": [
+     [
+      -9157,
+      -2605
+     ],
+     [
+      -9133,
+      -2628
+     ],
+     [
+      -9100,
+      -2638
+     ],
+     [
+      -9085,
+      -2615
+     ],
+     [
+      -9110,
+      -2588
+     ],
+     [
+      -9142,
+      -2582
+     ]
+    ],
+    "W4": [
+     [
+      -9325,
+      -2763
+     ],
+     [
+      -9244,
+      -2748
+     ],
+     [
+      -9242,
+      -2737
+     ],
+     [
+      -9285,
+      -2737
+     ],
+     [
+      -9288,
+      -2695
+     ],
+     [
+      -9325,
+      -2695
+     ]
+    ],
+    "E4": [
+     [
+      -9228,
+      -2764
+     ],
+     [
+      -9155,
+      -2766
+     ],
+     [
+      -9160,
+      -2712
+     ],
+     [
+      -9200,
+      -2702
+     ],
+     [
+      -9203,
+      -2748
+     ],
+     [
+      -9228,
+      -2748
+     ]
+    ],
+    "E5": [
+     [
+      -9188,
+      -2878
+     ],
+     [
+      -9165,
+      -2892
+     ],
+     [
+      -9138,
+      -2880
+     ],
+     [
+      -9140,
+      -2855
+     ],
+     [
+      -9168,
+      -2845
+     ],
+     [
+      -9183,
+      -2862
+     ]
+    ],
+    "W5": [
+     [
+      -9292,
+      -2848
+     ],
+     [
+      -9270,
+      -2862
+     ],
+     [
+      -9250,
+      -2842
+     ],
+     [
+      -9258,
+      -2810
+     ],
+     [
+      -9276,
+      -2802
+     ],
+     [
+      -9292,
+      -2802
+     ]
+    ],
+    "W6": [
+     [
+      -9300,
+      -2955
+     ],
+     [
+      -9222,
+      -2962
+     ],
+     [
+      -9222,
+      -2896
+     ],
+     [
+      -9300,
+      -2902
+     ]
+    ],
+    "W7": [
+     [
+      -9285,
+      -3018
+     ],
+     [
+      -9240,
+      -3027
+     ],
+     [
+      -9220,
+      -3014
+     ],
+     [
+      -9219,
+      -2990
+     ],
+     [
+      -9240,
+      -2985
+     ],
+     [
+      -9278,
+      -2984
+     ]
+    ],
+    "E6": [
+     [
+      -9205,
+      -3030
+     ],
+     [
+      -9150,
+      -3031
+     ],
+     [
+      -9138,
+      -3010
+     ],
+     [
+      -9150,
+      -2986
+     ],
+     [
+      -9200,
+      -2990
+     ]
+    ],
+    "E8": [
+     [
+      -9250,
+      -3132
+     ],
+     [
+      -9215,
+      -3138
+     ],
+     [
+      -9180,
+      -3130
+     ],
+     [
+      -9172,
+      -3100
+     ],
+     [
+      -9205,
+      -3088
+     ],
+     [
+      -9232,
+      -3092
+     ]
+    ],
+    "W-meadow": [
+     [
+      -9312,
+      -3160
+     ],
+     [
+      -9288,
+      -3158
+     ],
+     [
+      -9284,
+      -3110
+     ],
+     [
+      -9285,
+      -3072
+     ],
+     [
+      -9298,
+      -3072
+     ],
+     [
+      -9304,
+      -3120
+     ]
+    ],
+    "E10": [
+     [
+      -9300,
+      -3222
+     ],
+     [
+      -9270,
+      -3238
+     ],
+     [
+      -9255,
+      -3215
+     ],
+     [
+      -9256,
+      -3180
+     ],
+     [
+      -9264,
+      -3152
+     ],
+     [
+      -9282,
+      -3180
+     ]
+    ],
+    "W9": [
+     [
+      -9345,
+      -3192
+     ],
+     [
+      -9322,
+      -3205
+     ],
+     [
+      -9292,
+      -3160
+     ],
+     [
+      -9330,
+      -3145
+     ],
+     [
+      -9332,
+      -3165
+     ]
+    ]
+   }
+  },
+  "single_trees": [
+   {
+    "k": "purple Norway maple",
+    "n": 3,
+    "at": [
+     [
+      -9267,
+      -2602.5
+     ],
+     [
+      -9263,
+      -2604
+     ],
+     [
+      -9259.5,
+      -2606.5
+     ]
+    ],
+    "h": 6,
+    "note": "in one mulched bed, W3; height assumed"
+   },
+   {
+    "k": "round green maple or oak",
+    "at": [
+     [
+      -9262,
+      -2618.5
+     ]
+    ],
+    "h": 8,
+    "note": "height assumed"
+   },
+   {
+    "k": "tall ornamental grass clump",
+    "at": [
+     [
+      -9252,
+      -2592
+     ]
+    ],
+    "h": 2,
+    "note": "by eye"
+   },
+   {
+    "k": "purple Norway maple, egg-shaped",
+    "at": [
+     [
+      -9190.5,
+      -3009.5
+     ]
+    ],
+    "h": 9,
+    "note": "the tree of E6"
+   },
+   {
+    "k": "lilac-like round bush",
+    "at": [
+     [
+      -9200,
+      -3001
+     ]
+    ],
+    "h": 2,
+    "note": "by eye"
+   },
+   {
+    "k": "blue-green spruce",
+    "at": [
+     [
+      -9197.5,
+      -3020.5
+     ],
+     [
+      -9195.7,
+      -3021
+     ],
+     [
+      -9191,
+      -3026.5
+     ]
+    ],
+    "h": 4
+   },
+   {
+    "k": "young maple",
+    "at": [
+     [
+      -9191.5,
+      -3022
+     ]
+    ],
+    "h": 7
+   },
+   {
+    "k": "tall open maple",
+    "at": [
+     [
+      -9232.5,
+      -3014
+     ]
+    ],
+    "h": 14.5,
+    "note": "N of the drive of W7"
+   },
+   {
+    "k": "old jack or Scots pine",
+    "at": [
+     [
+      -9239,
+      -2990.5
+     ]
+    ],
+    "h": 14
+   },
+   {
+    "k": "dark spruces",
+    "at": [
+     [
+      -9228.5,
+      -3018
+     ],
+     [
+      -9226,
+      -3017
+     ]
+    ],
+    "h": 11
+   },
+   {
+    "k": "white birch",
+    "at": [
+     [
+      -9236,
+      -3116
+     ]
+    ],
+    "h": 13,
+    "stems": 1
+   },
+   {
+    "k": "white birch",
+    "at": [
+     [
+      -9224.4,
+      -3107
+     ]
+    ],
+    "h": 11,
+    "stems": 2
+   },
+   {
+    "k": "white birch",
+    "at": [
+     [
+      -9220.2,
+      -3102
+     ]
+    ],
+    "h": 11,
+    "stems": 3
+   },
+   {
+    "k": "white birch clump",
+    "at": [
+     [
+      -9221.3,
+      -3088.5
+     ]
+    ],
+    "h": 14.5,
+    "stems": 6,
+    "note": "S edge of the drive of E8; pink flowers at its foot; another clump of 3 beside it"
+   },
+   {
+    "k": "dark spruces",
+    "at": [
+     [
+      -9219,
+      -3083
+     ],
+     [
+      -9209,
+      -3082
+     ],
+     [
+      -9207,
+      -3081.5
+     ]
+    ],
+    "h": 11
+   },
+   {
+    "k": "old spreading apple tree",
+    "at": [
+     [
+      -9280,
+      -3217.5
+     ]
+    ],
+    "h": 8,
+    "crown": 10
+   },
+   {
+    "k": "white birch, drooping",
+    "at": [
+     [
+      -9291.8,
+      -3210.8
+     ],
+     [
+      -9297.7,
+      -3217
+     ],
+     [
+      -9296.7,
+      -3207.7
+     ]
+    ],
+    "h": 14.5
+   },
+   {
+    "k": "maple",
+    "at": [
+     [
+      -9286.9,
+      -3198.2
+     ]
+    ],
+    "h": 10
+   },
+   {
+    "k": "young spruce",
+    "at": [
+     [
+      -9303,
+      -3217.8
+     ],
+     [
+      -9303.3,
+      -3215
+     ]
+    ],
+    "h": 3.5
+   },
+   {
+    "k": "white pine, healthy, wide flat wind-swept layers, low fork",
+    "at": [
+     [
+      -9307.5,
+      -3187
+     ]
+    ],
+    "h": 9,
+    "note": "landmark of the Zack corner"
+   },
+   {
+    "k": "white pine, half dead, rust-brown, six upright stems like a candelabra",
+    "at": [
+     [
+      -9318.5,
+      -3206
+     ]
+    ],
+    "h": 13,
+    "note": "beside the drive of W9; position matched to the only big conifer there"
+   },
+   {
+    "k": "low apple or crab tree",
+    "at": [
+     [
+      -9337.4,
+      -3192.2
+     ]
+    ],
+    "h": 7
+   },
+   {
+    "k": "row of tall white pines, bare lower trunks",
+    "at": [
+     [
+      -9347,
+      -3183
+     ],
+     [
+      -9343,
+      -3180
+     ],
+     [
+      -9340,
+      -3176
+     ],
+     [
+      -9338,
+      -3172
+     ]
+    ],
+    "h": 16,
+    "note": "SW side of W9, spacing by eye"
+   },
+   {
+    "k": "spruce",
+    "at": [
+     [
+      -9250,
+      -3131
+     ],
+     [
+      -9260,
+      -3146
+     ],
+     [
+      -9289.5,
+      -3160
+     ],
+     [
+      -9285.5,
+      -3153.5
+     ]
+    ],
+    "h": 7,
+    "note": "height assumed"
+   }
+  ],
+  "objects": [
+   {
+    "what": "open timber frame, prominent from the road",
+    "corners": [
+     [
+      -9211,
+      -2759.3
+     ],
+     [
+      -9191.4,
+      -2759.8
+     ],
+     [
+      -9191.3,
+      -2755.2
+     ],
+     [
+      -9211,
+      -2755
+     ]
+    ],
+    "portals_x": [
+     -9211,
+     -9206.1,
+     -9201,
+     -9196.2,
+     -9191.3
+    ],
+    "length": 19.7,
+    "width": 4.4,
+    "height": 4,
+    "note": "FIVE portals 4.9 m apart by the aerial (the picture suggested six); square weathered posts, top beams on both long sides, small knee braces, one rail at mid-height on the N side; no cover"
+   },
+   {
+    "what": "wooden lamp post 1.8 m, small black lantern",
+    "x": -9203,
+    "z": -3011.5,
+    "note": "S of the mouth of E6, by eye"
+   },
+   {
+    "what": "black lamp post with several lanterns, clipped balls and cones, hedge block, boulder, tub of pink flowers",
+    "x": -9207.7,
+    "z": -3097.5,
+    "note": "on the island of E8; a small plain red and white flag"
+   },
+   {
+    "what": "low wall of pale timber or stone with flowers",
+    "x": -9275.4,
+    "z": -3218,
+    "note": "E10"
+   },
+   {
+    "what": "4-5 tree stumps 0.5-0.8 m in a row",
+    "x": -9300,
+    "z": -3172,
+    "note": "W9, between drive and road, by eye"
+   }
+  ]
+ }
+}

@@ -1,0 +1,39 @@
+// Tools for the Magnetic Hill Wharf Village (landmarks-wharf*.js): walls with sloping tops, roof slabs, many-paned windows, dormers, planks, round timber.
+import * as THREE from 'three';
+import { L, WIN as N, edges, inside } from './geom.js';
+import { pt } from './emit.js';
+import { beam } from './landmarks.js';
+import { kit } from './landmarks-campus-kit.js';
+export { L, N, pt, beam, edges, inside };
+export const WH = 0xf4f4ef, GL = 0x26323a;
+// kit whose heights count from the absolute level y
+export const at = (T, id, y) => { const E = T.get(id), a = [E[0].ax, E[0].az]; return kit(T, E, { at: a, up: y - T.hAt(a[0], a[1]) }); };
+// wall from a to b (points [u, v] of frame F), outside on the right-hand side of a -> b, which is also left to right for whoever looks at it
+export const edge = (F, a, b) => { const p = F.at(...a), q = F.at(...b), l = Math.hypot(q[0] - p[0], q[1] - p[1]), dx = (q[0] - p[0]) / l, dz = (q[1] - p[1]) / l; return { ax: p[0], az: p[1], bx: q[0], bz: q[1], dx, dz, nx: -dz, nz: dx, l }; };
+// cladding on wall e under the line prof = [[u, y], ...]; from y0, or from below the ground when y0 is null
+export function clad(K, e, prof, ly, col, y0 = null, d = 0) { const B = K.B; B.facade({ layer: ly, win: 0, col, trim: WH, seed: 3 + Math.round(e.l * 7) % 40, gs: 0, gh: 0 }); B.W = e.l; B.H = 12; const lo = y0 === null ? K.fy - 1.9 : K.fy + y0; for (let i = 0; i + 1 < prof.length; i++) { const [u0, h0] = prof[i], [u1, h1] = prof[i + 1]; if (u1 - u0 < .01) continue; const p = pt(e, u0, d), q = pt(e, u1, d); B.wall(p[0], p[1], q[0], q[1], lo, K.fy + h0, K.fy - .02, u0, K.fy + h1); } }
+// flat plate through [u, v, y] points a, b (along the eave), c, d (along the ridge); t thick, trim on its edges
+export function slab(K, F, q, t, ly, col, trim = WH) { const B = K.B, P = (p, d) => { const a = F.at(p[0], p[1]); return [a[0], K.fy + p[2] - d, a[1]]; }; let A = q; { const [a, b, c] = q.map(p => P(p, 0)); if ((b[2] - a[2]) * (c[0] - a[0]) - (b[0] - a[0]) * (c[2] - a[2]) < 0) A = [q[1], q[0], q[3], q[2]]; } B.mat(ly, col); B.quad(...A.flatMap(p => P(p, 0))); B.mat(0, trim); B.quad(...A.slice().reverse().flatMap(p => P(p, t))); for (let i = 0; i < 4; i++) { const a = A[i], b = A[(i + 1) % 4]; B.quad(...P(a, t), ...P(b, t), ...P(b, 0), ...P(a, 0)); } }
+const strip = (K, e, u, w, y, h, d) => { const p = pt(e, u - w / 2, d), q = pt(e, u + w / 2, d); K.B.wall(p[0], p[1], q[0], q[1], K.fy + y, K.fy + y + h, K.fy + y); };
+// glass with glazing bars, nx by ny panes, d in front of the wall
+export function panes(K, e, u, y, w, h, nx, ny, bar = WH, d = .055, b = .045) { K.glass(e, u - w / 2, u + w / 2, y, y + h, { col: GL, trim: 0x14181b, bay: Math.min(12, w), fh: Math.min(12, h), glass: 70 }, d); K.B.mat(0, bar); for (let i = 1; i < nx; i++) strip(K, e, u - w / 2 + w * i / nx, b, y, h, d + .015); for (let i = 1; i < ny; i++) strip(K, e, u, w, y + h * i / ny - b / 2, b, d + .015); }
+export function win(K, e, u, y, w, h, nx, ny, o = {}) { const c = o.c ?? .11; K.put(e, u, w + c * 2, y - c, h + c * 2, .045, o.col ?? WH); panes(K, e, u, y, w, h, nx, ny, o.bar ?? o.col ?? WH, .055); if (o.sill !== 0) K.put(e, u, w + c * 2 + .08, y - c - .04, .05, .09, o.col ?? WH); }
+// door with its frame; o.n leaves, o.lite [nx, ny] panes or 0 for a plain leaf, o.col leaf, o.half glazed only above the middle
+export function door(K, e, u, y, w, h, o = {}) { const n = o.n || 1, fr = o.fr ?? WH, col = o.col ?? WH, L2 = o.lite ?? [2, 4]; K.put(e, u, w + .22, y - .02, h + .13, .05, fr); for (let i = 0; i < n; i++) { const c = u - w / 2 + w * (i + .5) / n, lw = w / n - .04; K.put(e, c, lw, y + .02, h - .03, .035, col, 0, .05); if (L2) { const y0 = o.half ? y + h * .5 : y + .28; panes(K, e, c, y0, lw - .24, y + h - .16 - y0, L2[0], L2[1], col, .092, .03); } K.put(e, c + (n > 1 ? (i ? -1 : 1) : 1) * (lw / 2 - .07), .05, y + 1, .05, .07, 0x8a8d8e, 0, .085); } }
+// board with lettering: plain capitals
+export const board = (K, e, u, y, w, h, bg, lines, o = {}) => { const d = o.d ?? .07, off = o.off ?? 0; if (o.rim !== undefined) K.put(e, u, w + .12, y - h / 2 - .06, h + .12, d - .02, o.rim, 0, off); K.put(e, u, w, y - h / 2, h, d, bg, 0, off); for (const [t, dy, tw, th, fg, x] of lines) K.text(e, u + (x || 0), y + dy, tw, th, t, fg, { d: off + d, font: o.font ?? 'Georgia, "Times New Roman", serif' }); };
+// wall lamp: arm with a small shade
+export const lamp = (K, e, u, y, col = WH, r = .13) => { const q = pt(e, u, .34); K.put(e, u, .035, y + .1, .035, .34, 0x2a2c2e); K.B.mat(0, col); K.B.tube(q[0], q[1], K.fy + y - .06, K.fy + y + .12, r, .04, 8, true, 0, true); };
+// dormer standing on a slope that falls towards direction s of the frame's u axis: face at u = uf, middle at v, width w, eave y1, own ridge dy higher, running back to u = ub
+export function dormer(K, F, s, uf, v, w, y0, y1, dy, ub, ly, col, roof, o = {}) { const h = w / 2, f = s > 0 ? edge(F, [uf, v + h], [uf, v - h]) : edge(F, [uf, v - h], [uf, v + h]), tr = o.trim ?? WH; clad(K, f, [[0, y1], [h, y1 + dy], [w, y1]], ly, col, y0); for (const [a, b] of s > 0 ? [[[ub, v - h], [uf, v - h]], [[uf, v + h], [ub, v + h]]] : [[[uf, v - h], [ub, v - h]], [[ub, v + h], [uf, v + h]]]) { const e = edge(F, ...(s > 0 ? [b, a] : [b, a])); clad(K, e, [[0, y1], [e.l, y1]], ly, col, y0); }
+  const eo = .16, k = dy / h, fo = uf + s * .2; for (const q of [-1, 1]) slab(K, F, [[fo, v + q * (h + eo), y1 - eo * k + .05], [ub, v + q * (h + eo), y1 - eo * k + .05], [ub, v, y1 + dy + .05], [fo, v, y1 + dy + .05]], .1, L.SEAM, roof, tr); if (o.win) win(K, f, h, ...o.win, { col: o.wc ?? tr, c: .08 }); return f; }
+// planks over a polygon: boards run along compass deg; y a number or (x, z) => y; side -1 for the underside. o.keep(x, z) picks the part to draw by its middle
+export function planks(B, p, y, deg, col, o = {}) { const V = []; for (let i = 0; i < p.length; i += 2) V.push(new THREE.Vector2(p[i], p[i + 1])); const a = deg * Math.PI / 180, dx = Math.sin(a), dz = -Math.cos(a), Y = typeof y === 'function' ? y : () => y, s = o.side ?? 1; B.mat(o.ly ?? L.BOARD, col); let T = THREE.ShapeUtils.triangulateShape(V, []).map(f => f.map(i => [V[i].x, V[i].y])); for (const [cx, cz, nx, nz] of o.cut || []) { const out = []; for (const t of T) { const q = []; for (let i = 0; i < 3; i++) { const a = t[i], b = t[(i + 1) % 3], da = (a[0] - cx) * nx + (a[1] - cz) * nz, db = (b[0] - cx) * nx + (b[1] - cz) * nz; if (da >= 0) q.push(a); if (da * db < 0) { const k = da / (da - db); q.push([a[0] + (b[0] - a[0]) * k, a[1] + (b[1] - a[1]) * k]); } } for (let i = 2; i < q.length; i++) out.push([q[0], q[i - 1], q[i]]); } T = out; }
+  for (const t of T) { const up = (t[1][1] - t[0][1]) * (t[2][0] - t[0][0]) - (t[1][0] - t[0][0]) * (t[2][1] - t[0][1]) > 0, I = (up === s > 0 ? t : t.slice().reverse()).map(([x, z]) => B.v(x, Y(x, z), z, 0, s, 0, (x * -dz + z * dx) * 1.4, (x * dx + z * dz) * .8)); B.tri(...I); } }
+// round thing from rings [r, y] at x, z above absolute height y
+export const lathe = (B, x, z, y, prof, col, n = 8, ly = 0) => { B.mat(ly, col); for (let i = 0; i + 1 < prof.length; i++) B.tube(x, z, y + prof[i][1], y + prof[i + 1][1], Math.max(.004, prof[i][0]), Math.max(.004, prof[i + 1][0]), n, i === prof.length - 2); };
+export const ball = (B, x, y, z, r, col, n = 7) => lathe(B, x, z, y, [[r * .25, -r * .97], [r * .8, -r * .6], [r, 0], [r * .8, r * .6], [r * .25, r * .97]], col, n);
+// tube of beams through points [x, y, z]
+export const rod = (B, P, w, col, ly = 0) => { B.mat(ly, col); for (let i = 0; i + 1 < P.length; i++) beam(B, P[i], P[i + 1], w); };
+// box placed in a frame: u, v middle, half sizes, y0 absolute, height
+export const fb = (B, F, u, v, y0, hu, hv, h, col, ly = 0, bottom = true) => { const c = F.at(u, v); B.mat(ly, col); B.box(c[0], y0, c[1], F.U[0], F.U[1], hu, h, hv, bottom); };

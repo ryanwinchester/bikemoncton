@@ -7,7 +7,7 @@ import { U, plantMaterial, plantDepth, captureMaterial, impostorMaterial } from 
 import { rng } from '../core/data.js';
 import { drawStands } from './forest.js';
 
-const COLS = 16, ROWS = 10, VIEWS = 3;
+const COLS = 16, ROWS = 11, VIEWS = 3;
 export const VARIANTS = []; // {s: species, g: [geometry ids], slot}
 export const CLUMP = {}; // far-forest clumps: slot numbers
 export function createFlora(ctx, grown) {
@@ -32,8 +32,8 @@ export function createFlora(ctx, grown) {
   const V = n => VARIANTS[SPECIES[n].first], mixes = { conifer: ['redspruce', 'fir', 'whitespruce', 'pine', 'redspruce', 'fir'], mixed: ['redspruce', 'wmaple', 'fir', 'aspen', 'wbirch', 'pine'], leafy: ['wmaple', 'aspen', 'wmaple', 'wbirch', 'redmaple', 'aspen'] };
   for (const [name, list] of Object.entries(mixes)) { CLUMP[name] = []; for (let k = 0; k < 2; k++) { if (tile % COLS === COLS - 1) tile++; const r = rng(77 + k), parts = []; for (let i = 0; i < 26; i++) { const g = V(list[(r() * list.length) | 0]).g[1].clone(), s = .75 + r() * .4; g.applyMatrix4(m4.makeRotationY(r() * 6).scale(new THREE.Vector3(s, s, s)).setPosition((i / 25 - .5) * 40 * (i % 2 ? .97 : 1), 0, (r() - .5) * 16)); parts.push(g); }
     const g = mergeGeometries(parts); slots[slot] = new THREE.Vector4(tile, .985, 22, 2); CLUMP[name].push(slot++); shoot(g, tile, 2, 22, 0); tile += 2; g.dispose(); parts.forEach(q => q.dispose()); } }
-  if (tile > COLS * 8) console.error('[trees] atlas full', tile);
-  for (const rt of [ra, rn]) rt.scissorTest = false; drawStands(ctx, VARIANTS, cap, ra, rn, T, COLS * 8, slots); for (const rt of [ra, rn]) rt.scissorTest = false; renderer.setRenderTarget(old.rt); renderer.autoClear = old.ac; renderer.setClearColor(old.cc, old.ca); renderer.shadowMap.enabled = old.sh;
+  if (tile > COLS * 9) console.error('[trees] atlas full', tile);
+  for (const rt of [ra, rn]) rt.scissorTest = false; drawStands(ctx, VARIANTS, cap, ra, rn, T, COLS * 9, slots); for (const rt of [ra, rn]) rt.scissorTest = false; renderer.setRenderTarget(old.rt); renderer.autoClear = old.ac; renderer.setClearColor(old.cc, old.ca); renderer.shadowMap.enabled = old.sh;
   U.uAtlas.value = ra.texture; U.uAtlasN.value = rn.texture; U.uAtlasSize.value.set(W, H); U.uSlot.value = slots;
   const impMat = impostorMaterial(COLS, ROWS, slots.length); for (const v of VARIANTS) v.g = null; for (const rt of [ra, rn]) { const p = renderer.properties.get(rt); if (p.__webglDepthbuffer) { renderer.getContext().deleteRenderbuffer(p.__webglDepthbuffer); p.__webglDepthbuffer = null; } } // drawn once: the depth buffers are not needed again
   const quad = new THREE.BufferGeometry(); quad.setAttribute('position', new THREE.Float32BufferAttribute([-1, 0, 0, 1, 0, 0, 1, 1, 0, -1, 1, 0], 3)); quad.setAttribute('normal', new THREE.Float32BufferAttribute([0, 1, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0], 3)); quad.setIndex([0, 1, 2, 0, 2, 3]);
