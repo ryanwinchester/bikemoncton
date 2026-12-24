@@ -10,8 +10,7 @@ const G = 9.81, MASS = 86, clamp = (v, a, b) => v < a ? a : v > b ? b : v, wrap 
 const ROUGH = { road: 0, sidewalk: .12, path: .1, gravel: .6, grass: .8, dirt: .7, sand: 1, mud: 1.2, water: 1.5 }, ROLL = { road: .006, sidewalk: .007, path: .008, gravel: .016, grass: .032, dirt: .024, sand: .07, mud: .11, water: .3 };
 export const PLACES = [
   ['Main Street', 'From Steadman Street through downtown', 494, -275, 242, 'Main'], ['Riverfront Park', 'Along the chocolate river', 588, -196, 39], ['Victoria Park', 'Old maples and grand houses', -931.5, -650.5, 164],
-  ['Gunningsville Bridge', 'Across to Riverview', -589, 1245, 153, 'Gunningsville'], ['Université de Moncton', 'Campus loop', -518, -1588, 352, 'Université'], ['Centennial Park', 'Round the lake, woods and trails', -2857, 370, 75], ['Champlain Place', 'The mall in Dieppe', 1330, -560, 0], ['Place 1604', 'Downtown Dieppe', 2362, -812, 200], ['Magnetic Hill', 'Which way is down?', -8650, -5430, 0],
-  ['Wharf Village', 'Boards over the pond', -8555, -5360, 350], ['The Boardwalk', 'Karts, domes and mini golf', -8549, -5194.5, 279], ['Magnetic Hill Zoo', 'In through the gate', -8303, -5636, 180], ['Magic Mountain', 'Slides, pools and rides', -8300, -5700, 280]];
+  ['Gunningsville Bridge', 'Across to Riverview', -589, 1245, 153, 'Gunningsville'], ['Université de Moncton', 'Campus loop', -518, -1588, 352, 'Université'], ['Centennial Park', 'Round the lake, woods and trails', -2857, 370, 75], ['Champlain Place', 'Dieppe', 1330, -560, 0], ['Magnetic Hill', 'Which way is down?', -8650, -5430, 0]];
 
 export function createGame(ctx, q) {
   const { camera, player, shot } = ctx, ui = document.getElementById('ui'), bike = createBike(), sound = createSound(), key = {}; ctx.scene.add(bike.root);
