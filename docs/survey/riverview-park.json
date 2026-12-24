@@ -1,0 +1,10582 @@
+{
+ "area": "riverview-park",
+ "extent": {
+  "answer": "The park is one strip on the river side of Coverdale Road, from the causeway bridge ramp (-2126,2543) in the W to Gunningsville Bridge (-407,1607) in the E: 2.05 km along the trail. Heart: Riverfront Park at Pine Glen Road (x -1435..-1238) and the play park (x -690..-500). The Town's Riverfront Trail (5.2 km) goes on E beside Hillsborough Road (x -48..66), over the marsh dyke to the treatment plant, Outhouse Point and Point Park, map end (1709,1036).",
+  "not_along_coverdale": "W of the causeway there is no riverfront park on Coverdale Road; the trail does not go there",
+  "source": "Town of Riverview (5.2 km, causeway to Outhouse Point); GeoNB air photos; map",
+  "confidence": "high"
+ },
+ "coverage": {
+  "seen": "Every metre from the causeway to x 650 from above (2022, 2024, 2025) and with LiDAR; ground films for x -2130..-1475 (complete), -1435..-420 (most features), marsh dyke; drone film July 2026 for x -2200..-300",
+  "years": "air 2020, 2022, 2024, 2025; films 2021, 2022, 2023, 2025, 2026; heights about 2015-2018",
+  "gaps": "Not seen from the ground: garden way and hill top, new deck at the covered bridge close up, bank lookout at (-1408,2229), rebuilt boardwalk close up, marsh lay-by, E of x 700. Lamps: none found on the trail between the causeway and the bridge. No splash pad, no dock and no flagpoles found. Seasonal washrooms: only the outhouse, gone in 2025.",
+  "accuracy": "plan 0.3-0.5 m on the 2024 photo; hand-read points 0.5-1 m; small heights by proportion 10-15 %; terrain 0.1-0.2 m"
+ },
+ "frame_note": "Measured in the map's own frame: the new GeoNB services fit OSM footprints within 0.5 m. Coordinates from the older affine viewers sit about 1 m to the N and W.",
+ "start": {
+  "best": {
+   "x": -1438,
+   "z": 2261.6,
+   "heading": 62,
+   "surface": "crushed stone trail",
+   "view": "river wide on the left with green marsh behind it, pergola right in front, red gazebo roof 75 m ahead, tall spruce, long bridge on the horizon"
+  },
+  "second": {
+   "x": -778,
+   "z": 1888.5,
+   "heading": 52,
+   "surface": "trail",
+   "view": "pines left, covered bridge with red roof straight ahead under the white gantry"
+  },
+  "third": {
+   "x": -2075,
+   "z": 2520.7,
+   "heading": 72,
+   "surface": "upper way",
+   "view": "over the grass hill, causeway bridge behind"
+  }
+ },
+ "stretches": [
+  {
+   "n": 1,
+   "name": "West park at the causeway, lower way along the river",
+   "line": [
+    [
+     -2104.1,
+     2533.5
+    ],
+    [
+     -2102.4,
+     2525.7
+    ],
+    [
+     -2098.7,
+     2518.7
+    ],
+    [
+     -2094.1,
+     2512.1
+    ],
+    [
+     -2088.9,
+     2506
+    ],
+    [
+     -2083.5,
+     2500.1
+    ],
+    [
+     -2078,
+     2494.2
+    ],
+    [
+     -2072.4,
+     2488.4
+    ],
+    [
+     -2066.4,
+     2483.1
+    ],
+    [
+     -2060.4,
+     2477.8
+    ],
+    [
+     -2054.3,
+     2472.7
+    ],
+    [
+     -2048.1,
+     2467.6
+    ],
+    [
+     -2041.6,
+     2462.7
+    ],
+    [
+     -2034.6,
+     2458.8
+    ],
+    [
+     -2027.5,
+     2455
+    ],
+    [
+     -2019.8,
+     2452.6
+    ],
+    [
+     -2011.9,
+     2450.6
+    ],
+    [
+     -2003.9,
+     2450.3
+    ],
+    [
+     -1995.9,
+     2451.2
+    ],
+    [
+     -1992.1,
+     2452.5
+    ]
+   ],
+   "surface": "crushed grey stone, two faint wheel tracks",
+   "col": "#a89d8a",
+   "width_m": 2.4,
+   "left_going_east": "mown strip 2-6 m, tall weeds (tansy, goldenrod, rose), dark stone, then a wide shelf of cracked mud with gullies; the causeway bridge behind you",
+   "right_going_east": "round grass hill rising 4-5 m, mown to the top, a few spruces",
+   "ahead": "river bend to the right, wood closing in, Superstore roof",
+   "confidence": "high"
+  },
+  {
+   "n": 2,
+   "name": "Gully, flower bed and wood edge",
+   "line": [
+    [
+     -1992.1,
+     2452.5
+    ],
+    [
+     -1984.7,
+     2455.2
+    ],
+    [
+     -1977.1,
+     2454.9
+    ],
+    [
+     -1969.6,
+     2452.8
+    ],
+    [
+     -1962.2,
+     2449.6
+    ],
+    [
+     -1954.8,
+     2446.5
+    ],
+    [
+     -1947.5,
+     2443.2
+    ],
+    [
+     -1939.8,
+     2441
+    ],
+    [
+     -1935.9,
+     2440
+    ]
+   ],
+   "surface": "crushed stone",
+   "col": "#a89d8a",
+   "width_m": 2.4,
+   "left_going_east": "deep mud gully right beside the way at x -1981 (culvert), then the triangular flower garden",
+   "right_going_east": "birch and poplar wood 8-17 m high up to the edge",
+   "ahead": "lawn opens at x -1940",
+   "confidence": "high"
+  },
+  {
+   "n": 3,
+   "name": "Picnic lawn and Superstore bank",
+   "line": [
+    [
+     -1939.8,
+     2441
+    ],
+    [
+     -1932,
+     2439.2
+    ],
+    [
+     -1924.1,
+     2437.4
+    ],
+    [
+     -1916,
+     2437.3
+    ],
+    [
+     -1908,
+     2436.8
+    ],
+    [
+     -1899.9,
+     2437.7
+    ],
+    [
+     -1892.3,
+     2440.5
+    ],
+    [
+     -1885,
+     2443.4
+    ],
+    [
+     -1877.6,
+     2444.9
+    ],
+    [
+     -1869.7,
+     2444.2
+    ],
+    [
+     -1861.6,
+     2444.5
+    ],
+    [
+     -1853.1,
+     2445.5
+    ],
+    [
+     -1845.2,
+     2443
+    ],
+    [
+     -1837.6,
+     2440.1
+    ],
+    [
+     -1830.1,
+     2437.2
+    ],
+    [
+     -1822.6,
+     2434.5
+    ],
+    [
+     -1815.2,
+     2431.6
+    ],
+    [
+     -1807.6,
+     2429
+    ],
+    [
+     -1800.1,
+     2426.3
+    ],
+    [
+     -1792.5,
+     2423.8
+    ],
+    [
+     -1785,
+     2420.9
+    ],
+    [
+     -1777.4,
+     2418.5
+    ],
+    [
+     -1769.9,
+     2415.7
+    ],
+    [
+     -1762.3,
+     2413.1
+    ],
+    [
+     -1758.5,
+     2411.9
+    ]
+   ],
+   "surface": "crushed stone",
+   "col": "#a89d8a",
+   "width_m": 2.75,
+   "left_going_east": "bushes, reed and salt grass 30-40 m wide, river",
+   "right_going_east": "oval lawn with picnic table, then grass bank with a row of 6 spruces, dark bollards or rail and the long tan and grey wall of the Superstore above, its pale letters high on it",
+   "ahead": "straight, slowly bending right",
+   "confidence": "high"
+  },
+  {
+   "n": 4,
+   "name": "Behind the shops",
+   "line": [
+    [
+     -1758.5,
+     2411.9
+    ],
+    [
+     -1751,
+     2409.1
+    ],
+    [
+     -1743.4,
+     2406.6
+    ],
+    [
+     -1735.9,
+     2403.8
+    ],
+    [
+     -1728.2,
+     2401.6
+    ],
+    [
+     -1720.5,
+     2399.3
+    ],
+    [
+     -1712.9,
+     2396.9
+    ],
+    [
+     -1705.3,
+     2394.3
+    ],
+    [
+     -1697.7,
+     2391.9
+    ],
+    [
+     -1690.4,
+     2388.6
+    ],
+    [
+     -1683.1,
+     2385.5
+    ],
+    [
+     -1675.9,
+     2382
+    ],
+    [
+     -1668.8,
+     2378.2
+    ],
+    [
+     -1661.7,
+     2374.5
+    ],
+    [
+     -1654.6,
+     2370.8
+    ],
+    [
+     -1647.6,
+     2367
+    ],
+    [
+     -1640.5,
+     2363.3
+    ],
+    [
+     -1633.4,
+     2359.7
+    ],
+    [
+     -1626.4,
+     2355.8
+    ],
+    [
+     -1619.2,
+     2352.1
+    ],
+    [
+     -1612.2,
+     2348.5
+    ],
+    [
+     -1608.6,
+     2346.6
+    ]
+   ],
+   "surface": "crushed stone",
+   "col": "#a89d8a",
+   "width_m": 3.0,
+   "left_going_east": "broken dark stone with bushes, mud, river close (30 m to low water)",
+   "right_going_east": "Superstore yard, McDonald's car park (footpath at x -1698), rough meadow with one big poplar, gravel ground beside the beer hall",
+   "ahead": "red-roofed Chocolate River Station with the big bear mural",
+   "confidence": "high"
+  },
+  {
+   "n": 5,
+   "name": "Boardwalk at Chocolate River Station",
+   "line": [
+    [
+     -1608.4,
+     2347.3
+    ],
+    [
+     -1596.6,
+     2341
+    ],
+    [
+     -1582.6,
+     2336.2
+    ],
+    [
+     -1570.2,
+     2332.4
+    ],
+    [
+     -1558.6,
+     2329.5
+    ],
+    [
+     -1549.8,
+     2325.5
+    ],
+    [
+     -1540.9,
+     2320.6
+    ],
+    [
+     -1535,
+     2314.3
+    ],
+    [
+     -1527,
+     2309.6
+    ],
+    [
+     -1520.2,
+     2303.2
+    ],
+    [
+     -1510.7,
+     2299.2
+    ],
+    [
+     -1498.4,
+     2292.3
+    ],
+    [
+     -1486.7,
+     2286.2
+    ],
+    [
+     -1475.2,
+     2281
+    ]
+   ],
+   "surface": "planks laid across; rebuilt autumn 2025 to spring 2026, now red-brown, with a light wavy line let into the deck along both sides",
+   "col": "#8a5a44",
+   "col_before_2025": "#a89a88 weathered grey",
+   "width_m": "2.8 at both ends, 5-8 at the four bays, open terrace 12-18 m deep behind the station",
+   "left_going_east": "timber posts 0.2 m every 2 m, 1.1 m high, flat top board, steel mesh between; bushes, mud, river",
+   "right_going_east": "beer garden with rows of picnic tables behind a low wooden rail, station wall, then the 75-space car park with a timber kerb",
+   "ahead": "cream ice-cream hut on the right, trees, red roof of the gazebo far ahead",
+   "confidence": "high (outline 2024; colour and pattern 2026)"
+  },
+  {
+   "n": 6,
+   "name": "Lawn, pergola and gazebo",
+   "line": [
+    [
+     -1475.2,
+     2280.1
+    ],
+    [
+     -1468,
+     2276.6
+    ],
+    [
+     -1460.8,
+     2273.1
+    ],
+    [
+     -1453.8,
+     2269.1
+    ],
+    [
+     -1446.6,
+     2265.7
+    ],
+    [
+     -1439.4,
+     2262.3
+    ],
+    [
+     -1432.2,
+     2258.8
+    ],
+    [
+     -1425,
+     2255.4
+    ],
+    [
+     -1417.8,
+     2251.9
+    ],
+    [
+     -1412.6,
+     2245.9
+    ],
+    [
+     -1407.8,
+     2239.5
+    ],
+    [
+     -1402.5,
+     2233.5
+    ],
+    [
+     -1396.2,
+     2229.1
+    ],
+    [
+     -1388.7,
+     2226.2
+    ],
+    [
+     -1382.3,
+     2221.5
+    ],
+    [
+     -1376.4,
+     2216.2
+    ],
+    [
+     -1370.1,
+     2211.2
+    ],
+    [
+     -1363,
+     2207.5
+    ],
+    [
+     -1355.4,
+     2204.8
+    ],
+    [
+     -1347.8,
+     2202.3
+    ],
+    [
+     -1340.3,
+     2199.6
+    ],
+    [
+     -1336.5,
+     2198.3
+    ]
+   ],
+   "surface": "crushed stone",
+   "col": "#a89d8a",
+   "width_m": 3.0,
+   "left_going_east": "mown strip, trimmed hedge, short stone slope straight to the river (16-24 m to low water)",
+   "right_going_east": "open lattice pergola with picnic tables, red pump post, black boulder, big maples, the red-roofed gazebo touching the way, tall spruce",
+   "ahead": "hedges and the little white lighthouse",
+   "confidence": "high"
+  },
+  {
+   "n": 7,
+   "name": "Lighthouse to Pine Glen crossing",
+   "line": [
+    [
+     -1336.5,
+     2198.3
+    ],
+    [
+     -1329.2,
+     2195
+    ],
+    [
+     -1322.1,
+     2191.4
+    ],
+    [
+     -1315.1,
+     2187.5
+    ],
+    [
+     -1308.7,
+     2182.6
+    ],
+    [
+     -1301.6,
+     2178.7
+    ],
+    [
+     -1294.3,
+     2175.3
+    ],
+    [
+     -1287,
+     2171.9
+    ],
+    [
+     -1279.7,
+     2168.7
+    ],
+    [
+     -1272.2,
+     2165.7
+    ],
+    [
+     -1264.7,
+     2163
+    ],
+    [
+     -1257.2,
+     2160.3
+    ],
+    [
+     -1249.6,
+     2157.8
+    ],
+    [
+     -1242.8,
+     2153.7
+    ]
+   ],
+   "surface": "crushed stone",
+   "col": "#a89d8a",
+   "width_m": 3.2,
+   "left_going_east": "row of red-brown boulders 0.6-1 m, touching, right at the edge; broken stone below",
+   "right_going_east": "lawn with maples and pines; a separate pale concrete walk 2 m wide winds from the gazebo to the crossing",
+   "ahead": "long straight between boulders and dark pines, Gunningsville Bridge on the horizon",
+   "confidence": "high"
+  },
+  {
+   "n": 8,
+   "name": "Boulders and pines",
+   "line": [
+    [
+     -1242.8,
+     2153.7
+    ],
+    [
+     -1235.7,
+     2150
+    ],
+    [
+     -1228.4,
+     2146.8
+    ],
+    [
+     -1221.1,
+     2143.6
+    ],
+    [
+     -1214,
+     2139.7
+    ],
+    [
+     -1207,
+     2135.9
+    ],
+    [
+     -1200,
+     2132
+    ],
+    [
+     -1192.6,
+     2129
+    ],
+    [
+     -1185,
+     2126.1
+    ],
+    [
+     -1178,
+     2122.3
+    ],
+    [
+     -1171,
+     2118.4
+    ],
+    [
+     -1164,
+     2114.6
+    ],
+    [
+     -1156.9,
+     2110.8
+    ],
+    [
+     -1150.3,
+     2106.1
+    ],
+    [
+     -1143.3,
+     2102.3
+    ],
+    [
+     -1136.3,
+     2098.5
+    ],
+    [
+     -1129.3,
+     2094.6
+    ],
+    [
+     -1122.3,
+     2090.7
+    ],
+    [
+     -1115.3,
+     2086.8
+    ],
+    [
+     -1108.3,
+     2083
+    ],
+    [
+     -1101.3,
+     2079.2
+    ],
+    [
+     -1094.2,
+     2075.3
+    ],
+    [
+     -1087.5,
+     2071
+    ],
+    [
+     -1080,
+     2068
+    ],
+    [
+     -1073.3,
+     2063.7
+    ],
+    [
+     -1066.4,
+     2059.5
+    ],
+    [
+     -1059.5,
+     2055.7
+    ],
+    [
+     -1055.7,
+     2055.3
+    ]
+   ],
+   "surface": "crushed stone",
+   "col": "#a39782",
+   "width_m": 3.2,
+   "left_going_east": "same row of boulders the whole way, 6-8 m dark broken stone, mud and rubble shelf, river",
+   "right_going_east": "groups of black-green pines 6-12 m, grass, four lanes of Coverdale Road 12-14 m away",
+   "ahead": "slight rise to the highest point by the river (x -1090)",
+   "confidence": "high"
+  },
+  {
+   "n": 9,
+   "name": "Captain's sign and crossing",
+   "line": [
+    [
+     -1059.5,
+     2055.7
+    ],
+    [
+     -1051.8,
+     2055.9
+    ],
+    [
+     -1044,
+     2055.7
+    ],
+    [
+     -1037.3,
+     2051.5
+    ],
+    [
+     -1030.5,
+     2047.2
+    ],
+    [
+     -1023.5,
+     2043.2
+    ],
+    [
+     -1016.5,
+     2039.5
+    ],
+    [
+     -1009.4,
+     2035.7
+    ],
+    [
+     -1002.3,
+     2032.1
+    ],
+    [
+     -995.2,
+     2028.3
+    ],
+    [
+     -988.5,
+     2024
+    ],
+    [
+     -982.4,
+     2018.9
+    ],
+    [
+     -976.4,
+     2013.6
+    ],
+    [
+     -970.2,
+     2008.5
+    ],
+    [
+     -963.7,
+     2003.8
+    ],
+    [
+     -957.1,
+     1999.3
+    ],
+    [
+     -950,
+     1995.6
+    ],
+    [
+     -943,
+     1991.7
+    ],
+    [
+     -936,
+     1987.7
+    ],
+    [
+     -928.9,
+     1984.2
+    ],
+    [
+     -922,
+     1980.2
+    ],
+    [
+     -915.2,
+     1975.9
+    ],
+    [
+     -908.4,
+     1971.8
+    ],
+    [
+     -901.6,
+     1967.6
+    ],
+    [
+     -894.8,
+     1963.3
+    ],
+    [
+     -887.8,
+     1959.4
+    ],
+    [
+     -880.8,
+     1955.5
+    ],
+    [
+     -874,
+     1951.3
+    ],
+    [
+     -866.9,
+     1947.5
+    ],
+    [
+     -860,
+     1943.5
+    ],
+    [
+     -853,
+     1939.6
+    ],
+    [
+     -846.3,
+     1935.4
+    ],
+    [
+     -839.7,
+     1930.9
+    ],
+    [
+     -836.5,
+     1928.5
+    ]
+   ],
+   "surface": "crushed stone",
+   "col": "#a39782",
+   "width_m": 3.0,
+   "left_going_east": "bushes and birches, then the sign mound, then trimmed hedge 1.2-1.5 m with gaps",
+   "right_going_east": "grass, a row of six low spreading pines at x -950..-912, road",
+   "ahead": "new zebra crossing with amber heads at x -886; black apartment slab across the road",
+   "confidence": "high"
+  },
+  {
+   "n": 10,
+   "name": "Pine row to the covered bridge",
+   "line": [
+    [
+     -839.7,
+     1930.9
+    ],
+    [
+     -833.3,
+     1926
+    ],
+    [
+     -826.6,
+     1921.6
+    ],
+    [
+     -820.2,
+     1916.9
+    ],
+    [
+     -813.6,
+     1912.4
+    ],
+    [
+     -807,
+     1907.8
+    ],
+    [
+     -800,
+     1904.1
+    ],
+    [
+     -792.7,
+     1900.9
+    ],
+    [
+     -786.6,
+     1895.7
+    ],
+    [
+     -780.6,
+     1890.5
+    ],
+    [
+     -774.7,
+     1885.1
+    ],
+    [
+     -768.1,
+     1880.4
+    ],
+    [
+     -760.7,
+     1877.2
+    ]
+   ],
+   "surface": "crushed stone, shaded, needles on it",
+   "col": "#968a76",
+   "width_m": 2.8,
+   "left_going_east": "dense Scots pines 6-9 m standing on the stone edge, trunks showing orange",
+   "right_going_east": "open grass to the road, two small spruces",
+   "ahead": "covered bridge with red roof under the big white sign gantry",
+   "confidence": "high"
+  },
+  {
+   "n": 11,
+   "name": "Covered bridge to the play park",
+   "line": [
+    [
+     -759.2,
+     1877.3
+    ],
+    [
+     -751.5,
+     1875
+    ],
+    [
+     -743.9,
+     1872.5
+    ],
+    [
+     -736.9,
+     1868.9
+    ],
+    [
+     -731.6,
+     1862.9
+    ],
+    [
+     -726.6,
+     1856.5
+    ],
+    [
+     -720.5,
+     1851.3
+    ],
+    [
+     -713.8,
+     1846.9
+    ],
+    [
+     -706.7,
+     1843.1
+    ],
+    [
+     -699.7,
+     1839.2
+    ],
+    [
+     -692.8,
+     1835.3
+    ],
+    [
+     -685.9,
+     1831.1
+    ],
+    [
+     -679,
+     1827
+    ],
+    [
+     -672.2,
+     1822.9
+    ],
+    [
+     -664.8,
+     1819.5
+    ],
+    [
+     -659.2,
+     1813.7
+    ],
+    [
+     -656.9,
+     1810.4
+    ]
+   ],
+   "surface": "planks in the bridge, crushed stone after it",
+   "col": "#a89d8a",
+   "width_m": 3.1,
+   "left_going_east": "outfall and stones, then an unbroken wall of pines, little pyramid shelter on the lawn",
+   "right_going_east": "grass, blue spruce, gravel car park behind a low timber rail",
+   "ahead": "way bends left (N) round the play park, red arches",
+   "confidence": "high"
+  },
+  {
+   "n": 12,
+   "name": "Play park and green gym",
+   "line": [
+    [
+     -659.2,
+     1813.7
+    ],
+    [
+     -654.7,
+     1807.1
+    ],
+    [
+     -650.8,
+     1800.1
+    ],
+    [
+     -646.9,
+     1793.1
+    ],
+    [
+     -642.9,
+     1786.1
+    ],
+    [
+     -639,
+     1779.2
+    ],
+    [
+     -632.6,
+     1774.5
+    ],
+    [
+     -626.2,
+     1769.6
+    ],
+    [
+     -619.3,
+     1765.4
+    ],
+    [
+     -611.7,
+     1762.6
+    ],
+    [
+     -603.8,
+     1760.8
+    ],
+    [
+     -596,
+     1758.9
+    ],
+    [
+     -588.2,
+     1757.1
+    ],
+    [
+     -580.5,
+     1755.2
+    ],
+    [
+     -573,
+     1752.7
+    ],
+    [
+     -565.9,
+     1749.2
+    ],
+    [
+     -562.4,
+     1747.2
+    ]
+   ],
+   "surface": "crushed stone, widened to 4-5 m at the play areas",
+   "col": "#a89d8a",
+   "width_m": 3.4,
+   "left_going_east": "paved lookout place, lawn, trimmed hedge in pieces, eroded mud bay",
+   "right_going_east": "two sand boxes with red play arches, picnic tables, blue and green exercise machines on pale slabs, S-shaped line of young shrubs",
+   "ahead": "bridge deck and Moncton's tower beyond",
+   "confidence": "high"
+  },
+  {
+   "n": 13,
+   "name": "Third Wave and garden shelter",
+   "line": [
+    [
+     -562.4,
+     1747.2
+    ],
+    [
+     -555.6,
+     1743.3
+    ],
+    [
+     -550.4,
+     1737.7
+    ],
+    [
+     -545,
+     1731.7
+    ],
+    [
+     -539.6,
+     1725.9
+    ],
+    [
+     -533.1,
+     1721.3
+    ],
+    [
+     -526.8,
+     1716.4
+    ],
+    [
+     -520.2,
+     1711.8
+    ],
+    [
+     -513.5,
+     1707.5
+    ],
+    [
+     -506.7,
+     1703.3
+    ],
+    [
+     -499.7,
+     1699.5
+    ],
+    [
+     -493.8,
+     1694.2
+    ],
+    [
+     -487.6,
+     1689
+    ],
+    [
+     -481.5,
+     1683.9
+    ],
+    [
+     -475.5,
+     1678.6
+    ],
+    [
+     -469.4,
+     1673.5
+    ],
+    [
+     -463.4,
+     1668.2
+    ],
+    [
+     -457.4,
+     1662.9
+    ],
+    [
+     -451.4,
+     1657.5
+    ],
+    [
+     -445.4,
+     1652.2
+    ],
+    [
+     -440.4,
+     1646.3
+    ],
+    [
+     -437,
+     1639.1
+    ],
+    [
+     -435.3,
+     1635.5
+    ]
+   ],
+   "surface": "crushed stone",
+   "col": "#a89d8a",
+   "width_m": 3.4,
+   "left_going_east": "clipped hedge blocks with gaps, bright marsh grass 25 m, mud edge, river; later bushes and a stone tongue",
+   "right_going_east": "triangle path with red sandstone lumps and the carved pale stone against a high curved hedge; side path through a planted bed with a pyramid shelter; row of young trees along the ramp",
+   "ahead": "rust-brown bridge girders and the tan stone wall",
+   "confidence": "high"
+  },
+  {
+   "n": 14,
+   "name": "Under Gunningsville Bridge",
+   "line": [
+    [
+     -438.7,
+     1642.7
+    ],
+    [
+     -435.3,
+     1635.5
+    ],
+    [
+     -431.8,
+     1628.3
+    ],
+    [
+     -427.6,
+     1621.4
+    ],
+    [
+     -421.8,
+     1615.8
+    ],
+    [
+     -414.8,
+     1611.7
+    ],
+    [
+     -407.9,
+     1607.7
+    ],
+    [
+     -401,
+     1603.6
+    ],
+    [
+     -394.2,
+     1599.4
+    ],
+    [
+     -387.7,
+     1594.9
+    ]
+   ],
+   "surface": "bare grey stone dust under the deck",
+   "col": "#8f877b",
+   "width_m": 4,
+   "left_going_east": "square concrete pier on dark sheet piles, broken stone, river",
+   "right_going_east": "slope with dark stone cladding, abutment",
+   "ahead": "light, green meadow; the concrete ring climbs on the right",
+   "confidence": "high"
+  },
+  {
+   "n": 15,
+   "name": "Meadow below the ring",
+   "line": [
+    [
+     -387.7,
+     1594.9
+    ],
+    [
+     -381.2,
+     1590.2
+    ],
+    [
+     -374.7,
+     1585.5
+    ],
+    [
+     -368.1,
+     1581
+    ],
+    [
+     -361.3,
+     1576.7
+    ],
+    [
+     -354,
+     1573.2
+    ],
+    [
+     -346.4,
+     1570.3
+    ],
+    [
+     -338.6,
+     1568.4
+    ],
+    [
+     -330.6,
+     1567.5
+    ],
+    [
+     -322.5,
+     1567.3
+    ],
+    [
+     -314.5,
+     1567.8
+    ],
+    [
+     -306.6,
+     1568.7
+    ],
+    [
+     -298.6,
+     1569.8
+    ],
+    [
+     -290.7,
+     1570.9
+    ],
+    [
+     -282.8,
+     1572
+    ],
+    [
+     -274.8,
+     1573
+    ],
+    [
+     -266.9,
+     1574.2
+    ],
+    [
+     -259,
+     1575.4
+    ],
+    [
+     -251.2,
+     1576.7
+    ],
+    [
+     -243.3,
+     1576.4
+    ],
+    [
+     -235.4,
+     1575.8
+    ],
+    [
+     -227.5,
+     1574.9
+    ],
+    [
+     -219.7,
+     1573.6
+    ],
+    [
+     -212.2,
+     1571.1
+    ],
+    [
+     -205.2,
+     1567.6
+    ],
+    [
+     -198.6,
+     1563.2
+    ],
+    [
+     -192.6,
+     1558
+    ],
+    [
+     -186.7,
+     1552.9
+    ],
+    [
+     -181,
+     1547.3
+    ],
+    [
+     -175.1,
+     1541.9
+    ],
+    [
+     -168.2,
+     1537.3
+    ],
+    [
+     -160.2,
+     1535.5
+    ]
+   ],
+   "surface": "crushed stone",
+   "col": "#a89d8a",
+   "width_m": 3.2,
+   "left_going_east": "mown edge 8-10 m, then marsh 60 to 160 m wide with quad-bike tracks",
+   "right_going_east": "lawn, rock circle, the 42 m concrete ring with black lamps; at x -251 a branch to Hillsborough Road",
+   "ahead": "rise of 2.5 m to x -251, then down past a row of spruces",
+   "confidence": "high"
+  },
+  {
+   "n": 16,
+   "name": "Spruce row to the marsh car park",
+   "line": [
+    [
+     -201.9,
+     1565.5
+    ],
+    [
+     -195.6,
+     1560.6
+    ],
+    [
+     -189.6,
+     1555.5
+    ],
+    [
+     -183.9,
+     1550.1
+    ],
+    [
+     -178,
+     1544.6
+    ],
+    [
+     -171.7,
+     1539.4
+    ],
+    [
+     -164.2,
+     1536.3
+    ],
+    [
+     -156.3,
+     1534.7
+    ],
+    [
+     -148.4,
+     1533.2
+    ],
+    [
+     -140.6,
+     1531.5
+    ],
+    [
+     -132.8,
+     1529.9
+    ],
+    [
+     -125,
+     1528
+    ],
+    [
+     -117.2,
+     1526.1
+    ],
+    [
+     -109.7,
+     1524
+    ],
+    [
+     -102.4,
+     1520.9
+    ],
+    [
+     -95,
+     1517.8
+    ],
+    [
+     -87.8,
+     1514.4
+    ],
+    [
+     -80.6,
+     1511
+    ],
+    [
+     -73.4,
+     1507.4
+    ],
+    [
+     -66.2,
+     1503.8
+    ],
+    [
+     -59.1,
+     1500.1
+    ],
+    [
+     -52,
+     1496.6
+    ],
+    [
+     -48.4,
+     1494.8
+    ]
+   ],
+   "surface": "crushed stone",
+   "col": "#a89d8a",
+   "width_m": 3.1,
+   "left_going_east": "eight spruces 12-14 m apart, reed marsh",
+   "right_going_east": "wide mown slope to Hillsborough Road",
+   "ahead": "gravel lay-by with a small gabled shelter",
+   "confidence": "high"
+  },
+  {
+   "n": 17,
+   "name": "Lay-by and boat-shed yard",
+   "line": [
+    [
+     -48.4,
+     1494.8
+    ],
+    [
+     -30,
+     1485
+    ],
+    [
+     -8,
+     1475
+    ],
+    [
+     15,
+     1463
+    ],
+    [
+     35,
+     1452
+    ],
+    [
+     47.9,
+     1446.5
+    ]
+   ],
+   "surface": "gravel, shared with cars, 10-14 m wide",
+   "col": "#c5b9a5",
+   "width_m": 12,
+   "left_going_east": "timber rail, shelter, spruce, fenced yard with a dark-roofed building and deck",
+   "right_going_east": "grass strip, kerb",
+   "ahead": "zebra crossing at (66,1452); the way leaves the road half left",
+   "confidence": "high from above, not seen from the ground"
+  },
+  {
+   "n": 18,
+   "name": "Marsh dyke",
+   "line": [
+    [
+     47.9,
+     1446.5
+    ],
+    [
+     69.1,
+     1435.2
+    ],
+    [
+     90.9,
+     1425.3
+    ],
+    [
+     109.2,
+     1410.1
+    ],
+    [
+     127.5,
+     1394.5
+    ],
+    [
+     148,
+     1381.8
+    ],
+    [
+     168.8,
+     1369.8
+    ],
+    [
+     190.1,
+     1358.7
+    ],
+    [
+     211.6,
+     1348.1
+    ],
+    [
+     233.2,
+     1337.6
+    ],
+    [
+     254.8,
+     1327.2
+    ],
+    [
+     276.7,
+     1317.2
+    ],
+    [
+     298.8,
+     1307.8
+    ],
+    [
+     321,
+     1298.7
+    ],
+    [
+     343.3,
+     1289.8
+    ],
+    [
+     365.7,
+     1281
+    ],
+    [
+     387.8,
+     1271.9
+    ],
+    [
+     409.8,
+     1262.2
+    ],
+    [
+     431.6,
+     1252.2
+    ],
+    [
+     453.4,
+     1242.2
+    ],
+    [
+     475.3,
+     1232.3
+    ],
+    [
+     497.1,
+     1222.2
+    ],
+    [
+     518.7,
+     1211.7
+    ],
+    [
+     540.4,
+     1201.6
+    ],
+    [
+     562.1,
+     1191.4
+    ],
+    [
+     584,
+     1181.4
+    ],
+    [
+     605.8,
+     1171.4
+    ],
+    [
+     627.6,
+     1161.4
+    ],
+    [
+     649.3,
+     1151.1
+    ]
+   ],
+   "surface": "crushed stone, red-brown tracks, grass in the middle in places",
+   "col": "#93806d",
+   "width_m": 3.0,
+   "left_going_east": "open salt marsh to the river 180-240 m away, downtown Moncton beyond",
+   "right_going_east": "reeds 2-2.5 m, bushes, backs of houses far off",
+   "ahead": "dead straight for 500 m, 0.7 m above the marsh",
+   "confidence": "high"
+  },
+  {
+   "n": 19,
+   "name": "Treatment plant and Outhouse Point",
+   "line": [
+    [
+     649.3,
+     1151.1
+    ],
+    [
+     670.2,
+     1139.7
+    ],
+    [
+     686.3,
+     1122.5
+    ],
+    [
+     692.4,
+     1099.3
+    ],
+    [
+     702.3,
+     1077.6
+    ],
+    [
+     715,
+     1057.2
+    ],
+    [
+     727.4,
+     1036.7
+    ],
+    [
+     740.3,
+     1016.5
+    ],
+    [
+     753.7,
+     996.6
+    ],
+    [
+     770.3,
+     979.3
+    ],
+    [
+     789.3,
+     964.7
+    ],
+    [
+     802.7,
+     945
+    ],
+    [
+     808,
+     921.7
+    ],
+    [
+     811.5,
+     898
+    ],
+    [
+     821,
+     876.3
+    ],
+    [
+     833.5,
+     855.8
+    ],
+    [
+     845.9,
+     835.2
+    ],
+    [
+     858.3,
+     814.7
+    ],
+    [
+     871.6,
+     794.7
+    ],
+    [
+     887.1,
+     776.4
+    ],
+    [
+     896.9,
+     763.8
+    ]
+   ],
+   "surface": "crushed stone",
+   "col": "#93806d",
+   "width_m": 3.0,
+   "left_going_east": "marsh, mud ponds",
+   "right_going_east": "fence and round tanks of the treatment plant",
+   "ahead": "fork at (980,697): dyke N to the point, way E to Point Park and (1709,1036)",
+   "confidence": "medium: from above; ground film only near x 650"
+  }
+ ],
+ "side_paths": [
+  {
+   "id": "middle-way",
+   "line": [
+    [
+     -2104.4,
+     2533.1
+    ],
+    [
+     -2089.9,
+     2526.2
+    ],
+    [
+     -2075,
+     2520.7
+    ],
+    [
+     -2059.6,
+     2516.1
+    ],
+    [
+     -2044.2,
+     2511.8
+    ],
+    [
+     -2028.5,
+     2508.5
+    ],
+    [
+     -2012.7,
+     2505.4
+    ],
+    [
+     -1996.9,
+     2503.3
+    ],
+    [
+     -1989,
+     2502.6
+    ],
+    [
+     -1974.2,
+     2496.6
+    ],
+    [
+     -1960,
+     2489.6
+    ],
+    [
+     -1946,
+     2483.6
+    ],
+    [
+     -1932,
+     2478
+    ],
+    [
+     -1915.6,
+     2471.8
+    ],
+    [
+     -1900.3,
+     2466.4
+    ],
+    [
+     -1885.5,
+     2460.5
+    ],
+    [
+     -1870.7,
+     2454.4
+    ],
+    [
+     -1857.6,
+     2447.6
+    ],
+    [
+     -1845,
+     2442.8
+    ]
+   ],
+   "surface": "crushed stone",
+   "width_m": 3.2,
+   "col": "#a89d8a",
+   "note": "upper way over the hill and through the wood, 13.3 m at the top; the map has it 4-5 m too far N between x -1940 and -1860"
+  },
+  {
+   "id": "south-way",
+   "line": [
+    [
+     -2125.6,
+     2543.5
+    ],
+    [
+     -2114.4,
+     2548
+    ],
+    [
+     -2102.7,
+     2550.7
+    ],
+    [
+     -2091,
+     2553.4
+    ],
+    [
+     -2079.4,
+     2556.5
+    ],
+    [
+     -2067.8,
+     2559.5
+    ],
+    [
+     -2056.2,
+     2562.7
+    ],
+    [
+     -2044.4,
+     2565
+    ],
+    [
+     -2032.7,
+     2567.7
+    ],
+    [
+     -2021.1,
+     2570.9
+    ],
+    [
+     -2009.5,
+     2574
+    ],
+    [
+     -1998,
+     2577.3
+    ],
+    [
+     -1986.5,
+     2580.6
+    ],
+    [
+     -1974.9,
+     2584
+    ],
+    [
+     -1963.4,
+     2587.3
+    ],
+    [
+     -1952.1,
+     2591.3
+    ],
+    [
+     -1941.7,
+     2597.2
+    ],
+    [
+     -1932.2,
+     2604.5
+    ],
+    [
+     -1924.9,
+     2607.6
+    ]
+   ],
+   "surface": "crushed stone",
+   "width_m": 3,
+   "note": "under the row of old lindens or maples beside the ramp; two beds with shrubs under the trees"
+  },
+  {
+   "id": "south-east-way",
+   "line": [
+    [
+     -1911,
+     2621.5
+    ],
+    [
+     -1914.6,
+     2608.6
+    ],
+    [
+     -1926.1,
+     2603.2
+    ],
+    [
+     -1933.5,
+     2593.7
+    ],
+    [
+     -1941.9,
+     2585.2
+    ],
+    [
+     -1950.5,
+     2576.7
+    ],
+    [
+     -1957.5,
+     2566.9
+    ],
+    [
+     -1964.3,
+     2557
+    ],
+    [
+     -1971.1,
+     2547.1
+    ],
+    [
+     -1977.3,
+     2536.9
+    ],
+    [
+     -1982.6,
+     2526.3
+    ],
+    [
+     -1986.8,
+     2515.2
+    ],
+    [
+     -1988.5,
+     2507.5
+    ]
+   ],
+   "surface": "crushed stone",
+   "width_m": 3.2,
+   "note": "along the wood edge up to Coverdale Road; first 15 m by the map"
+  },
+  {
+   "id": "garden-way",
+   "line": [
+    [
+     -2044.7,
+     2526.5
+    ],
+    [
+     -2037.8,
+     2530.6
+    ],
+    [
+     -2031,
+     2534.9
+    ],
+    [
+     -2024.3,
+     2539.2
+    ],
+    [
+     -2017.6,
+     2543.6
+    ],
+    [
+     -2010.9,
+     2548
+    ],
+    [
+     -2004.3,
+     2552.4
+    ],
+    [
+     -1996.6,
+     2555.4
+    ],
+    [
+     -1990.2,
+     2559.9
+    ],
+    [
+     -1983.3,
+     2563.6
+    ],
+    [
+     -1976.2,
+     2566.9
+    ],
+    [
+     -1969,
+     2569.9
+    ],
+    [
+     -1961.5,
+     2572.6
+    ],
+    [
+     -1957.7,
+     2573.8
+    ]
+   ],
+   "surface": "crushed stone",
+   "width_m": 3.2,
+   "note": "NOT ON THE MAP. Replaces the formal garden of loops seen in 2020. Long beds on both sides, 2025 full of plants"
+  },
+  {
+   "id": "lookout-legs",
+   "line": [
+    [
+     -2023.4,
+     2505.6
+    ],
+    [
+     -2016.6,
+     2481
+    ],
+    [
+     -2013.5,
+     2475
+    ],
+    [
+     -2007,
+     2474.6
+    ],
+    [
+     -1999.5,
+     2485
+    ],
+    [
+     -1991.5,
+     2499.5
+    ]
+   ],
+   "surface": "fine stone, half grown over in 2025",
+   "width_m": 1.8
+  },
+  {
+   "id": "mcdonalds-path",
+   "line": [
+    [
+     -1698.3,
+     2393.9
+    ],
+    [
+     -1686.6,
+     2410.9
+    ],
+    [
+     -1679.5,
+     2438.5
+    ],
+    [
+     -1672.5,
+     2448.5
+    ],
+    [
+     -1660.3,
+     2478.5
+    ]
+   ],
+   "surface": "trodden earth and gravel",
+   "width_m": 1.2
+  },
+  {
+   "id": "concrete-walk",
+   "line": [
+    [
+     -1408.5,
+     2255
+    ],
+    [
+     -1408,
+     2251.5
+    ],
+    [
+     -1404,
+     2248
+    ],
+    [
+     -1392,
+     2239.5
+    ],
+    [
+     -1382.5,
+     2227.8
+    ]
+   ],
+   "surface": "pale concrete",
+   "col": "#d3c9b4",
+   "width_m": 1.8,
+   "note": "car park to gazebo; round the gazebo a ring 2-3 m wide; goes on as map way 284161336 (good within 0.5 m)"
+  },
+  {
+   "id": "gazebo-forecourt",
+   "line": [
+    [
+     -1366,
+     2229
+    ],
+    [
+     -1356.5,
+     2241.5
+    ]
+   ],
+   "surface": "pale concrete",
+   "col": "#d3c9b4",
+   "width_m": 5
+  },
+  {
+   "id": "crossing-stub",
+   "line": [
+    [
+     -890.5,
+     1961.5
+    ],
+    [
+     -887.5,
+     1965.8
+    ],
+    [
+     -885,
+     1968.5
+    ]
+   ],
+   "surface": "grey stone, concrete landing 17 x 3 m at the kerb from (-899,1977) to (-884,1968)",
+   "width_m": 2,
+   "date": "2025"
+  },
+  {
+   "id": "triangle",
+   "line": [
+    [
+     -512.5,
+     1707.5
+    ],
+    [
+     -512.7,
+     1722
+    ],
+    [
+     -514.5,
+     1723.8
+    ],
+    [
+     -533,
+     1722.5
+    ]
+   ],
+   "surface": "crushed stone",
+   "width_m": 2.2
+  },
+  {
+   "id": "shelter-path",
+   "line": [
+    [
+     -503.5,
+     1701.5
+    ],
+    [
+     -489,
+     1700
+    ],
+    [
+     -477.4,
+     1695.6
+    ],
+    [
+     -461.3,
+     1688
+    ],
+    [
+     -448,
+     1676
+    ],
+    [
+     -446,
+     1663
+    ],
+    [
+     -443.5,
+     1650
+    ]
+   ],
+   "surface": "crushed stone; tan concrete with edging between x -477 and -448",
+   "width_m": 1.9
+  },
+  {
+   "id": "lookout-path",
+   "line": [
+    [
+     -657.8,
+     1804
+    ],
+    [
+     -663.5,
+     1791.8
+    ]
+   ],
+   "surface": "crushed stone",
+   "width_m": 1.3
+  },
+  {
+   "id": "ring",
+   "line": "map ways 320432259 + 101642631 fit; circle centre (-317.9,1611.5), outer radius 21 m",
+   "surface": "pale concrete",
+   "col": "#e2d8c2",
+   "width_m": 4.0
+  }
+ ],
+ "features": [
+  {
+   "id": "gazebo",
+   "name": "Large gazebo (bandstand)",
+   "pos": {
+    "centre": [
+     -1372,
+     2222.5
+    ],
+    "roof_corners": [
+     [
+      -1373.3,
+      2216.4
+     ],
+     [
+      -1368.4,
+      2217.5
+     ],
+     [
+      -1365.9,
+      2221.7
+     ],
+     [
+      -1366.9,
+      2226.6
+     ],
+     [
+      -1371.1,
+      2229.4
+     ],
+     [
+      -1376.4,
+      2228.1
+     ],
+     [
+      -1378.9,
+      2224.1
+     ],
+     [
+      -1378.1,
+      2219
+     ]
+    ]
+   },
+   "what": "Octagon 13 m across, 7.2 m to the top of the cupola. Low red ribbed metal roof #b8433f (faded pink-red in full sun) in 8 panels, small red-capped white cupola. Underside white boards, string of bulbs under the eave. White round posts 0.15 m at the corners. Floor about 1.1 m above the ground on a skirt of white-framed panels with pale mesh, white crossed lattice below. Rail grey-blue #8d98a0 of close upright bars, 1.05 m. Steps with rail on the NE side at (-1366,2217.5), long step or bench strip on the SW side at (-1377.3,2227.3). Grey electric cabinet on a timber frame on the W side.",
+   "osm": 284161673,
+   "source": "GeoNB air photo spring 2024 (7.5 cm); GeoNB LiDAR heights (1 m, flown about 2015-2018); YouTube 9PJRm0lu3t8, bike film published July 2021; YouTube m6OOd0PMwo8, walk published 2025; YouTube YFQMyQfnq4M, drone film 11 July 2026",
+   "date": "2021-2026",
+   "confidence": "high"
+  },
+  {
+   "id": "gazebo-bed",
+   "name": "Flower and shrub bed at the gazebo",
+   "pos": {
+    "outline": [
+     [
+      -1382.2,
+      2228.8
+     ],
+     [
+      -1377.7,
+      2231.8
+     ],
+     [
+      -1367.1,
+      2233.5
+     ],
+     [
+      -1363.7,
+      2240.1
+     ],
+     [
+      -1371.7,
+      2242.8
+     ],
+     [
+      -1380.7,
+      2239.4
+     ]
+    ]
+   },
+   "what": "Dark mulch with about 15 clipped round shrubs 0.8-1.2 m, green, yellow-green and purple-red, yellow flowers in summer.",
+   "source": "GeoNB air photo spring 2024 (7.5 cm); GeoNB air photo Aug-Sep 2025 (15 cm); YouTube YFQMyQfnq4M, drone film 11 July 2026",
+   "date": "2024-2026",
+   "confidence": "high"
+  },
+  {
+   "id": "lighthouse",
+   "name": "Little lighthouse",
+   "pos": {
+    "centre": [
+     -1337.2,
+     2204.8
+    ]
+   },
+   "what": "White clapboard tower, square, strongly tapered, base about 3.8 m, about 6 m high (by proportion to its doors). Two (probably four) small gabled dormers with dark red metal roofs #7a1f2a on the lower half, each with a closed white door. White square gallery on brackets with a dark red pipe rail, white lantern room with windows and a flat hipped cap. Low mound of grey-brown rocks on the river side. Clipped hedge 1.3 m between it and the trail, W of it; gravel stub to the trail at (-1333.5,2199). The map calls the building toilets.",
+   "osm": 658469752,
+   "turned_deg": 30,
+   "source": "GeoNB air photo spring 2024 (7.5 cm); YouTube 9PJRm0lu3t8, bike film published July 2021",
+   "date": "2021-2025",
+   "confidence": "high (height medium)"
+  },
+  {
+   "id": "pergola",
+   "name": "Lattice pergola with picnic tables",
+   "pos": {
+    "centre": [
+     -1416,
+     2254
+    ],
+    "size": [
+     8.5,
+     5
+    ],
+    "long_axis_deg": 56
+   },
+   "what": "Open grey-brown timber frame #7d7466, posts 0.2 m, beams about 2.6 m up, roof an open grid of slats 3.1 m up, no cover; lattice band under the beams. Gravel floor in a timber edge, 3-4 dark picnic tables, big ball-shaped hanging flower baskets, small white notice.",
+   "source": "YouTube IVrvwtl846w, still camera published 2022; GeoNB air photo spring 2024 (7.5 cm); YouTube 9PJRm0lu3t8, bike film published July 2021",
+   "date": "2022-2025",
+   "confidence": "high"
+  },
+  {
+   "id": "pump",
+   "name": "Red hand pump or post",
+   "pos": {
+    "at": [
+     -1401,
+     2243
+    ]
+   },
+   "what": "Dark red cast post about 1.6 m on the lawn beside the trail, black round boulder behind it.",
+   "source": "YouTube 9PJRm0lu3t8, bike film published July 2021",
+   "date": "2021",
+   "confidence": "medium (place by eye)"
+  },
+  {
+   "id": "bank-seat",
+   "name": "Small wooden lookout at the bank",
+   "pos": {
+    "at": [
+     -1408,
+     2229
+    ]
+   },
+   "what": "New tan deck about 4 x 3 m at the edge of the bank with a dirt path across from the trail; not there in spring 2024.",
+   "source": "GeoNB air photo Aug-Sep 2025 (15 cm)",
+   "date": "2025",
+   "confidence": "medium: from above only"
+  },
+  {
+   "id": "captain-sign",
+   "name": "RIVERFRONT PARK sign (captain's sign)",
+   "pos": {
+    "ends": [
+     [
+      -998,
+      2025.2
+     ],
+     [
+      -994.6,
+      2021.4
+     ]
+    ],
+    "faces": "SE (about 130 deg), to the road"
+   },
+   "what": "Two white square posts with turned dark finials, 2.6 m. Between them a sky-blue board 3.4 x 1 m with a scalloped dark-olive top on which stand flat painted figures seen from behind: a captain in blue jacket, white trousers and cap, a child, and a black and white dog, small red flag. On the board a carved dark blue scroll with golden-brown letters RIVERFRONT PARK. Low mound with grass, hedge and river behind.",
+   "source": "YouTube 9PJRm0lu3t8, bike film published July 2021; GeoNB air photo spring 2022 (7.5 cm)",
+   "date": "2021-2022",
+   "confidence": "high for 2021-2022; in the 2024 and 2025 air photos only a small object on a bare circle, so it may be gone or replaced. Keep it: the Town still names it in its walking tour"
+  },
+  {
+   "id": "covered-bridge",
+   "name": "Higgs Brook covered bridge",
+   "pos": {
+    "roof": [
+     [
+      -760.2,
+      1875.8
+     ],
+     [
+      -748.5,
+      1872.1
+     ],
+     [
+      -747.5,
+      1875.8
+     ],
+     [
+      -759.1,
+      1879.6
+     ]
+    ],
+    "deck": [
+     [
+      -758.5,
+      1871.6
+     ],
+     [
+      -753,
+      1869.7
+     ],
+     [
+      -751.5,
+      1872.4
+     ],
+     [
+      -757.2,
+      1874.6
+     ]
+    ]
+   },
+   "what": "Footbridge copy of a covered bridge, 12 x 3.9 m, ridge about 3.9 m, eaves 2.6 m. Grey weathered upright boards #9a9890 outside, bare studs inside, plank floor. End openings 2.4 m wide with cut corners in a pale frame. Two square window openings with cut corners on each side. Over the W door a green on grey board HIGGS BROOK and a yellow plate 6-6. Small green sign right of the door. Roof bright red ribbed metal #b5382f since 2025 (grey shingles before). Since 2025 an open railed timber deck 6 x 3.2 m on its river side.",
+   "osm": 284161327,
+   "source": "YouTube 9PJRm0lu3t8, bike film published July 2021 (front, inside); GeoNB air photo Aug-Sep 2025 (15 cm); YouTube YFQMyQfnq4M, drone film 11 July 2026",
+   "date": "2021 walls, 2026 roof and deck",
+   "confidence": "high"
+  },
+  {
+   "id": "play-a",
+   "name": "Play area with rocks and spider",
+   "pos": {
+    "corners": [
+     [
+      -620.5,
+      1770.8
+     ],
+     [
+      -615.3,
+      1780.4
+     ],
+     [
+      -626,
+      1786.3
+     ],
+     [
+      -631.4,
+      1777.1
+     ]
+    ]
+   },
+   "what": "Sand-grey pea gravel #c5bea7 in a pale timber frame 0.2 m, 11 x 12.5 m. Red pipe arches 2.8 m crossing at one point with nets, grey curved slide at (-624.3,1780.8), red spiral ladder, two tan artificial rocks 1.2 m at (-624.1,1776.5) and (-627.7,1777.7), pale spinning disc at (-619.9,1778.9), red hoop posts.",
+   "source": "GeoNB air photo spring 2024 (7.5 cm); YouTube 9PJRm0lu3t8, bike film published July 2021; Town of Riverview pages (riverfront trail, green gym, playgrounds; pictures 2024)",
+   "date": "2021-2026",
+   "confidence": "high"
+  },
+  {
+   "id": "play-b",
+   "name": "Play area with tube slide",
+   "pos": {
+    "corners": [
+     [
+      -638,
+      1784
+     ],
+     [
+      -630.4,
+      1788.6
+     ],
+     [
+      -639,
+      1802.2
+     ],
+     [
+      -646.4,
+      1797.9
+     ]
+    ]
+   },
+   "what": "Same frame and gravel, 9 x 16 m. Two silver-grey arches with black joints and rope ladders between them, wavy black mats, a chain of thin red hoops to the NE. Tall red covered slide with a hood at (-638.8,1797.6), running S, top 2.6 m.",
+   "source": "Town of Riverview pages (riverfront trail, green gym, playgrounds; pictures 2024); GeoNB air photo spring 2024 (7.5 cm)",
+   "date": "2024-2026",
+   "confidence": "high"
+  },
+  {
+   "id": "green-gym",
+   "name": "Exercise machines",
+   "pos": {
+    "blue_multigym": [
+     -593.9,
+     1765.1
+    ],
+    "green_multigym": [
+     -598.3,
+     1772.3
+    ],
+    "stair_climbers": [
+     [
+      -622,
+      1791.1
+     ],
+     [
+      -619.1,
+      1788.5
+     ]
+    ]
+   },
+   "what": "Multigyms: upright box columns 2.2 m with arms and seats, one royal blue #2c3a9e, one mid green #2f8a4e, each on a pale concrete slab 4.5 m square standing on its corner to the trail. Climbers: steel-blue frames #3f6780 with four grey treads and bent handrails, 2.3 m, on slabs 2 m.",
+   "source": "Town of Riverview pages (riverfront trail, green gym, playgrounds; pictures 2024); GeoNB air photo spring 2024 (7.5 cm); YouTube YFQMyQfnq4M, drone film 11 July 2026",
+   "date": "2024-2026",
+   "confidence": "high"
+  },
+  {
+   "id": "gym-hedge",
+   "name": "S-shaped line of young shrubs",
+   "pos": {
+    "line": [
+     [
+      -620.5,
+      1795.1
+     ],
+     [
+      -614.7,
+      1793.4
+     ],
+     [
+      -608,
+      1786.7
+     ],
+     [
+      -600.4,
+      1780
+     ],
+     [
+      -592.9,
+      1779.6
+     ],
+     [
+      -586.1,
+      1773.3
+     ],
+     [
+      -584.5,
+      1765.7
+     ],
+     [
+      -585.3,
+      1761.5
+     ]
+    ]
+   },
+   "what": "About 45 shrubs 0.6-1 m in a mulch strip 1 m wide.",
+   "source": "GeoNB air photo spring 2024 (7.5 cm); GeoNB air photo Aug-Sep 2025 (15 cm)",
+   "date": "2024-2025",
+   "confidence": "high"
+  },
+  {
+   "id": "outhouse",
+   "name": "Grey outhouse",
+   "pos": {
+    "at": [
+     -606.4,
+     1765.1
+    ]
+   },
+   "what": "1.8 x 2.2 m, 2.9 m high, grey upright boards, pale green metal gable roof, white door W. In the 2024 photos; in August 2025 only a bare patch is left. Leave it out or treat as optional.",
+   "source": "Town of Riverview pages (riverfront trail, green gym, playgrounds; pictures 2024); GeoNB air photo spring 2024 (7.5 cm); GeoNB air photo Aug-Sep 2025 (15 cm)",
+   "date": "2024, gone 2025",
+   "confidence": "high"
+  },
+  {
+   "id": "lookout",
+   "name": "Paved lookout W of the play park",
+   "pos": {
+    "pad": [
+     [
+      -666.8,
+      1789.5
+     ],
+     [
+      -660,
+      1786
+     ],
+     [
+      -657.6,
+      1789.7
+     ],
+     [
+      -661,
+      1792.4
+     ]
+    ]
+   },
+   "what": "Bare U of tan pavers and boards 9 x 5 m, the shelter on it has gone since 2020. Sloping information board on two legs and white bench slab at (-654,1789.6). Arc of about 8 round shrubs from (-672,1809) to (-662,1798).",
+   "source": "GeoNB air photo spring 2024 (7.5 cm); YouTube m6OOd0PMwo8, walk published 2025",
+   "date": "2024-2025",
+   "confidence": "high"
+  },
+  {
+   "id": "shelter-w",
+   "name": "Small pyramid shelter W",
+   "pos": {
+    "centre": [
+     -688,
+     1820.2
+    ]
+   },
+   "what": "3.8 m square, 3.5 m high, four posts, steep grey shingle pyramid roof #8d8a82, on the lawn in front of the pines; picnic table inside.",
+   "osm": 1426210358,
+   "source": "GeoNB air photo spring 2024 (7.5 cm); GeoNB LiDAR heights (1 m, flown about 2015-2018); YouTube m6OOd0PMwo8, walk published 2025",
+   "date": "2024-2025",
+   "confidence": "high (table by the map)"
+  },
+  {
+   "id": "shelter-e",
+   "name": "Garden shelter E",
+   "pos": {
+    "centre": [
+     -460.4,
+     1687.3
+    ],
+    "paving_radius": 3.2
+   },
+   "what": "4.2 m square, 3.5 m high, grey shingle pyramid roof #b0a898, round tan paving, planted bed 3-4 m wide on both sides of the path from (-479,1697) to (-447,1675), dark green low shrubs in 2026.",
+   "source": "GeoNB air photo spring 2024 (7.5 cm); GeoNB LiDAR heights (1 m, flown about 2015-2018); YouTube YFQMyQfnq4M, drone film 11 July 2026",
+   "date": "2024-2026",
+   "confidence": "high"
+  },
+  {
+   "id": "third-wave",
+   "name": "Third Wave, carved stone (public art)",
+   "pos": {
+    "stone": [
+     -512.2,
+     1725.4
+    ],
+    "lumps": [
+     [
+      -513.2,
+      1717.1
+     ],
+     [
+      -516.7,
+      1724.2
+     ],
+     [
+      -524.2,
+      1725.3
+     ]
+    ],
+    "panel": [
+     -527.4,
+     1720.5
+    ],
+    "plaque": [
+     -515.1,
+     1710.8
+    ]
+   },
+   "what": "Pale grey-pink block about 2.2 m high and 1.4 m wide, rounded head like a curling wave with hollows, on a squared base of the same stone. Three rough red-brown sandstone lumps 0.6-1 m along the path. Grey granite cube with a dark sloping plate at the trail. By Julie Glaspy (Sculpture Saint John).",
+   "source": "YouTube 9PJRm0lu3t8, bike film published July 2021; GeoNB air photo spring 2024 (7.5 cm); Town of Riverview; 1000towns.ca",
+   "date": "2021-2025",
+   "confidence": "high (height by proportion)"
+  },
+  {
+   "id": "big-hedge",
+   "name": "High curved hedge behind the stone",
+   "pos": {
+    "line": [
+     [
+      -544.4,
+      1753.1
+     ],
+     [
+      -538.9,
+      1743.4
+     ],
+     [
+      -531.5,
+      1736.5
+     ],
+     [
+      -525,
+      1731.4
+     ],
+     [
+      -514.9,
+      1727.4
+     ],
+     [
+      -506.1,
+      1727.2
+     ]
+    ]
+   },
+   "what": "Clipped, dark green, 1.8 m high, 1.4 m wide, hides the road.",
+   "source": "GeoNB air photo spring 2024 (7.5 cm); YouTube 9PJRm0lu3t8, bike film published July 2021; YouTube m6OOd0PMwo8, walk published 2025",
+   "date": "2021-2026",
+   "confidence": "high"
+  },
+  {
+   "id": "river-hedges",
+   "name": "Clipped hedges on the river side",
+   "pos": {
+    "lines": [
+     [
+      [
+       -996,
+       2019
+      ],
+      [
+       -981,
+       2012.5
+      ]
+     ],
+     [
+      [
+       -967.2,
+       2000
+      ],
+      [
+       -917.6,
+       1972.8
+      ]
+     ],
+     [
+      [
+       -901.9,
+       1964
+      ],
+      [
+       -879,
+       1949.3
+      ]
+     ],
+     [
+      [
+       -864,
+       1940
+      ],
+      [
+       -858,
+       1934
+      ]
+     ],
+     [
+      [
+       -785.3,
+       1887.5
+      ],
+      [
+       -773.1,
+       1880
+      ]
+     ],
+     [
+      [
+       -681.1,
+       1802
+      ],
+      [
+       -668.4,
+       1790.2
+      ]
+     ],
+     [
+      [
+       -655.4,
+       1780.8
+      ],
+      [
+       -646.1,
+       1775.4
+      ],
+      [
+       -630.6,
+       1766.6
+      ],
+      [
+       -618.4,
+       1760.3
+      ],
+      [
+       -586.1,
+       1751.9
+      ]
+     ],
+     [
+      [
+       -579.4,
+       1750.8
+      ],
+      [
+       -565.2,
+       1744.3
+      ],
+      [
+       -559.2,
+       1740.2
+      ],
+      [
+       -551.8,
+       1732.3
+      ],
+      [
+       -543.5,
+       1723.1
+      ],
+      [
+       -535.2,
+       1716.6
+      ],
+      [
+       -528.3,
+       1711.8
+      ],
+      [
+       -514,
+       1702.6
+      ]
+     ],
+     [
+      [
+       -501.5,
+       1694.5
+      ],
+      [
+       -488,
+       1683.2
+      ]
+     ],
+     [
+      [
+       -485,
+       1680.5
+      ],
+      [
+       -477,
+       1674.1
+      ],
+      [
+       -471,
+       1669
+      ],
+      [
+       -461.2,
+       1660.5
+      ],
+      [
+       -451.8,
+       1651.1
+      ]
+     ]
+    ]
+   },
+   "what": "1.2-1.5 m high, 0.9 m wide, mid green, flat top. E of x -655 cut into pieces 2-8 m long with gaps of 1-2 m; the last line (x -485..-452) is single cubes. Also at the pergola: (-1442,2261)-(-1410,2235), and at the lighthouse (-1370,2211)-(-1341,2203).",
+   "source": "GeoNB air photo spring 2024 (7.5 cm); GeoNB air photo Aug-Sep 2025 (15 cm); YouTube 9PJRm0lu3t8, bike film published July 2021",
+   "date": "2021-2025",
+   "confidence": "high"
+  },
+  {
+   "id": "boulders",
+   "name": "Row of boulders at the river edge",
+   "pos": {
+    "line": [
+     [
+      -1322,
+      2184
+     ],
+     [
+      -1290,
+      2170.5
+     ],
+     [
+      -1262,
+      2159.8
+     ],
+     [
+      -1240,
+      2150
+     ],
+     [
+      -1221,
+      2140.5
+     ],
+     [
+      -1190,
+      2124.5
+     ],
+     [
+      -1160,
+      2109
+     ],
+     [
+      -1130,
+      2092
+     ],
+     [
+      -1100,
+      2076
+     ],
+     [
+      -1075,
+      2062
+     ],
+     [
+      -1057,
+      2053
+     ]
+    ]
+   },
+   "what": "About 220 blocks 0.7-1.2 m, red-brown and grey, touching or nearly, on the river edge of the trail, weeds between them. The only edge there: no rail.",
+   "source": "GeoNB air photo spring 2024 (7.5 cm); YouTube 9PJRm0lu3t8, bike film published July 2021",
+   "date": "2021-2025",
+   "confidence": "high"
+  },
+  {
+   "id": "flower-garden",
+   "name": "Riverside flower garden",
+   "pos": {
+    "outline": [
+     [
+      -1969,
+      2449
+     ],
+     [
+      -1967.5,
+      2440
+     ],
+     [
+      -1964,
+      2436.5
+     ],
+     [
+      -1959,
+      2438.5
+     ],
+     [
+      -1954.5,
+      2444.5
+     ]
+    ],
+    "boulders": [
+     [
+      -1965.4,
+      2435.3
+     ],
+     [
+      -1962.6,
+      2442.2
+     ]
+    ],
+    "panel": [
+     -1954,
+     2441.6
+    ]
+   },
+   "what": "Triangular bed 14 x 10 m with a grass path 1.5 m round it, trimmed hedge towards the river. Orange day lilies, blue-violet catmint, pink-red spirea, shrub roses, bird box on a post in the middle. White-framed information board. Very likely the David Williams flower garden of the Town's tour (name not read on site).",
+   "source": "YouTube 9PJRm0lu3t8, bike film published July 2021; GeoNB air photo spring 2024 (7.5 cm); GeoNB air photo spring 2022 (7.5 cm)",
+   "date": "2021-2025",
+   "confidence": "high (name medium)"
+  },
+  {
+   "id": "garden-beds",
+   "name": "Beds on the garden way",
+   "pos": {
+    "n_bed": [
+     [
+      -2021.9,
+      2533.1
+     ],
+     [
+      -1982.9,
+      2558.9
+     ]
+    ],
+    "s_hedge": [
+     [
+      -2028.8,
+      2542.8
+     ],
+     [
+      -1994.5,
+      2562.4
+     ]
+    ]
+   },
+   "what": "N side: bed 4 m wide with shrubs and perennials, 47 m long; S side: narrow bed and a row of about 30 round shrubs 1 m.",
+   "source": "GeoNB air photo spring 2024 (7.5 cm); GeoNB air photo Aug-Sep 2025 (15 cm)",
+   "date": "2025",
+   "confidence": "high from above, not seen from the ground"
+  },
+  {
+   "id": "west-hill",
+   "name": "Grass hill",
+   "pos": {
+    "top": [
+     -2025,
+     2495
+    ],
+    "height_m": 13.9
+   },
+   "what": "Long smooth hill, 4.9 m above the lower way, mown, open: keep it free, best view over the causeway bridge. Terrain in `levels.west_hill`.",
+   "source": "GeoNB LiDAR heights (1 m, flown about 2015-2018); YouTube BKNNfEyW84s, bike film 23 Sept 2023",
+   "date": "2018 heights, 2023 look",
+   "confidence": "high"
+  },
+  {
+   "id": "west-top",
+   "name": "Old lookout place on the hill",
+   "pos": {
+    "at": [
+     -2010,
+     2468
+    ]
+   },
+   "what": "Shelter gone since 2020; two round shrubs at (-2015,2470.7) and (-2005.9,2469.7), benches at (-2017,2465.6) and (-2005.9,2464.5), pale stone at (-1996,2465).",
+   "source": "GeoNB air photo spring 2024 (7.5 cm); GeoNB air photo Aug-Sep 2025 (15 cm)",
+   "date": "2024-2025",
+   "confidence": "high"
+  },
+  {
+   "id": "west-stones",
+   "name": "Ring of small trees with pale stones",
+   "pos": {
+    "at": [
+     -2048,
+     2537
+    ]
+   },
+   "what": "Six small flowering trees 4-5 m round three pale boulders and a bench; row of about 20 round shrubs from (-2059.5,2544.7) to (-2037.7,2550).",
+   "source": "GeoNB air photo spring 2024 (7.5 cm)",
+   "date": "2024",
+   "confidence": "high"
+  },
+  {
+   "id": "oval-shrubs",
+   "name": "Shrub bed on the hill",
+   "pos": {
+    "ends": [
+     [
+      -2017.8,
+      2499.5
+     ],
+     [
+      -2000.7,
+      2496.5
+     ]
+    ]
+   },
+   "what": "17 x 4 m, dense shrubs 1.5 m, pale grasses on the S edge.",
+   "source": "GeoNB air photo spring 2024 (7.5 cm); GeoNB air photo Aug-Sep 2025 (15 cm)",
+   "date": "2025",
+   "confidence": "high"
+  },
+  {
+   "id": "bird-posts",
+   "name": "Posts with bird boxes",
+   "pos": {
+    "at": [
+     [
+      -2107.7,
+      2520.4
+     ],
+     [
+      -1993.4,
+      2447.8
+     ],
+     [
+      -1925.8,
+      2449.8
+     ]
+    ]
+   },
+   "what": "Dark timber posts 2 m with a small box on top, on the lawns beside the trail, one every 60-120 m from the causeway to x -1700 (only these three placed).",
+   "source": "YouTube BKNNfEyW84s, bike film 23 Sept 2023; GeoNB air photo spring 2024 (7.5 cm)",
+   "date": "2023",
+   "confidence": "medium"
+  },
+  {
+   "id": "station-furniture",
+   "name": "On the boardwalk",
+   "pos": {
+    "panels": [
+     [
+      -1518.2,
+      2299.6
+     ],
+     [
+      -1534.1,
+      2310.7
+     ],
+     [
+      -1548.5,
+      2322
+     ],
+     [
+      -1565.3,
+      2327.1
+     ]
+    ],
+    "round_tables": [
+     [
+      -1535.6,
+      2312.8
+     ],
+     [
+      -1539.6,
+      2315
+     ],
+     [
+      -1543.4,
+      2318.5
+     ],
+     [
+      -1564.3,
+      2334.3
+     ],
+     [
+      -1559.3,
+      2340.7
+     ]
+    ]
+   },
+   "what": "Sloping colour panels on the rail at the tip of each bay (one: The Petitcodiac River, A Natural Wonder, brown-red). Black twin binocular viewer on a post at the station bay. Round picnic tables with orange-red tops until 2023; new furniture after the rebuild not read. Brown gate sign of the beer garden on two posts.",
+   "source": "YouTube 9PJRm0lu3t8, bike film published July 2021; YouTube BKNNfEyW84s, bike film 23 Sept 2023; GeoNB air photo spring 2024 (7.5 cm)",
+   "date": "2021-2024",
+   "confidence": "high for places, medium after the rebuild"
+  },
+  {
+   "id": "icecream",
+   "name": "Ice-cream hut",
+   "pos": {
+    "centre": [
+     -1539.1,
+     2323.8
+    ],
+    "size": [
+     5,
+     4.5
+    ]
+   },
+   "what": "Cream-yellow box 2.9 m with a dark single-slope roof, big pink cone painted on it, white plastic chairs. Stands on the car park at the boardwalk edge.",
+   "source": "YouTube BKNNfEyW84s, bike film 23 Sept 2023; YouTube YFQMyQfnq4M, drone film 11 July 2026; GeoNB air photo spring 2024 (7.5 cm)",
+   "date": "2023-2026",
+   "confidence": "high"
+  },
+  {
+   "id": "beer-deck",
+   "name": "Beer garden deck",
+   "pos": {
+    "corners": [
+     [
+      -1597,
+      2342.5
+     ],
+     [
+      -1576.5,
+      2337
+     ],
+     [
+      -1562.7,
+      2347
+     ],
+     [
+      -1586.5,
+      2364
+     ]
+    ]
+   },
+   "what": "Planks, level with the boardwalk, renewed in spring 2024; about 20 picnic tables, blue, later grey-blue. Dark red kiosk 5 x 4 m at (-1592.7,2360.3). On the station's river wall (NW) a mural two storeys high: a big brown bear in patchwork, silver fish, teal and rust colours, pale trees. Use a plain own picture of the same colours.",
+   "source": "GeoNB air photo spring 2024 (7.5 cm); YouTube 9PJRm0lu3t8, bike film published July 2021; YouTube YFQMyQfnq4M, drone film 11 July 2026",
+   "date": "2021-2026",
+   "confidence": "high"
+  },
+  {
+   "id": "station-parking",
+   "name": "Station car park",
+   "pos": {
+    "outline": [
+     [
+      -1484,
+      2286.5
+     ],
+     [
+      -1470,
+      2303
+     ],
+     [
+      -1476,
+      2319
+     ],
+     [
+      -1537,
+      2362
+     ],
+     [
+      -1552,
+      2338
+     ],
+     [
+      -1543,
+      2326.5
+     ]
+    ],
+    "twin_lamps": [
+     [
+      -1489.6,
+      2306.9
+     ],
+     [
+      -1513.5,
+      2324.4
+     ],
+     [
+      -1535.1,
+      2340.7
+     ]
+    ]
+   },
+   "what": "Dark asphalt, white bays, about 75 cars, full on summer evenings.",
+   "source": "GeoNB air photo spring 2024 (7.5 cm); YouTube YFQMyQfnq4M, drone film 11 July 2026",
+   "date": "2024-2026",
+   "confidence": "high"
+  },
+  {
+   "id": "park-parking",
+   "name": "Park car park",
+   "pos": {
+    "outline": [
+     [
+      -1395.5,
+      2241
+     ],
+     [
+      -1383,
+      2250.5
+     ],
+     [
+      -1427,
+      2284
+     ],
+     [
+      -1434,
+      2277
+     ]
+    ]
+   },
+   "what": "Asphalt, one row of about 20 spaces along the concrete walk, two of them wheelchair, planted strip to the road.",
+   "source": "GeoNB air photo spring 2024 (7.5 cm)",
+   "date": "2024-2026",
+   "confidence": "high"
+  },
+  {
+   "id": "play-parking",
+   "name": "Gravel car park at the play park",
+   "pos": {
+    "outline": [
+     [
+      -686.6,
+      1833.3
+     ],
+     [
+      -666.3,
+      1820.4
+     ],
+     [
+      -657.1,
+      1827.8
+     ],
+     [
+      -685.7,
+      1845.3
+     ]
+    ],
+    "rail": [
+     [
+      -688,
+      1833.6
+     ],
+     [
+      -666.3,
+      1820.2
+     ]
+    ],
+    "w_rail": [
+     [
+      -689.9,
+      1834.7
+     ],
+     [
+      -687.1,
+      1840
+     ]
+    ]
+   },
+   "what": "Tan-brown gravel, low round timber rail 0.6 m on posts, 8-10 cars nose to the river.",
+   "source": "GeoNB air photo spring 2024 (7.5 cm); YouTube m6OOd0PMwo8, walk published 2025",
+   "date": "2024-2026",
+   "confidence": "high"
+  },
+  {
+   "id": "sign-corner",
+   "name": "Pine Glen corner",
+   "pos": {
+    "bed": [
+     [
+      -1256.9,
+      2167.5
+     ],
+     [
+      -1249.1,
+      2163
+     ],
+     [
+      -1250.2,
+      2160.5
+     ],
+     [
+      -1257.5,
+      2164
+     ]
+    ],
+    "bench": [
+     -1252.3,
+     2166.4
+    ],
+    "town_sign": [
+     -1251.5,
+     2171.5
+    ],
+    "cabinet": [
+     -1238.9,
+     2163.4
+    ]
+   },
+   "what": "Concrete forecourt, raised bed 9 x 4 m in a timber frame, bench, tall oval town sign in a flower bed (see riverview.json), pale electric cabinet.",
+   "source": "GeoNB air photo spring 2024 (7.5 cm); GeoNB air photo Aug-Sep 2025 (15 cm)",
+   "date": "2022-2025",
+   "confidence": "high"
+  },
+  {
+   "id": "benches",
+   "name": "Benches, tables, bins",
+   "pos": {
+    "benches": [
+     [
+      -1753,
+      2405.3
+     ],
+     [
+      -1896.9,
+      2453.8
+     ],
+     [
+      -1065.4,
+      2062.4
+     ],
+     [
+      -932.9,
+      1983.4
+     ],
+     [
+      -891.5,
+      1958.5
+     ],
+     [
+      -838.1,
+      1927.5
+     ],
+     [
+      -654,
+      1789.6
+     ],
+     [
+      -317.9,
+      1588.3
+     ],
+     [
+      -272.5,
+      1601.1
+     ],
+     [
+      392.9,
+      1271.8
+     ]
+    ],
+    "picnic_tables": [
+     [
+      -1911.4,
+      2458.7
+     ],
+     [
+      -628.1,
+      1791.9
+     ],
+     [
+      -641.9,
+      1804.5
+     ],
+     [
+      -500.4,
+      1708.7
+     ]
+    ],
+    "bins": [
+     [
+      -1718.9,
+      2395.6
+     ],
+     [
+      -1865.8,
+      2448.5
+     ],
+     [
+      -1941.8,
+      2442.5
+     ],
+     [
+      -892.6,
+      1959.5
+     ],
+     [
+      -643.2,
+      1778.3
+     ],
+     [
+      -494.4,
+      1697.7
+     ]
+    ]
+   },
+   "what": "Benches: brown slats with back on black steel, on pale slabs 2 x 1.5 m. Bins: round, upright brown slats, black dome lid, on a slab. Dark flower tubs 0.8 m with pink flowers and dark grass at the car park of the play park and at the bridge.",
+   "source": "GeoNB air photo spring 2024 (7.5 cm); YouTube 9PJRm0lu3t8, bike film published July 2021; YouTube BKNNfEyW84s, bike film 23 Sept 2023; YouTube m6OOd0PMwo8, walk published 2025",
+   "date": "2021-2025",
+   "confidence": "medium: which slab holds what is partly by eye"
+  },
+  {
+   "id": "rock-circles",
+   "name": "Rock circles below the ring",
+   "pos": {
+    "at": [
+     [
+      -339.3,
+      1581.7,
+      4
+     ],
+     [
+      -323.6,
+      1576.6,
+      2.5
+     ]
+    ]
+   },
+   "what": "Flat round fields of grey stones in the lawn (third number = radius).",
+   "source": "GeoNB air photo spring 2024 (7.5 cm); GeoNB air photo Aug-Sep 2025 (15 cm)",
+   "date": "2024",
+   "confidence": "high"
+  },
+  {
+   "id": "tunnel",
+   "name": "Tunnel, steps and ramp",
+   "pos": {
+    "portal": [
+     -340.8,
+     1624.5
+    ],
+    "steps": [
+     [
+      -349.5,
+      1612.5
+     ],
+     [
+      -352.5,
+      1626
+     ]
+    ]
+   },
+   "what": "Concrete tunnel under the ramp to Coverdale Road; long flight of steps with black rails beside it; the ring climbs 4.5 m from the meadow to the bridge walk.",
+   "source": "GeoNB air photo spring 2024 (7.5 cm); GeoNB LiDAR heights (1 m, flown about 2015-2018); map",
+   "date": "2024",
+   "confidence": "high"
+  },
+  {
+   "id": "under-bridge",
+   "name": "Below Gunningsville Bridge",
+   "pos": {
+    "at": [
+     -407,
+     1607
+    ]
+   },
+   "what": "Rust-red steel girders #8a4a3a 5 m overhead, dark underside, square concrete pier heads on a collar of dark sheet piles, slope faced with blocks of dark grey and tan stone.",
+   "source": "YouTube m6OOd0PMwo8, walk published 2025; YouTube YFQMyQfnq4M, drone film 11 July 2026",
+   "date": "2025",
+   "confidence": "high"
+  },
+  {
+   "id": "marsh-shelter",
+   "name": "Shelter at the marsh car park",
+   "pos": {
+    "centre": [
+     -10.6,
+     1468.3
+    ],
+    "size": [
+     5.5,
+     4.5
+    ]
+   },
+   "what": "Gabled roof, grey, 3.8 m high, open sides, spruce beside it; timber rail along the marsh edge from (-37,1479) to (-22,1473).",
+   "osm": 1295054154,
+   "source": "GeoNB air photo spring 2024 (7.5 cm); GeoNB LiDAR heights (1 m, flown about 2015-2018); riverview.json (brown log-like posts)",
+   "date": "2024-2025",
+   "confidence": "high"
+  },
+  {
+   "id": "gantries",
+   "name": "Sign gantries over the road",
+   "pos": {
+    "at": [
+     [
+      -757.5,
+      1884
+     ],
+     [
+      -466,
+      1716
+     ],
+     [
+      -196,
+      1576
+     ]
+    ]
+   },
+   "what": "White lattice at x -757 beside the covered bridge, black lattice at the bridge; belong to the coverdale survey, but they stand in every view.",
+   "source": "GeoNB air photo spring 2024 (7.5 cm); YouTube YFQMyQfnq4M, drone film 11 July 2026",
+   "date": "2024-2026",
+   "confidence": "high"
+  }
+ ],
+ "river": {
+  "name": "Petitcodiac River",
+  "water_col": {
+   "summer_air": "#b89a7e",
+   "sun": "#b5703f",
+   "dusk": "#a08a86"
+  },
+  "look": "opaque brown, never blue, calm streaks",
+  "levels_real_m": {
+   "datum": "CGVD2013",
+   "low_tide_W": "0.5-0.85",
+   "low_tide_E_of_covered_bridge": "-0.7",
+   "turf_edge": "6.8-7.4",
+   "trail": "7.7-10.6",
+   "trail_marsh_dyke": "7.4-7.8",
+   "marsh_E": "6.8-7.0"
+  },
+  "for_the_game": "Game water stands at y 2.6 and shows about two thirds tide: real water would then be near 5 m, 3-5 m under the trail. Keep the trail 3.4-5 m above the water and the marsh turf 1-1.5 m below the trail. The game's ground lies 1.5-3.5 m under the LiDAR along the trail and is flat at 6.0 from x -690 to 200; adding a hand-made strip (trail height minus 2.1 m) brings back the real rise and fall.",
+  "banks": {
+   "west_of_x_minus_1990": "4-6 m grass and weeds, dark stone 6 m wide, then a mud shelf 60-150 m wide at 0.8 m, cut by gullies",
+   "m1990_to_1760": "salt grass and reed 20-40 m, crumbling edge 1 m high, mud",
+   "m1760_to_1475": "broken stone 5-10 m with bushes, mud, line of pale rubble at the low-water edge",
+   "m1475_to_1240": "grass 5-7 m, then pale rubble straight to the water, 16-24 m in all",
+   "m1240_to_760": "boulders, dark broken stone 6-8 m, rubble and mud shelf 15 m",
+   "m760_to_690": "pale stone bulge below the pines, up to 45 m",
+   "m690_to_600": "eroded mud bay with drift stones",
+   "m600_to_430": "marsh tongue 25 m, bright green, steep mud edge; dark stone tongue at x -500..-470",
+   "E_of_bridge": "marsh 60-240 m, tidal creeks, quad tracks"
+  },
+  "gullies": [
+   [
+    -1981,
+    2452
+   ],
+   [
+    -1943,
+    2436
+   ],
+   [
+    -1808,
+    2412
+   ],
+   [
+    -1738,
+    2388
+   ],
+   [
+    -1331,
+    2180
+   ],
+   [
+    -748,
+    1863
+   ],
+   [
+    -509,
+    1688
+   ],
+   [
+    -255,
+    1552
+   ]
+  ],
+  "edge_lines": {
+   "west": [
+    {
+     "trail": [
+      -2104.1,
+      2533.5
+     ],
+     "trail_h": 10.62,
+     "turf_edge": [
+      -2176,
+      2513
+     ],
+     "low_water": [
+      -2316,
+      2472
+     ]
+    },
+    {
+     "trail": [
+      -2088.9,
+      2506
+     ],
+     "trail_h": 10.05,
+     "turf_edge": [
+      -2099,
+      2498
+     ],
+     "low_water": [
+      -2125,
+      2475
+     ]
+    },
+    {
+     "trail": [
+      -2066.4,
+      2483.1
+     ],
+     "trail_h": 9.05,
+     "turf_edge": [
+      -2072,
+      2476
+     ],
+     "low_water": [
+      -2082,
+      2465
+     ]
+    },
+    {
+     "trail": [
+      -2041.6,
+      2462.7
+     ],
+     "trail_h": 8.97,
+     "turf_edge": [
+      -2046,
+      2456
+     ],
+     "low_water": [
+      -2055,
+      2442
+     ]
+    },
+    {
+     "trail": [
+      -2011.9,
+      2450.6
+     ],
+     "trail_h": 9.1,
+     "turf_edge": [
+      -2013,
+      2440
+     ],
+     "low_water": [
+      -2016,
+      2423
+     ]
+    },
+    {
+     "trail": [
+      -1980.9,
+      2455.5
+     ],
+     "trail_h": 9.27,
+     "turf_edge": [
+      -1981,
+      2427
+     ],
+     "low_water": [
+      -1980,
+      2409
+     ]
+    },
+    {
+     "trail": [
+      -1951.2,
+      2444.8
+     ],
+     "trail_h": 8.16,
+     "turf_edge": [
+      -1959,
+      2423
+     ],
+     "low_water": [
+      -1967,
+      2405
+     ]
+    },
+    {
+     "trail": [
+      -1920,
+      2437.3
+     ],
+     "trail_h": 8.87,
+     "turf_edge": [
+      -1923,
+      2411
+     ],
+     "low_water": [
+      -1924,
+      2396
+     ]
+    },
+    {
+     "trail": [
+      -1888.6,
+      2442
+     ],
+     "trail_h": 9.16,
+     "turf_edge": [
+      -1876,
+      2403
+     ],
+     "low_water": [
+      -1870,
+      2386
+     ]
+    },
+    {
+     "trail": [
+      -1857.6,
+      2443.9
+     ],
+     "trail_h": 9.1,
+     "turf_edge": [
+      -1860,
+      2402
+     ],
+     "low_water": [
+      -1861,
+      2384
+     ]
+    },
+    {
+     "trail": [
+      -1826.4,
+      2435.9
+     ],
+     "trail_h": 9.09,
+     "turf_edge": [
+      -1841,
+      2399
+     ],
+     "low_water": [
+      -1847,
+      2383
+     ]
+    },
+    {
+     "trail": [
+      -1796.3,
+      2425
+     ],
+     "trail_h": 9.13,
+     "turf_edge": [
+      -1803,
+      2406
+     ],
+     "low_water": [
+      -1812,
+      2381
+     ]
+    },
+    {
+     "trail": [
+      -1766.1,
+      2414.3
+     ],
+     "trail_h": 10.19,
+     "turf_edge": [
+      -1775,
+      2389
+     ],
+     "low_water": [
+      -1780,
+      2374
+     ]
+    },
+    {
+     "trail": [
+      -1735.9,
+      2403.8
+     ],
+     "trail_h": 10.33,
+     "turf_edge": [
+      -1741,
+      2388
+     ],
+     "low_water": [
+      -1746,
+      2373
+     ]
+    },
+    {
+     "trail": [
+      -1705.3,
+      2394.3
+     ],
+     "trail_h": 9.62,
+     "turf_edge": [
+      -1712,
+      2375
+     ],
+     "low_water": [
+      -1717,
+      2359
+     ]
+    },
+    {
+     "trail": [
+      -1675.9,
+      2382
+     ],
+     "trail_h": 8.91,
+     "turf_edge": [
+      -1683,
+      2368
+     ],
+     "low_water": [
+      -1691,
+      2352
+     ]
+    },
+    {
+     "trail": [
+      -1647.6,
+      2367
+     ],
+     "trail_h": 8.98,
+     "turf_edge": [
+      -1654,
+      2355
+     ],
+     "low_water": [
+      -1661,
+      2342
+     ]
+    },
+    {
+     "trail": [
+      -1619.2,
+      2352.1
+     ],
+     "trail_h": 9.22,
+     "turf_edge": [
+      -1625,
+      2341
+     ],
+     "low_water": [
+      -1631,
+      2330
+     ]
+    },
+    {
+     "trail": [
+      -1590.3,
+      2338.4
+     ],
+     "trail_h": 9.73,
+     "turf_edge": [
+      -1594,
+      2327
+     ],
+     "low_water": [
+      -1598,
+      2316
+     ]
+    }
+   ],
+   "middle": [
+    {
+     "trail": [
+      -1475.2,
+      2280.1
+     ],
+     "trail_h": 8.91,
+     "turf_edge": [
+      -1479,
+      2272
+     ],
+     "low_water": [
+      -1484,
+      2261
+     ]
+    },
+    {
+     "trail": [
+      -1446.6,
+      2265.7
+     ],
+     "trail_h": 8.07,
+     "turf_edge": [
+      -1451,
+      2257
+     ],
+     "low_water": [
+      -1456,
+      2246
+     ]
+    },
+    {
+     "trail": [
+      -1417.8,
+      2251.9
+     ],
+     "trail_h": 8.18,
+     "turf_edge": [
+      -1426,
+      2242
+     ],
+     "low_water": [
+      -1432,
+      2233
+     ]
+    },
+    {
+     "trail": [
+      -1396.2,
+      2229.1
+     ],
+     "trail_h": 7.67,
+     "turf_edge": [
+      -1400,
+      2223
+     ],
+     "low_water": [
+      -1406,
+      2214
+     ]
+    },
+    {
+     "trail": [
+      -1370.1,
+      2211.2
+     ],
+     "trail_h": 7.71,
+     "turf_edge": [
+      -1373,
+      2207
+     ],
+     "low_water": [
+      -1378,
+      2198
+     ]
+    },
+    {
+     "trail": [
+      -1340.3,
+      2199.6
+     ],
+     "trail_h": 7.96,
+     "turf_edge": [
+      -1343,
+      2192
+     ],
+     "low_water": [
+      -1347,
+      2181
+     ]
+    },
+    {
+     "trail": [
+      -1311.6,
+      2185.6
+     ],
+     "trail_h": 8.09,
+     "turf_edge": [
+      -1315,
+      2180
+     ],
+     "low_water": [
+      -1323,
+      2168
+     ]
+    },
+    {
+     "trail": [
+      -1283.4,
+      2170.2
+     ],
+     "trail_h": 8.25,
+     "turf_edge": [
+      -1285,
+      2167
+     ],
+     "low_water": [
+      -1292,
+      2151
+     ]
+    },
+    {
+     "trail": [
+      -1253,
+      2159.9
+     ],
+     "trail_h": 8.51,
+     "turf_edge": [
+      -1255,
+      2156
+     ],
+     "low_water": [
+      -1262,
+      2140
+     ]
+    },
+    {
+     "trail": [
+      -1224.7,
+      2145.2
+     ],
+     "trail_h": 8.83,
+     "turf_edge": [
+      -1228,
+      2139
+     ],
+     "low_water": [
+      -1235,
+      2124
+     ]
+    },
+    {
+     "trail": [
+      -1196.1,
+      2130.9
+     ],
+     "trail_h": 8.99,
+     "turf_edge": [
+      -1199,
+      2125
+     ],
+     "low_water": [
+      -1206,
+      2108
+     ]
+    },
+    {
+     "trail": [
+      -1167.5,
+      2116.5
+     ],
+     "trail_h": 9.3,
+     "turf_edge": [
+      -1171,
+      2109
+     ],
+     "low_water": [
+      -1179,
+      2095
+     ]
+    },
+    {
+     "trail": [
+      -1139.8,
+      2100.4
+     ],
+     "trail_h": 9.67,
+     "turf_edge": [
+      -1144,
+      2093
+     ],
+     "low_water": [
+      -1151,
+      2080
+     ]
+    },
+    {
+     "trail": [
+      -1111.8,
+      2084.9
+     ],
+     "trail_h": 9.91,
+     "turf_edge": [
+      -1116,
+      2078
+     ],
+     "low_water": [
+      -1123,
+      2064
+     ]
+    },
+    {
+     "trail": [
+      -1083.7,
+      2069.5
+     ],
+     "trail_h": 10.03,
+     "turf_edge": [
+      -1089,
+      2061
+     ],
+     "low_water": [
+      -1096,
+      2048
+     ]
+    },
+    {
+     "trail": [
+      -1055.7,
+      2055.3
+     ],
+     "trail_h": 9.71,
+     "turf_edge": [
+      -1057,
+      2046
+     ],
+     "low_water": [
+      -1060,
+      2032
+     ]
+    },
+    {
+     "trail": [
+      -1027,
+      2045.2
+     ],
+     "trail_h": 10.13,
+     "turf_edge": [
+      -1033,
+      2035
+     ],
+     "low_water": [
+      -1040,
+      2023
+     ]
+    },
+    {
+     "trail": [
+      -998.8,
+      2030.2
+     ],
+     "trail_h": 9.52,
+     "turf_edge": [
+      -1004,
+      2021
+     ],
+     "low_water": [
+      -1012,
+      2007
+     ]
+    },
+    {
+     "trail": [
+      -973.2,
+      2011.2
+     ],
+     "trail_h": 8.84,
+     "turf_edge": [
+      -978,
+      2006
+     ],
+     "low_water": [
+      -988,
+      1993
+     ]
+    },
+    {
+     "trail": [
+      -946.4,
+      1993.7
+     ],
+     "trail_h": 8.99,
+     "turf_edge": [
+      -950,
+      1987
+     ],
+     "low_water": [
+      -957,
+      1974
+     ]
+    },
+    {
+     "trail": [
+      -918.6,
+      1978
+     ],
+     "trail_h": 8.9,
+     "turf_edge": [
+      -923,
+      1970
+     ],
+     "low_water": [
+      -932,
+      1957
+     ]
+    },
+    {
+     "trail": [
+      -891.3,
+      1961.4
+     ],
+     "trail_h": 9.13,
+     "turf_edge": [
+      -896,
+      1953
+     ],
+     "low_water": [
+      -905,
+      1938
+     ]
+    },
+    {
+     "trail": [
+      -863.4,
+      1945.6
+     ],
+     "trail_h": 8.42,
+     "turf_edge": [
+      -868,
+      1937
+     ],
+     "low_water": [
+      -877,
+      1922
+     ]
+    },
+    {
+     "trail": [
+      -836.5,
+      1928.5
+     ],
+     "trail_h": 8.5,
+     "turf_edge": [
+      -843,
+      1919
+     ],
+     "low_water": [
+      -851,
+      1907
+     ]
+    },
+    {
+     "trail": [
+      -810.3,
+      1910.1
+     ],
+     "trail_h": 8.51,
+     "turf_edge": [
+      -815,
+      1902
+     ],
+     "low_water": [
+      -823,
+      1890
+     ]
+    },
+    {
+     "trail": [
+      -783.6,
+      1893.2
+     ],
+     "trail_h": 8.41,
+     "turf_edge": [
+      -790,
+      1886
+     ],
+     "low_water": [
+      -801,
+      1874
+     ]
+    }
+   ],
+   "east": [
+    {
+     "trail": [
+      -759.2,
+      1877.3
+     ],
+     "trail_h": 8.75,
+     "turf_edge": [
+      -763,
+      1866
+     ],
+     "low_water": [
+      -768,
+      1850
+     ]
+    },
+    {
+     "trail": [
+      -731.6,
+      1862.9
+     ],
+     "trail_h": 8.91,
+     "turf_edge": [
+      -745,
+      1850
+     ],
+     "low_water": [
+      -755,
+      1841
+     ]
+    },
+    {
+     "trail": [
+      -706.7,
+      1843.1
+     ],
+     "trail_h": 9.15,
+     "turf_edge": [
+      -717,
+      1826
+     ],
+     "low_water": [
+      -726,
+      1810
+     ]
+    },
+    {
+     "trail": [
+      -679,
+      1827
+     ],
+     "trail_h": 9.64,
+     "turf_edge": [
+      -693,
+      1802
+     ],
+     "low_water": [
+      -701,
+      1788
+     ]
+    },
+    {
+     "trail": [
+      -654.7,
+      1807.1
+     ],
+     "trail_h": 9.2,
+     "turf_edge": [
+      -680,
+      1791
+     ],
+     "low_water": [
+      -693,
+      1782
+     ]
+    },
+    {
+     "trail": [
+      -639,
+      1779.2
+     ],
+     "trail_h": 8.78,
+     "turf_edge": [
+      -649,
+      1770
+     ],
+     "low_water": [
+      -657,
+      1762
+     ]
+    },
+    {
+     "trail": [
+      -611.7,
+      1762.6
+     ],
+     "trail_h": 8.43,
+     "turf_edge": [
+      -616,
+      1748
+     ],
+     "low_water": [
+      -620,
+      1737
+     ]
+    },
+    {
+     "trail": [
+      -580.5,
+      1755.2
+     ],
+     "trail_h": 8.34,
+     "turf_edge": [
+      -587,
+      1733
+     ],
+     "low_water": [
+      -592,
+      1718
+     ]
+    },
+    {
+     "trail": [
+      -552.9,
+      1740.6
+     ],
+     "trail_h": 8.03,
+     "turf_edge": [
+      -574,
+      1717
+     ],
+     "low_water": [
+      -581,
+      1709
+     ]
+    },
+    {
+     "trail": [
+      -530.1,
+      1718.7
+     ],
+     "trail_h": 7.98,
+     "turf_edge": [
+      -547,
+      1695
+     ],
+     "low_water": [
+      -553,
+      1687
+     ]
+    },
+    {
+     "trail": [
+      -503.2,
+      1701.4
+     ],
+     "trail_h": 8.1,
+     "turf_edge": [
+      -519,
+      1677
+     ],
+     "low_water": [
+      -527,
+      1667
+     ]
+    },
+    {
+     "trail": [
+      -478.5,
+      1681.2
+     ],
+     "trail_h": 8.16,
+     "turf_edge": [
+      -498,
+      1658
+     ],
+     "low_water": [
+      -505,
+      1650
+     ]
+    },
+    {
+     "trail": [
+      -454.3,
+      1660.3
+     ],
+     "trail_h": 8.34,
+     "turf_edge": [
+      -474,
+      1638
+     ],
+     "low_water": [
+      -483,
+      1628
+     ]
+    },
+    {
+     "trail": [
+      -435.3,
+      1635.5
+     ],
+     "trail_h": 8.13,
+     "turf_edge": [
+      -461,
+      1623
+     ],
+     "low_water": [
+      -471,
+      1618
+     ]
+    },
+    {
+     "trail": [
+      -414.8,
+      1611.7
+     ],
+     "trail_h": 8.19,
+     "turf_edge": [
+      -426,
+      1593
+     ],
+     "low_water": [
+      -432,
+      1584
+     ]
+    },
+    {
+     "trail": [
+      -387.7,
+      1594.9
+     ],
+     "trail_h": 8.01,
+     "turf_edge": [
+      -402,
+      1574
+     ],
+     "low_water": [
+      -407,
+      1567
+     ]
+    },
+    {
+     "trail": [
+      -361.3,
+      1576.7
+     ],
+     "trail_h": 7.75,
+     "turf_edge": [
+      -374,
+      1553
+     ],
+     "low_water": [
+      -380,
+      1543
+     ]
+    },
+    {
+     "trail": [
+      -330.6,
+      1567.5
+     ],
+     "trail_h": 8.14,
+     "turf_edge": [
+      -334,
+      1518
+     ],
+     "low_water": [
+      -335,
+      1504
+     ]
+    },
+    {
+     "trail": [
+      -298.6,
+      1569.8
+     ],
+     "trail_h": 8.78,
+     "turf_edge": [
+      -287,
+      1486
+     ],
+     "low_water": [
+      -284,
+      1465
+     ]
+    },
+    {
+     "trail": [
+      -266.9,
+      1574.2
+     ],
+     "trail_h": 9.72,
+     "turf_edge": [
+      -248,
+      1454
+     ],
+     "low_water": [
+      -244,
+      1432
+     ]
+    },
+    {
+     "trail": [
+      -235.4,
+      1575.8
+     ],
+     "trail_h": 10.3,
+     "turf_edge": [
+      -248,
+      1453
+     ],
+     "low_water": [
+      -250,
+      1437
+     ]
+    },
+    {
+     "trail": [
+      -205.2,
+      1567.6
+     ],
+     "trail_h": 9.67,
+     "turf_edge": [
+      -266,
+      1465
+     ],
+     "low_water": [
+      -272,
+      1455
+     ]
+    },
+    {
+     "trail": [
+      -181,
+      1547.3
+     ],
+     "trail_h": 8.67,
+     "turf_edge": [
+      -261,
+      1459
+     ],
+     "low_water": [
+      -268,
+      1451
+     ]
+    },
+    {
+     "trail": [
+      -152.3,
+      1534
+     ],
+     "trail_h": 8.7,
+     "turf_edge": [
+      -181,
+      1391
+     ],
+     "low_water": [
+      -184,
+      1378
+     ]
+    },
+    {
+     "trail": [
+      -121.1,
+      1527.1
+     ],
+     "trail_h": 9.36,
+     "turf_edge": [
+      -161,
+      1372
+     ],
+     "low_water": [
+      -164,
+      1359
+     ]
+    },
+    {
+     "trail": [
+      -91.4,
+      1516.1
+     ],
+     "trail_h": 10.06,
+     "turf_edge": [
+      -158,
+      1370
+     ],
+     "low_water": [
+      -163,
+      1359
+     ]
+    },
+    {
+     "trail": [
+      -62.7,
+      1501.9
+     ],
+     "trail_h": 10.01,
+     "turf_edge": [
+      -138,
+      1352
+     ],
+     "low_water": [
+      -143,
+      1342
+     ]
+    }
+   ]
+  },
+  "edge_lines_note": "per trail point: outer edge of the turf or stone shoulder (ground above 6.3 m) and the line of the lowest water"
+ },
+ "levels": {
+  "trail": [
+   [
+    -2104,
+    2534,
+    10.62
+   ],
+   [
+    -2089,
+    2506,
+    10.05
+   ],
+   [
+    -2066,
+    2483,
+    9.05
+   ],
+   [
+    -2042,
+    2463,
+    8.97
+   ],
+   [
+    -2012,
+    2451,
+    9.1
+   ],
+   [
+    -1981,
+    2456,
+    9.27
+   ],
+   [
+    -1951,
+    2445,
+    8.16
+   ],
+   [
+    -1920,
+    2437,
+    8.87
+   ],
+   [
+    -1889,
+    2442,
+    9.16
+   ],
+   [
+    -1858,
+    2444,
+    9.1
+   ],
+   [
+    -1826,
+    2436,
+    9.09
+   ],
+   [
+    -1796,
+    2425,
+    9.13
+   ],
+   [
+    -1766,
+    2414,
+    10.19
+   ],
+   [
+    -1736,
+    2404,
+    10.33
+   ],
+   [
+    -1705,
+    2394,
+    9.62
+   ],
+   [
+    -1676,
+    2382,
+    8.91
+   ],
+   [
+    -1648,
+    2367,
+    8.98
+   ],
+   [
+    -1619,
+    2352,
+    9.22
+   ],
+   [
+    -1475,
+    2280,
+    8.91
+   ],
+   [
+    -1447,
+    2266,
+    8.07
+   ],
+   [
+    -1418,
+    2252,
+    8.18
+   ],
+   [
+    -1396,
+    2229,
+    7.67
+   ],
+   [
+    -1370,
+    2211,
+    7.71
+   ],
+   [
+    -1340,
+    2200,
+    7.96
+   ],
+   [
+    -1312,
+    2186,
+    8.09
+   ],
+   [
+    -1283,
+    2170,
+    8.25
+   ],
+   [
+    -1253,
+    2160,
+    8.51
+   ],
+   [
+    -1225,
+    2145,
+    8.83
+   ],
+   [
+    -1196,
+    2131,
+    8.99
+   ],
+   [
+    -1168,
+    2116,
+    9.3
+   ],
+   [
+    -1140,
+    2100,
+    9.67
+   ],
+   [
+    -1112,
+    2085,
+    9.91
+   ],
+   [
+    -1084,
+    2070,
+    10.03
+   ],
+   [
+    -1056,
+    2055,
+    9.71
+   ],
+   [
+    -1027,
+    2045,
+    10.13
+   ],
+   [
+    -999,
+    2030,
+    9.52
+   ],
+   [
+    -973,
+    2011,
+    8.84
+   ],
+   [
+    -946,
+    1994,
+    8.99
+   ],
+   [
+    -919,
+    1978,
+    8.9
+   ],
+   [
+    -891,
+    1961,
+    9.13
+   ],
+   [
+    -863,
+    1946,
+    8.42
+   ],
+   [
+    -836,
+    1928,
+    8.5
+   ],
+   [
+    -810,
+    1910,
+    8.51
+   ],
+   [
+    -784,
+    1893,
+    8.41
+   ],
+   [
+    -759,
+    1877,
+    8.75
+   ],
+   [
+    -732,
+    1863,
+    8.91
+   ],
+   [
+    -707,
+    1843,
+    9.15
+   ],
+   [
+    -679,
+    1827,
+    9.64
+   ],
+   [
+    -655,
+    1807,
+    9.2
+   ],
+   [
+    -639,
+    1779,
+    8.78
+   ],
+   [
+    -612,
+    1763,
+    8.43
+   ],
+   [
+    -580,
+    1755,
+    8.34
+   ],
+   [
+    -553,
+    1741,
+    8.03
+   ],
+   [
+    -530,
+    1719,
+    7.98
+   ],
+   [
+    -503,
+    1701,
+    8.1
+   ],
+   [
+    -478,
+    1681,
+    8.16
+   ],
+   [
+    -454,
+    1660,
+    8.34
+   ],
+   [
+    -435,
+    1636,
+    8.13
+   ],
+   [
+    -415,
+    1612,
+    8.19
+   ],
+   [
+    -388,
+    1595,
+    8.01
+   ],
+   [
+    -361,
+    1577,
+    7.75
+   ],
+   [
+    -331,
+    1568,
+    8.14
+   ],
+   [
+    -299,
+    1570,
+    8.78
+   ],
+   [
+    -267,
+    1574,
+    9.72
+   ],
+   [
+    -235,
+    1576,
+    10.3
+   ],
+   [
+    -205,
+    1568,
+    9.67
+   ],
+   [
+    -181,
+    1547,
+    8.67
+   ],
+   [
+    -152,
+    1534,
+    8.7
+   ],
+   [
+    -121,
+    1527,
+    9.36
+   ],
+   [
+    -91,
+    1516,
+    10.06
+   ],
+   [
+    -63,
+    1502,
+    10.01
+   ],
+   [
+    48,
+    1446,
+    9.09
+   ],
+   [
+    115,
+    1405,
+    7.7
+   ],
+   [
+    183,
+    1362,
+    7.45
+   ],
+   [
+    255,
+    1327,
+    7.44
+   ],
+   [
+    328,
+    1296,
+    7.51
+   ],
+   [
+    402,
+    1266,
+    7.59
+   ],
+   [
+    475,
+    1232,
+    7.63
+   ],
+   [
+    548,
+    1198,
+    7.75
+   ],
+   [
+    620,
+    1165,
+    7.77
+   ]
+  ],
+  "trail_format": "[x, z, real height m]",
+  "west_hill": {
+   "x0": -2130,
+   "step": 10,
+   "rows": [
+    [
+     2430,
+     [
+      0.8,
+      0.8,
+      0.8,
+      0.8,
+      0.8,
+      0.8,
+      0.8,
+      0.8,
+      0.8,
+      0.8,
+      1.5,
+      2.1,
+      3.6,
+      4.9,
+      6,
+      6.2,
+      7.1,
+      7,
+      6.7,
+      7.5,
+      7.7,
+      7.4,
+      7.2,
+      7.1,
+      7.4,
+      7.5,
+      7.3,
+      7.2,
+      7.2
+     ]
+    ],
+    [
+     2440,
+     [
+      0.8,
+      0.8,
+      0.8,
+      0.8,
+      0.8,
+      0.8,
+      0.8,
+      0.8,
+      1.2,
+      2.3,
+      3.3,
+      5.8,
+      6.9,
+      7.1,
+      7.1,
+      5.9,
+      7.8,
+      8.1,
+      7.7,
+      8.2,
+      8.7,
+      8.9,
+      9,
+      9.1,
+      9.2,
+      7.5,
+      7.8,
+      8.1,
+      8.2
+     ]
+    ],
+    [
+     2450,
+     [
+      0.8,
+      0.8,
+      0.8,
+      0.9,
+      0.8,
+      0.8,
+      0.8,
+      1.8,
+      2.7,
+      5.7,
+      7.4,
+      8.9,
+      9.1,
+      9.2,
+      9.3,
+      6.8,
+      8.8,
+      8.4,
+      7.8,
+      7.8,
+      8.9,
+      9.4,
+      9.6,
+      9.9,
+      9.6,
+      9,
+      9.4,
+      9.6,
+      9.7
+     ]
+    ],
+    [
+     2460,
+     [
+      0.8,
+      0.8,
+      0.8,
+      0.9,
+      0.8,
+      0.8,
+      1.9,
+      3.5,
+      6.9,
+      8.7,
+      9.1,
+      10.6,
+      11.7,
+      11.8,
+      10.8,
+      9.3,
+      8.2,
+      7.9,
+      8,
+      8.4,
+      9.2,
+      9.8,
+      10.4,
+      10.2,
+      10.3,
+      10.6,
+      10.6,
+      12.1,
+      12.8
+     ]
+    ],
+    [
+     2470,
+     [
+      0.8,
+      0.8,
+      4.6,
+      4.6,
+      0.8,
+      1.9,
+      4.3,
+      7.2,
+      9,
+      10.5,
+      12.5,
+      12.8,
+      12.4,
+      12.2,
+      12.5,
+      8.5,
+      8.3,
+      9.9,
+      10,
+      8.7,
+      9.8,
+      10.1,
+      10.1,
+      10.3,
+      12.3,
+      12.5,
+      12.6,
+      12.7,
+      12.9
+     ]
+    ],
+    [
+     2480,
+     [
+      1.1,
+      4.6,
+      4.6,
+      4.6,
+      4.6,
+      5.2,
+      7.4,
+      9.1,
+      11.7,
+      13.1,
+      13.4,
+      13.1,
+      12.8,
+      13,
+      12.8,
+      9.5,
+      9.4,
+      12.3,
+      12.5,
+      10,
+      10.3,
+      11.9,
+      12.1,
+      12.3,
+      12.5,
+      12.6,
+      12.6,
+      12.6,
+      12.8
+     ]
+    ],
+    [
+     2490,
+     [
+      4.6,
+      4.6,
+      4.6,
+      4.6,
+      6.5,
+      8.3,
+      9.5,
+      12.3,
+      12.9,
+      13.3,
+      13.8,
+      13.9,
+      13.7,
+      13.7,
+      12.9,
+      11.2,
+      9.7,
+      11.6,
+      10.9,
+      10.2,
+      12,
+      12.1,
+      12.3,
+      12.5,
+      12.6,
+      12.6,
+      12.6,
+      12.6,
+      12.8
+     ]
+    ],
+    [
+     2500,
+     [
+      4.5,
+      4.6,
+      4.6,
+      7,
+      9.4,
+      9.9,
+      12,
+      12.6,
+      13.1,
+      13.3,
+      13.4,
+      13.7,
+      13.8,
+      13.3,
+      12.9,
+      12.2,
+      11.1,
+      12.7,
+      13.6,
+      11.8,
+      12.2,
+      12.3,
+      12.6,
+      12.6,
+      12.6,
+      12.4,
+      12.4,
+      12.5,
+      12.7
+     ]
+    ],
+    [
+     2510,
+     [
+      4.6,
+      4.8,
+      8.1,
+      10,
+      10.2,
+      11.4,
+      12.1,
+      12.6,
+      13.1,
+      13.3,
+      13.5,
+      13.4,
+      13.3,
+      13.2,
+      12.9,
+      12.5,
+      9.4,
+      11.8,
+      15,
+      13.1,
+      11.6,
+      12.5,
+      12.6,
+      12.6,
+      12.4,
+      12.2,
+      12.3,
+      12.5,
+      12.7
+     ]
+    ],
+    [
+     2520,
+     [
+      8,
+      8.7,
+      10.3,
+      10.4,
+      10.9,
+      11.6,
+      12,
+      12.5,
+      13,
+      13.2,
+      13.3,
+      13.2,
+      13.3,
+      13.2,
+      12.9,
+      12.8,
+      11,
+      10.8,
+      14.9,
+      14,
+      10.3,
+      12.5,
+      12.6,
+      12.5,
+      12.4,
+      12.3,
+      12.4,
+      12.5,
+      12.6
+     ]
+    ],
+    [
+     2530,
+     [
+      9,
+      10.3,
+      10.5,
+      10.6,
+      11.1,
+      11.5,
+      12,
+      12.3,
+      12.9,
+      13.1,
+      13.2,
+      13.2,
+      13.3,
+      13.3,
+      13.2,
+      13,
+      12.4,
+      10.6,
+      14.5,
+      15,
+      11.1,
+      12.5,
+      12.6,
+      12.5,
+      12.4,
+      12.4,
+      12.4,
+      12.5,
+      12.6
+     ]
+    ],
+    [
+     2540,
+     [
+      10,
+      10.3,
+      10.6,
+      10.8,
+      11.1,
+      11.5,
+      12.1,
+      12.3,
+      12.7,
+      12.9,
+      13.1,
+      13.3,
+      13.2,
+      13.3,
+      13.3,
+      13.2,
+      13,
+      10.4,
+      13.8,
+      14.9,
+      12.2,
+      12.4,
+      12.7,
+      12.7,
+      12.6,
+      12.4,
+      12.4,
+      12.4,
+      12.4
+     ]
+    ],
+    [
+     2550,
+     [
+      10.4,
+      10.4,
+      10.6,
+      10.9,
+      11.3,
+      11.6,
+      11.9,
+      12.1,
+      12.4,
+      12.6,
+      12.8,
+      13,
+      13.3,
+      13.3,
+      13.3,
+      13.4,
+      13.4,
+      12.8,
+      11.7,
+      14.1,
+      13.7,
+      12.2,
+      12.9,
+      12.8,
+      12.6,
+      12.4,
+      12.2,
+      12.2,
+      12.3
+     ]
+    ],
+    [
+     2560,
+     [
+      11.2,
+      10.9,
+      10.6,
+      10.7,
+      11.1,
+      11.7,
+      11.9,
+      12.2,
+      12.5,
+      12.7,
+      12.7,
+      12.9,
+      13.1,
+      13.4,
+      13.7,
+      13.6,
+      13.7,
+      13.7,
+      12,
+      13.3,
+      14.7,
+      11.9,
+      12.9,
+      12.9,
+      12.7,
+      12.4,
+      12.3,
+      12.3,
+      12.4
+     ]
+    ],
+    [
+     2570,
+     [
+      11,
+      11.4,
+      11.4,
+      11.3,
+      11.1,
+      11,
+      11.2,
+      11.6,
+      12,
+      12.5,
+      12.6,
+      12.9,
+      13.1,
+      13.3,
+      13.5,
+      13.8,
+      13.9,
+      14,
+      14,
+      11.1,
+      14.1,
+      12,
+      13.2,
+      13.1,
+      12.8,
+      12.7,
+      12.6,
+      12.6,
+      12.6
+     ]
+    ],
+    [
+     2580,
+     [
+      10.7,
+      10.8,
+      11,
+      11.7,
+      11.7,
+      11.7,
+      11.7,
+      11.6,
+      11.4,
+      11.6,
+      11.9,
+      12.4,
+      12.9,
+      13.4,
+      13.5,
+      13.9,
+      14.1,
+      14.2,
+      14.3,
+      14.3,
+      11.5,
+      13.5,
+      13.2,
+      13.1,
+      13.1,
+      12.9,
+      12.9,
+      12.9,
+      12.9
+     ]
+    ],
+    [
+     2590,
+     [
+      11,
+      10.7,
+      10.9,
+      11.1,
+      11.2,
+      11.4,
+      11.7,
+      12.1,
+      12.4,
+      12.7,
+      12.9,
+      12.9,
+      12.6,
+      12.5,
+      12.9,
+      13.5,
+      14,
+      14.3,
+      14.4,
+      14.5,
+      14.3,
+      11.9,
+      13.7,
+      13.3,
+      13.3,
+      13.2,
+      13.2,
+      13.2,
+      13.3
+     ]
+    ],
+    [
+     2600,
+     [
+      11.4,
+      10.8,
+      10.9,
+      11.2,
+      11.4,
+      11.4,
+      11.4,
+      11.4,
+      11.8,
+      12.3,
+      12.9,
+      13.4,
+      13.8,
+      14.1,
+      14.3,
+      14.2,
+      13.9,
+      13.9,
+      14.3,
+      14.6,
+      14.6,
+      14.8,
+      14.5,
+      13.8,
+      13.6,
+      13.7,
+      13.9,
+      13.6,
+      13.6
+     ]
+    ],
+    [
+     2610,
+     [
+      11.7,
+      11.5,
+      11.2,
+      11.5,
+      11.6,
+      11.7,
+      11.7,
+      11.7,
+      11.8,
+      11.9,
+      12.3,
+      12.8,
+      13.2,
+      13.7,
+      14.4,
+      14.9,
+      15.2,
+      15.3,
+      15.3,
+      15.1,
+      15,
+      15,
+      14.9,
+      14.6,
+      14.3,
+      14.1,
+      14,
+      13.8,
+      13.7
+     ]
+    ],
+    [
+     2620,
+     [
+      11.7,
+      11.8,
+      11.6,
+      11.6,
+      12.1,
+      12.2,
+      12.3,
+      12.4,
+      12.4,
+      12.5,
+      12.6,
+      12.7,
+      12.9,
+      13.3,
+      14.2,
+      15.1,
+      15.8,
+      16,
+      16,
+      15.8,
+      15.5,
+      15.2,
+      14.9,
+      14.7,
+      14.4,
+      14.1,
+      14.1,
+      13.9,
+      14.3
+     ]
+    ]
+   ],
+   "format": "[z,[heights from x0 eastward every 10 m]]"
+  },
+  "source": "GeoNB LiDAR heights (1 m, flown about 2015-2018)"
+ },
+ "planting": {
+  "trees": [
+   [
+    -2114,
+    2516,
+    8.6,
+    4.4,
+    "D"
+   ],
+   [
+    -2094,
+    2550,
+    7.3,
+    3.3,
+    "D"
+   ],
+   [
+    -2085,
+    2558,
+    8.2,
+    3.9,
+    "D"
+   ],
+   [
+    -2075,
+    2555,
+    6.7,
+    3.1,
+    "D"
+   ],
+   [
+    -2074,
+    2514,
+    3.7,
+    2.4,
+    "E"
+   ],
+   [
+    -2067,
+    2511,
+    3.3,
+    2.4,
+    "E"
+   ],
+   [
+    -2065,
+    2564,
+    9,
+    4.3,
+    "D"
+   ],
+   [
+    -2055,
+    2509,
+    2.6,
+    2.2,
+    "E"
+   ],
+   [
+    -2054,
+    2560,
+    5,
+    2.3,
+    "D"
+   ],
+   [
+    -2052,
+    2535,
+    3.7,
+    2.3,
+    "D"
+   ],
+   [
+    -2051,
+    2522,
+    2.9,
+    2.1,
+    "E"
+   ],
+   [
+    -2051,
+    2542,
+    3.9,
+    2.3,
+    "D"
+   ],
+   [
+    -2047,
+    2529,
+    4.2,
+    2.8,
+    "D"
+   ],
+   [
+    -2047,
+    2568,
+    10.5,
+    4.6,
+    "D"
+   ],
+   [
+    -2046,
+    2542,
+    5,
+    2.3,
+    "D"
+   ],
+   [
+    -2037,
+    2505,
+    2.3,
+    1.8,
+    "E"
+   ],
+   [
+    -2032,
+    2523,
+    5.1,
+    4.3,
+    "E"
+   ],
+   [
+    -2029,
+    2573,
+    8.1,
+    3.9,
+    "D"
+   ],
+   [
+    -2028,
+    2523,
+    5.2,
+    4.7,
+    "E"
+   ],
+   [
+    -2012,
+    2577,
+    8.4,
+    3.9,
+    "D"
+   ],
+   [
+    -2001,
+    2574,
+    7.1,
+    3.3,
+    "D"
+   ],
+   [
+    -1993,
+    2582,
+    9.6,
+    3.7,
+    "D"
+   ],
+   [
+    -1990,
+    2445,
+    4.2,
+    2.9,
+    "D"
+   ],
+   [
+    -1974,
+    2588,
+    7.2,
+    3,
+    "D"
+   ],
+   [
+    -1971,
+    2451,
+    2.6,
+    4,
+    "D"
+   ],
+   [
+    -1971,
+    2537,
+    6.4,
+    3.9,
+    "E"
+   ],
+   [
+    -1962,
+    2585,
+    6.1,
+    2.6,
+    "D"
+   ],
+   [
+    -1954,
+    2593,
+    8.6,
+    3.6,
+    "D"
+   ],
+   [
+    -1946,
+    2571,
+    10.3,
+    5,
+    "D"
+   ],
+   [
+    -1940,
+    2603,
+    8.4,
+    3.6,
+    "D"
+   ],
+   [
+    -1915,
+    2432,
+    4.8,
+    3.3,
+    "D"
+   ],
+   [
+    -1909,
+    2433,
+    4.7,
+    3.4,
+    "D"
+   ],
+   [
+    -1898,
+    2449,
+    5.3,
+    2.4,
+    "E"
+   ],
+   [
+    -1893,
+    2434,
+    4.9,
+    2.9,
+    "E"
+   ],
+   [
+    -1874,
+    2437,
+    6.8,
+    3.3,
+    "E"
+   ],
+   [
+    -1852,
+    2438,
+    5.6,
+    3.1,
+    "D"
+   ],
+   [
+    -1843,
+    2435,
+    6.3,
+    3.8,
+    "D"
+   ],
+   [
+    -1840,
+    2435,
+    7.3,
+    3.9,
+    "D"
+   ],
+   [
+    -1817,
+    2425,
+    7.4,
+    4.4,
+    "D"
+   ],
+   [
+    -1806,
+    2425,
+    2.7,
+    3.9,
+    "E"
+   ],
+   [
+    -1798,
+    2421,
+    3,
+    4.2,
+    "D"
+   ],
+   [
+    -1794,
+    2419,
+    2.4,
+    4.1,
+    "D"
+   ],
+   [
+    -1789,
+    2417,
+    2.5,
+    3.1,
+    "D"
+   ],
+   [
+    -1775,
+    2407,
+    2.8,
+    3.9,
+    "D"
+   ],
+   [
+    -1774,
+    2401,
+    3.9,
+    4.1,
+    "D"
+   ],
+   [
+    -1765,
+    2401,
+    6.5,
+    4.5,
+    "D"
+   ],
+   [
+    -1711,
+    2387,
+    3.9,
+    1.9,
+    "D"
+   ],
+   [
+    -1705,
+    2388,
+    4,
+    2.9,
+    "D"
+   ],
+   [
+    -1692,
+    2382,
+    3,
+    2.3,
+    "D"
+   ],
+   [
+    -1692,
+    2401,
+    6.2,
+    2.5,
+    "D"
+   ],
+   [
+    -1681,
+    2377,
+    5.2,
+    3.5,
+    "D"
+   ],
+   [
+    -1674,
+    2375,
+    6.4,
+    4.4,
+    "D"
+   ],
+   [
+    -1663,
+    2370,
+    5.1,
+    2.8,
+    "D"
+   ],
+   [
+    -1644,
+    2356,
+    2.4,
+    3,
+    "D"
+   ],
+   [
+    -1632,
+    2354,
+    2.2,
+    2.7,
+    "D"
+   ],
+   [
+    -1629,
+    2397,
+    5.4,
+    2.6,
+    "D"
+   ],
+   [
+    -1613,
+    2342,
+    3.7,
+    2.6,
+    "D"
+   ],
+   [
+    -1601,
+    2336,
+    4.1,
+    4,
+    "D"
+   ],
+   [
+    -1548,
+    2317,
+    2.8,
+    4.4,
+    "D"
+   ],
+   [
+    -1538,
+    2310,
+    2.9,
+    4.2,
+    "D"
+   ],
+   [
+    -1512,
+    2353,
+    7.6,
+    4.8,
+    "D"
+   ],
+   [
+    -1462,
+    2267,
+    3.6,
+    2.6,
+    "E"
+   ],
+   [
+    -1439,
+    2296,
+    4.4,
+    3.9,
+    "D"
+   ],
+   [
+    -1430,
+    2251,
+    4.7,
+    2.7,
+    "E"
+   ],
+   [
+    -1430,
+    2267,
+    9.9,
+    5,
+    "D"
+   ],
+   [
+    -1422,
+    2262,
+    10.2,
+    5,
+    "D"
+   ],
+   [
+    -1403,
+    2241,
+    6.2,
+    4.9,
+    "D"
+   ],
+   [
+    -1403,
+    2250,
+    5,
+    2.9,
+    "E"
+   ],
+   [
+    -1393,
+    2234,
+    6.6,
+    4.1,
+    "E"
+   ],
+   [
+    -1386,
+    2237,
+    4.7,
+    3.1,
+    "E"
+   ],
+   [
+    -1376,
+    2246,
+    6.2,
+    3.2,
+    "E"
+   ],
+   [
+    -1368,
+    2241,
+    7.2,
+    4.4,
+    "E"
+   ],
+   [
+    -1357,
+    2234,
+    5.8,
+    3.3,
+    "D"
+   ],
+   [
+    -1353,
+    2217,
+    7.3,
+    3.3,
+    "E"
+   ],
+   [
+    -1351,
+    2209,
+    10.1,
+    4,
+    "E"
+   ],
+   [
+    -1349,
+    2229,
+    5.1,
+    2.8,
+    "D"
+   ],
+   [
+    -1345,
+    2219,
+    9.6,
+    3.9,
+    "E"
+   ],
+   [
+    -1340,
+    2210,
+    8.2,
+    4.5,
+    "D"
+   ],
+   [
+    -1329,
+    2203,
+    3.4,
+    2.1,
+    "E"
+   ],
+   [
+    -1326,
+    2214,
+    4,
+    1.9,
+    "D"
+   ],
+   [
+    -1324,
+    2200,
+    3.6,
+    1.9,
+    "E"
+   ],
+   [
+    -1317,
+    2195,
+    11.6,
+    4.2,
+    "E"
+   ],
+   [
+    -1314,
+    2207,
+    5.8,
+    2.9,
+    "D"
+   ],
+   [
+    -1307,
+    2203,
+    7.6,
+    3.8,
+    "D"
+   ],
+   [
+    -1298,
+    2199,
+    6.1,
+    2.8,
+    "D"
+   ],
+   [
+    -1296,
+    2184,
+    5.2,
+    3.6,
+    "D"
+   ],
+   [
+    -1281,
+    2176,
+    5.5,
+    3.4,
+    "D"
+   ],
+   [
+    -1272,
+    2177,
+    5.8,
+    2.6,
+    "E"
+   ],
+   [
+    -1266,
+    2170,
+    5.1,
+    3.2,
+    "D"
+   ],
+   [
+    -1260,
+    2165,
+    5.1,
+    3.3,
+    "E"
+   ],
+   [
+    -1248,
+    2159,
+    7,
+    2.9,
+    "E"
+   ],
+   [
+    -1238,
+    2154,
+    9.8,
+    3,
+    "E"
+   ],
+   [
+    -1228,
+    2155,
+    6.1,
+    4,
+    "E"
+   ],
+   [
+    -1218,
+    2145,
+    10.6,
+    4.1,
+    "E"
+   ],
+   [
+    -1203,
+    2139,
+    4.9,
+    4.7,
+    "E"
+   ],
+   [
+    -1199,
+    2139,
+    4.7,
+    4.7,
+    "E"
+   ],
+   [
+    -1194,
+    2137,
+    3.2,
+    3.8,
+    "E"
+   ],
+   [
+    -1185,
+    2133,
+    5.5,
+    2.8,
+    "E"
+   ],
+   [
+    -1179,
+    2129,
+    6.3,
+    3.9,
+    "E"
+   ],
+   [
+    -1175,
+    2127,
+    5.7,
+    4.1,
+    "E"
+   ],
+   [
+    -1158,
+    2116,
+    12.2,
+    4,
+    "E"
+   ],
+   [
+    -1145,
+    2095,
+    3.3,
+    2.5,
+    "D"
+   ],
+   [
+    -1145,
+    2109,
+    5.6,
+    4.6,
+    "E"
+   ],
+   [
+    -1140,
+    2094,
+    2.4,
+    5,
+    "D"
+   ],
+   [
+    -1140,
+    2105,
+    5.4,
+    3.9,
+    "D"
+   ],
+   [
+    -1130,
+    2102,
+    4.9,
+    4.1,
+    "E"
+   ],
+   [
+    -1123,
+    2099,
+    7.8,
+    5,
+    "D"
+   ],
+   [
+    -1114,
+    2090,
+    4.7,
+    5,
+    "D"
+   ],
+   [
+    -1110,
+    2092,
+    4.5,
+    5,
+    "D"
+   ],
+   [
+    -1103,
+    2087,
+    4.6,
+    5,
+    "D"
+   ],
+   [
+    -1098,
+    2082,
+    3.9,
+    4.5,
+    "D"
+   ],
+   [
+    -1093,
+    2080,
+    4.5,
+    5,
+    "D"
+   ],
+   [
+    -1088,
+    2077,
+    7.3,
+    4.1,
+    "D"
+   ],
+   [
+    -1077,
+    2073,
+    10.5,
+    2.9,
+    "E"
+   ],
+   [
+    -1059,
+    2060,
+    7.9,
+    2.9,
+    "E"
+   ],
+   [
+    -1043,
+    2047,
+    5.4,
+    4.3,
+    "E"
+   ],
+   [
+    -1039,
+    2043,
+    4.3,
+    4.3,
+    "D"
+   ],
+   [
+    -1030,
+    2037,
+    4.5,
+    4.9,
+    "D"
+   ],
+   [
+    -1020,
+    2037,
+    7.8,
+    5,
+    "E"
+   ],
+   [
+    -1015,
+    2036,
+    8.8,
+    5,
+    "D"
+   ],
+   [
+    -973,
+    2007,
+    7.6,
+    3.1,
+    "E"
+   ],
+   [
+    -959,
+    2005,
+    5.7,
+    2.7,
+    "D"
+   ],
+   [
+    -946,
+    1998,
+    7,
+    3.4,
+    "E"
+   ],
+   [
+    -932,
+    1991,
+    5.5,
+    4.1,
+    "E"
+   ],
+   [
+    -926,
+    1988,
+    7.4,
+    3.1,
+    "E"
+   ],
+   [
+    -920,
+    1984,
+    4.5,
+    2.8,
+    "E"
+   ],
+   [
+    -874,
+    1949,
+    5.5,
+    4.8,
+    "E"
+   ],
+   [
+    -871,
+    1954,
+    5.1,
+    4.4,
+    "E"
+   ],
+   [
+    -869,
+    1945,
+    6.4,
+    4.4,
+    "E"
+   ],
+   [
+    -866,
+    1950,
+    4.2,
+    4.3,
+    "E"
+   ],
+   [
+    -862,
+    1946,
+    3,
+    2.3,
+    "E"
+   ],
+   [
+    -850,
+    1928,
+    3,
+    2.8,
+    "D"
+   ],
+   [
+    -837,
+    1925,
+    6.9,
+    3.5,
+    "E"
+   ],
+   [
+    -831,
+    1919,
+    6.2,
+    3.3,
+    "E"
+   ],
+   [
+    -825,
+    1916,
+    6.5,
+    3.6,
+    "E"
+   ],
+   [
+    -824,
+    1924,
+    3.6,
+    2.3,
+    "E"
+   ],
+   [
+    -821,
+    1908,
+    9.4,
+    4.8,
+    "D"
+   ],
+   [
+    -817,
+    1920,
+    6.2,
+    2.6,
+    "E"
+   ],
+   [
+    -811,
+    1908,
+    6.4,
+    3.7,
+    "D"
+   ],
+   [
+    -808,
+    1900,
+    7.4,
+    4.4,
+    "E"
+   ],
+   [
+    -802,
+    1902,
+    8.6,
+    4.5,
+    "D"
+   ],
+   [
+    -800,
+    1896,
+    6.2,
+    3.8,
+    "E"
+   ],
+   [
+    -795,
+    1899,
+    6.7,
+    3,
+    "E"
+   ],
+   [
+    -794,
+    1891,
+    7.1,
+    5,
+    "E"
+   ],
+   [
+    -786,
+    1893,
+    9.5,
+    4.6,
+    "D"
+   ],
+   [
+    -772,
+    1888,
+    6.6,
+    3.4,
+    "E"
+   ],
+   [
+    -737,
+    1867,
+    6.8,
+    4,
+    "D"
+   ],
+   [
+    -736,
+    1861,
+    6,
+    5,
+    "E"
+   ],
+   [
+    -734,
+    1857,
+    5.5,
+    5,
+    "E"
+   ],
+   [
+    -732,
+    1852,
+    7.4,
+    5,
+    "E"
+   ],
+   [
+    -727,
+    1845,
+    6.2,
+    4.9,
+    "E"
+   ],
+   [
+    -720,
+    1839,
+    7.2,
+    4.7,
+    "E"
+   ],
+   [
+    -719,
+    1856,
+    4.2,
+    2.3,
+    "E"
+   ],
+   [
+    -717,
+    1836,
+    7.1,
+    5,
+    "E"
+   ],
+   [
+    -711,
+    1829,
+    6.9,
+    4.8,
+    "E"
+   ],
+   [
+    -704,
+    1823,
+    6.2,
+    4.8,
+    "E"
+   ],
+   [
+    -700,
+    1819,
+    6.6,
+    5,
+    "E"
+   ],
+   [
+    -691,
+    1813,
+    6.8,
+    5,
+    "E"
+   ],
+   [
+    -688,
+    1810,
+    7.3,
+    5,
+    "E"
+   ],
+   [
+    -670,
+    1786,
+    2.9,
+    4.9,
+    "E"
+   ],
+   [
+    -647,
+    1780,
+    3.4,
+    2.9,
+    "D"
+   ],
+   [
+    -616,
+    1759,
+    2.6,
+    2.3,
+    "E"
+   ],
+   [
+    -610,
+    1785,
+    3.6,
+    2.1,
+    "E"
+   ],
+   [
+    -595,
+    1776,
+    5.1,
+    2.4,
+    "D"
+   ],
+   [
+    -589,
+    1747,
+    2.5,
+    1.9,
+    "D"
+   ],
+   [
+    -589,
+    1772,
+    5.2,
+    2.5,
+    "E"
+   ],
+   [
+    -561,
+    1758,
+    6.2,
+    2.8,
+    "D"
+   ],
+   [
+    -554,
+    1726,
+    2.9,
+    1.9,
+    "D"
+   ],
+   [
+    -522,
+    1740,
+    2.3,
+    1.6,
+    "E"
+   ],
+   [
+    -477,
+    1667,
+    6.7,
+    4.4,
+    "E"
+   ],
+   [
+    -470,
+    1659,
+    5,
+    4.6,
+    "E"
+   ],
+   [
+    -466,
+    1654,
+    4.5,
+    4,
+    "D"
+   ],
+   [
+    -463,
+    1650,
+    4,
+    3.9,
+    "D"
+   ],
+   [
+    -460,
+    1645,
+    4.4,
+    3.1,
+    "D"
+   ],
+   [
+    -444,
+    1694,
+    3.4,
+    1.9,
+    "D"
+   ],
+   [
+    -439,
+    1688,
+    2.3,
+    1.6,
+    "D"
+   ],
+   [
+    -435,
+    1683,
+    2.2,
+    1.9,
+    "D"
+   ],
+   [
+    -431,
+    1676,
+    2.5,
+    2,
+    "D"
+   ],
+   [
+    -429,
+    1670,
+    2.8,
+    2.1,
+    "D"
+   ],
+   [
+    -426,
+    1663,
+    2.6,
+    2.1,
+    "D"
+   ],
+   [
+    -276,
+    1605,
+    4.7,
+    2.5,
+    "E"
+   ],
+   [
+    -266,
+    1600,
+    5,
+    2.5,
+    "E"
+   ],
+   [
+    -196,
+    1555,
+    4.2,
+    2.4,
+    "E"
+   ],
+   [
+    -186,
+    1546,
+    5.3,
+    2.3,
+    "E"
+   ],
+   [
+    -169,
+    1565,
+    7.5,
+    2.3,
+    "D"
+   ],
+   [
+    -165,
+    1533,
+    4.8,
+    2.4,
+    "E"
+   ],
+   [
+    -153,
+    1530,
+    4.4,
+    2.1,
+    "E"
+   ],
+   [
+    -140,
+    1527,
+    4.5,
+    2.2,
+    "E"
+   ],
+   [
+    -127,
+    1524,
+    3.9,
+    2,
+    "E"
+   ],
+   [
+    -116,
+    1520,
+    3.5,
+    2.3,
+    "E"
+   ],
+   [
+    -82,
+    1497,
+    3,
+    3.5,
+    "D"
+   ],
+   [
+    -76,
+    1496,
+    8.4,
+    4.1,
+    "D"
+   ],
+   [
+    -63,
+    1488,
+    6.5,
+    3.3,
+    "D"
+   ],
+   [
+    -62,
+    1497,
+    2.7,
+    1.7,
+    "E"
+   ],
+   [
+    -46,
+    1482,
+    8.1,
+    5,
+    "D"
+   ],
+   [
+    -40,
+    1475,
+    6,
+    4.1,
+    "D"
+   ],
+   [
+    -20,
+    1471,
+    9.5,
+    3.4,
+    "E"
+   ],
+   [
+    -18,
+    1457,
+    9.8,
+    3.9,
+    "D"
+   ],
+   [
+    1,
+    1464,
+    5.3,
+    2.1,
+    "E"
+   ],
+   [
+    12,
+    1458,
+    4.6,
+    3.1,
+    "D"
+   ],
+   [
+    14,
+    1450,
+    4.3,
+    2.7,
+    "E"
+   ],
+   [
+    18,
+    1447,
+    2.9,
+    3,
+    "E"
+   ],
+   [
+    24,
+    1439,
+    7.3,
+    4.4,
+    "E"
+   ],
+   [
+    26,
+    1428,
+    5.8,
+    4.9,
+    "D"
+   ],
+   [
+    27,
+    1444,
+    6.3,
+    4.6,
+    "E"
+   ],
+   [
+    38,
+    1431,
+    8.8,
+    3.3,
+    "E"
+   ],
+   [
+    55,
+    1434,
+    7.5,
+    3.5,
+    "D"
+   ],
+   [
+    79,
+    1418,
+    6.7,
+    5,
+    "E"
+   ],
+   [
+    90,
+    1423,
+    9.7,
+    3.9,
+    "E"
+   ],
+   [
+    145,
+    1398,
+    6,
+    3.1,
+    "D"
+   ],
+   [
+    168,
+    1363,
+    2.3,
+    5,
+    "D"
+   ],
+   [
+    189,
+    1373,
+    2.7,
+    5,
+    "D"
+   ],
+   [
+    191,
+    1378,
+    2.7,
+    5,
+    "D"
+   ],
+   [
+    226,
+    1379,
+    3.8,
+    4.1,
+    "D"
+   ],
+   [
+    247,
+    1341,
+    2.3,
+    5,
+    "D"
+   ],
+   [
+    270,
+    1362,
+    6.6,
+    3,
+    "E"
+   ],
+   [
+    273,
+    1324,
+    3.8,
+    3.7,
+    "D"
+   ],
+   [
+    281,
+    1343,
+    9.5,
+    5,
+    "D"
+   ],
+   [
+    283,
+    1337,
+    4.8,
+    5,
+    "D"
+   ],
+   [
+    285,
+    1352,
+    7.4,
+    4.3,
+    "D"
+   ],
+   [
+    286,
+    1324,
+    2.2,
+    5,
+    "D"
+   ],
+   [
+    288,
+    1356,
+    7.9,
+    4.7,
+    "D"
+   ],
+   [
+    293,
+    1341,
+    11.5,
+    5,
+    "D"
+   ],
+   [
+    294,
+    1334,
+    9.5,
+    5,
+    "D"
+   ],
+   [
+    299,
+    1336,
+    10.5,
+    5,
+    "D"
+   ],
+   [
+    299,
+    1347,
+    10,
+    5,
+    "D"
+   ],
+   [
+    304,
+    1335,
+    9.4,
+    5,
+    "D"
+   ],
+   [
+    310,
+    1373,
+    3,
+    1.8,
+    "D"
+   ],
+   [
+    313,
+    1342,
+    11.4,
+    5,
+    "D"
+   ],
+   [
+    319,
+    1340,
+    12.1,
+    5,
+    "D"
+   ],
+   [
+    324,
+    1347,
+    10,
+    5,
+    "D"
+   ],
+   [
+    329,
+    1341,
+    11.6,
+    5,
+    "D"
+   ],
+   [
+    330,
+    1347,
+    11.9,
+    5,
+    "D"
+   ],
+   [
+    333,
+    1333,
+    4.9,
+    2.3,
+    "D"
+   ],
+   [
+    337,
+    1350,
+    7.7,
+    4.9,
+    "D"
+   ],
+   [
+    339,
+    1340,
+    10.8,
+    5,
+    "E"
+   ],
+   [
+    341,
+    1334,
+    9.7,
+    5,
+    "D"
+   ],
+   [
+    343,
+    1346,
+    12.3,
+    5,
+    "D"
+   ],
+   [
+    346,
+    1305,
+    2.4,
+    5,
+    "D"
+   ],
+   [
+    346,
+    1340,
+    12.3,
+    5,
+    "E"
+   ],
+   [
+    350,
+    1296,
+    2.6,
+    5,
+    "D"
+   ],
+   [
+    366,
+    1305,
+    2.4,
+    5,
+    "D"
+   ],
+   [
+    370,
+    1290,
+    2.4,
+    5,
+    "D"
+   ],
+   [
+    372,
+    1304,
+    2.5,
+    5,
+    "D"
+   ],
+   [
+    378,
+    1287,
+    2.4,
+    5,
+    "D"
+   ],
+   [
+    380,
+    1292,
+    2.4,
+    5,
+    "D"
+   ],
+   [
+    380,
+    1344,
+    3.2,
+    5,
+    "D"
+   ],
+   [
+    385,
+    1316,
+    7.5,
+    3,
+    "D"
+   ],
+   [
+    385,
+    1347,
+    2.7,
+    5,
+    "D"
+   ],
+   [
+    386,
+    1287,
+    2.4,
+    5,
+    "D"
+   ],
+   [
+    386,
+    1295,
+    2.3,
+    5,
+    "D"
+   ],
+   [
+    387,
+    1324,
+    4.3,
+    4.2,
+    "D"
+   ],
+   [
+    389,
+    1334,
+    8.8,
+    5,
+    "E"
+   ],
+   [
+    392,
+    1347,
+    7.1,
+    5,
+    "D"
+   ],
+   [
+    394,
+    1316,
+    8.5,
+    5,
+    "D"
+   ],
+   [
+    396,
+    1343,
+    6.1,
+    4.2,
+    "D"
+   ],
+   [
+    397,
+    1306,
+    2.7,
+    3.3,
+    "D"
+   ],
+   [
+    398,
+    1337,
+    4,
+    5,
+    "D"
+   ],
+   [
+    404,
+    1317,
+    13.5,
+    4.2,
+    "D"
+   ],
+   [
+    407,
+    1309,
+    4.6,
+    4,
+    "E"
+   ],
+   [
+    418,
+    1313,
+    2.9,
+    5,
+    "D"
+   ],
+   [
+    426,
+    1314,
+    2.6,
+    5,
+    "E"
+   ],
+   [
+    429,
+    1273,
+    9.3,
+    5,
+    "D"
+   ],
+   [
+    430,
+    1266,
+    5.4,
+    4.6,
+    "D"
+   ],
+   [
+    431,
+    1314,
+    4.1,
+    5,
+    "D"
+   ],
+   [
+    432,
+    1280,
+    9.1,
+    5,
+    "D"
+   ],
+   [
+    437,
+    1315,
+    5.3,
+    5,
+    "D"
+   ],
+   [
+    438,
+    1289,
+    10.5,
+    5,
+    "D"
+   ],
+   [
+    442,
+    1324,
+    13.3,
+    5,
+    "D"
+   ],
+   [
+    461,
+    1317,
+    14,
+    5,
+    "D"
+   ],
+   [
+    468,
+    1315,
+    13.9,
+    5,
+    "D"
+   ],
+   [
+    472,
+    1323,
+    12.8,
+    5,
+    "D"
+   ],
+   [
+    490,
+    1345,
+    3.1,
+    3.7,
+    "D"
+   ],
+   [
+    508,
+    1296,
+    10.3,
+    5,
+    "E"
+   ],
+   [
+    508,
+    1337,
+    13.5,
+    5,
+    "E"
+   ],
+   [
+    509,
+    1301,
+    11.5,
+    5,
+    "E"
+   ],
+   [
+    509,
+    1324,
+    13.1,
+    5,
+    "D"
+   ],
+   [
+    510,
+    1312,
+    14.6,
+    5,
+    "E"
+   ],
+   [
+    510,
+    1318,
+    12.5,
+    5,
+    "D"
+   ],
+   [
+    510,
+    1331,
+    12.9,
+    5,
+    "D"
+   ],
+   [
+    510,
+    1342,
+    14.6,
+    5,
+    "E"
+   ],
+   [
+    516,
+    1291,
+    9.9,
+    5,
+    "E"
+   ],
+   [
+    517,
+    1315,
+    8.8,
+    5,
+    "E"
+   ],
+   [
+    517,
+    1322,
+    9.6,
+    5,
+    "D"
+   ],
+   [
+    518,
+    1217,
+    3.2,
+    2.3,
+    "D"
+   ],
+   [
+    519,
+    1331,
+    7,
+    5,
+    "E"
+   ],
+   [
+    523,
+    1288,
+    9.8,
+    5,
+    "E"
+   ],
+   [
+    528,
+    1310,
+    12.3,
+    5,
+    "D"
+   ],
+   [
+    531,
+    1342,
+    9.8,
+    4.1,
+    "D"
+   ],
+   [
+    532,
+    1305,
+    11.3,
+    5,
+    "E"
+   ],
+   [
+    534,
+    1209,
+    2.4,
+    2.1,
+    "D"
+   ],
+   [
+    537,
+    1326,
+    8.9,
+    5,
+    "D"
+   ],
+   [
+    538,
+    1336,
+    9.8,
+    5,
+    "D"
+   ],
+   [
+    540,
+    1294,
+    8.3,
+    5,
+    "E"
+   ],
+   [
+    540,
+    1322,
+    9.8,
+    5,
+    "E"
+   ],
+   [
+    541,
+    1315,
+    9.4,
+    5,
+    "D"
+   ],
+   [
+    541,
+    1331,
+    8.6,
+    5,
+    "D"
+   ],
+   [
+    543,
+    1343,
+    9.2,
+    5,
+    "D"
+   ],
+   [
+    544,
+    1308,
+    10.4,
+    5,
+    "D"
+   ],
+   [
+    545,
+    1283,
+    14.5,
+    5,
+    "E"
+   ],
+   [
+    549,
+    1275,
+    12.1,
+    5,
+    "D"
+   ],
+   [
+    551,
+    1286,
+    16.7,
+    5,
+    "D"
+   ],
+   [
+    551,
+    1346,
+    3.9,
+    2.6,
+    "D"
+   ],
+   [
+    552,
+    1295,
+    12.7,
+    5,
+    "E"
+   ],
+   [
+    554,
+    1238,
+    3.4,
+    2.1,
+    "D"
+   ],
+   [
+    554,
+    1281,
+    14.3,
+    5,
+    "E"
+   ],
+   [
+    556,
+    1321,
+    9,
+    5,
+    "D"
+   ],
+   [
+    557,
+    1275,
+    11.3,
+    5,
+    "D"
+   ],
+   [
+    557,
+    1340,
+    4.5,
+    4.3,
+    "D"
+   ],
+   [
+    559,
+    1329,
+    9.7,
+    5,
+    "D"
+   ],
+   [
+    567,
+    1288,
+    6.3,
+    5,
+    "D"
+   ],
+   [
+    569,
+    1304,
+    7.7,
+    4.1,
+    "D"
+   ],
+   [
+    575,
+    1275,
+    12.1,
+    5,
+    "D"
+   ],
+   [
+    577,
+    1269,
+    13.4,
+    5,
+    "E"
+   ],
+   [
+    578,
+    1284,
+    12.9,
+    5,
+    "D"
+   ],
+   [
+    582,
+    1266,
+    11.5,
+    5,
+    "D"
+   ],
+   [
+    585,
+    1307,
+    12.5,
+    5,
+    "D"
+   ],
+   [
+    587,
+    1294,
+    3.4,
+    5,
+    "E"
+   ],
+   [
+    589,
+    1270,
+    7,
+    5,
+    "D"
+   ],
+   [
+    594,
+    1266,
+    4.2,
+    5,
+    "E"
+   ],
+   [
+    597,
+    1244,
+    2.3,
+    5,
+    "D"
+   ],
+   [
+    598,
+    1238,
+    2.2,
+    5,
+    "D"
+   ],
+   [
+    598,
+    1271,
+    4.1,
+    5,
+    "E"
+   ],
+   [
+    603,
+    1267,
+    4.9,
+    5,
+    "E"
+   ],
+   [
+    605,
+    1283,
+    3,
+    5,
+    "E"
+   ],
+   [
+    606,
+    1294,
+    7.2,
+    4.7,
+    "D"
+   ],
+   [
+    607,
+    1260,
+    4.3,
+    5,
+    "E"
+   ],
+   [
+    618,
+    1236,
+    2.6,
+    5,
+    "D"
+   ],
+   [
+    618,
+    1258,
+    9.9,
+    5,
+    "D"
+   ],
+   [
+    620,
+    1249,
+    10.2,
+    5,
+    "D"
+   ],
+   [
+    621,
+    1226,
+    2.3,
+    5,
+    "D"
+   ],
+   [
+    622,
+    1262,
+    10.6,
+    5,
+    "D"
+   ],
+   [
+    623,
+    1282,
+    11.4,
+    5,
+    "D"
+   ],
+   [
+    624,
+    1289,
+    10.6,
+    5,
+    "D"
+   ],
+   [
+    625,
+    1275,
+    9,
+    5,
+    "D"
+   ],
+   [
+    626,
+    1244,
+    8.7,
+    5,
+    "E"
+   ],
+   [
+    627,
+    1214,
+    2.4,
+    5,
+    "D"
+   ],
+   [
+    631,
+    1218,
+    2.3,
+    5,
+    "D"
+   ],
+   [
+    632,
+    1199,
+    2.3,
+    5,
+    "D"
+   ],
+   [
+    634,
+    1279,
+    8.2,
+    4.5,
+    "E"
+   ],
+   [
+    634,
+    1299,
+    6.5,
+    3.2,
+    "E"
+   ],
+   [
+    634,
+    1309,
+    7.1,
+    4.1,
+    "E"
+   ],
+   [
+    634,
+    1313,
+    6.9,
+    3.9,
+    "E"
+   ],
+   [
+    635,
+    1263,
+    8.3,
+    5,
+    "D"
+   ],
+   [
+    636,
+    1237,
+    6.5,
+    5,
+    "E"
+   ],
+   [
+    636,
+    1292,
+    6.7,
+    5,
+    "E"
+   ],
+   [
+    637,
+    1270,
+    11.8,
+    5,
+    "E"
+   ],
+   [
+    637,
+    1340,
+    8,
+    3.8,
+    "D"
+   ],
+   [
+    638,
+    1332,
+    6.6,
+    2.8,
+    "D"
+   ],
+   [
+    640,
+    1201,
+    6.4,
+    5,
+    "D"
+   ],
+   [
+    640,
+    1259,
+    11.1,
+    5,
+    "D"
+   ],
+   [
+    642,
+    1225,
+    9.2,
+    5,
+    "D"
+   ],
+   [
+    642,
+    1288,
+    5.1,
+    3.6,
+    "E"
+   ],
+   [
+    643,
+    1309,
+    3.7,
+    2.4,
+    "D"
+   ],
+   [
+    644,
+    1217,
+    5.5,
+    5,
+    "D"
+   ],
+   [
+    644,
+    1266,
+    8.9,
+    5,
+    "E"
+   ],
+   [
+    646,
+    1203,
+    5.7,
+    5,
+    "D"
+   ],
+   [
+    646,
+    1210,
+    5.6,
+    5,
+    "D"
+   ],
+   [
+    646,
+    1259,
+    8.4,
+    5,
+    "D"
+   ],
+   [
+    647,
+    1273,
+    8.2,
+    5,
+    "E"
+   ],
+   [
+    647,
+    1297,
+    8,
+    3.6,
+    "D"
+   ],
+   [
+    647,
+    1322,
+    10.8,
+    5,
+    "D"
+   ],
+   [
+    647,
+    1331,
+    5.4,
+    4.1,
+    "D"
+   ],
+   [
+    650,
+    1268,
+    7.9,
+    5,
+    "D"
+   ],
+   [
+    650,
+    1285,
+    6.7,
+    2.8,
+    "D"
+   ],
+   [
+    651,
+    1227,
+    22.3,
+    5,
+    "D"
+   ],
+   [
+    653,
+    1275,
+    10.3,
+    5,
+    "D"
+   ],
+   [
+    653,
+    1309,
+    8.3,
+    5,
+    "D"
+   ],
+   [
+    656,
+    1224,
+    23.3,
+    5,
+    "D"
+   ],
+   [
+    656,
+    1229,
+    22.8,
+    5,
+    "D"
+   ],
+   [
+    656,
+    1298,
+    8.7,
+    3.4,
+    "D"
+   ],
+   [
+    659,
+    1291,
+    3.5,
+    5,
+    "E"
+   ],
+   [
+    659,
+    1339,
+    8.2,
+    3.4,
+    "D"
+   ],
+   [
+    660,
+    1285,
+    7.8,
+    4.4,
+    "D"
+   ],
+   [
+    662,
+    1230,
+    22.4,
+    5,
+    "D"
+   ],
+   [
+    662,
+    1270,
+    6.7,
+    5,
+    "D"
+   ],
+   [
+    662,
+    1277,
+    10,
+    4.8,
+    "D"
+   ],
+   [
+    665,
+    1226,
+    23.5,
+    5,
+    "D"
+   ],
+   [
+    666,
+    1235,
+    23.1,
+    5,
+    "D"
+   ]
+  ],
+  "trees_format": "[x, z, height m in about 2016, crown radius m, E evergreen or D deciduous]",
+  "trees_note": "379 trees and tall bushes found in LiDAR and confirmed in the 2024/2025 photos; 149 more LiDAR points could not be confirmed and are left out. They have grown since: add about 1-2 m. E or D comes from the tone in the leafless spring photo, a few may be wrong. The row along the bridge ramp from (-470,1707) to (-425,1655) was 2-3 m then and only half of it is listed: now about 12 trees, 5 m high, 9 m apart. Small young ones round (-280,1595) are not listed.",
+  "wood": {
+   "outline": [
+    [
+     -1992,
+     2456
+    ],
+    [
+     -1975,
+     2458
+    ],
+    [
+     -1946,
+     2446
+    ],
+    [
+     -1941,
+     2462
+    ],
+    [
+     -1937,
+     2478
+    ],
+    [
+     -1928,
+     2486
+    ],
+    [
+     -1920,
+     2530
+    ],
+    [
+     -1906,
+     2596
+    ],
+    [
+     -1918,
+     2606
+    ],
+    [
+     -1932,
+     2590
+    ],
+    [
+     -1952,
+     2562
+    ],
+    [
+     -1974,
+     2532
+    ],
+    [
+     -1984,
+     2506
+    ],
+    [
+     -1986,
+     2470
+    ]
+   ],
+   "kinds": "young birch and poplar, some willow, a few spruces on the SW edge",
+   "height_m": "8-17",
+   "note": "the middle way runs through it like a tunnel, 25 m long"
+  },
+  "grove": {
+   "outline": [
+    [
+     -2033,
+     2518
+    ],
+    [
+     -2003,
+     2510
+    ],
+    [
+     -1992,
+     2518
+    ],
+    [
+     -1979,
+     2540
+    ],
+    [
+     -1990,
+     2550
+    ],
+    [
+     -2008,
+     2538
+    ]
+   ],
+   "kinds": "small close-planted spruces, about 45",
+   "height_m": "4-7"
+  },
+  "kinds": {
+   "gazebo": "Norway maples 6-9 m, blue and white spruces, the tallest 10-12 m at (-1353,2209) and (-1320,2195)",
+   "pines": "Scots and Austrian pines, dark, wide, often leaning, x -1240..-1060, -950..-912, -880..-862, -845..-780, -737..-680",
+   "ramp_row": "lindens or maples 7-9 m, 14 m apart, on the south way x -2110..-1935",
+   "spruces_E": "8 spruces 5 m at x -199..-118"
+  },
+  "open_lawns": "Must stay open: the hill (x -2090..-1995), the picnic lawn (x -1938..-1870), the lawn between the gazebo and Pine Glen, the play park, everything E of the bridge.",
+  "flowers": "Wild strip on the bank in August: yellow tansy and goldenrod, white umbels, pink shrub roses. Lawns are bright green in June, straw brown #988e74 in a dry August (2025)."
+ },
+ "views": [
+  {
+   "name": "Causeway bridge from the hill",
+   "x": -2030,
+   "z": 2490,
+   "yaw": 300,
+   "see": "mown hill falls to the way, mud shelf, long dark-girdered bridge, Moncton shore"
+  },
+  {
+   "name": "River bend at the mud shelf",
+   "x": -2041,
+   "z": 2462,
+   "yaw": 40,
+   "see": "way curves right, cracked mud, brown river, wood"
+  },
+  {
+   "name": "Flower garden",
+   "x": -1950,
+   "z": 2447,
+   "yaw": 285,
+   "see": "day lilies and spirea, hedge, river, bird box"
+  },
+  {
+   "name": "Station and mural",
+   "x": -1604,
+   "z": 2345,
+   "yaw": 95,
+   "see": "boardwalk, beer tables, bear on the wall, red roof edges"
+  },
+  {
+   "name": "Boardwalk bays",
+   "x": -1498,
+   "z": 2292.5,
+   "yaw": 238,
+   "see": "red-brown planks with the pale wave line, mesh rail, ice-cream hut, station tower"
+  },
+  {
+   "name": "Gazebo from the trail",
+   "x": -1425,
+   "z": 2255.4,
+   "yaw": 62,
+   "see": "pergola right, gazebo, spruce, bridge far away"
+  },
+  {
+   "name": "Gazebo and its bed",
+   "x": -1356,
+   "z": 2243,
+   "yaw": 320,
+   "see": "clipped shrubs, red roof, white posts, river through it"
+  },
+  {
+   "name": "Lighthouse",
+   "x": -1326,
+   "z": 2194,
+   "yaw": 232,
+   "see": "white tower with red dormers over the hedge, gazebo roof behind"
+  },
+  {
+   "name": "Long line of boulders",
+   "x": -1290,
+   "z": 2173.5,
+   "yaw": 63,
+   "see": "boulders left, pines right, bridge at the end"
+  },
+  {
+   "name": "Captain's sign",
+   "x": -990,
+   "z": 2029,
+   "yaw": 312,
+   "see": "painted sign, hedge, river, marsh"
+  },
+  {
+   "name": "Covered bridge W door",
+   "x": -772,
+   "z": 1883,
+   "yaw": 72,
+   "see": "HIGGS BROOK board, view right through it, gantry above"
+  },
+  {
+   "name": "Play park",
+   "x": -650,
+   "z": 1800,
+   "yaw": 42,
+   "see": "red arches and slide, green gym, bridge and downtown behind"
+  },
+  {
+   "name": "Third Wave",
+   "x": -524,
+   "z": 1716,
+   "yaw": 130,
+   "see": "stone against the dark hedge, sandstone lumps, green road signs above"
+  },
+  {
+   "name": "Under the bridge",
+   "x": -432,
+   "z": 1629,
+   "yaw": 40,
+   "see": "girders, pier, light meadow beyond"
+  },
+  {
+   "name": "Bridge and skyline from the meadow",
+   "x": -251,
+   "z": 1573,
+   "yaw": 335,
+   "see": "marsh, river, tall tower and downtown Moncton"
+  },
+  {
+   "name": "Marsh dyke",
+   "x": 130,
+   "z": 1392,
+   "yaw": 63,
+   "see": "dead-straight way, reeds, wide sky, skyline left"
+  }
+ ],
+ "life": [
+  "walkers, joggers, dogs on leads, cyclists; most people seen between the station and the gazebo",
+  "small crowd at the gazebo rail and on the boardwalk when the bore comes (twice a day)",
+  "beer garden full on summer evenings, music",
+  "children in the play park, 3-5 cars at the gravel lot",
+  "people on benches facing the river, picnic at the pergola",
+  "gulls on the mud, geese and ducks on the marsh, now and then an eagle; no boats",
+  "December: every tree along the way wears coloured lights (Light Up Riverview), not in the summer game"
+ ],
+ "map_differences": [
+  {
+   "id": 1427732299,
+   "what": "lower way and trail to the station: tagged gravel, right; width 2.8 good. Line up to 3.5 m too far N between x -1860 and -1820, else 0.5-1 m too far S",
+   "correct": [
+    [
+     -2104.1,
+     2533.5
+    ],
+    [
+     -2102.4,
+     2525.7
+    ],
+    [
+     -2098.7,
+     2518.7
+    ],
+    [
+     -2094.1,
+     2512.1
+    ],
+    [
+     -2088.9,
+     2506
+    ],
+    [
+     -2083.5,
+     2500.1
+    ],
+    [
+     -2078,
+     2494.2
+    ],
+    [
+     -2072.4,
+     2488.4
+    ],
+    [
+     -2066.4,
+     2483.1
+    ],
+    [
+     -2060.4,
+     2477.8
+    ],
+    [
+     -2054.3,
+     2472.7
+    ],
+    [
+     -2048.1,
+     2467.6
+    ],
+    [
+     -2041.6,
+     2462.7
+    ],
+    [
+     -2034.6,
+     2458.8
+    ],
+    [
+     -2027.5,
+     2455
+    ],
+    [
+     -2019.8,
+     2452.6
+    ],
+    [
+     -2011.9,
+     2450.6
+    ],
+    [
+     -2003.9,
+     2450.3
+    ],
+    [
+     -1995.9,
+     2451.2
+    ],
+    [
+     -1988.4,
+     2453.9
+    ],
+    [
+     -1980.9,
+     2455.5
+    ],
+    [
+     -1973.5,
+     2453.5
+    ],
+    [
+     -1965.8,
+     2451.4
+    ],
+    [
+     -1958.7,
+     2447.7
+    ],
+    [
+     -1951.2,
+     2444.8
+    ],
+    [
+     -1943.7,
+     2441.9
+    ],
+    [
+     -1935.9,
+     2440
+    ],
+    [
+     -1928,
+     2438.3
+    ],
+    [
+     -1920,
+     2437.3
+    ],
+    [
+     -1912,
+     2437.2
+    ],
+    [
+     -1903.9,
+     2436.9
+    ],
+    [
+     -1896,
+     2438.9
+    ],
+    [
+     -1888.6,
+     2442
+    ],
+    [
+     -1881.4,
+     2444.7
+    ],
+    [
+     -1873.8,
+     2443.8
+    ],
+    [
+     -1865.6,
+     2444.5
+    ],
+    [
+     -1857.6,
+     2443.9
+    ],
+    [
+     -1849.1,
+     2444.4
+    ],
+    [
+     -1841.4,
+     2441.4
+    ],
+    [
+     -1833.9,
+     2438.6
+    ],
+    [
+     -1826.4,
+     2435.9
+    ],
+    [
+     -1818.9,
+     2433
+    ],
+    [
+     -1811.4,
+     2430.3
+    ],
+    [
+     -1803.9,
+     2427.6
+    ],
+    [
+     -1796.3,
+     2425
+    ],
+    [
+     -1788.8,
+     2422.3
+    ],
+    [
+     -1781.2,
+     2419.7
+    ],
+    [
+     -1773.6,
+     2417.2
+    ],
+    [
+     -1766.1,
+     2414.3
+    ],
+    [
+     -1758.5,
+     2411.9
+    ],
+    [
+     -1751,
+     2409.1
+    ],
+    [
+     -1743.4,
+     2406.6
+    ],
+    [
+     -1735.9,
+     2403.8
+    ],
+    [
+     -1728.2,
+     2401.6
+    ],
+    [
+     -1720.5,
+     2399.3
+    ],
+    [
+     -1712.9,
+     2396.9
+    ],
+    [
+     -1705.3,
+     2394.3
+    ],
+    [
+     -1697.7,
+     2391.9
+    ],
+    [
+     -1690.4,
+     2388.6
+    ],
+    [
+     -1683.1,
+     2385.5
+    ],
+    [
+     -1675.9,
+     2382
+    ],
+    [
+     -1668.8,
+     2378.2
+    ],
+    [
+     -1661.7,
+     2374.5
+    ],
+    [
+     -1654.6,
+     2370.8
+    ],
+    [
+     -1647.6,
+     2367
+    ],
+    [
+     -1640.5,
+     2363.3
+    ],
+    [
+     -1633.4,
+     2359.7
+    ],
+    [
+     -1626.4,
+     2355.8
+    ],
+    [
+     -1619.2,
+     2352.1
+    ],
+    [
+     -1612.2,
+     2348.5
+    ],
+    [
+     -1605.1,
+     2344.7
+    ],
+    [
+     -1598,
+     2340.9
+    ],
+    [
+     -1590.3,
+     2338.4
+    ],
+    [
+     -1582.6,
+     2336.2
+    ],
+    [
+     -1574.9,
+     2334
+    ],
+    [
+     -1571.1,
+     2332.9
+    ]
+   ]
+  },
+  {
+   "id": 35943217,
+   "what": "upper way: too straight through the wood, 3-5 m too far N between x -1955 and -1860",
+   "correct": [
+    [
+     -2104.4,
+     2533.1
+    ],
+    [
+     -2089.9,
+     2526.2
+    ],
+    [
+     -2075,
+     2520.7
+    ],
+    [
+     -2059.6,
+     2516.1
+    ],
+    [
+     -2044.2,
+     2511.8
+    ],
+    [
+     -2028.5,
+     2508.5
+    ],
+    [
+     -2012.7,
+     2505.4
+    ],
+    [
+     -1996.9,
+     2503.3
+    ],
+    [
+     -1989,
+     2502.6
+    ],
+    [
+     -1974.2,
+     2496.6
+    ],
+    [
+     -1960,
+     2489.6
+    ],
+    [
+     -1946,
+     2483.6
+    ],
+    [
+     -1932,
+     2478
+    ],
+    [
+     -1915.6,
+     2471.8
+    ],
+    [
+     -1900.3,
+     2466.4
+    ],
+    [
+     -1885.5,
+     2460.5
+    ],
+    [
+     -1870.7,
+     2454.4
+    ],
+    [
+     -1857.6,
+     2447.6
+    ],
+    [
+     -1845,
+     2442.8
+    ]
+   ]
+  },
+  {
+   "id": null,
+   "what": "garden way is missing",
+   "correct": [
+    [
+     -2044.7,
+     2526.5
+    ],
+    [
+     -2037.8,
+     2530.6
+    ],
+    [
+     -2031,
+     2534.9
+    ],
+    [
+     -2024.3,
+     2539.2
+    ],
+    [
+     -2017.6,
+     2543.6
+    ],
+    [
+     -2010.9,
+     2548
+    ],
+    [
+     -2004.3,
+     2552.4
+    ],
+    [
+     -1996.6,
+     2555.4
+    ],
+    [
+     -1990.2,
+     2559.9
+    ],
+    [
+     -1983.3,
+     2563.6
+    ],
+    [
+     -1976.2,
+     2566.9
+    ],
+    [
+     -1969,
+     2569.9
+    ],
+    [
+     -1961.5,
+     2572.6
+    ],
+    [
+     -1957.7,
+     2573.8
+    ]
+   ]
+  },
+  {
+   "id": 547496257,
+   "what": "small loop at (-2045,2537) no longer there; path ends at the start of the garden way (-2045,2527)"
+  },
+  {
+   "id": 35943121,
+   "what": "within 1 m",
+   "correct": [
+    [
+     -2125.6,
+     2543.5
+    ],
+    [
+     -2114.4,
+     2548
+    ],
+    [
+     -2102.7,
+     2550.7
+    ],
+    [
+     -2091,
+     2553.4
+    ],
+    [
+     -2079.4,
+     2556.5
+    ],
+    [
+     -2067.8,
+     2559.5
+    ],
+    [
+     -2056.2,
+     2562.7
+    ],
+    [
+     -2044.4,
+     2565
+    ],
+    [
+     -2032.7,
+     2567.7
+    ],
+    [
+     -2021.1,
+     2570.9
+    ],
+    [
+     -2009.5,
+     2574
+    ],
+    [
+     -1998,
+     2577.3
+    ],
+    [
+     -1986.5,
+     2580.6
+    ],
+    [
+     -1974.9,
+     2584
+    ],
+    [
+     -1963.4,
+     2587.3
+    ],
+    [
+     -1952.1,
+     2591.3
+    ],
+    [
+     -1941.7,
+     2597.2
+    ],
+    [
+     -1932.2,
+     2604.5
+    ],
+    [
+     -1924.9,
+     2607.6
+    ]
+   ]
+  },
+  {
+   "id": 71373520,
+   "what": "part along the wood within 1 m; the two legs to the hill top are half grown over, shelter gone",
+   "correct": [
+    [
+     -1911,
+     2621.5
+    ],
+    [
+     -1914.6,
+     2608.6
+    ],
+    [
+     -1926.1,
+     2603.2
+    ],
+    [
+     -1933.5,
+     2593.7
+    ],
+    [
+     -1941.9,
+     2585.2
+    ],
+    [
+     -1950.5,
+     2576.7
+    ],
+    [
+     -1957.5,
+     2566.9
+    ],
+    [
+     -1964.3,
+     2557
+    ],
+    [
+     -1971.1,
+     2547.1
+    ],
+    [
+     -1977.3,
+     2536.9
+    ],
+    [
+     -1982.6,
+     2526.3
+    ],
+    [
+     -1986.8,
+     2515.2
+    ],
+    [
+     -1988.5,
+     2507.5
+    ]
+   ]
+  },
+  {
+   "id": 1427732300,
+   "what": "boardwalk 1.5 m wide on the map; really 2.8 m, 5-8 m at the bays, terrace 12-18 m; no bridge but a deck on piles at the bank edge. Colour red-brown since 2026",
+   "outer_edge": [
+    [
+     -1475.7,
+     2279.7
+    ],
+    [
+     -1510.4,
+     2297.4
+    ],
+    [
+     -1517,
+     2300.6
+    ],
+    [
+     -1518.7,
+     2300.1
+    ],
+    [
+     -1521,
+     2300.1
+    ],
+    [
+     -1529.9,
+     2306.4
+    ],
+    [
+     -1530.6,
+     2310.2
+    ],
+    [
+     -1533.1,
+     2311.5
+    ],
+    [
+     -1534.8,
+     2311
+    ],
+    [
+     -1544.9,
+     2316.5
+    ],
+    [
+     -1545.2,
+     2319.5
+    ],
+    [
+     -1548.7,
+     2322.5
+    ],
+    [
+     -1551.2,
+     2322.7
+    ],
+    [
+     -1556.8,
+     2326.1
+    ],
+    [
+     -1561.8,
+     2328.1
+    ],
+    [
+     -1568.3,
+     2327.4
+    ],
+    [
+     -1574.9,
+     2332.1
+    ],
+    [
+     -1590,
+     2336.6
+    ],
+    [
+     -1597,
+     2338.8
+    ],
+    [
+     -1610.1,
+     2345.2
+    ]
+   ],
+   "inner_edge": [
+    [
+     -1475.2,
+     2282.3
+    ],
+    [
+     -1483.3,
+     2285.8
+    ],
+    [
+     -1519.5,
+     2306.4
+    ],
+    [
+     -1542.7,
+     2326
+    ],
+    [
+     -1550.2,
+     2331.6
+    ],
+    [
+     -1556,
+     2333
+    ],
+    [
+     -1558.6,
+     2337.5
+    ],
+    [
+     -1562.7,
+     2347
+    ],
+    [
+     -1576.5,
+     2337
+    ],
+    [
+     -1597,
+     2341.8
+    ],
+    [
+     -1609.6,
+     2347.8
+    ]
+   ]
+  },
+  {
+   "id": 1427732301,
+   "what": "covered by the terrace; draw the outline instead. Same for 1427732303"
+  },
+  {
+   "id": 101453474,
+   "what": "gazebo to covered bridge: 1.5 m too far S from x -1435 to -1380, up to 1.9 m too far N at x -1315..-1230; surface crushed stone, 3 m",
+   "correct": [
+    [
+     -1475.2,
+     2280.1
+    ],
+    [
+     -1468,
+     2276.6
+    ],
+    [
+     -1460.8,
+     2273.1
+    ],
+    [
+     -1453.8,
+     2269.1
+    ],
+    [
+     -1446.6,
+     2265.7
+    ],
+    [
+     -1439.4,
+     2262.3
+    ],
+    [
+     -1432.2,
+     2258.8
+    ],
+    [
+     -1425,
+     2255.4
+    ],
+    [
+     -1417.8,
+     2251.9
+    ],
+    [
+     -1412.6,
+     2245.9
+    ],
+    [
+     -1407.8,
+     2239.5
+    ],
+    [
+     -1402.5,
+     2233.5
+    ],
+    [
+     -1396.2,
+     2229.1
+    ],
+    [
+     -1388.7,
+     2226.2
+    ],
+    [
+     -1382.3,
+     2221.5
+    ],
+    [
+     -1376.4,
+     2216.2
+    ],
+    [
+     -1370.1,
+     2211.2
+    ],
+    [
+     -1363,
+     2207.5
+    ],
+    [
+     -1355.4,
+     2204.8
+    ],
+    [
+     -1347.8,
+     2202.3
+    ],
+    [
+     -1340.3,
+     2199.6
+    ],
+    [
+     -1332.8,
+     2196.8
+    ],
+    [
+     -1325.6,
+     2193.3
+    ],
+    [
+     -1318.5,
+     2189.6
+    ],
+    [
+     -1311.6,
+     2185.6
+    ],
+    [
+     -1305.1,
+     2180.6
+    ],
+    [
+     -1297.9,
+     2177
+    ],
+    [
+     -1290.7,
+     2173.6
+    ],
+    [
+     -1283.4,
+     2170.2
+    ],
+    [
+     -1275.9,
+     2167.2
+    ],
+    [
+     -1268.4,
+     2164.3
+    ],
+    [
+     -1260.9,
+     2161.6
+    ],
+    [
+     -1253,
+     2159.9
+    ],
+    [
+     -1246.2,
+     2155.8
+    ],
+    [
+     -1239.2,
+     2151.8
+    ],
+    [
+     -1232.1,
+     2148.3
+    ],
+    [
+     -1224.7,
+     2145.2
+    ],
+    [
+     -1217.5,
+     2141.6
+    ],
+    [
+     -1210.5,
+     2137.8
+    ],
+    [
+     -1203.5,
+     2134
+    ],
+    [
+     -1196.1,
+     2130.9
+    ],
+    [
+     -1189.1,
+     2127
+    ],
+    [
+     -1181.5,
+     2124.2
+    ],
+    [
+     -1174.5,
+     2120.4
+    ],
+    [
+     -1167.5,
+     2116.5
+    ],
+    [
+     -1160.7,
+     2112.3
+    ],
+    [
+     -1153.8,
+     2108.1
+    ],
+    [
+     -1146.8,
+     2104.2
+    ],
+    [
+     -1139.8,
+     2100.4
+    ],
+    [
+     -1132.8,
+     2096.5
+    ],
+    [
+     -1125.8,
+     2092.7
+    ],
+    [
+     -1118.8,
+     2088.8
+    ],
+    [
+     -1111.8,
+     2084.9
+    ],
+    [
+     -1104.8,
+     2081.1
+    ],
+    [
+     -1097.8,
+     2077.2
+    ],
+    [
+     -1090.7,
+     2073.4
+    ],
+    [
+     -1083.7,
+     2069.5
+    ],
+    [
+     -1076.7,
+     2065.7
+    ],
+    [
+     -1069.5,
+     2062.2
+    ],
+    [
+     -1062.9,
+     2057.6
+    ],
+    [
+     -1055.7,
+     2055.3
+    ],
+    [
+     -1047.9,
+     2056.4
+    ],
+    [
+     -1040.6,
+     2053.6
+    ],
+    [
+     -1033.9,
+     2049.3
+    ],
+    [
+     -1027,
+     2045.2
+    ],
+    [
+     -1020,
+     2041.4
+    ],
+    [
+     -1013,
+     2037.5
+    ],
+    [
+     -1005.8,
+     2033.9
+    ],
+    [
+     -998.8,
+     2030.2
+    ],
+    [
+     -991.8,
+     2026.2
+    ],
+    [
+     -985.3,
+     2021.6
+    ],
+    [
+     -979.4,
+     2016.2
+    ],
+    [
+     -973.2,
+     2011.2
+    ],
+    [
+     -966.8,
+     2006.3
+    ],
+    [
+     -960.4,
+     2001.5
+    ],
+    [
+     -953.5,
+     1997.4
+    ],
+    [
+     -946.4,
+     1993.7
+    ],
+    [
+     -939.4,
+     1989.9
+    ],
+    [
+     -932.3,
+     1986.2
+    ],
+    [
+     -925.5,
+     1982.2
+    ],
+    [
+     -918.6,
+     1978
+    ],
+    [
+     -911.8,
+     1973.9
+    ],
+    [
+     -905,
+     1969.6
+    ],
+    [
+     -898.2,
+     1965.4
+    ],
+    [
+     -891.3,
+     1961.4
+    ],
+    [
+     -884.3,
+     1957.5
+    ],
+    [
+     -877.3,
+     1953.6
+    ],
+    [
+     -870.4,
+     1949.6
+    ],
+    [
+     -863.4,
+     1945.6
+    ],
+    [
+     -856.4,
+     1941.8
+    ],
+    [
+     -849.6,
+     1937.6
+    ],
+    [
+     -843,
+     1933.2
+    ],
+    [
+     -836.5,
+     1928.5
+    ],
+    [
+     -830.1,
+     1923.6
+    ],
+    [
+     -823.5,
+     1919.2
+    ],
+    [
+     -816.9,
+     1914.6
+    ],
+    [
+     -810.3,
+     1910.1
+    ],
+    [
+     -803.6,
+     1905.9
+    ],
+    [
+     -796.4,
+     1902.4
+    ],
+    [
+     -789.2,
+     1898.9
+    ],
+    [
+     -783.6,
+     1893.2
+    ],
+    [
+     -777.3,
+     1888.2
+    ],
+    [
+     -771.5,
+     1882.6
+    ],
+    [
+     -764.4,
+     1878.7
+    ],
+    [
+     -760.7,
+     1877.2
+    ]
+   ]
+  },
+  {
+   "id": 1295054158,
+   "what": "covered bridge to the lay-by: 0.5-1.4 m too far S nearly everywhere; 3.2 m wide",
+   "correct": [
+    [
+     -759.2,
+     1877.3
+    ],
+    [
+     -751.5,
+     1875
+    ],
+    [
+     -743.9,
+     1872.5
+    ],
+    [
+     -736.9,
+     1868.9
+    ],
+    [
+     -731.6,
+     1862.9
+    ],
+    [
+     -726.6,
+     1856.5
+    ],
+    [
+     -720.5,
+     1851.3
+    ],
+    [
+     -713.8,
+     1846.9
+    ],
+    [
+     -706.7,
+     1843.1
+    ],
+    [
+     -699.7,
+     1839.2
+    ],
+    [
+     -692.8,
+     1835.3
+    ],
+    [
+     -685.9,
+     1831.1
+    ],
+    [
+     -679,
+     1827
+    ],
+    [
+     -672.2,
+     1822.9
+    ],
+    [
+     -664.8,
+     1819.5
+    ],
+    [
+     -659.2,
+     1813.7
+    ],
+    [
+     -654.7,
+     1807.1
+    ],
+    [
+     -650.8,
+     1800.1
+    ],
+    [
+     -646.9,
+     1793.1
+    ],
+    [
+     -642.9,
+     1786.1
+    ],
+    [
+     -639,
+     1779.2
+    ],
+    [
+     -632.6,
+     1774.5
+    ],
+    [
+     -626.2,
+     1769.6
+    ],
+    [
+     -619.3,
+     1765.4
+    ],
+    [
+     -611.7,
+     1762.6
+    ],
+    [
+     -603.8,
+     1760.8
+    ],
+    [
+     -596,
+     1758.9
+    ],
+    [
+     -588.2,
+     1757.1
+    ],
+    [
+     -580.5,
+     1755.2
+    ],
+    [
+     -573,
+     1752.7
+    ],
+    [
+     -565.9,
+     1749.2
+    ],
+    [
+     -559,
+     1745.3
+    ],
+    [
+     -552.9,
+     1740.6
+    ],
+    [
+     -547.7,
+     1734.7
+    ],
+    [
+     -542.3,
+     1728.8
+    ],
+    [
+     -536.6,
+     1723.3
+    ],
+    [
+     -530.1,
+     1718.7
+    ],
+    [
+     -523.5,
+     1714.1
+    ],
+    [
+     -516.8,
+     1709.7
+    ],
+    [
+     -510.1,
+     1705.3
+    ],
+    [
+     -503.2,
+     1701.4
+    ],
+    [
+     -496.7,
+     1696.8
+    ],
+    [
+     -490.7,
+     1691.6
+    ],
+    [
+     -484.6,
+     1686.5
+    ],
+    [
+     -478.5,
+     1681.2
+    ],
+    [
+     -472.4,
+     1676.1
+    ],
+    [
+     -466.4,
+     1670.8
+    ],
+    [
+     -460.4,
+     1665.5
+    ],
+    [
+     -454.3,
+     1660.3
+    ],
+    [
+     -448.5,
+     1654.8
+    ],
+    [
+     -442.9,
+     1649.2
+    ],
+    [
+     -438.7,
+     1642.7
+    ],
+    [
+     -435.3,
+     1635.5
+    ],
+    [
+     -431.8,
+     1628.3
+    ],
+    [
+     -427.6,
+     1621.4
+    ],
+    [
+     -421.8,
+     1615.8
+    ],
+    [
+     -414.8,
+     1611.7
+    ],
+    [
+     -407.9,
+     1607.7
+    ],
+    [
+     -401,
+     1603.6
+    ],
+    [
+     -394.2,
+     1599.4
+    ],
+    [
+     -387.7,
+     1594.9
+    ],
+    [
+     -381.2,
+     1590.2
+    ],
+    [
+     -374.7,
+     1585.5
+    ],
+    [
+     -368.1,
+     1581
+    ],
+    [
+     -361.3,
+     1576.7
+    ],
+    [
+     -354,
+     1573.2
+    ],
+    [
+     -346.4,
+     1570.3
+    ],
+    [
+     -338.6,
+     1568.4
+    ],
+    [
+     -330.6,
+     1567.5
+    ],
+    [
+     -322.5,
+     1567.3
+    ],
+    [
+     -314.5,
+     1567.8
+    ],
+    [
+     -306.6,
+     1568.7
+    ],
+    [
+     -298.6,
+     1569.8
+    ],
+    [
+     -290.7,
+     1570.9
+    ],
+    [
+     -282.8,
+     1572
+    ],
+    [
+     -274.8,
+     1573
+    ],
+    [
+     -266.9,
+     1574.2
+    ],
+    [
+     -259,
+     1575.4
+    ],
+    [
+     -251.2,
+     1576.7
+    ],
+    [
+     -243.3,
+     1576.4
+    ],
+    [
+     -235.4,
+     1575.8
+    ],
+    [
+     -227.5,
+     1574.9
+    ],
+    [
+     -219.7,
+     1573.6
+    ],
+    [
+     -212.2,
+     1571.1
+    ],
+    [
+     -205.2,
+     1567.6
+    ],
+    [
+     -198.6,
+     1563.2
+    ],
+    [
+     -192.6,
+     1558
+    ],
+    [
+     -186.7,
+     1552.9
+    ],
+    [
+     -181,
+     1547.3
+    ],
+    [
+     -175.1,
+     1541.9
+    ],
+    [
+     -168.2,
+     1537.3
+    ],
+    [
+     -160.2,
+     1535.5
+    ],
+    [
+     -152.3,
+     1534
+    ],
+    [
+     -144.5,
+     1532.4
+    ],
+    [
+     -136.7,
+     1530.7
+    ],
+    [
+     -128.9,
+     1529
+    ],
+    [
+     -121.1,
+     1527.1
+    ],
+    [
+     -113.4,
+     1525.2
+    ],
+    [
+     -106.1,
+     1522.3
+    ],
+    [
+     -98.7,
+     1519.3
+    ],
+    [
+     -91.4,
+     1516.1
+    ],
+    [
+     -84.2,
+     1512.7
+    ],
+    [
+     -77,
+     1509.1
+    ],
+    [
+     -69.9,
+     1505.5
+    ],
+    [
+     -62.7,
+     1501.9
+    ],
+    [
+     -55.6,
+     1498.4
+    ],
+    [
+     -48.4,
+     1494.8
+    ]
+   ]
+  },
+  {
+   "id": 284161328,
+   "what": "marsh dyke: 0.5-1.4 m too far S to x 270, good after it",
+   "correct": [
+    [
+     47.9,
+     1446.5
+    ],
+    [
+     69.1,
+     1435.2
+    ],
+    [
+     90.9,
+     1425.3
+    ],
+    [
+     109.2,
+     1410.1
+    ],
+    [
+     127.5,
+     1394.5
+    ],
+    [
+     148,
+     1381.8
+    ],
+    [
+     168.8,
+     1369.8
+    ],
+    [
+     190.1,
+     1358.7
+    ],
+    [
+     211.6,
+     1348.1
+    ],
+    [
+     233.2,
+     1337.6
+    ],
+    [
+     254.8,
+     1327.2
+    ],
+    [
+     276.7,
+     1317.2
+    ],
+    [
+     298.8,
+     1307.8
+    ],
+    [
+     321,
+     1298.7
+    ],
+    [
+     343.3,
+     1289.8
+    ],
+    [
+     365.7,
+     1281
+    ],
+    [
+     387.8,
+     1271.9
+    ],
+    [
+     409.8,
+     1262.2
+    ],
+    [
+     431.6,
+     1252.2
+    ],
+    [
+     453.4,
+     1242.2
+    ],
+    [
+     475.3,
+     1232.3
+    ],
+    [
+     497.1,
+     1222.2
+    ],
+    [
+     518.7,
+     1211.7
+    ],
+    [
+     540.4,
+     1201.6
+    ],
+    [
+     562.1,
+     1191.4
+    ],
+    [
+     584,
+     1181.4
+    ],
+    [
+     605.8,
+     1171.4
+    ],
+    [
+     627.6,
+     1161.4
+    ],
+    [
+     649.3,
+     1151.1
+    ]
+   ]
+  },
+  {
+   "id": 284161327,
+   "what": "footbridge without a roof on the map: it is the covered bridge, roof red since 2025, deck beside it"
+  },
+  {
+   "id": 284161673,
+   "what": "gazebo footprint good; height 7.2 m, 8 sides, red metal"
+  },
+  {
+   "id": 658469752,
+   "what": "tagged toilets; is the little lighthouse; true centre (-1337.2,2204.8), 2 m further S, 3.8 m square, turned 30 deg"
+  },
+  {
+   "id": 1426210358,
+   "what": "shelter good; centre (-688,1820.2)"
+  },
+  {
+   "id": 13110386185,
+   "what": "artwork 6 m off: stone at (-512.2,1725.4)"
+  },
+  {
+   "id": 13110386186,
+   "what": "fitness station: machines at the four places in green-gym"
+  },
+  {
+   "id": 1376417295,
+   "what": "playground is one point: two framed areas, see play-a and play-b"
+  },
+  {
+   "id": 5290273334,
+   "what": "viewpoint (-665.5,1786.3): paving only, no roof"
+  },
+  {
+   "id": 13110386195,
+   "what": "viewpoint on the hill: shelter gone, benches stay"
+  },
+  {
+   "id": 13110386194,
+   "what": "viewpoint (-1567,2328): tip of the station bay, right"
+  },
+  {
+   "id": 1427732305,
+   "what": "new crossing at x -886, right; add landing and stub path"
+  },
+  {
+   "id": 488137651,
+   "what": "park area covers only the W part; the strip x -1475..-430 between road and bank has no park or grass area: add lawn"
+  },
+  {
+   "id": null,
+   "what": "missing small roofs: garden shelter (-460.4,1687.3), pergola (-1416,2254), ice-cream hut (-1539.1,2323.8), beer kiosk (-1592.7,2360.3)"
+  },
+  {
+   "id": null,
+   "what": "terrain: hill in the W park 1-2 m too low and too flat; ground flat at 6.0 from x -690 to 200, really 7.7-10.4"
+  }
+ ],
+ "corrects_other_surveys": [
+  "riverview.json riverfront_park: gazebo is at (-1372,2222.5), not (-1335,2185); 13 m across, roof RED metal; at the old place stands the lighthouse",
+  "riverview.json: pergola is at (-1416,2254), not (-1385,2200); the small grey shelter near the bridge is at (-460.4,1687.3); stones are at (-512,1725)",
+  "riverview.json: the N side of Coverdale has a zebra crossing at x -886 since 2024 or 2025"
+ ],
+ "changes": [
+  "2020-2024: W park rebuilt: loop garden, four gravel pads and two lookout shelters gone, straight garden way made",
+  "2022-spring 2024: open bench arbour over the trail at (-892,1962) (seen July 2023) removed",
+  "2024: beer garden deck renewed",
+  "2025: covered bridge got a red metal roof and a deck; outhouse gone; bank lookout at (-1408,2229); crossing at x -886",
+  "Boardwalk at the station: council approved about $560,000 in September 2025 (Telegraph-Journal via ground.news); red-brown with a wave line in July 2026",
+  "5-year plan 2026-2030 lists more Riverfront Trail Decking and trail upgrades: small, no design found"
+ ],
+ "new_source": {
+  "what": "Newer GeoNB photo and height services, found through the public GeoNB Map Viewer",
+  "services": [
+   "Imagery/NB_2022",
+   "Imagery/NB_2024",
+   "Imagery/Imagery2025 (2025 - Southeast)",
+   "Elevation/DEM_Raw_MNE_Brut",
+   "Elevation/DSM_Raw_MNT_Brut"
+  ],
+  "base": "https://geonb.snb.ca/image/rest/services/",
+  "licence": "Open Government Licence - New Brunswick (GeoNB)",
+  "viewer": "docs/survey/src/riverview-park-geonb.js",
+  "reach": "Moncton, Riverview and Dieppe"
+ },
+ "town_gis": "The Town has no public ArcGIS page of its own that could be found. nbse.maps.arcgis.com (Southeast Regional Service Commission) shows a Riverview zoning map with parcels and property; its terms are a disclaimer, no open licence, so nothing was taken from it.",
+ "sources": [
+  "GeoNB air photo spring 2022 (7.5 cm)",
+  "GeoNB air photo spring 2024 (7.5 cm)",
+  "GeoNB air photo Aug-Sep 2025 (15 cm)",
+  "GeoNB LiDAR heights (1 m, flown about 2015-2018)",
+  "YouTube YFQMyQfnq4M, drone film 11 July 2026",
+  "YouTube 9PJRm0lu3t8, bike film published July 2021",
+  "YouTube IVrvwtl846w, still camera published 2022",
+  "YouTube BKNNfEyW84s, bike film 23 Sept 2023",
+  "YouTube C13ITPHsSd8, bike film Aug 2023",
+  "YouTube m6OOd0PMwo8, walk published 2025",
+  "Town of Riverview pages (riverfront trail, green gym, playgrounds; pictures 2024)",
+  "Town of Riverview street map 2023 (legend: Riverfront Park 27, Adult Green Gym 29)",
+  "Town of Riverview 5-year capital plan 2026-2030 and capital budget 2025-2029",
+  "ground.news summary of the Telegraph-Journal, 9 Sept 2025",
+  "1000towns.ca (Third Wave)",
+  "OpenStreetMap (public/data)"
+ ]
+}

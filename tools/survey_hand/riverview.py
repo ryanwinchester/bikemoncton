@@ -6,6 +6,7 @@ SV = json.load(open(ROOT+'/docs/survey/riverview.json'))['buildings']; BL = {q['
 W, K = 'f0f0ec', '1c1d1f'; HAND, OBJECTS, AREA = {}, [], []
 _js = ''.join(open(ROOT+f'/src/buildings/landmarks-riverview{s}.js').read() for s in ('', '-civic', '-shops', '-flats'))
 LANDMARK = {b['osm']: b.get('name') or 'by hand' for b in SV if str(b['osm']) in _js}
+LANDMARK.update({q['osm']: 'coverdale.py' for q in json.load(open(ROOT+'/docs/survey/coverdale.json'))['buildings']}) # Coverdale Road has a newer survey and a file of its own
 hx = lambda c: (c or '').lstrip('#').lower() or None
 DEG = {q: i*45 for i, q in enumerate(('N', 'NE', 'E', 'SE', 'S', 'SW', 'W', 'NW'))}
 def walls(p):
@@ -40,7 +41,7 @@ def house(b):
     else: h(b['osm'], c, front(b), 'gable', 2, rs=1.0 if re.search('steep|45|end to the road', form) else .45 if 'low' in form or 'flat' in form else .7, attic=1 if re.search('steep|45|end to the road', form) else 0, **k)
 for b_ in SV:
     if b_['osm'] in BL and b_['osm'] not in LANDMARK and re.search('house|bungalow|cottage|split', b_['type'], re.I): house(b_)
-HAND[658461435].update(sty='gable', f=2, rs=.8, attic=1); HAND[376911233].update(porch='full', chim=1, rs=1.05); HAND[672765000].update(rs=.12); HAND[672778415].update(rs=.7, dorm='hip', chim=1); HAND[674024424].update(porch='full'); HAND[376911208].update(porch='full')
+HAND[376911233].update(porch='full', chim=1, rs=1.05); HAND[672765000].update(rs=.12); HAND[672778415].update(rs=.7, dorm='hip', chim=1); HAND[674024424].update(porch='full'); HAND[376911208].update(porch='full')
 
 # ---------- everything else
 def b(i, H, c, fr, m='smooth', f=1, g=None, **k): HAND[i] = {**dict(only=1, f=f, H=H, m=m, c=c, front=fr, g=g, gs='F', o=dict(p=.25), w='none', sg=[]), **k}
@@ -174,23 +175,6 @@ def sign(x, z, yaw, w, H, panels, posts=2, pc='5a5d60', **k):
     OBJECTS.append(dict(k='mast', x=round(x, 2), z=round(z, 2), yaw=round(yaw, 1), w=w, h=H, posts=posts, pc=pc, pn=pn, **k))
 one = lambda t, fg=W, f='sans', s=.5: [t, fg, .5, s, f]
 def cov(x, z, w, H, panels, off=12.4, **k): sign(*beside('Coverdale Road', x, z, off), w, H, panels, **k)
-cov(-1519, 2360, 3.2, 6.4, [[1.4, 'b0302c', one('CHOCOLATE RIVER STATION', W, 'serif', .34)], [.75, W, one('HOLY WHALE', K, 'sans', .5)], [.75, W, one('RISTORANTE', K, 'sans', .5)], [.75, W, one('GIFTS', K, 'sans', .5)]], pc='b0302c')
-cov(-1655, 2415, 3, 3.6, [[1.7, W, ['WONDER', '2f7a4a', .7, .34, 'sans'], ['AUTO & TIRE', '2f7a4a', .3, .28, 'sans']]], pc='2f7a4a')
-cov(-1712, 2495, 2.2, 6.2, [[2, 'b3262a', one("MCDONALD'S", 'f0c22c', 'sans', .3)]], posts=1, pc='8d9290')
-cov(-1118, 2115, 2.8, 6.4, [[1.6, 'b3262a', one('DAIRY QUEEN', W, 'sans', .34)], [.8, '26282b', one('GRILL & CHILL', W, 'sans', .5)], [1, K, one('BLIZZARD SEASON', W, 'read', .4)]], off=11, pc='8d9290')
-cov(-1190, 2160, 2, 5.6, [[1.4, '22409a', one('IRVING', W)], [1.6, W, one('CIRCLE K', 'b3262a', 'sans', .3)]], off=11, pc=W, slab=W)
-cov(-1490, 2370, 2.6, 3.2, [[1.4, W, one("KWONG'S", 'c0262b', 'sans', .5)]], pc='3f6b4a')
-cov(-1628, 2475, 2.4, 6.6, [[1.4, W, one('IRVING', '22409a')], [1.2, '22409a', one('CIRCLE K', W)], [1, K, one('SUBWAY', 'f0c22c')]], pc=W, slab=W)
-cov(-1688, 2530, 3.2, 7.4, [[1.6, '1f6b44', one('DOLLARAMA', 'f0c92c', 'sans', .4)], [.8, W, one('CIBC', '8a1f2b')], [.8, W, one('H&R BLOCK', '1f7a3a')], [.8, W]], pc='6a4f3c')
-cov(-1752, 2570, 3, 7.4, [[1.2, 'a8202c', one('TIM HORTONS', W, 'sans', .5)], [1.1, 'b3262a', one('DRIVE THRU', W, 'sans', .4)]], pc='8d9290', top='half', topc='e8d9b0')
-cov(-1772, 2580, 3.2, 7.6, [[2, 'b3262a', one("WENDY'S", W, 'sans', .4)], [1.2, W, one('FRESH NEVER FROZEN', K, 'read', .34)]], pc='b3262a')
-cov(-1858, 2628, 6, 8, [[2, 'f0c62c', ['JEAN COUTU', 'b3262a', .64, .4, 'sans'], ['PHARMACY', 'b3262a', .24, .22, 'sans']]], pc='5a3c2c', pw=.7)
-cov(-2182, 2740, 2.4, 9, [[4, 'b3272d', ['SHOPPERS', W, .66, .13, 'sans'], ['DRUG MART', W, .44, .13, 'sans']]], pc=W)
-cov(-2300, 2770, 2.4, 5.4, [[1.4, 'c22f33', one('GAS BAR', W)], [1.2, W, one('151.9', K, 'led', .6)]], pc=W)
-cov(-2460, 2812, 3, 7, [[1, '3a3d40', one('620', W, 'sans', .6)], *[[.55, W, one(t, K, 'sans', .55)] for t in ("READ'S", 'BARBER', 'TAILOR', 'OPTICIAN', 'TRAVEL', 'TAX', 'CLINIC', 'FLORIST')]], pc='8d9290')
-cov(-2620, 2850, 1.8, 3.4, [[1.2, '6a3f8a', one('698', W)]], posts=1, pc='8d9290'); cov(-2755, 2905, 2.2, 3, [[1.2, '2a5fa8', one('OFFICES', W, 'sans', .4)]]); cov(-2740, 2885, 3.4, 3, [[1.7, '2a4f9a', one('LIONS CLUB', W, 'sans', .3)]], off=11.4)
-cov(-2945, 2935, 1.8, 3.8, [[1.6, 'a8282c', one('MEAT MARKET', W, 'sans', .24)]], posts=1, off=11); cov(-2984, 2960, 3.2, 7.4, [[1.2, '24407e', one('VOGUE PLAZA', W, 'sans', .5)], *[[.7, W] for _ in range(5)]], off=11, pc='8d9290'); cov(-3066, 2980, 2.8, 5.4, [[2.2, W, one('721', '2a5fa8', 'sans', .5)]], off=11, pc='8d9290')
-cov(-3180, 3060, 2.6, 6.6, [[1.7, 'c5282f', one('PETRO', W, 'sans', .4)], [1.3, W, one('151.9', K, 'led', .6)], [.9, 'a8202c', one('TIM HORTONS', W)]], pc=W); cov(-3260, 3055, 2.6, 4.4, [[1.6, K, one('KANG MOTORS', 'e07a26', 'sans', .34)]], off=10, posts=1)
 def oval(x, z, yaw, w=2.4, hh=3.2, y=1.2): OBJECTS.append(dict(k='oval', x=round(x, 2), z=round(z, 2), yaw=round(yaw, 1), w=w, h=hh, y=y, rim='e6e4d6', c='24508f', bm='stone', bc='8a8274', lines=[['TOWN OF', .7, .28, W], ['RIVERVIEW', .45, .4, W]]))
 for i, fx, off, side in ((330397366, 'N', 13, 0), (332979093, 'N', 0, 0)): pass
 # canopies over pumps where the map has only the shop
@@ -200,20 +184,18 @@ def canopy(x, z, yaw, hl, hw, c, line_, n=3):
     bx(x, z, yaw, 0, 0, hl, hw, 4.6, .8, c); bx(x, z, yaw, 0, 0, hl+.03, hw+.03, 4.72, .22, line_)
     for k in range(n):
         u = (k-(n-1)/2)*(2*hl-4)/max(1, n-1); bx(x, z, yaw, u, 0, .2, .2, -.4, 5, W); bx(x, z, yaw, u, 0, 1.9, .5, -.3, .48, 'b9b7b0'); bx(x, z, yaw, u-.9, 0, .4, .28, .18, 1.7, 'e6e8e8'); bx(x, z, yaw, u+.9, 0, .4, .28, .18, 1.7, 'e6e8e8')
-canopy(-2284, 2764, 343, 9, 4, W, 'c22f33'); canopy(-1622, 2496, 323, 9, 4.4, W, '22409a'); canopy(1119, 1402, 8, 11, 4, W, 'c8262e')
+canopy(1119, 1402, 8, 11, 4, W, 'c8262e') # those on Coverdale Road: coverdale.py
 hil = lambda x, z, w, H, pn, off=5, **k: sign(*beside('Hillsborough Road', x, z, off), w, H, pn, **k)
 hil(1095, 1395, 2.6, 6.4, [[1.7, 'c8262e', one('PETRO', W, 'sans', .4)], [1.3, W, one('151.9', K, 'led', .6)]], pc=W); hil(1290, 1415, 2.6, 4.4, [[.8, '2f7a4a', one('COVERDALE CENTRE', W, 'sans', .4)], [1.6, K, one('SKATE · SWIM · PLAY', 'f0a02c', 'led', .24)]], pc='2f7a4a', top='half', topc='2f7a4a'); hil(1940, 1712, 2, 3.4, [[.8, K, one('TERRIS', W)], [1, W]], posts=1); hil(1858, 1640, 1.8, 3, [[1, W, one('BAKE SHOP', 'a8262c')]], posts=1)
 for x0 in (-306, -292): x, z, y = beside('Hillsborough Road', x0, 1668, 14); sign(x, z, y+22, 6.4, 6.4, [[3.2, 'dfe2e0' if x0 < -300 else 'c9d6dc']], posts=3, pc='5a5048', pw=.3)
 x, z, y = beside('Pine Glen Road', -1250, 2230, 4.4); sign(x, z, y, 1.8, 4, [[1.3, W, one('TIRES', 'b3262a')]], posts=1)
 x, z, y = beside('Findlay Boulevard', -1448, 3935, 8); sign(x, z, y, 2.6, 6.6, [[1.5, '1f8f4a', one('FAST FUEL', W, 'sans', .4)], [1.3, W, one('150.9', K, 'led', .6)], [.9, 'a8202c', one('TIM HORTONS', W)]], pc=W)
 x, z, y = beside('Findlay Boulevard', -1250, 4465, 9); sign(x, z, y, 3.6, 7.6, [[2.2, '1f8a4f', one('KENT', 'f4c81f', 'sans', .6)]], pc='1f8a4f')
-oval(-1245.5, 2161, 60); oval(-2990.5, 2955, 160)
 
 # overhead amber pedestrian signals: a pole on each side, arm over the lanes
 def amber(name, x, z, half):
     for s in (1, -1):
         X, Z, y = beside(name, x, z, 0.01); a = math.radians(y); nx, nz = -math.cos(a)*s, -math.sin(a)*s; ux, uz = math.sin(a), -math.cos(a); px, pz = X+ux*3.2*s, Z+uz*3.2*s; OBJECTS.append(dict(k='pedarm', x=round(px+nx*(half+1), 2), z=round(pz+nz*(half+1), 2), x2=round(px+nx*(half-4.2), 2), z2=round(pz+nz*(half-4.2), 2)))
-for x, z in ((-1531, 2375), (-1690, 2505), (-2615, 2850), (-3200, 3040)): amber('Coverdale Road', x, z, 8.6)
 for x, z in ((40, 1500), (1440, 1440), (1735, 1575), (2620, 2400)): amber('Hillsborough Road', x, z, 5.2)
 for x, z in ((-1168, 2510), (-1181, 2660), (-1121, 3020)): amber('Pine Glen Road', x, z, 4.8)
 

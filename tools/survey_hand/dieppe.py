@@ -76,7 +76,7 @@ def canopy(x, z, yaw, hl, hw, c, line_, n=3):
 def amber(name, x, z, half):
     for s in (1, -1):
         X, Z, y = beside(name, x, z, 0.01); a = math.radians(y); nx, nz = -math.cos(a)*s, -math.sin(a)*s; ux, uz = math.sin(a), -math.cos(a); px, pz = X+ux*3.2*s, Z+uz*3.2*s; OBJECTS.append(dict(k='pedarm', x=round(px+nx*(half+1), 2), z=round(pz+nz*(half+1), 2), x2=round(px+nx*(half-4.2), 2), z2=round(pz+nz*(half-4.2), 2)))
-for x, z in ((-1531, 2375), (-1690, 2505), (-2615, 2850), (-3200, 3040)): amber('Coverdale Road', x, z, 8.6)
+# (the crossings of Coverdale Road that had been copied here are in coverdale.py)
 def near(names, reach, box=None):
     S = [(p[i], p[i+1], p[i+2]-p[i], p[i+3]-p[i+1]) for r in RD if r.get('car') and re.match(names, r.get('name') or '') for p in [r['p']] for i in range(0, len(p)-2, 2)]; o = []
     for q in BL.values():

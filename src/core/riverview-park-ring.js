@@ -1,0 +1,25 @@
+// The ring beside Gunningsville Bridge in Riverview: a pale path that climbs in a circle of 42 m from the meadow to the bridge walk, the steps, the tunnel under the ramp and the open cut to Coverdale Road.
+// After docs/survey/riverview-park.json (features tunnel, side path ring) and the map's own lines. x, z, height.
+import { Track, clamp, mix, smooth } from './riverview-park-track.js';
+export const FLOOR = 4.5, CEIL = FLOOR + 2.45; // the ramp above lies at 7.4 in the game
+export const TUN = [[-340.3, 1625.2], [-343.7, 1646.6]]; { const l = Math.hypot(TUN[1][0] - TUN[0][0], TUN[1][1] - TUN[0][1]); TUN.l = l; TUN.u = [(TUN[1][0] - TUN[0][0]) / l, (TUN[1][1] - TUN[0][1]) / l]; }
+const rise = (L, a, b) => { const S = [0]; for (let i = 1; i < L.length; i++) S.push(S[i - 1] + Math.hypot(L[i][0] - L[i - 1][0], L[i][1] - L[i - 1][1])); return L.map((p, i) => [p[0], p[1], a + (b - a) * S[i] / S[S.length - 1]]); };
+const N = rise([[-338.6, 1613.6], [-337.9, 1610], [-337, 1606.2], [-335.6, 1602.2], [-333.4, 1599], [-330.3, 1596.3], [-326.9, 1594.2], [-323, 1592.8], [-319, 1592], [-315, 1592.1], [-311, 1593.2], [-307.3, 1595.2], [-304.2, 1597.6], [-301.4, 1600.8], [-299.4, 1604.2], [-298.3, 1607.8], [-297.9, 1611.5], [-298, 1614.6], [-298.8, 1618.4], [-300.4, 1622.4], [-304.2, 1627.4]], 5.15, 8.1);
+const S2 = rise([[-304.2, 1627.4], [-308.1, 1629.7], [-312.1, 1631.3], [-315.8, 1632.2], [-319.8, 1632.8], [-324.3, 1633], [-329.3, 1633.1], [-335, 1632.9], [-340, 1632.3], [-347.3, 1630.9], [-354.1, 1629.2], [-358.1, 1628.1], [-361.6, 1627.1], [-365, 1625.8], [-368.4, 1624.2], [-372.4, 1622.1], [-376.3, 1619.8], [-379.5, 1617.7], [-382.7, 1615.4]], 8.1, 9.3);
+const LINK = [[-250.6, 1577, 8.5], [-253.7, 1590.9, 8.35], [-260.4, 1604.6, 8.25], [-265.8, 1612.5, 8.3], [-271, 1616.8, 8.35], [-278.9, 1621.2, 8.3], [-293.4, 1624.7, 8.15], [-304.2, 1627.4, 8.1]];
+const LOW = [[-390.4, 1597.9, 5.3], [-380.7, 1600.3, 5.32], [-366, 1604.6, 5.25], [-352.4, 1608.6, 5.2], [-348.5, 1610.5, 5.2], [-338.6, 1613.6, 5.15]], NCUT = [[-338.6, 1613.6, 5.15], [-339.2, 1618, 4.85], [-340.1, 1623.6, FLOOR], [-340.4, 1626, FLOOR]];
+const SCUT = [[-343.5, 1645.4, FLOOR], [-344, 1648.4, FLOOR + .03], ...rise([[-344.4, 1650.4], [-345.4, 1652.4], [-347.8, 1654.4], [-351.6, 1655.1], [-355.4, 1654.4], [-358.4, 1651.6], [-360.4, 1648.2], [-363, 1646], [-366.4, 1645.6], [-369.6, 1647.2], [-371.3, 1650.4], [-371.2, 1653.8], [-368.6, 1657.2], [-366.4, 1660.6], [-365.4, 1665], [-364.1, 1669.8]], FLOOR + .1, 8.45), [-360.5, 1677.6, 8.7]];
+const top = S2.reduce((b, p) => Math.abs(p[0] + 354.1) < Math.abs(b[0] + 354.1) ? p : b); export const STEPL = [[-349.4, 1613.4, 5.2], [-350.3, 1616.5, 6.35], [-350.8, 1618.1, 6.4], [-351.5, 1620.6, 7.45], [-351.9, 1622.1, 7.5], [-352.8, 1625, 8.65], [-353.6, 1627.6, top[2] - .02]]; // three flights with landings
+export const RINGN = N, RINGS = S2, LINKL = LINK, LOWL = LOW, NCUTL = NCUT, SCUTL = SCUT, WALKL = [[-381.9, 1615.9, 9.29], [-386.6, 1612.6, 9.45], [-393, 1608.2, 9.66], [-398.6, 1603.6, 9.9], [-402.4, 1598.8, 10.1], [-405, 1594, 10.28], [-406.9, 1590.2, 10.42]]; // the last piece runs onto the bridge's own sidewalk
+const P = [[LINK, 1.6], [LOW, 1.6], [N, 2.1], [S2, 2.1]].map(([L, w]) => [new Track(L, 14), w]), tS = new Track(STEPL, 9), tN = new Track(NCUT, 12), tC = new Track(SCUT, 12);
+// the lawn round the foot of the ring, lower than the ground the bridge's abutment leaves there
+export function ringLawn(x, z, y, f) { if (x < -404 || x > -285 || z > 1637 || z < 1560) return y; const k = smooth(-285, -300, x) * smooth(1, 6, f) * smooth(1637, 1627, z) * smooth(-404, -398, x); return k > 0 ? mix(y, Math.min(y, 5.5 + .014 * Math.max(0, x + 390)), k) : y; }
+export function ringGround(x, z, g, fs, d) {
+  if (fs < .3) return g; const g0 = g, keep = smooth(.3, 2.4, fs) * smooth(0, 2.5, d); for (const [T, w] of P) { const e = Math.abs(T.at(x, z)) - w; if (e > 11) continue; const v = T.v(); g = e <= .2 ? v : v > g ? Math.max(g, v - (e - .2) * .52) : Math.min(g, v + (e - .2) * .5); }
+  { const e = Math.abs(tS.at(x, z)) - 1.3; if (e < 7) { const v = tS.v() - .32; g = e <= 0 ? v : v > g ? Math.max(g, v - e * .6) : Math.min(g, v + e * .7); } }
+  const s = (x - TUN[0][0]) * TUN.u[0] + (z - TUN[0][1]) * TUN.u[1], v = Math.abs(-(x - TUN[0][0]) * TUN.u[1] + (z - TUN[0][1]) * TUN.u[0]);
+  if (s < 1) { const e = Math.abs(tN.at(x, z)) - 1.75; if (e < 9) g = Math.min(g, tN.v() - .02 + Math.max(0, e) * .95); } if (s > TUN.l - 1) { const e = Math.abs(tC.at(x, z)) - 1.75; if (e < 9) g = Math.min(g, tC.v() - .02 + Math.max(0, e) * .85); }
+  if (s >= 1 && s <= TUN.l - 1 && v < 6) g = Math.max(g, mix(CEIL + .32, g, smooth(3.4, 6, v))); return mix(g0, g, keep); }
+// the mouths of the tunnel: no ground is drawn where it would close them (terrain/mesh.js)
+export const hole = (x, z) => { if (x < -347 || x > -337 || z < 1623 || z > 1649) return false; const s = (x - TUN[0][0]) * TUN.u[0] + (z - TUN[0][1]) * TUN.u[1], v = Math.abs(-(x - TUN[0][0]) * TUN.u[1] + (z - TUN[0][1]) * TUN.u[0]); return v < 1.75 && (s > -1.1 && s < 2.1 || s > TUN.l - 2.1 && s < TUN.l + 1.1); };
+void clamp;

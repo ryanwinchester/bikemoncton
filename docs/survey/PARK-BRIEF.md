@@ -39,3 +39,6 @@ The owner asked the City and reports that it agreed (23 December 2026): its aeri
 
 ## City park data: allowed
 The owner reports (23 December 2026) that the City's yes also covers its park data: the `ParkAssets_gdb` service (benches, lamps, bins, flags and other park objects with exact points). Use its positions, kinds and wording, with credit to the City of Moncton. Extracted per park in `docs/survey/parkassets.json` (game metres) once the surveyor has written it. Leave out anything that isn't needed to place an object (asset numbers, maintenance notes, names of staff or donors).
+
+## Newer GeoNB photos and heights (found 23 December 2026)
+Same licence as above (Open Government Licence - New Brunswick), and they cover Riverview, Moncton and Dieppe: `NB_2024` and `NB_2022` (spring, 7.5 cm), `Imagery2025` (August-September 2025, 15 cm), LiDAR ground and surface heights at 1 m. Viewer: `docs/survey/src/riverview-park-geonb.js`; it fits the map within about 0.5 m (the first version, before 23:45 on 23 December, stretched north-south: do not use old copies).

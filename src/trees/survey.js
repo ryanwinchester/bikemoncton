@@ -18,7 +18,7 @@ import { twinMown, TWIN_ROWS, twinPoles } from '../core/twinoaks.js';
 import { camMown, CAM_ROWS, camPoles } from '../core/campus.js';
 import { westMown, WEST2_ROWS, westPoles } from '../core/west.js';
 import { cenMown, cenPoles } from '../core/central.js'; import { vicPoles } from '../core/victoria.js';
-import { rivMown, rivPoles } from '../core/riverview.js'; import { dieMown, diePoles } from '../core/dieppe.js'; import { rfMown } from '../core/riverfront-map.js';
+import { rivMown, rivPoles } from '../core/riverview.js'; import { dieMown, diePoles } from '../core/dieppe.js'; import { rfMown } from '../core/riverfront-map.js'; import { rvpMown } from '../core/riverview-park-map.js';
 import { BW_ROWS, bwPoles, bwMown } from '../core/boardwalk.js'; import { cenMown as parkMown } from '../core/centennial-things.js';
 import { MM_ROWS } from '../core/magicmountain.js';
 // What the street survey says about planting, lamps, poles and mowing in the places it covered.
@@ -33,7 +33,7 @@ export const RYAN = {
   scrub: (x, z) => { const q = ry(x, z); return !!q && q.off < -8.6 && q.off > -58 && q.X < -6590 && q.X > -6840; },
   birch: (x, z) => { const q = ry(x, z); return !!q && q.off > 9.4 && q.off < 34 && (q.X < -6972 && q.X > -7127 || q.X < -6884 && q.X > -6936); }, // birch, aspen and spruce, 2-4 m behind the sidewalk
 };
-export const mown = (x, z) => bwMown(x, z) || parkMown(x, z) || rfMown(x, z) || dieMown(x, z) || rivMown(x, z) || cenMown(x, z) || MALL(x, z) || HILL(x, z) || RYAN.field(x, z) || mtnMown(x, z) || lewMown(x, z) || elmMown(x, z) || stgMown(x, z) || milMown(x, z) || chpMown(x, z) || mplMown(x, z) || vhMown(x, z) || shedMown(x, z) || kilMown(x, z) || twinMown(x, z) || camMown(x, z) || westMown(x, z);
+export const mown = (x, z) => bwMown(x, z) || parkMown(x, z) || rfMown(x, z) || rvpMown(x, z) || dieMown(x, z) || rivMown(x, z) || cenMown(x, z) || MALL(x, z) || HILL(x, z) || RYAN.field(x, z) || mtnMown(x, z) || lewMown(x, z) || elmMown(x, z) || stgMown(x, z) || milMown(x, z) || chpMown(x, z) || mplMown(x, z) || vhMown(x, z) || shedMown(x, z) || kilMown(x, z) || twinMown(x, z) || camMown(x, z) || westMown(x, z);
 const HR = [-8612, -5350, -8860, -5731]; // the Magnetic Hill road: a corridor of birch, alder, maple and poplar
 export function hillRoad(x, z) { const dx = HR[2] - HR[0], dz = HR[3] - HR[1]; let t = ((x - HR[0]) * dx + (z - HR[1]) * dz) / (dx * dx + dz * dz); t = t < 0 ? 0 : t > 1 ? 1 : t; return Math.hypot(x - HR[0] - dx * t, z - HR[1] - dz * t); }
 // which side of a street carries the pole line: a compass vector, or null when unknown
