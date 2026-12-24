@@ -41,7 +41,7 @@ The picture then replaces the lettering on that shop's sign, in its own proporti
 ## Credits
 Map data © OpenStreetMap contributors, under the Open Database License (ODbL): keep this credit visible if you publish the game.
 
-Many places are measured with the City of Moncton's aerial photos and park data, used with the City's agreement, and with the City's open data ([terms of use](https://www5.moncton.ca/docs/Open_Data_Terms_of_Use.pdf)). No aerial photo is part of the game. Contains information licensed under the [Open Government Licence – New Brunswick](https://www.gnb.ca/en/campaign/geonb/open-government-license.html) (GeoNB aerial photos and lidar). Keep these credits too.
+Many places are measured with the City of Moncton's aerial photos and its park and tree data, used with the City's agreement, and with the City's open data ([terms of use](https://www5.moncton.ca/docs/Open_Data_Terms_of_Use.pdf)). No aerial photo is part of the game. Contains information licensed under the [Open Government Licence – New Brunswick](https://www.gnb.ca/en/campaign/geonb/open-government-license.html) (GeoNB aerial photos and lidar). Keep these credits too.
 Elevation: Terrain Tiles on AWS (Mapzen/Tilezen, including NRCan data).
 Tree cover: © ESA WorldCover project 2021 (CC BY 4.0), contains modified Copernicus Sentinel data. Applied by `tools/build-woods.py` after `build-data.py`.
 

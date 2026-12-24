@@ -35,8 +35,8 @@ async function binz(n) {
 export async function loadData(onProgress = () => {}) {
   const names = ['meta', 'roads', 'rails', 'lines', 'points', 'areas', 'buildings', 'parts'];
   let done = 0; const tick = p => p.then(v => (onProgress(++done / 10), v));
-  const [js, h, lc] = await Promise.all([Promise.all(names.map(n => tick(json(n)))), tick(binz('height')), tick(binz('landcover'))]);
-  const d = Object.fromEntries(names.map((n, i) => [n, js[i]]));
+  const [js, h, lc, ct] = await Promise.all([Promise.all(names.map(n => tick(json(n)))), tick(binz('height')), tick(binz('landcover')), typeof document === 'undefined' ? null : binz('citytrees').catch(() => null)]);
+  const d = Object.fromEntries(names.map((n, i) => [n, js[i]])); d.cityTrees = ct;
   fixRoads(d); fixHildegard(d); fixMaplehurst(d); fixMountain(d); fixLewisville(d); fixShediac(d); fixElmwood(d); fixMclaughlin(d); fixStGeorge(d); fixMillennium(d); fixChamplain(d); fixVaughan(d); fixMainWest(d); fixQueen(d); fixKillam(d); fixTwinOaks(d); fixMapleton(d); fixCampus(d); fixWest(d); fixCentral(d); fixRiverview(d); fixBoardwalk(d); fixWharf(d); fixZoo(d); fixDieppe(d); fixRiverfront(d); fixCentennial(d); fixMagicMountain(d); fixVictoria(d); fixWintergreen(d); // before anything reads widths or paths
   const m = d.meta, H = new Int16Array(h), { nx, nz, step } = m.height;
   d.heightGrid = H;
