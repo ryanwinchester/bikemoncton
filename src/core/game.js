@@ -80,15 +80,20 @@ export function createGame(ctx, q) {
 
   // ---------- cameras ----------
   const v1 = new THREE.Vector3(), v2 = new THREE.Vector3();
+  // The camera looks down on the rider, and through a tilted lens everything upright leans outwards: riding past a wood, tree after tree seemed to fall
+  // over. So, as with an architect's camera, it is held level and the lens is shifted down instead: what is upright stays upright all over the picture.
+  const eul = new THREE.Euler(0, 0, 0, 'YXZ');
+  function level() { eul.setFromQuaternion(camera.quaternion, 'YXZ'); const s = clamp(eul.x, -.36, .36); eul.x -= s; camera.quaternion.setFromEuler(eul); shift(-Math.tan(s) / (2 * Math.tan(camera.fov * Math.PI / 360))); }
+  function shift(y) { camera.view = { enabled: y !== 0, fullWidth: 1, fullHeight: 1, offsetX: 0, offsetY: y, width: 1, height: 1 }; camera.updateProjectionMatrix(); } // (setViewOffset would also set the aspect)
   function follow(dt) {
     const fast = clamp(Math.abs(S.v) / 14, 0, 1); cam.idle += dt; if (cam.idle > 2.2 && Math.abs(S.v) > 1.5) { cam.yaw += -cam.yaw * damp(2, dt); cam.pitch += -cam.pitch * damp(2, dt); } bike.setFirstPerson(cam.mode === 1);
-    if (cam.mode === 1) { bike.root.updateMatrixWorld(); v1.copy(bike.eye); v1.y += S.stand * .06 + Math.sin(S.crank * 2) * .008 * S.effort; bike.lean.localToWorld(v1); camera.position.copy(v1); camera.position.y += S.jolt * .35; camera.rotation.set(S.pitch * .6 - .2 + cam.pitch, -S.yaw - clamp((S.rate || 0) * .2, -.28, .28) + cam.yaw, -S.lean * .5, 'YXZ'); }
+    if (cam.mode === 1) { bike.root.updateMatrixWorld(); v1.copy(bike.eye); v1.y += S.stand * .06 + Math.sin(S.crank * 2) * .008 * S.effort; bike.lean.localToWorld(v1); camera.position.copy(v1); camera.position.y += S.jolt * .35; camera.rotation.set(S.pitch * .6 - .25 + cam.pitch, -S.yaw - clamp((S.rate || 0) * .2, -.28, .28) + cam.yaw, -S.lean * .5, 'YXZ'); }
     else {
       if (!cam.init) cam.h = S.yaw; cam.h = wrap(cam.h + wrap(S.yaw - cam.h) * damp(5 + fast * 1.5, dt)); const a = cam.h - cam.yaw, up = .27 - cam.pitch, D = cam.dist + fast * .7 + boost.level * .35, tx = player.pos.x, tz = player.pos.z, ty = S.y + 1.28; let d = D;
       const dx = -Math.sin(a) * Math.cos(up), dz = Math.cos(a) * Math.cos(up), dy = Math.sin(up); for (let k = 1.2; k <= D; k += .35) if (ctx.buildings.collide(tx + dx * k, tz + dz * k, .25, ty + dy * k)) { d = Math.max(1.1, k - .4); break; } cam.d = cam.init ? cam.d + (d - cam.d) * damp(d < cam.d ? 14 : 3, dt) : d;
-      v1.set(tx + dx * cam.d, ty + dy * cam.d, tz + dz * cam.d); const g = ctx.terrain.groundAt(v1.x, v1.z, S.y + .3).y + .35; if (v1.y < g) v1.y = g; cam.sy = cam.init ? cam.sy + (v1.y - cam.sy) * damp(14, dt) : v1.y; camera.position.set(v1.x, cam.sy, v1.z); v2.set(tx + Math.sin(a) * 2.2, S.y + 1.22, tz - Math.cos(a) * 2.2); camera.up.set(0, 1, 0); camera.lookAt(v2); camera.rotateZ(-S.lean * .12); cam.init = true;
+      v1.set(tx + dx * cam.d, ty + dy * cam.d, tz + dz * cam.d); const g = ctx.terrain.groundAt(v1.x, v1.z, S.y + .3).y + .35; if (v1.y < g) v1.y = g; cam.sy = cam.init ? cam.sy + (v1.y - cam.sy) * damp(14, dt) : v1.y; camera.position.set(v1.x, cam.sy, v1.z); v2.set(tx + Math.sin(a) * 2.2, S.y + 1.22, tz - Math.cos(a) * 2.2); camera.up.set(0, 1, 0); camera.lookAt(v2); camera.rotateZ(-S.lean * .05); cam.init = true;
     }
-    const f = (cam.mode ? 74 : 60) + fast * 9 + boost.level * 8 + clamp(1 - camera.aspect, 0, .5) * 26; if (Math.abs(camera.fov - f) > .05) { camera.fov += (f - camera.fov) * damp(3, dt); camera.updateProjectionMatrix(); } camera.updateMatrixWorld();
+    const f = (cam.mode ? 74 : 60) + fast * 9 + boost.level * 8 + clamp(1 - camera.aspect, 0, .5) * 26; if (Math.abs(camera.fov - f) > .05) { camera.fov += (f - camera.fov) * damp(3, dt); } level(); camera.updateMatrixWorld();
   }
   function hudUpdate(dt) { boost.draw();
     if ((nameT -= dt) < 0) { nameT = .25; const P = player.pos, n = ctx.data.nearestRoad(P.x, P.z, 40, r => r.name), c = ctx.data.nearestRoad(P.x, P.z, 60, r => r.name && r.car && r.name !== n?.road.name); blade.classList.toggle('on', !!n); if (n) { blade.firstChild.textContent = n.road.name; blade.lastChild.textContent = c ? 'near ' + c.road.name : ''; } $('#speed b').textContent = Math.round(Math.abs(S.v) * 3.6); }
@@ -125,11 +130,11 @@ export function createGame(ctx, q) {
       this.progress(.92, 'Opening the streets'); await new Promise(r => setTimeout(r, 20)); await settle(true); /* the skyline follows while the list of places is up */ $('#bar').hidden = true;
       const L = $('#places'); L.hidden = false; L.innerHTML = PLACES.map((p, i) => `<button data-i="${i}"><b>${p[0]}</b><span>${p[1]}</span>${i ? '' : '<em>Start here</em>'}</button>`).join(''); menu.ready(); L.addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; sound.start(); b.blur(); const p = PLACES[b.dataset.i]; go(...p.slice(2)); }); if (demo || q.has('go')) go(+q.get('x') || PLACES[0][2], +q.get('z') || PLACES[0][3], +q.get('yaw') || PLACES[0][4]);
     },
-    update(dt) { if (shot) { if (S.shotRide) { ride(dt); pose(); follow(dt); hudUpdate(dt); } return; } if (mapOpen) return; if (playing) { ride(dt); pose(); follow(dt); hudUpdate(dt); } else if (ctx.terrain) { orbit += dt; pose(); const P = player.pos, f = 4.6, sd = -1.7 + Math.sin(orbit * .12) * .7, X = Math.sin(S.yaw), Z = -Math.cos(S.yaw); camera.position.set(P.x - X * f - Z * sd, P.y + 1.75, P.z - Z * f + X * sd); camera.fov = 55; camera.updateProjectionMatrix(); camera.lookAt(P.x + X * 8 + Z * 3.4, P.y + 1.7, P.z + Z * 8 - X * 3.4); camera.updateMatrixWorld(); } },
+    update(dt) { if (shot) { if (S.shotRide) { ride(dt); pose(); follow(dt); hudUpdate(dt); } return; } if (mapOpen) return; if (playing) { ride(dt); pose(); follow(dt); hudUpdate(dt); } else if (ctx.terrain) { orbit += dt; pose(); const P = player.pos, f = 4.6, sd = -1.7 + Math.sin(orbit * .12) * .7, X = Math.sin(S.yaw), Z = -Math.cos(S.yaw); camera.position.set(P.x - X * f - Z * sd, P.y + 1.75, P.z - Z * f + X * sd); camera.fov = 55; shift(0); camera.lookAt(P.x + X * 8 + Z * 3.4, P.y + 1.7, P.z + Z * 8 - X * 3.4); camera.updateMatrixWorld(); } },
     // screenshots: {ride:1} shows the bike with the game camera; keys:{KeyW:1} are held during t seconds
     freeCam(c) {
       if (c.ride) { if (!S.shotRide || c.fresh !== 0) { if (!c._p) { placeAt(c.x, c.z, c.yaw); c._p = 1; cam.mode = c.first ? 1 : 0; for (const k in key) key[k] = false; Object.assign(key, c.keys || {}); S.v = c.v || 0; S.shotRide = true; pose(); follow(1); } } bike.root.visible = true; return; }
-      S.shotRide = false; bike.root.visible = false; camera.position.set(c.x, (c.y ?? player.pos.y + c.h), c.z); camera.rotation.set(c.pitch * Math.PI / 180, -c.yaw * Math.PI / 180, 0, 'YXZ'); camera.fov = c.fov; camera.updateProjectionMatrix(); camera.updateMatrixWorld();
+      S.shotRide = false; bike.root.visible = false; camera.position.set(c.x, (c.y ?? player.pos.y + c.h), c.z); camera.rotation.set(c.pitch * Math.PI / 180, -c.yaw * Math.PI / 180, 0, 'YXZ'); camera.fov = c.fov; shift(0); camera.updateMatrixWorld();
     }, state: S, spawn, placeAt, key, menu, boost, get riding() { return playing; },
   };
 }

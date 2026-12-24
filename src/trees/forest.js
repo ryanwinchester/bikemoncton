@@ -1,8 +1,7 @@
 // Woods on a budget. Only the outer rows of a wood and the trees within ~40 m of the rider are drawn tree by tree. Everything else is
 //  - stands: one billboard per ~11 m cell showing a dozen trees, saplings and the dark behind them, solid from the ground up, so nothing behind it is drawn;
 //  - hems: low billboards of brush and young fir that close the foot of a forest edge;
-//  - the canopy: one opaque, cheaply shaded surface over the inner wood with sides down to the ground. It stands still and gives way crown by crown 65-45 m from the rider;
-//    a second, lower and dark copy sinks into the ground there: the last backdrop between the trunks.
+//  - the canopy: one opaque, cheaply shaded surface over the inner wood with sides down to the ground. It stands still and thins out evenly 65-45 m from the rider.
 import * as THREE from 'three';
 import { SPECIES } from './species.js';
 import { U, canopyMaterial, backingMaterial } from './materials.js';
@@ -34,9 +33,9 @@ export function drawStands(ctx, VARIANTS, captureMat, ra, rn, T, tile0, slots) {
       for (let i = 0; i < 17; i++) { const e = Math.abs(i / 16 - .5) * 2, N = r() < (mix === 'conifer' ? .65 : .2) ? 'firling' : r() < .6 ? 'sapling' : 'shrub', big = (1 - e * e * .7) * (.55 + r() * .65), S = SPECIES[N], q = Math.min(big * 4 / S.h, 1.7); put(s, r, N, (i / 16 - .5) * 6.6, (i * 7 % 5) - 3, q, .5 + .1 * (i * 7 % 5)); } })); } }
   plane.dispose(); for (const m of [...mats.values(), ...backs]) m.dispose();
 }
-const canopy = canopyMaterial(), backdrop = canopyMaterial(true);
+const canopy = canopyMaterial();
 export function surface({ V, I }) { if (I.length < 40) return null; const g = new THREE.BufferGeometry(), N = V.length / 9, P = new Float32Array(N * 3), Q = new Float32Array(N * 4), M = new Int8Array(N * 4); for (let i = 0; i < N; i++) { for (let k = 0; k < 3; k++) P[i * 3 + k] = V[i * 9 + k]; for (let k = 0; k < 3; k++) Q[i * 4 + k] = V[i * 9 + 3 + k]; for (let k = 0; k < 3; k++) M[i * 4 + k] = V[i * 9 + 6 + k] * 127; }
-    g.setAttribute('position', new THREE.BufferAttribute(P, 3)); g.setAttribute('aS', new THREE.BufferAttribute(Q, 4)); g.setAttribute('normal', new THREE.BufferAttribute(M, 4, true)); g.setIndex(new THREE.BufferAttribute(new Uint16Array(I), 1)); g.computeBoundingSphere(); const m = new THREE.Mesh(g, canopy); m.matrixAutoUpdate = false; m.renderOrder = -3; m.name = 'forest-canopy'; const b = m.userData.slope = new THREE.Mesh(g, backdrop); b.matrixAutoUpdate = false; b.renderOrder = -2; b.visible = false; b.name = 'forest-backdrop'; m.add(b); return m; }
+    g.setAttribute('position', new THREE.BufferAttribute(P, 3)); g.setAttribute('aS', new THREE.BufferAttribute(Q, 4)); g.setAttribute('normal', new THREE.BufferAttribute(M, 4, true)); g.setIndex(new THREE.BufferAttribute(new Uint16Array(I), 1)); g.computeBoundingSphere(); const m = new THREE.Mesh(g, canopy); m.matrixAutoUpdate = false; m.renderOrder = -3; m.name = 'forest-canopy'; return m; }
 
 // ---------------------------------------------------------------- how deep in the wood a point is, in metres, for one chunk plus 32 m around it
 export function createDepth(data) {

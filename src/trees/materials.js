@@ -131,27 +131,20 @@ export function backingMaterial(hem) {
         if(uMode>.5) gl_FragColor=vec4(.5,.8,.75,.10+.16*q.y*b); else gl_FragColor=vec4(sqrt(mix(vec3(.010,.013,.007),vec3(.036,.052,.018),b*c*1.6*(.35+.65*q.y))),1.); }` });
 }
 // the canopy: opaque, no textures. aS = ground height, share of conifers, 0 top / 1 side (+2: far version). It never moves: near the rider it gives way crown by crown, in place.
-// slope = the same surface as a low dark backdrop that sinks away around the rider, always under and behind the standing one: it closes the view between the trunks
-export function canopyMaterial(slope) {
-  const m = new THREE.MeshStandardMaterial({ roughness: 1 }); if (slope) m.defines = { ...m.defines, SLOPE: 1 };
+// Nothing in the woods may move with the rider's distance, neither sink nor be wiped away from one side: it reads as falling trees.
+export function canopyMaterial() {
+  const m = new THREE.MeshStandardMaterial({ roughness: 1 });
   m.onBeforeCompile = s => {
     Object.assign(s.uniforms, { uEye: U.uEye, uSink: U.uSink, uRoof: U.uRoof });
     s.vertexShader = add(s.vertexShader, '#include <common>', '#include <common>\nattribute vec4 aS; uniform vec3 uEye; uniform vec2 uSink; varying vec3 vP, vWN; varying vec4 vS; varying float vD, vFar;');
-    s.vertexShader = add(s.vertexShader, '#include <begin_vertex>', `vec3 transformed = position; float dE = distance(uEye, vec3(position.x, aS.x + 5., position.z)), k = smoothstep(uSink.x, uSink.y, dE);
-#ifdef SLOPE
-      transformed.y = mix(aS.x - 2.5, mix(aS.x, position.y, .8), k);
-#else
-      k = 1.;
-#endif
-      vP = transformed; vD = dE; vWN = normal; vS = vec4(aS.x, aS.y, mod(aS.z, 2.), k); vFar = aS.z > 1.5 ? 1. : 0.;`);
+    s.vertexShader = add(s.vertexShader, '#include <begin_vertex>', `vec3 transformed = position; float dE = distance(uEye, vec3(position.x, aS.x + 5., position.z));
+      vP = transformed; vD = dE; vWN = normal; vS = vec4(aS.x, aS.y, mod(aS.z, 2.), 1.); vFar = aS.z > 1.5 ? 1. : 0.;`);
     let f = add(s.fragmentShader, '#include <common>', `#include <common>
       varying vec3 vP, vWN; varying vec4 vS; varying float vD, vFar; uniform vec2 uSink, uRoof; float vAo; vec3 wN; const bool leafy = true;
-      vec3 h3(vec2 p){ vec3 q = fract(vec3(p.xyx) * vec3(.1031, .1030, .0973)); q += dot(q, q.yxz + 33.33); return fract((q.xxy + q.yzz) * q.zyx); }
+      ${IGN}      vec3 h3(vec2 p){ vec3 q = fract(vec3(p.xyx) * vec3(.1031, .1030, .0973)); q += dot(q, q.yxz + 33.33); return fract((q.xxy + q.yzz) * q.zyx); }
       float n1(vec2 p){ vec2 i = floor(p), f = fract(p); f = f * f * (3. - 2. * f); return mix(mix(h3(i).x, h3(i + vec2(1, 0)).x, f.x), mix(h3(i + vec2(0, 1)).x, h3(i + vec2(1, 1)).x, f.x), f.y); }`);
     f = add(f, '#include <map_fragment>', `
-#ifndef SLOPE
-      { vec2 R = vFar > .5 ? uRoof : uSink; if (vD < R.y) { if (vD < R.x) discard; vec2 c = mod(vS.z, 2.) > .5 ? vec2(vP.x + vP.z, vP.y * 1.25) / 3.1 : vP.xz / 3.1; /* the upright sides go piece by piece too, not in bars */ c += (vec2(n1(c * 2.3), n1(c.yx * 2.3 + 5.)) - .5) * .9; if (mix(R.x, R.y, h3(floor(c)).x * .8 + .2 * n1(vP.xz * 2.7)) > vD) discard; } }
-#endif
+      { vec2 R = vFar > .5 ? uRoof : uSink; if (vD < R.y && (vD < R.x || ign() * .96 + .02 > smoothstep(R.x, R.y, vD))) discard; } /* thins out evenly: whole pieces that vanished one by one looked like falling trees */
       vec2 p = vP.xz / 4.4, pf = max(abs(dFdx(p)), abs(dFdy(p))); float fp = max(pf.x, pf.y), near = 1. - smoothstep(.22, .8, fp), cf = clamp(vS.y, 0., 1.);
       const vec3 LEAF = vec3(.105, .145, .036), FIR = vec3(.034, .060, .026); float m1 = n1(vP.xz / 8.3), m2 = n1(vP.xz / 24.), cl = smoothstep(.25, .75, m1 * .6 + m2 * .4); /* beyond single crowns: clumps of light and dark */ vec3 col = mix(LEAF, FIR, clamp(cf + (m2 - .5) * .9, 0., 1.)) * (.42 + .5 * cl); vAo = mix(.22, .72, cl); wN = normalize(vWN + vec3(m1 - .5, 0., m2 - .5) * .5);
       if (vS.z < .5 && near > .01) { p += (vec2(n1(vP.xz * .8), n1(vP.zx * .8 + 9.)) - .5) * .5; vec2 c = floor(p); float bd = 9., b2 = 9.; vec2 bo = vec2(0.); vec3 bh = vec3(0.);
@@ -161,14 +154,10 @@ export function canopyMaterial(slope) {
         vec3 cn = normalize(wN * vec3(.7, 1., .7) + vec3(-bo.x, 0., -bo.y) * mix(1.5, 2.6, fir) + (vec3(rag, .5, fine) - .5) * 1.1 * nf); float ca = mix(.12, 1., gap * (1. - .5 * smoothstep(.1, .75, d)));
         col = mix(col, cc, near); wN = normalize(mix(wN, cn, near)); vAo = mix(vAo, ca, near); }
       if (vS.z > .001) { float u = vP.x + vP.z, y = (vP.y - vS.x) / 12.; float tr = n1(vec2(u * 1.7, vP.y * .06)); col *= mix(.35, .9, smoothstep(.3, 1., y)); col = mix(col, vec3(.05, .042, .032), smoothstep(.68, .8, tr) * (1. - smoothstep(.3, .6, y)) * .6); vAo = mix(vAo, mix(.10, .5, smoothstep(.2, 1., y)) * (.6 + .8 * n1(vec2(u, vP.y) * .9)), vS.z); }
-      
-#ifdef SLOPE
-      col *= .4; vAo *= .3;
-#endif
       diffuseColor.rgb = col;`);
     f = add(f, '#include <normal_fragment_begin>', 'vec3 normal = normalize((viewMatrix * vec4(wN, 0.)).xyz), nonPerturbedNormal = normal;');
     f = add(f, '#include <lights_fragment_end>', '#include <lights_fragment_end>\n' + LIGHT.replace('mix(1., vAo, .5)', 'mix(.12, 1., vAo * vAo) '));
     s.fragmentShader = f;
   };
-  m.customProgramCacheKey = () => 'forest-canopy' + (slope ? 1 : 0); return m;
+  m.customProgramCacheKey = () => 'forest-canopy'; return m;
 }

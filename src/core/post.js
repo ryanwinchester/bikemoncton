@@ -7,7 +7,7 @@ const NEAR = `varying vec2 uv_; uniform highp sampler2D tDepth; uniform vec2 nf;
 void main(){ float d=texelFetch(tDepth,min(ivec2(gl_FragCoord.xy)*2+1,textureSize(tDepth,0)-1),0).x; gl_FragColor=vec4(nf.x*nf.y/(nf.y-d*(nf.y-nf.x))); }`;
 const AO = `varying vec2 uv_; uniform highp sampler2D tZ; uniform vec4 proj; uniform vec2 px;
 float ign(vec2 p){ return fract(52.9829189*fract(dot(p,vec2(.06711056,.00583715)))); }
-ivec2 top; vec3 P(ivec2 i){ float z=texelFetch(tZ,clamp(i,ivec2(0),top),0).x; return vec3(((vec2(i)*2.+1.5)*px*.5*2.-1.)*proj.xy*z,-z); }
+ivec2 top; vec3 P(ivec2 i){ float z=texelFetch(tZ,clamp(i,ivec2(0),top),0).x; return vec3(((vec2(i)*2.+1.5)*px*.5*2.-1.+proj.zw)*proj.xy*z,-z); }
 void main(){ ivec2 c=ivec2(gl_FragCoord.xy); float z=texelFetch(tZ,c,0).x; if(z>150.){ gl_FragColor=vec4(1.,z,0.,1.); return; } top=textureSize(tZ,0)-1;
   vec3 p=P(c), r=P(c+ivec2(1,0))-p, l=p-P(c-ivec2(1,0)), u=P(c+ivec2(0,1))-p, d=p-P(c-ivec2(0,1));
   vec3 n=normalize(cross(abs(r.z)<abs(l.z)?r:l, abs(u.z)<abs(d.z)?u:d));
@@ -40,7 +40,7 @@ export function createPost(ctx) {
     if (this.off) { renderer.setRenderTarget(null); renderer.render(scene, camera); stats.calls = renderer.info.render.calls; stats.triangles = renderer.info.render.triangles; return; }
     renderer.getDrawingBufferSize(v); if (rt.width !== v.x || rt.height !== v.y) { rt.setSize(v.x, v.y); const w = Math.ceil(v.x / 2), h = Math.ceil(v.y / 2); D.setSize(w, h); A.setSize(w, h); B.setSize(w, h); }
     renderer.setRenderTarget(rt); renderer.render(scene, camera); stats.calls = renderer.info.render.calls; stats.triangles = renderer.info.render.triangles;
-    const t = Math.tan(camera.fov * Math.PI / 360); U.proj.value.set(t * camera.aspect, t, 0, 0); U.nf.value.set(camera.near, camera.far); U.px.value.set(1 / A.width, 1 / A.height); mX.uniforms.dir.value.set(1.3 / A.width, 0); mY.uniforms.dir.value.set(0, 1.3 / A.height);
+    const t = Math.tan(camera.fov * Math.PI / 360); U.proj.value.set(t * camera.aspect, t, camera.projectionMatrix.elements[8], camera.projectionMatrix.elements[9]); U.nf.value.set(camera.near, camera.far); U.px.value.set(1 / A.width, 1 / A.height); mX.uniforms.dir.value.set(1.3 / A.width, 0); mY.uniforms.dir.value.set(0, 1.3 / A.height);
     const sh = renderer.shadowMap.autoUpdate; renderer.shadowMap.autoUpdate = false; pass(mD, D); pass(mAO, A); pass(mX, B); pass(mY, A); pass(mOut, null); renderer.shadowMap.autoUpdate = sh;
   } };
 }
