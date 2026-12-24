@@ -1,5 +1,5 @@
 // Screenshots of the real game, headless.
-//   node tools/shot.mjs OUTPREFIX '{"x":0,"z":0,"yaw":90,"h":1.7,"pitch":-5}' ['{...}' ...] [--mods=terrain,trees] [--size=960x540]
+//   node tools/shot.mjs OUTPREFIX '{"x":0,"z":0,"yaw":90,"h":1.7,"pitch":-5}' ['{...}' ...] [--mods=terrain,trees] [--size=960x540] [--clear: no haze, for looking from above]
 // yaw = degrees clockwise from north. h = metres above ground. t = seconds of simulation first. Several views in one run is far cheaper than several runs.
 import { execSync, spawn } from 'node:child_process'; import fs from 'node:fs';
 const LOCK = '/tmp/shot.lock';
@@ -21,6 +21,6 @@ with sync_playwright() as p:
         r=g.evaluate('v=>window.__shot(v)',v); d=g.evaluate("document.getElementById('view').toDataURL('image/jpeg',.88)")
         f=f'{out}-{i}.jpg'; open(f,'wb').write(base64.b64decode(d.split(',')[1])); print(f,json.dumps(r))
     b.close()`;
-  const v0 = views[0] || {}, u = `${url}?shot=1&x=${v0.x || 0}&z=${v0.z || 0}` + (opt('mods') ? `&mods=${opt('mods')}` : '') + (opt('q') ? `&q=${opt('q')}` : '');
+  const v0 = views[0] || {}, u = `${url}?shot=1&x=${v0.x || 0}&z=${v0.z || 0}` + (opt('mods') ? `&mods=${opt('mods')}` : '') + (opt('q') ? `&q=${opt('q')}` : '') + (a.includes('--clear') ? '&clear' : '');
   const r = spawn('python3', ['-c', py, JSON.stringify([u, w, h, views, out])], { stdio: 'inherit' }); r.on('exit', c => process.exit(c));
 }

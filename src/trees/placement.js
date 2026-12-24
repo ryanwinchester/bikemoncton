@@ -175,8 +175,8 @@ export function createPlacement(ctx, geo) {
     return { items: out.done(), solid: new Float32Array(solid) };
   }
 
-  // the far view: tree clumps over the woods and single crowns over the neighbourhoods, from the raster alone. 2 km chunks.
-  const FAR = 2000;
+  // the far view: tree clumps over the woods and single crowns over the neighbourhoods, from the raster alone. 1 km chunks.
+  const FAR = 1000;
   function* farChunk(cx, cz) {
     const x0 = cx * FAR, z0 = cz * FAR, r = rng(cx * 6151 ^ cz * 49157), out = new Items(), S = 27, n = Math.floor(FAR / S); let ops = 0; const depth = (x, z, d) => lcAt(x + d, z) === 4 && lcAt(x - d, z) === 4 && lcAt(x, z + d) === 4 && lcAt(x, z - d) === 4; const slot = s => VARIANTS[variant(r, SPECIES[s])].slot, lcs = n => tint(r, SPECIES[n], n);
     for (let j = 0; j < n; j++) for (let i = 0; i < n; i++) {
@@ -184,7 +184,7 @@ export function createPlacement(ctx, geo) {
       let town = c === LC.residential || c === LC.building; if (c === LC.open) town = lcAt(x + 10, z) === 2 || lcAt(x - 10, z) === 2 || lcAt(x, z + 10) === 2 || lcAt(x, z - 10) === 2; const f = c === LC.open && !town ? fbm(x / 95 + 9, z / 95 + 4) : 0, low = data.demAt(x, z) < 9.5;
       if (town ? k < lerp(.4, .95, age(x, z, null)) : f > .56 && !low || c === LC.park && k < .35 && !geo.airport(x, z)) { const m = pick(r, town ? ['norway', 3, 'silver', 1.5, 'elm', 1, 'redmaple', 2, 'whitespruce', 1, 'linden', 1] : ['aspen', 2, 'redmaple', 2, 'whitespruce', 2, 'fir', 1]); out.push(x, data.demAt(x, z) - .3, z, .7 + r() * .4, r() * 6.283, slot(m), lcs(m), 1, 1, .8); }
     }
-    const canopy = yield* canopyCells(x0, z0, FAR, ctx.quality === 'low' ? 40 : FAR / 64, (x, z) => lcAt(x, z) === 4 && depth(x, z, 12), data.demAt, conif, true);
+    const canopy = yield* canopyCells(x0, z0, FAR, ctx.quality === 'low' ? 40 : FAR / 32, (x, z) => lcAt(x, z) === 4 && depth(x, z, 12), data.demAt, conif, true);
     return { items: out.done(), canopy };
   }
   return { chunk, lowChunk, farChunk, LOW, FAR, free, spot, age, BAD, variant, tint, pick };

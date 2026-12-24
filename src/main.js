@@ -5,15 +5,16 @@ import { createPost } from './core/post.js';
 import { createGame, PLACES } from './core/game.js';
 import { LEAN, detect, watch } from './core/lean.js';
 import { ChunkStream } from './core/chunks.js';
+import { setSight } from './core/sight.js';
 import { openWorkshop, terrainHelper } from './core/workshop.js';
 const q = new URLSearchParams(location.search), shot = q.has('shot'), num = (k, d) => q.has(k) ? +q.get(k) : d;
 const canvas = document.getElementById('view');
-const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, powerPreference: 'high-performance', preserveDrawingBuffer: shot });
+const renderer = new THREE.WebGLRenderer({ canvas, context: canvas.getContext('webgl2', { alpha: false, antialias: true, depth: true, stencil: false, powerPreference: 'high-performance', preserveDrawingBuffer: shot }) || undefined, /* no see-through canvas: the soft edges of leaves left holes in it */ antialias: true, powerPreference: 'high-performance', preserveDrawingBuffer: shot });
 renderer.debug.checkShaderErrors = shot || import.meta.env.DEV; // asking every shader for its error log makes the page wait for each one
 renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFShadowMap; renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = .76;
 const scene = new THREE.Scene(), camera = new THREE.PerspectiveCamera(62, 1, .15, 9000);
 const ctx = { THREE, scene, camera, renderer, quality: q.get('q') || (matchMedia('(pointer:coarse)').matches ? 'low' : 'high'), time: { value: 0 }, player: { pos: new THREE.Vector3(num('x', 0), 0, num('z', 0)), heading: 0, speed: 0 }, shot, nobake: q.has('nobake') };
-window.__ctx = ctx; detect(ctx.quality === 'low' && !shot);  if (shot && ctx.quality === 'low') LEAN.tier = 1; ctx.errors = []; openWorkshop(ctx.quality); ctx.terrainHelper = !shot || q.has('threads') ? terrainHelper(ctx.nobake, q.has('threads')) : null; ctx.start = q.has('go') || q.has('demo') ? [num('x', PLACES[0][2]), num('z', PLACES[0][3])] : shot ? null : PLACES[0].slice(2, 4);
+window.__ctx = ctx; detect(ctx.quality === 'low' && !shot);  if (shot && ctx.quality === 'low') LEAN.tier = 1; setSight(ctx, q); ctx.errors = []; openWorkshop(ctx.quality); ctx.terrainHelper = !shot || q.has('threads') ? terrainHelper(ctx.nobake, q.has('threads')) : null; ctx.start = q.has('go') || q.has('demo') ? [num('x', PLACES[0][2]), num('z', PLACES[0][3])] : shot ? null : PLACES[0].slice(2, 4);
 let sharp = 1; // render resolution, lowered automatically when frames run long
 function size() { const w = innerWidth, h = innerHeight; renderer.setPixelRatio(shot ? 1 : Math.min(devicePixelRatio, ctx.quality === 'low' ? 1 : 1.5) * sharp); renderer.setSize(w, h, false); camera.aspect = w / h; camera.updateProjectionMatrix(); }
 addEventListener('resize', size); size();

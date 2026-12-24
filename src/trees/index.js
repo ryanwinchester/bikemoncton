@@ -3,6 +3,7 @@ import * as THREE from 'three';
 import { made } from '../core/workshop.js';
 import { still } from '../core/still.js';
 import { ChunkStream } from '../core/chunks.js';
+import { SIGHT } from '../core/sight.js';
 import { buildTextures } from './textures.js';
 import { U } from './materials.js';
 import { createFlora, STRIDE, VARIANTS } from './flora.js';
@@ -21,7 +22,7 @@ export async function create(ctx) {
   const freeMesh = o => { for (const m of [o.mesh, o.roof]) if (m) { m.removeFromParent(); m.geometry.dispose(); } state.dirty = true; };
   const woods = new ChunkStream({ size: CHUNK, radius: low ? 560 : 760, *build(a, b) { const o = yield* place.chunk(a, b); o.mesh = yield* flora.impostors(o.bill, o.n + o.inner); o.bill = null; yield; o.roof = o.canopy && surface(o.canopy); o.canopy = null; for (const m of [o.mesh, o.roof]) if (m) root.add(m); o.x = (a + .5) * CHUNK; o.z = (b + .5) * CHUNK; o.traverse = () => {}; state.dirty = true; return o; }, dispose: freeMesh });
   const brush = new ChunkStream({ size: place.LOW, radius: low ? 70 : 110, *build(a, b) { const o = yield* place.lowChunk(a, b); let ls = 0; for (let i = 9; i < o.items.length; i += STRIDE) ls = Math.max(ls, o.items[i]); o.reach = ls * (U.uD.value.z + U.uD.value.w) + 4; o.x = (a + .5) * place.LOW; o.z = (b + .5) * place.LOW; state.dirty = true; return o; }, dispose: () => { state.dirty = true; } });
-  const far = new ChunkStream({ size: place.FAR, radius: low ? 2600 : 4200, *build(a, b) { const { items: it, canopy } = yield* place.farChunk(a, b), mesh = it.length ? yield* flora.impostors(it, it.length / STRIDE, true) : null, roof = surface(canopy); if (mesh) root.add(mesh); if (roof) root.add(roof); return { mesh, roof, x: (a + .5) * place.FAR, z: (b + .5) * place.FAR }; }, dispose: freeMesh });
+  const far = new ChunkStream({ size: place.FAR, radius: Math.min(low ? 2600 : 4200, SIGHT.far), *build(a, b) { const { items: it, canopy } = yield* place.farChunk(a, b), mesh = it.length ? yield* flora.impostors(it, it.length / STRIDE, true) : null, roof = surface(canopy); if (mesh) root.add(mesh); if (roof) root.add(roof); return { mesh, roof, x: (a + .5) * place.FAR, z: (b + .5) * place.FAR }; }, dispose: freeMesh });
   const streams = [grass.streams[0], brush, woods, furn.stream, grass.streams[1], grass.streams[2], far]; let extra = null;
 
   function refresh(force) {
