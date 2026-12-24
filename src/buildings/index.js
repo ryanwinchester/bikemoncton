@@ -13,7 +13,7 @@ import { shell, detail, setSun, place, settleAt } from './emit.js';
 import { OB, objects, graves } from './objects.js';
 import { LANDMARKS } from './landmarks.js';
 import { mmHit } from '../core/magicmountain.js';
-import { ROUND } from './landmarks-northwest.js'; import { wharfHit } from '../core/wharf.js'; import { cenHit } from '../core/centennial-fences.js'; import { wharfLife } from './wharf-life.js'; import { victoriaLife } from './victoria-life.js'; import { zooHit } from '../core/zoo.js'; import { zooLife } from './zoo-life.js';
+import { ROUND } from './landmarks-northwest.js'; import { wharfHit } from '../core/wharf.js'; import { cenHit } from '../core/centennial-fences.js'; import { wharfLife } from './wharf-life.js'; import { victoriaLife } from './victoria-life.js'; import { zooHit } from '../core/zoo.js'; import { zooLife } from './zoo-life.js'; import { irishtownLife } from '../core/irishtown-life.js';
 import { createStorefronts } from './storefront.js';
 import { loadSigns } from './signs.js';
 
@@ -70,10 +70,10 @@ export async function create(ctx) {
     { const w = zooHit(x, z, r, y); if (w && w.depth > bd) { hit.nx = w.nx; hit.nz = w.nz; hit.depth = w.depth; found = hit; } } // fences and rails of the zoo
     return found;
   }
-  const vicLife = victoriaLife(ctx, group), life = wharfLife(ctx, group), zoo = zooLife(ctx, group, mat); let tk = 0;
+  const vicLife = victoriaLife(ctx, group), life = wharfLife(ctx, group), zoo = zooLife(ctx, group, mat), irLife = irishtownLife(ctx, group); let tk = 0;
   return {
     collide, city, group, shops, plan, place: p => place(p, hAt),
-    update() { vicLife.update(); life.update(); zoo.update(); shops.tick(); lettering(); if (++tk % 90 === 0) thin(); if (tk % 15 === 0) coarse(); let b = ctx.idle ? 10 : 2.6; const t = performance.now(), left = () => Math.max(0, b - (performance.now() - t)); reveal(false); if (!mid.update(P.x, P.z, left())) return; if (!shops.update(P.x, P.z, left())) return; if (!near.update(P.x, P.z, left())) return; if (!landmarks(left())) return; far.update(P.x, P.z, left()); },
-    settle() { zoo.settle(); thin(); mid.settle(P.x, P.z); reveal(true); shops.settle(P.x, P.z); near.settle(P.x, P.z); if (ctx.first) { landmarks(1e9, 700); lettering(true); return; } landmarks(1e9); lettering(true); coarse(); far.settle(P.x, P.z); reveal(true); },
+    update() { vicLife.update(); life.update(); zoo.update(); irLife.update(); shops.tick(); lettering(); if (++tk % 90 === 0) thin(); if (tk % 15 === 0) coarse(); let b = ctx.idle ? 10 : 2.6; const t = performance.now(), left = () => Math.max(0, b - (performance.now() - t)); reveal(false); if (!mid.update(P.x, P.z, left())) return; if (!shops.update(P.x, P.z, left())) return; if (!near.update(P.x, P.z, left())) return; if (!landmarks(left())) return; far.update(P.x, P.z, left()); },
+    settle() { zoo.settle(); irLife.update(); thin(); mid.settle(P.x, P.z); reveal(true); shops.settle(P.x, P.z); near.settle(P.x, P.z); if (ctx.first) { landmarks(1e9, 700); lettering(true); return; } landmarks(1e9); lettering(true); coarse(); far.settle(P.x, P.z); reveal(true); },
   };
 }

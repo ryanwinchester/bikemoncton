@@ -7,7 +7,7 @@ import * as THREE from 'three';
 import { SPECIES } from './species.js';
 import { U, canopyMaterial, backingMaterial } from './materials.js';
 import { noise } from './geo.js';
-import { rng } from '../core/data.js';
+import { rng } from '../core/data.js'; import { irRoof } from '../core/irishtown-woods.js';
 
 export const STAND = {}, HEM = {};
 const PAD = 8, CS = 4;
@@ -54,7 +54,7 @@ export function createDepth(data) {
 }
 
 // ---------------------------------------------------------------- canopy surface over cells of c metres; keep(x, z) says which cells are inner wood
-const crownH = (x, z) => 8.3 + 3.4 * noise(x / 31 + 3, z / 31) + 2.6 * noise(x / 7.3, z / 7.3 + 5);
+const crownH = (x, z) => (8.3 + 3.4 * noise(x / 31 + 3, z / 31) + 2.6 * noise(x / 7.3, z / 7.3 + 5)) * irRoof(x, z);
 export function* canopyCells(x0, z0, size, c, keep, groundY, conif, far) {
   const n = Math.round(size / c), R = n + 1, map = new Int32Array(R * R).fill(-1), on = new Uint8Array((n + 2) * (n + 2)), V = [], I = [];
   for (let j = -1; j <= n; j++) { for (let i = -1; i <= n; i++) on[(j + 1) * (n + 2) + i + 1] = keep(x0 + (i + .5) * c, z0 + (j + .5) * c) ? 1 : 0; if (j % 6 === 0) yield; }

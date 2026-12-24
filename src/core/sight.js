@@ -1,7 +1,7 @@
 // How far one can see. A light summer haze begins at `near` metres and has closed at `far`; past that nothing is drawn, built or kept in memory.
 import * as THREE from 'three';
 import { LEAN } from './lean.js';
-export const SIGHT = { near: 250, far: 1700, clear: false };
+export const SIGHT = { near: 300, far: 2000, clear: false };
 export const HAZE = [.651, .80, .949]; // the haze and the foot of the sky are one colour, so there is no edge where the land ends
 export function setSight(ctx, q) {
   const low = ctx.quality === 'low';

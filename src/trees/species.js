@@ -41,5 +41,8 @@ export const SPECIES = {
   oldmaple: B({ n: 2, h: 17, R: 6.7, base: 4.6, env: round, leaf: 'maple', cards: 1750, card: 1.4, blobs: 40, bf: .32, tint: [.84, .94, .8], dbh: 1, fork: { h: 2.2, n: 3, lean: .4, len: 5 }, lean: 2.3 }),
   // the low dark pines along the river in Riverview: broad, flat-topped, blown to one side
   scots: B({ n: 2, h: 8, R: 3.7, base: 1.5, env: t => t < .25 ? .7 + t : Math.pow(1 - t, .42) * 1.12, leaf: 'pine', bark: 'barkConifer', cards: 1300, card: .9, blobs: 30, bf: .34, flat: .5, tint: [.5, .62, .6], dbh: .4, fork: { h: 1.3, n: 2, lean: .34, len: 2.6 }, lean: 1.3, conifer: 1 }),
+  // Irishtown: spruce of closed old stands, bare to half its height, and a birch that leans out over the water (towards +x)
+  bspruce: C({ n: 2, h: 16, R: 1.75, base: 7.2, env: spire(.7, .3), leaf: 'spruce', gap: .42, per: 7, thin: .1, dbh: .3, droop: .3, tint: [.86, .92, .78] }),
+  leanbirch: B({ n: 1, h: 11, R: 2.6, base: 3.4, env: oval, leaf: 'birch', bark: 'barkBirch', cards: 560, card: 1.1, blobs: 20, bf: .42, tint: [1, 1.05, .85], dbh: .24, leader: .35, lean: 3.1 }),
 };
 let id = 0; for (const [k, s] of Object.entries(SPECIES)) { s.name = k; s.id = id++; }

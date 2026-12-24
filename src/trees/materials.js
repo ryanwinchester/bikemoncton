@@ -150,7 +150,7 @@ export function canopyMaterial(slope) {
       float n1(vec2 p){ vec2 i = floor(p), f = fract(p); f = f * f * (3. - 2. * f); return mix(mix(h3(i).x, h3(i + vec2(1, 0)).x, f.x), mix(h3(i + vec2(0, 1)).x, h3(i + vec2(1, 1)).x, f.x), f.y); }`);
     f = add(f, '#include <map_fragment>', `
 #ifndef SLOPE
-      { vec2 R = vFar > .5 ? uRoof : uSink; if (vD < R.y) { if (vD < R.x) discard; vec2 c = vP.xz / 3.1; c += (vec2(n1(c * 2.3), n1(c.yx * 2.3 + 5.)) - .5) * .9; if (mix(R.x, R.y, h3(floor(c)).x * .8 + .2 * n1(vP.xz * 2.7)) > vD) discard; } }
+      { vec2 R = vFar > .5 ? uRoof : uSink; if (vD < R.y) { if (vD < R.x) discard; vec2 c = mod(vS.z, 2.) > .5 ? vec2(vP.x + vP.z, vP.y * 1.25) / 3.1 : vP.xz / 3.1; /* the upright sides go piece by piece too, not in bars */ c += (vec2(n1(c * 2.3), n1(c.yx * 2.3 + 5.)) - .5) * .9; if (mix(R.x, R.y, h3(floor(c)).x * .8 + .2 * n1(vP.xz * 2.7)) > vD) discard; } }
 #endif
       vec2 p = vP.xz / 4.4, pf = max(abs(dFdx(p)), abs(dFdy(p))); float fp = max(pf.x, pf.y), near = 1. - smoothstep(.22, .8, fp), cf = clamp(vS.y, 0., 1.);
       const vec3 LEAF = vec3(.105, .145, .036), FIR = vec3(.034, .060, .026); float m1 = n1(vP.xz / 8.3), m2 = n1(vP.xz / 24.), cl = smoothstep(.25, .75, m1 * .6 + m2 * .4); /* beyond single crowns: clumps of light and dark */ vec3 col = mix(LEAF, FIR, clamp(cf + (m2 - .5) * .9, 0., 1.)) * (.42 + .5 * cl); vAo = mix(.22, .72, cl); wN = normalize(vWN + vec3(m1 - .5, 0., m2 - .5) * .5);
