@@ -1,6 +1,7 @@
 // The riverfront's corrections to the map: the trail on its surveyed line with the right surface and width, paving, water, land cover, planting, lamps and benches.
 // Levels and the shape of the bank are in riverfront.js. Called from data.js (page and terrain thread alike).
 import { ASSETS, TREES } from './riverfront-assets.js';
+import { CHATEAU_NEW, CHATEAU_TREES, UNDERCROFT } from './chateau-map.js';
 import { curve, flat, side, disc, inside, pd, noise, bore, uN, uS, shape, W, NEWBANK, TOP, BOARDWALK, COVERED, E_DECK, TRAIL_N, PLAZA, TRAIL_S, CRESCENT, TRAIL_P, PARK, HONOUR, SKATE, BALL, GUNN, UNDER, BROOK, DECKS, deckAt, HUT, lT, SETTLERS, SKATEPARK } from './riverfront.js';
 const r2 = v => Math.round(v * 100) / 100, size = p => { let a = 0; for (let i = 0; i < p.length; i += 2) { const j = (i + 2) % p.length; a += p[i] * p[j + 1] - p[j] * p[i + 1]; } return Math.abs(a) / 2; };
 // ---------- the river's outline where the aerial shows it elsewhere: from this corner of the map's polygon to that one, by these points
@@ -56,7 +57,7 @@ export function fixRiverfront(d) {
   // ---------- single points: what is not there, what stands a few metres off
   for (const p of d.points) { if (p.id === 850418304 || p.id === 850418208) p.t = {}; else if (p.id === 3017359860) { p.x = 576.4; p.z = -221.1; } else if (p.id === 5509521384) { p.x = 184.9; p.z = 311.8; } else if (p.t.man_made === 'flagpole' && p.x > 1020 && p.x < 1030 && p.z > -520 && p.z < -505) p.t = {}; else if (p.t.highway === 'street_lamp' && p.x > 540 && p.x < 1115 && p.z < -160 && p.z > -545 && lampAt(p.x, p.z)) { LAMP.push([p.x, p.z]); p.t = {}; } else if ((p.t.amenity === 'bench' || p.t.leisure === 'picnic_table') && near(ASSETS.bench, p.x, p.z, 5) || p.t.amenity === 'waste_basket' && near(ASSETS.bin, p.x, p.z, 5) || p.t.amenity === 'bicycle_parking' && near(ASSETS.bike_rack, p.x, p.z, 6)) p.t = {}; /* the City's own positions take their place */ else if (p.t.natural === 'tree' && ours(p.x, p.z)) p.t = {}; }
   // ---------- buildings the map lacks. Shelters are open: only the hut and the tower's feet stop a bicycle
-  const bl = (n, p, t) => d.buildings.push({ id: 9750000 + n, p, t }); if (HUT) bl(0, [772.1, -345.7, 775.7, -339.8, 780.4, -343.4, 776.7, -348.9], { building: 'yes', 'building:levels': '1' }); bl(1, [292.8, 87.6, 292, 94.7, 299.4, 94, 299.9, 87.6], { building: 'roof' }); bl(2, disc(313.5, 67.4, 2.35, 6), { building: 'roof' }); bl(3, [136, 392.6, 135, 399.2, 141.3, 400.2, 141.5, 392.7], { building: 'roof' }); bl(4, disc(599, -234.1, 2.5, 8), { building: 'roof' });
+  const bl = (n, p, t) => d.buildings.push({ id: 9750000 + n, p, t }); for (const b of CHATEAU_NEW) d.buildings.push({ id: b.id, p: b.p.slice(), t: { building: 'yes', 'building:levels': '1' } }); /* terrace and low wing of the hotel */ if (HUT) bl(0, [772.1, -345.7, 775.7, -339.8, 780.4, -343.4, 776.7, -348.9], { building: 'yes', 'building:levels': '1' }); bl(1, [292.8, 87.6, 292, 94.7, 299.4, 94, 299.9, 87.6], { building: 'roof' }); bl(2, disc(313.5, 67.4, 2.35, 6), { building: 'roof' }); bl(3, [136, 392.6, 135, 399.2, 141.3, 400.2, 141.5, 392.7], { building: 'roof' }); bl(4, disc(599, -234.1, 2.5, 8), { building: 'roof' });
   // hedges and fences
   const hedge = p => ln(p, { barrier: 'hedge' }); hedge([321, 59.5, 323.1, 57.9, 327.8, 71.3, 334.6, 84.4]); hedge([327.6, 55, 331.5, 54.7, 339.6, 64.9, 349.3, 80.9, 347.6, 85.1]); ln([248.6, 260.8, 249.3, 267, 249.3, 274], { barrier: 'guard_rail' });
   // ---------- planting: exactly where the aerials show it
@@ -74,6 +75,7 @@ export function fixRiverfront(d) {
   for (const q of RF_ROWS) { const [x, z] = aside(q[0], q[1], 2.1); q[0] = q[2] = x; q[1] = z; q[3] = z + .1; }
   // trees of the City's inventory, instead of my own within 4 m of them
   { const mine = RF_ROWS.filter(q => !TREES.some(c => (c[0] - q[0]) ** 2 + (c[1] - q[1]) ** 2 < 16)); RF_ROWS.length = 0; RF_ROWS.push(...mine); for (const [x0, z0, n, s] of TREES) { const [x, z] = aside(x0, z0, 2.1); RF_ROWS.push([x, z, x, z + .1, 1, n, s]); } }
+  t(CHATEAU_TREES, 'norway', .5); put(UNDERCROFT, { highway: 'pedestrian', surface: 'asphalt' }); /* the hotel: trees along its street wall, paving under the turret */
   // reeds and willows at the ditch along the dyke
   for (const L of DYKE.slice(2, 4)) { const D = side(curve(L, 46), 14.5); D.forEach((p, i) => { if (noise(p[0] / 60, p[1] / 60) > .52) t([[p[0], p[1]]], ['shrub', 'shrub', 'wmaple'], .8); void i; }); }
   // ditch beside the dyke, 5 m of water 13 m from the path
