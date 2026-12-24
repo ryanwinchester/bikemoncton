@@ -57,7 +57,7 @@ export function createField(data, net, raw, main) {
   const creeks = [], ch = new Hash(32); for (const l of data.lines) { const w = l.t.waterway, k = w === 'stream' || w === 'river' ? (l.t.tunnel || l.t.layer < 0 ? 0 : 1) : w === 'ditch' || w === 'drain' ? .6 : l.t.man_made === 'dyke' ? -1 : 0; if (k) for (let i = 0; i < l.p.length - 2; i += 2) { ch.add(l.p[i], l.p[i + 1], l.p[i + 2], l.p[i + 3], 8, creeks.length); creeks.push([l.p[i], l.p[i + 1], l.p[i + 2] - l.p[i], l.p[i + 3] - l.p[i + 1], k]); } }
 
   // ---------- everything near one 16 m block ----------
-  const blocks = new Map(), SS = 12, MAXB = LEAN.tier ? 1500 : 5000, MAXT = LEAN.tier ? 1100 : 3600, spare = []; let lastB = null, lastBK = NaN;
+  const blocks = new Map(), SS = 12, MAXB = LEAN.tier ? 900 : 5000, MAXT = LEAN.tier ? 800 : 3600, spare = []; let lastB = null, lastBK = NaN;
   function block(x, z) {
     const a = Math.floor(x / B), b = Math.floor(z / B), k = a * 65536 + b; if (k === lastBK) return lastB; let o = blocks.get(k);
     if (!o) { if (blocks.size > MAXB) blocks.clear(); blocks.set(k, o = make(a * B, b * B)); } lastB = o; lastBK = k; return o;

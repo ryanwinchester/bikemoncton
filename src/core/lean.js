@@ -15,6 +15,9 @@ export function settle(t, k = 1) {
 const drop = function () { if (!globalThis.__keepGeometry) this.array = null; };
 export const sealed = g => { for (const k in g.attributes) g.attributes[k].onUpload(drop); if (g.index) g.index.onUpload(drop); return g; };
 
+// a BatchedMesh whose shapes are all in: their outlines are measured now, and the numbers given back after the upload
+export function sealBatch(b, sphere) { for (let i = 0; i < b._geometryInfo.length; i++) if (b._geometryInfo[i].active !== false) b.getBoundingSphereAt(i, sphere); const g = b.geometry, gone = function () { if (!globalThis.__keepGeometry) this.array = new this.array.constructor(0); }; for (const k in g.attributes) g.attributes[k].onUpload(gone); if (g.index) g.index.onUpload(gone); return b; }
+
 // Was the page closed under the rider? 'riding' is set while the game runs and cleared when the page is left in the ordinary way.
 const KEY = 'bikemoncton-riding';
 export function detect(low) {

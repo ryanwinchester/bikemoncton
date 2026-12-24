@@ -71,7 +71,7 @@ export function createPlacement(ctx, geo) {
     for (const p of parks) { let hit = 0; for (let i = 0; i < p.length; i += 2) if (inside(p[i], p[i + 1])) hit = 1; if (!hit && !inPoly(p, x0 + 128, z0 + 128)) continue; for (let i = 0; i < 26; i++) for (let j = 0; j < 26; j++) { const x = x0 + (i + .2 + r() * .6) * 9.85, z = z0 + (j + .2 + r() * .6) * 9.85; if (!inPoly(p, x, z) || r() < .22) continue; if (!free(x, z, { road: 1.5, foot: 1.3 }) || !clear(x, z, 6.5)) continue; const n = pick(r, ['elm', 5, 'norway', 4, 'linden', 3, 'sugar', 3, 'silver', 1, 'oak', 2, 'whitespruce', .8, 'crimson', .6, 'birch', .6]); plant(x, z, n, .92 + r() * .28, 1.15); } yield; }
     // 3. street trees, a consistent mix per street
     thin = true;
-    const seen = new Set(), streets = []; for (let i = 25; i < CHUNK + 26; i += 50) for (let j = 25; j < CHUNK + 26; j += 50) for (const { r: ri } of data.roadsNear(x0 + i, z0 + j)) if (!seen.has(ri)) { seen.add(ri); const q = data.roads[ri]; if (q.car && /^(residential|tertiary|secondary|primary|unclassified|living_street)$/.test(q.c) && !q.bridge && !q.tunnel) streets.push(q); }
+    const seen = new Set(), streets = []; for (let i = 25; i < CHUNK + 26; i += 50) for (let j = 25; j < CHUNK + 26; j += 50) for (const u of data.roadsNear(x0 + i, z0 + j)) { const ri = u >> 12; if (!seen.has(ri)) { seen.add(ri); const q = data.roads[ri]; if (q.car && /^(residential|tertiary|secondary|primary|unclassified|living_street)$/.test(q.c) && !q.bridge && !q.tunnel) streets.push(q); } }
     streets.sort((a, b) => a.id - b.id);
     for (const q of streets) {
       const hs = strHash(q.name || String(q.id)), rr = rng(hs ^ q.id), big = q.c === 'primary' || q.c === 'secondary'; let run = rr() * 9;

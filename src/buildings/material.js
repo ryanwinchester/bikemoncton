@@ -126,7 +126,7 @@ import { draw } from './signs.js';
 export const SW = 512, SH = 64, SLOTS = 192;
 export class Signs {
   constructor() {
-    const K = this.K = LEAN.tier ? .75 : 1, PW = this.PW = SW * K, PH = this.PH = SH * K; this.data = new Uint8Array(PW * PH * 4 * SLOTS); this.used = new Map(); this.by = []; this.free = []; for (let i = SLOTS - 1; i >= 0; i--) this.free.push(i); const t = this.tex = new THREE.DataArrayTexture(this.data, PW, PH, SLOTS); t.colorSpace = THREE.SRGBColorSpace; t.magFilter = THREE.LinearFilter; t.minFilter = THREE.LinearMipmapLinearFilter; t.generateMipmaps = true; t.anisotropy = 8; t.needsUpdate = true;
+    const K = this.K = LEAN.tier ? .75 : 1, PW = this.PW = SW * K, PH = this.PH = SH * K; this.wait = new Map(); this.used = new Map(); this.by = []; this.free = []; for (let i = SLOTS - 1; i >= 0; i--) this.free.push(i); const LB = PW * PH * 4, blank = new Uint8Array(LB), t = this.tex = new THREE.DataArrayTexture({ BYTES_PER_ELEMENT: 1, byteLength: LB * SLOTS, length: LB * SLOTS, subarray: a => this.wait.get(a / LB) || blank }, PW, PH, SLOTS); t.addLayerUpdate(0); t.onUpdate = () => this.wait.clear(); t.colorSpace = THREE.SRGBColorSpace; t.magFilter = THREE.LinearFilter; t.minFilter = THREE.LinearMipmapLinearFilter; t.generateMipmaps = true; t.anisotropy = 8; t.needsUpdate = true;
     const c = document.createElement('canvas'); c.width = PW; c.height = PH; this.g = c.getContext('2d', { willReadFrequently: true });
     this.mat = new THREE.MeshStandardMaterial({ roughness: .5, side: THREE.DoubleSide, forceSinglePass: true, transparent: true, depthWrite: false, alphaTest: .02, polygonOffset: true, polygonOffsetFactor: -1, polygonOffsetUnits: -2 });
     this.mat.onBeforeCompile = s => { s.uniforms.stx = { value: t }; s.vertexShader = 'attribute float lay; attribute vec4 tg; varying vec3 vq; varying vec4 vTg;\n' + s.vertexShader.replace('#include <begin_vertex>', '#include <begin_vertex>\nvq=vec3(uv,lay); vTg=tg;'); s.fragmentShader = 'precision highp sampler2DArray; uniform sampler2DArray stx; varying vec3 vq; varying vec4 vTg;\n' + s.fragmentShader.replace('#include <color_fragment>', 'vec4 sc=texture(stx,vec3(vq.xy,floor(vq.z+.5))); sc.rgb*=vTg.rgb; diffuseColor*=sc;').replace('#include <emissivemap_fragment>', 'totalEmissiveRadiance+=sc.rgb*(.06+vTg.a);'); };
@@ -140,9 +140,9 @@ export class Signs {
     if (!o.bg) { g.strokeStyle = o.fg; g.lineWidth = 1; g.strokeText(o.text, w / 2, SH / 2 + 2); } g.fillStyle = o.fg; if (o.stack) { if (o.bg) { g.fillStyle = o.bg; g.fillRect(0, 0, w, SH); } g.fillStyle = o.fg; const n = o.text.length; g.font = `${o.weight || 700} ${Math.min(46, w / n * .95)}px ${o.font || 'Arial'}`; for (let i = 0; i < n; i++) { g.save(); g.translate((i + .5) * w / n, SH / 2); g.rotate(-Math.PI / 2); g.fillText(o.text[i], 0, 2); g.restore(); } } else g.fillText(o.text, w / 2, SH / 2 + 2);
     return this.keep(l, o.bg ? null : o.fg); }
   keep(l, clear) { const g = this.g, SW = this.PW, SH = this.PH;
-    const im = g.getImageData(0, 0, SW, SH).data, k = l * SW * SH * 4, row = SW * 4, fg = clear ? cssRGB(clear) : null; for (let y = 0; y < SH; y++) this.data.set(im.subarray((SH - 1 - y) * row, (SH - y) * row), k + y * row);
-    if (fg) for (let i = k; i < k + SW * SH * 4; i += 4) if (this.data[i + 3] < 255) { this.data[i] = fg[0]; this.data[i + 1] = fg[1]; this.data[i + 2] = fg[2]; } // no dark fringe on cut-out letters
-    if (this.ready) this.tex.addLayerUpdate(l); return l;
+    const im = g.getImageData(0, 0, SW, SH).data, k = 0, row = SW * 4, D = new Uint8Array(SW * SH * 4), fg = clear ? cssRGB(clear) : null; for (let y = 0; y < SH; y++) D.set(im.subarray((SH - 1 - y) * row, (SH - y) * row), k + y * row);
+    if (fg) for (let i = k; i < k + SW * SH * 4; i += 4) if (D[i + 3] < 255) { D[i] = fg[0]; D[i + 1] = fg[1]; D[i + 2] = fg[2]; } // no dark fringe on cut-out letters
+    this.wait.set(l, D); this.tex.addLayerUpdate(l); return l;
   }
   release(l) { const e = this.by[l]; if (e && --e.n === 0) { this.used.delete(e.id); this.by[l] = null; this.free.push(l); } }
   // quads: [{c:[x,y,z] centre, ux,uz: unit along text, nx,nz: outward, w,h, slot}]

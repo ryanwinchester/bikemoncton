@@ -129,6 +129,6 @@ export function paintTextures(quality) { // pixels only, so it can run in the ba
 export function buildTextures(quality, ready) {
   const { mips, N, D } = ready || paintTextures(quality);
   const t = new THREE.CompressedArrayTexture(mips, N, N, D, THREE.RGBAFormat, THREE.UnsignedByteType);
-  t.wrapS = t.wrapT = THREE.RepeatWrapping; t.minFilter = THREE.LinearMipmapLinearFilter; t.magFilter = THREE.LinearFilter; t.anisotropy = 4; t.colorSpace = THREE.SRGBColorSpace; t.needsUpdate = true;
+  t.wrapS = t.wrapT = THREE.RepeatWrapping; t.minFilter = THREE.LinearMipmapLinearFilter; t.magFilter = THREE.LinearFilter; t.anisotropy = 4; t.colorSpace = THREE.SRGBColorSpace; t.needsUpdate = true; t.onUpdate = () => { t.onUpdate = null; for (const m of t.mipmaps) m.data = null; }; // the picture is on the graphics chip now
   return t;
 }

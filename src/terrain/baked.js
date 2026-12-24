@@ -12,9 +12,9 @@ export const loadBaked = off => off ? Promise.resolve([null, null]) : Promise.al
 // header (Int32): x0 z0 tiles-across tiles-down n-ground n-water, then per tile two Uint16 (1 + index, 0 = nothing there), then the
 // samples: all low bytes, then all high bytes, for ground (2 cm) and water level (5 cm)
 export function farGround(buf, F) {
-  if (!buf) return null; const [x0, z0, W, H, ng, nw] = new Int32Array(buf, 0, 6), I = new Uint16Array(buf, 24, W * H * 2), N = T * T;
+  if (!buf) return null; const [x0, z0, W, H, ng, nw] = new Int32Array(buf, 0, 6), I = new Uint16Array(buf, 24, W * H * 2).slice() /* a copy: a view would keep the whole file */, N = T * T;
   const wide = (o, n) => { const a = new Uint8Array(buf, o, n * 2), v = new Int16Array(n); for (let i = 0; i < n; i++) v[i] = a[i] | a[n + i] << 8; return v; };
-  const g = wide(24 + W * H * 4, ng * N), w = wide(24 + W * H * 4 + ng * N * 2, nw * N), nx = W * T, nz = H * T;
+  const g = wide(24 + W * H * 4, ng * N), w = wide(24 + W * H * 4 + ng * N * 2, nw * N), nx = W * T, nz = H * T; buf = null; /* 18 MB, unpacked into g and w */
   const at = (i, j) => { const t = I[((j >> 4) * W + (i >> 4)) * 2]; return t ? g[(t - 1) * N + (j & 15) * T + (i & 15)] : 0; };
   // same answer as F.evaluate(x, z, o, false) for the ground and the water level
   function sample(x, z, o) { const fx = (x - x0) / STEP, fz = (z - z0) / STEP, i = Math.floor(fx), j = Math.floor(fz); if (i < 0 || j < 0 || i >= nx - 1 || j >= nz - 1) return F.evaluate(x, z, o, false);

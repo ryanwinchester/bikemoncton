@@ -14,9 +14,10 @@ export const getJSON = n => fetch(base + n + '.json').then(r => r.json());
 export const smooth = (a, b, x) => { x = (x - a) / (b - a); x = x < 0 ? 0 : x > 1 ? 1 : x; return x * x * (3 - 2 * x); };
 
 // ids filed under every cell their box touches
+export const HASHES = []; // every table made so far, for core/trim.js
 export class Hash {
-  constructor(cell) { this.c = cell; this.m = new Map(); this.seen = new Int32Array(64); this.turn = 0; }
-  add(x0, z0, x1, z1, pad, id) { if (id >= this.seen.length) { const s = new Int32Array(id * 2); s.set(this.seen); this.seen = s; } const c = this.c, a1 = Math.floor((Math.max(x0, x1) + pad) / c), b0 = Math.floor((Math.min(z0, z1) - pad) / c), b1 = Math.floor((Math.max(z0, z1) + pad) / c);
+  constructor(cell) { this.c = cell; this.m = new Map(); this.seen = new Int32Array(64); this.turn = 0; HASHES.push(this); }
+  add(x0, z0, x1, z1, pad, id) { if (id >= this.seen.length) { const s = new Int32Array(Math.ceil(id * 1.4) + 64); s.set(this.seen); this.seen = s; } const c = this.c, a1 = Math.floor((Math.max(x0, x1) + pad) / c), b0 = Math.floor((Math.min(z0, z1) - pad) / c), b1 = Math.floor((Math.max(z0, z1) + pad) / c);
     for (let a = Math.floor((Math.min(x0, x1) - pad) / c); a <= a1; a++) for (let b = b0; b <= b1; b++) { const k = a * 65536 + b; let v = this.m.get(k); if (!v) this.m.set(k, v = []); v.push(id); } }
   at(x, z) { return this.m.get(Math.floor(x / this.c) * 65536 + Math.floor(z / this.c)) || NONE; }
   box(x0, z0, x1, z1) { const c = this.c, out = [], S = this.seen, turn = ++this.turn, a1 = Math.floor(x1 / c), b0 = Math.floor(z0 / c), b1 = Math.floor(z1 / c); for (let a = Math.floor(x0 / c); a <= a1; a++) for (let b = b0; b <= b1; b++) { const v = this.m.get(a * 65536 + b); if (v) for (let k = 0; k < v.length; k++) { const i = v[k]; if (S[i] !== turn) { S[i] = turn; out.push(i); } } } return out; } // every id once
@@ -67,5 +68,5 @@ export function buildNet(data, buf) {
       const px = -A.z, pz = A.x, qx = B.z, qz = -B.x, det = A.x * -B.z + B.x * A.z; if (Math.abs(det) < .05) continue; // edge normals facing each other
       const solve = (h, k) => { const ex = qx * k - px * h, ez = qz * k - pz * h, t = (ex * -B.z + B.x * ez) / det; return [t * A.x + px * h, t * A.z + pz * h]; }, C = solve(A.w + R, B.w + R), K = solve(A.w, B.w), x0 = a[0].c.X[a[0].v], z0 = a[0].c.Z[a[0].v], dd = px * qz - pz * qx; if (Math.abs(dd) < 1e-3) continue;
       const f = { x: x0 + C[0], z: z0 + C[1], R, px: -px, pz: -pz, qx: -qx, qz: -qz, dd, m: Math.hypot(C[0] - K[0], C[1] - K[1]), kind: street ? STREET : SERVICE }; fh.add(f.x, f.z, f.x, f.z, f.m, fil.length); fil.push(f); } }
-  return { roads, segs, hash, nodes, junc, fil, fh, ends, hw, PAVED };
+  SD = SD.slice(0, segs.length * SN); return { roads, segs, hash, nodes, junc, fil, fh, ends, hw, PAVED };
 }

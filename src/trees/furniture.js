@@ -2,6 +2,7 @@
 // One BatchedMesh for all objects, one thin ribbon mesh of wires per 256 m chunk.
 import { still } from '../core/still.js';
 import * as THREE from 'three';
+import { sealBatch } from '../core/lean.js';
 import { mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js';
 import { ChunkStream } from '../core/chunks.js';
 import { rng } from '../core/data.js';
@@ -131,7 +132,7 @@ const SOLID = { mastlamp: .16, davit: .14, bishop: .16, bell: .14, flagwhite: .1
 export function createFurniture(ctx, geo, place) {
   const { data } = ctx, low = ctx.quality === 'low', kinds = Object.keys(PROTO), G = {}, geos = []; let nv = 0, ni = 0;
   for (const n of kinds) { const k = new Kit(); PROTO[n](k); const g = k.geometry(); geos.push(g); nv += g.attributes.position.count; ni += g.index.count; }
-  const MAX = 4096, batch = new THREE.BatchedMesh(MAX, nv, ni, plantMaterial(false)); batch.customDepthMaterial = plantDepth(false); batch.castShadow = batch.receiveShadow = true; batch.frustumCulled = false; batch.name = 'furniture'; kinds.forEach((n, i) => G[n] = batch.addGeometry(geos[i])); geos.forEach(g => g.dispose()); ctx.scene.add(batch);
+  const MAX = 4096, batch = new THREE.BatchedMesh(MAX, nv, ni, plantMaterial(false)); batch.customDepthMaterial = plantDepth(false); batch.castShadow = batch.receiveShadow = true; batch.frustumCulled = false; batch.name = 'furniture'; kinds.forEach((n, i) => G[n] = batch.addGeometry(geos[i])); geos.forEach(g => g.dispose()); sealBatch(batch, new THREE.Sphere()); ctx.scene.add(batch);
 
   // glass for shelters is a tiny separate transparent mesh per chunk (rare)
   const glass = new THREE.MeshStandardMaterial({ color: 0x9fb4b4, transparent: true, opacity: .22, roughness: .08, side: THREE.DoubleSide, depthWrite: false });

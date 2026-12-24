@@ -1,5 +1,6 @@
 // Plant library: grown geometry, one BatchedMesh for everything near, and a billboard atlas rendered from the same trees.
 import * as THREE from 'three';
+import { sealBatch } from '../core/lean.js';
 import { mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js';
 import { geometry } from '../core/workshop.js';
 import { SPECIES } from './species.js';
@@ -17,7 +18,7 @@ export function createFlora(ctx, grown) {
   const maxI = 6144, maxU = 4096; let nv = 0, ni = 0, uv = 0, ui = 0; for (const { g: [a, b], s } of VARIANTS) { const v = a.attributes.position.count + b.attributes.position.count, i = a.index.count + b.index.count; if (s.under) { uv += v; ui += i; } else { nv += v; ni += i; } }
   const batch = new THREE.BatchedMesh(maxI, nv, ni, plantMaterial(false)); batch.customDepthMaterial = plantDepth(false); batch.castShadow = batch.receiveShadow = true; batch.frustumCulled = false; batch.name = 'plants';
   for (const v of VARIANTS) if (!v.s.under) v.ids = v.g.map(g => batch.addGeometry(g));
-  const under = new THREE.BatchedMesh(maxU, uv, ui, batch.material); under.receiveShadow = true; under.frustumCulled = false; under.name = 'plants-under'; for (const v of VARIANTS) if (v.s.under) v.ids = v.g.map(g => under.addGeometry(g));
+  const under = new THREE.BatchedMesh(maxU, uv, ui, batch.material); under.receiveShadow = true; under.frustumCulled = false; under.name = 'plants-under'; for (const v of VARIANTS) if (v.s.under) v.ids = v.g.map(g => under.addGeometry(g)); const ball = new THREE.Sphere(); sealBatch(batch, ball); sealBatch(under, ball);
   const m4 = new THREE.Matrix4(), col = new THREE.Vector4(); for (const [b, id] of [[batch, 0], [under, 0]]) { b.setMatrixAt(b.addInstance(id), m4); b.setColorAt(0, col.set(1, 1, 1, 1)); b.setVisibleAt(0, false); scene.add(b); } const used = [1, 1];
 
   // impostor atlas

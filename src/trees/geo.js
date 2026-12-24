@@ -17,7 +17,7 @@ export function createGeo(data) {
   for (const a of data.areas) { const t = a.t; if (t.amenity === 'parking' || t.amenity === 'parking_space' || t.highway) line(a.p, T.parking, 0, true); else if (t.natural === 'water' || t.waterway === 'riverbank') line(a.p, T.water, 0, true); }
   for (const r of data.rails) if (!r.t.tunnel) line(r.p, T.rail, 0); for (const l of data.lines) if (l.t.waterway && l.t.waterway !== 'river') line(l.p, T.stream, 0);
   const cnt = new Int32Array(nx * nz + 1), cell = f => { for (let e = 0; e < n; e++) { const i0 = Math.floor((Math.min(E[e * 4], E[e * 4 + 2]) - m.x0) / C), i1 = Math.floor((Math.max(E[e * 4], E[e * 4 + 2]) - m.x0) / C), j0 = Math.floor((Math.min(E[e * 4 + 1], E[e * 4 + 3]) - m.z0) / C), j1 = Math.floor((Math.max(E[e * 4 + 1], E[e * 4 + 3]) - m.z0) / C); for (let j = Math.max(0, j0); j <= Math.min(nz - 1, j1); j++) for (let i = Math.max(0, i0); i <= Math.min(nx - 1, i1); i++) f(j * nx + i, e); } };
-  cell(k => cnt[k + 1]++); for (let i = 0; i < nx * nz; i++) cnt[i + 1] += cnt[i]; const at = cnt.slice(), L = new Int32Array(cnt[nx * nz]); cell((k, e) => { L[at[k]++] = e; });
+  E = E.slice(0, n * 4); I = I.slice(0, n); cell(k => cnt[k + 1]++); for (let i = 0; i < nx * nz; i++) cnt[i + 1] += cnt[i]; const L = new Int32Array(cnt[nx * nz]); { const at = cnt.slice(); cell((k, e) => { L[at[k]++] = e; }); }
   const hit = { d: 0, owner: -1, inside: false, x: 0, z: 0 };
   // nearest edge of the wanted types within r metres; hit.d = r if none
   function near(x, z, r, mask) {
@@ -31,7 +31,7 @@ export function createGeo(data) {
   const clr = { road: 0, foot: 0, near: null, second: 0 };
   function roads(x, z, max = 14) {
     clr.road = clr.foot = clr.second = max; clr.near = null; const R = data.roads;
-    for (const { r, i } of data.roadsNear(x, z)) { const q = R[r]; if (q.tunnel) continue; const p = q.p, k = i * 2, ax = p[k], az = p[k + 1], dx = p[k + 2] - ax, dz = p[k + 3] - az; let t = ((x - ax) * dx + (z - az) * dz) / (dx * dx + dz * dz || 1); t = t < 0 ? 0 : t > 1 ? 1 : t; const d = Math.hypot(ax + dx * t - x, az + dz * t - z) - q.w / 2; if (q.car || q.c === 'pedestrian') { if (d < clr.road) { if (clr.near && clr.near.name !== q.name) clr.second = Math.min(clr.second, clr.road); clr.road = d; clr.near = q; } else if (clr.near && q.name !== clr.near.name) clr.second = Math.min(clr.second, d); } else if (d < clr.foot) clr.foot = d; }
+    for (const u of data.roadsNear(x, z)) { const r = u >> 12, i = u & 4095; const q = R[r]; if (q.tunnel) continue; const p = q.p, k = i * 2, ax = p[k], az = p[k + 1], dx = p[k + 2] - ax, dz = p[k + 3] - az; let t = ((x - ax) * dx + (z - az) * dz) / (dx * dx + dz * dz || 1); t = t < 0 ? 0 : t > 1 ? 1 : t; const d = Math.hypot(ax + dx * t - x, az + dz * t - z) - q.w / 2; if (q.car || q.c === 'pedestrian') { if (d < clr.road) { if (clr.near && clr.near.name !== q.name) clr.second = Math.min(clr.second, clr.road); clr.road = d; clr.near = q; } else if (clr.near && q.name !== clr.near.name) clr.second = Math.min(clr.second, d); } else if (d < clr.foot) clr.foot = d; }
     return clr;
   }
   const aero = data.areas.filter(a => a.t.aeroway === 'aerodrome').map(a => a.p);

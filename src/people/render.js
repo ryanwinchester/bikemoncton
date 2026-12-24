@@ -1,6 +1,7 @@
 // Draws everybody: one batch for all skinned parts (three levels of detail), one for its shadows, one for the farthest
 // people as billboards made from the same bodies, one for the soft contact shadows. All movement happens in the vertex shader.
 import * as THREE from 'three';
+import { sealBatch } from '../core/lean.js';
 import { bake, CLIP, FR, NB, J, B } from './rig.js';
 import { build, NAMES, ID, S } from './body.js';
 import { geometry } from '../core/workshop.js';
@@ -84,7 +85,7 @@ export class Renderer {
     const hookV = s => { Object.assign(s.uniforms, U); s.vertexShader = s.vertexShader.replace('#include <common>', '#include <common>\n' + PARS).replace('#include <batching_vertex>', VERT).replace('#include <beginnormal_vertex>', 'vec3 objectNormal = mat3(skM) * skN;').replace('#include <begin_vertex>', 'vec3 transformed = (skM * vec4(skP, 1.)).xyz;'); };
     const M = new THREE.MeshStandardMaterial({ roughness: 1, metalness: 0 }); M.onBeforeCompile = s => { hookV(s); s.fragmentShader = s.fragmentShader.replace('#include <common>', '#include <common>\n' + FRAG).replace('#include <map_fragment>', COLOR).replace('#include <roughnessmap_fragment>', 'float roughnessFactor = pRough;').replace('#include <normal_fragment_maps>', NORMAL); }; M.customProgramCacheKey = () => 'people';
     const D = new THREE.MeshDepthMaterial(); D.onBeforeCompile = hookV; D.customProgramCacheKey = () => 'peopleD';
-    const b = this.batch = new THREE.BatchedMesh(2048, nv, ni, M); this.lod = geos.map(g => { const i = b.addGeometry(g), f = b._geometryInfo[i], c = g.index.count; g.dispose(); return [f.start * 4, c]; }); b.customDepthMaterial = D; b.castShadow = b.receiveShadow = true; b.frustumCulled = false; b.matrixAutoUpdate = false; this.group.add(b); b.name = 'people';
+    const b = this.batch = new THREE.BatchedMesh(2048, nv, ni, M); this.lod = geos.map(g => { const i = b.addGeometry(g), f = b._geometryInfo[i], c = g.index.count; g.dispose(); return [f.start * 4, c]; }); sealBatch(b, new THREE.Sphere()); b.customDepthMaterial = D; b.castShadow = b.receiveShadow = true; b.frustumCulled = false; b.matrixAutoUpdate = false; this.group.add(b); b.name = 'people';
     const list = () => ({ n: 0, s: new Int32Array(2048), c: new Int32Array(2048), p: new Uint32Array(2048) }); this.main = list(); this.shade = list(); const load = L => { b._multiDrawStarts.set(L.s); b._multiDrawCounts.set(L.c); b._multiDrawCount = L.n; b._indirectTexture.image.data.set(L.p); b._indirectTexture.needsUpdate = true; }; b.onBeforeRender = () => load(this.main); b.onBeforeShadow = () => load(this.shade);
     const T1 = performance.now(); const T2 = performance.now(); this.load = load; this.fr = new THREE.Frustum(); this.pm = new THREE.Matrix4(); this.sph = new THREE.Sphere(); this.bones = bones; this.hookV = hookV; this.blobs(); this.boards(low); console.log('[people] shapes, billboards ms:', T1 - T0 | 0, performance.now() - T2 | 0);
   }

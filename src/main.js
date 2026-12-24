@@ -6,6 +6,7 @@ import { createGame, PLACES } from './core/game.js';
 import { LEAN, detect, watch } from './core/lean.js';
 import { ChunkStream } from './core/chunks.js';
 import { setSight } from './core/sight.js';
+import { trim } from './core/trim.js';
 import { openWorkshop, terrainHelper } from './core/workshop.js';
 const q = new URLSearchParams(location.search), shot = q.has('shot'), num = (k, d) => q.has(k) ? +q.get(k) : d;
 const canvas = document.getElementById('view');
@@ -34,6 +35,7 @@ const game = ctx.game = createGame(ctx, q);
     try { const t = performance.now(); ctx[m] = await (await (code[m] || loaders[m]())).create(ctx); console.log(`[${m}] ready in ${(performance.now() - t) | 0} ms`); }
     catch (e) { console.error(`[${m}]`, e); ctx.errors.push(m + ': ' + e.message); ctx[m] = none; }
   }
+  if (ctx.terrain._) trim(ctx);
   const step = dt => { ctx.time.value += dt; game.update(dt); for (const m of mods) ctx[m].update(dt); ctx.sky.update(); };
   // After a settle (behind the loading screen) compile every shader in the scene, hidden objects too, so the first time one
   // comes into view doesn't stall a frame. Anything added to the scene later whose materials were never drawn stays off the
